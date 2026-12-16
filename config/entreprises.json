@@ -2,7 +2,7 @@
   "_note": "CIK/LEI laissés à null lorsqu'ils ne sont pas connus avec certitude.",
   "entreprises": [
     { "symbole": "ASML",    "nom": "ASML Holding N.V.",     "cik": "0000937966", "lei": null },
-    { "symbole": "AZN",     "nom": "AstraZeneca PLC",       "cik": null, "lei": null },
+    { "symbole": "AZN",     "nom": "AstraZeneca PLC",       "cik": "0000901832", "lei": null },
     { "symbole": "AMD",     "nom": "Advanced Micro Devices, Inc.", "cik": "0000002488", "lei": null },
     { "symbole": "NVS",     "nom": "Novartis AG",           "cik": "0001114448", "lei": null },
     { "symbole": "RHM",     "nom": "Rheinmetall AG",        "cik": null, "lei": null },

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "etabli_le": "2026-12-16",
+  "methode": "Recherche web (communiqués officiels et presse), à confronter aux documents des registres lors du test. 'registre_attendu' = où le pipeline devrait trouver la source ; 'non vérifié' = hypothèse non confirmée.",
+  "entreprises": [
+    {
+      "symbole": "ASML", "nom": "ASML Holding",
+      "objectifs": [
+        { "metrique": "chiffre_affaires", "min": 44, "max": 60, "unite": "Md", "devise": "EUR", "annee": 2030 },
+        { "metrique": "marge_brute", "min": 56, "max": 60, "unite": "%", "annee": 2030 }
+      ],
+      "annonce": "Investor Day, 14.11.2024",
+      "registre_attendu": "SEC 6-K (pièce jointe du communiqué Investor Day)",
+      "sources": [],
+      "remarque": "URL exacte du 6-K à retrouver lors du test (recherche faite sans noter le lien)"
+    },
+    {
+      "symbole": "AZN", "nom": "AstraZeneca",
+      "objectifs": [
+        { "metrique": "chiffre_affaires", "valeur": 80, "unite": "Md", "devise": "USD", "annee": 2030 },
+        { "metrique": "marge_operationnelle", "texte": "mid-30s %", "min": 34, "max": 36, "unite": "%", "annee": 2030, "remarque": "marge rapportée par la presse, à confirmer dans le 6-K" }
+      ],
+      "annonce": "21.05.2024",
+      "registre_attendu": "SEC 6-K",
+      "sources": ["https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm", "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2024/astrazeneca-to-deliver-80bn-revenue-by-2030.html"]
+    },
+    {
+      "symbole": "AMD", "nom": "Advanced Micro Devices",
+      "objectifs": [
+        { "metrique": "croissance_ca_tcac", "min": 35, "unite": "%", "horizon": "3 à 5 ans", "annee": null },
+        { "metrique": "marge_operationnelle_non_gaap", "min": 35, "unite": "%", "horizon": "3 à 5 ans", "annee": null },
+        { "metrique": "bpa_non_gaap", "min": 20, "devise": "USD", "horizon": "3 à 5 ans", "annee": null }
+      ],
+      "annonce": "Financial Analyst Day, 11.11.2025",
+      "registre_attendu": "SEC 8-K (ex-99) — non vérifié qu'il ait été déposé en 8-K",
+      "remarque": "Pas d'année fixe : ne pas forcer 2030.",
+      "sources": ["https://ir.amd.com/news-events/press-releases/detail/1266/amd-unveils-strategy-to-lead-the-1-trillion-compute-market-and-accelerate-next-phase-of-growth"]
+    },
+    {
+      "symbole": "NVS", "nom": "Novartis",
+      "objectifs": [
+        { "metrique": "croissance_ca_tcac", "valeur": 5, "unite": "%", "periode": "2026-2031", "annee": 2031, "remarque": "taux de change constants ; remplace +5-6 % 2025-2030 (20.11.2025)" },
+        { "metrique": "marge_operationnelle_core", "min": 40, "unite": "%", "annee": 2029 }
+      ],
+      "annonce": "19.11.2026 (Meet Novartis Management)",
+      "registre_attendu": "SEC 6-K",
+      "sources": ["https://www.novartis.com/news/media-releases/novartis-projects-5-cc1-sales-cagr-through-2031-and-sustained-mid-single-digit-growth-over-long-term", "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm"]
+    },
+    {
+      "symbole": "RHM.DE", "nom": "Rheinmetall",
+      "objectifs": [
+        { "metrique": "chiffre_affaires", "texte": "≈ 50 Md€ (CMD nov. 2025), révisé ensuite", "annee": 2030, "statut": "incertain" },
+        { "metrique": "marge_operationnelle", "valeur": 20, "unite": "%", "annee": 2030, "statut": "incertain" }
+      ],
+      "annonce": "CMD 18.11.2025 ; révision ultérieure (33–37 Md€ selon Euronext/Quartr, date non confirmée)",
+      "registre_attendu": "ESEF (rapport annuel) — non vérifié que les objectifs 2030 y figurent",
+      "remarque": "Cas test utile : objectif révisé, le pipeline doit retenir le plus récent.",
+      "sources": ["https://ir.rheinmetall.com/media/document/54911d4d-a2aa-488d-a1fc-7719781c22e5/assets/251118_CMD_Gesamt_presentation_Online_WD.pdf", "https://live.euronext.com/en/financial-news/germanys-rheinmetall-trims-2030-targets-after-project-setbacks"]
+    },
+    {
+      "symbole": "IDR.MC", "nom": "Indra",
+      "objectifs": [
+        { "metrique": "chiffre_affaires", "min": 12, "unite": "Md", "devise": "EUR", "annee": 2030 },
+        { "metrique": "marge_ebit", "min": 12.5, "unite": "%", "annee": 2030 },
+        { "metrique": "chiffre_affaires", "valeur": 20, "unite": "Md", "devise": "EUR", "annee": 2035 }
+      ],
+      "annonce": "Investor Day Forward2030, 25.11.2026 (remplace Leading the Future : 10 Md€ / EBIT 12 % en 2030)",
+      "registre_attendu": "ESEF (rapport annuel) — non vérifié ; le plan de nov. 2026 ne sera probablement pas encore dans un rapport annuel",
+      "sources": ["https://euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203"]
+    },
+    {
+      "symbole": "HEXA-B.ST", "nom": "Hexagon",
+      "objectifs": [
+        { "metrique": "croissance_organique_tcac", "min": 4, "max": 6, "unite": "%", "periode": "2026-2030", "annee": 2030 },
+        { "metrique": "marge_ebitac", "min": 24, "max": 26, "unite": "%", "annee": 2030 },
+        { "metrique": "conversion_cash", "min": 90, "max": 100, "unite": "%", "annee": 2030 }
+      ],
+      "annonce": "Capital Markets Day, 30.04.2026",
+      "registre_attendu": "ESEF (rapport annuel 2026, pas encore publié) — non vérifié",
+      "sources": ["https://hexagon.com/company/newsroom/press-releases/2026/hexagon-releases-new-targets-at-its-capital-markets-day-2026"]
+    },
+    {
+      "symbole": "DTG.DE", "nom": "Daimler Truck",
+      "objectifs": [
+        { "metrique": "marge_ros_ajustee_industriel", "min": 12, "unite": "%", "annee": 2030 },
+        { "metrique": "croissance_ca_organique", "min": 3, "max": 5, "unite": "% par an", "annee": 2030 },
+        { "metrique": "roce", "min": 40, "max": 50, "unite": "%", "annee": 2030 },
+        { "metrique": "fcf_industriel", "texte": "+50 % vs 2024", "annee": 2030 }
+      ],
+      "annonce": "Capital Market Day, 08.07.2025",
+      "registre_attendu": "ESEF (rapport annuel 2025) — non vérifié",
+      "sources": ["https://www.daimlertruck.com/fileadmin/user_upload/documents/investors/presentations/daimler-truck-ir-capitalmarketday-2025-07-08.pdf", "https://northamerica.daimlertruck.com/fileadmin/user_upload/newsroom/2025/08_07_2025/20250708_PR_CMD_2025_EN_final.pdf"]
+    },
+    {
+      "symbole": "MSFT", "nom": "Microsoft",
+      "objectifs": [],
+      "attendu": "rien : Microsoft ne publie pas d'objectifs pluriannuels chiffrés",
+      "registre_attendu": "SEC (10-K/8-K) — le pipeline ne doit rien confirmer",
+      "sources": []
+    },
+    {
+      "symbole": "NESN.SW", "nom": "Nestlé",
+      "objectifs": [],
+      "attendu": "aucune source : société suisse, ni SEC ni ESEF",
+      "pour_information": "Objectifs moyen terme connus (hors registres) : croissance organique ≥ 4 %, marge UTOP ≥ 17 % (CMD 19.11.2024) ; reformulé en 2026 en RIG ≥ 2 %.",
+      "sources": ["https://www.nasdaq.com/press-release/half-year-results-2025-consistent-execution-improving-growth-foundations-2025-07-24"]
+    }
+  ]
+}
