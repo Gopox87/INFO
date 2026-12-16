@@ -1,0 +1,15 @@
+{
+  "name": "info-objectifs-long-terme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Extraction des objectifs long terme publiés par les entreprises (registres SEC / ESEF) avec extracteur à règles et juge IA local.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "lancer": "node bin/lancer.js"
+  },
+  "dependencies": {
+    "unpdf": "3.1.0"
+  }
+}

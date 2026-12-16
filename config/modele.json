@@ -1,0 +1,27 @@
+{
+  "defaut": "3b",
+  "modeles": {
+    "3b": {
+      "famille": "Qwen2.5-3B-Instruct",
+      "quantification": "Q4_K_M",
+      "fichier": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/main/qwen2.5-3b-instruct-q4_k_m.gguf",
+      "sha256": "A_REMPLIR_AVANT_TEST",
+      "licence": "Qwen Research (à confirmer avant usage)"
+    },
+    "7b": {
+      "famille": "Qwen2.5-7B-Instruct",
+      "quantification": "Q4_K_M",
+      "fichier": "qwen2.5-7b-instruct-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/main/qwen2.5-7b-instruct-q4_k_m.gguf",
+      "sha256": "A_REMPLIR_AVANT_TEST",
+      "licence": "Apache-2.0 (à confirmer avant usage)",
+      "remarque": "URL à vérifier : le dépôt officiel 7B peut proposer le GGUF en plusieurs parties."
+    }
+  },
+  "llama_cpp": {
+    "depot": "https://github.com/ggml-org/llama.cpp",
+    "tag": "A_REMPLIR_AVANT_TEST",
+    "commit": "A_REMPLIR_AVANT_TEST"
+  }
+}

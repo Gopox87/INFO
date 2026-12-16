@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resultats.schema.json",
+  "title": "Résultats d'extraction des objectifs long terme d'une entreprise",
+  "description": "Contrat de resultats/<SYMBOLE>.json. Taille maximale 64 Ko. Le texte est destiné à un affichage en texte brut (pas de HTML). Le validateur de référence est src/valider-resultats.js.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "symbole", "genere_le", "objectifs"],
+  "properties": {
+    "version": { "const": 1 },
+    "symbole": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9.-]{0,11}$" },
+    "genere_le": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,3})?Z$" },
+    "objectifs": {
+      "type": "array",
+      "maxItems": 60,
+      "items": { "$ref": "#/$defs/objectif" }
+    }
+  },
+  "$defs": {
+    "objectif": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metrique", "valeur_min", "valeur_max", "unite", "devise", "statut", "source", "extrait"],
+      "oneOf": [
+        { "required": ["annee_cible"], "not": { "required": ["horizon"] } },
+        { "required": ["horizon"], "not": { "required": ["annee_cible"] } }
+      ],
+      "properties": {
+        "metrique": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,39}$" },
+        "valeur_min": { "type": ["number", "null"] },
+        "valeur_max": { "type": ["number", "null"] },
+        "unite": { "enum": ["Md", "M", "k", "T", "%", "x", "aucune"] },
+        "devise": { "enum": ["EUR", "USD", "GBP", "CHF", "SEK", "DKK", "NOK", null] },
+        "annee_cible": { "type": "integer", "minimum": 2000, "maximum": 2100 },
+        "horizon": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "statut": { "enum": ["confirme", "incertain"] },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "date", "url"],
+          "properties": {
+            "type": { "enum": ["8-K", "6-K", "10-K", "20-F", "EX-99", "ESEF", "autre"] },
+            "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "url": { "type": "string", "maxLength": 500, "pattern": "^https://(www\\.sec\\.gov|filings\\.xbrl\\.org)/[A-Za-z0-9\\-._~:/?#\\[\\]@!$&'()*+,;=%]*$" }
+          }
+        },
+        "extrait": { "type": "string", "minLength": 1, "maxLength": 400 }
+      }
+    }
+  }
+}

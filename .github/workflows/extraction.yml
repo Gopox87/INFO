@@ -1,0 +1,143 @@
+name: Extraction des objectifs long terme
+
+# Déclenchement MANUEL uniquement (workflow_dispatch), aucun autre déclencheur.
+on:
+  workflow_dispatch:
+    inputs:
+      symboles:
+        description: "Symboles séparés par des virgules (A-Z, 0-9, point, tiret), ex. ASML,MSFT"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extraction
+  cancel-in-progress: false
+
+jobs:
+  extraction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      # Passé par l'environnement : jamais interpolé directement dans un script shell.
+      SYMBOLES: ${{ inputs.symboles }}
+      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+    steps:
+      - name: Valider l'entrée symboles
+        run: |
+          re='^[A-Z0-9.,-]{1,200}$'
+          if ! [[ "$SYMBOLES" =~ $re ]]; then
+            echo "Entrée symboles invalide (attendu ^[A-Z0-9.,-]{1,200}$)." >&2
+            exit 1
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Installer les dépendances (unpdf)
+        run: npm ci --omit=dev --ignore-scripts
+
+      - name: Lire la configuration du modèle et de llama.cpp
+        run: |
+          node -e '
+            const c = JSON.parse(require("fs").readFileSync("config/modele.json", "utf8"));
+            const m = c.modeles[c.defaut];
+            const sortie = {
+              MODELE_FICHIER: m.fichier, MODELE_URL: m.url, MODELE_SHA256: m.sha256,
+              LLAMA_DEPOT: c.llama_cpp.depot, LLAMA_TAG: c.llama_cpp.tag, LLAMA_COMMIT: c.llama_cpp.commit,
+            };
+            for (const [k, v] of Object.entries(sortie)) {
+              if (!/^[A-Za-z0-9._:\/@+-]+$/.test(String(v))) { console.error("valeur invalide : " + k); process.exit(1); }
+              require("fs").appendFileSync(process.env.GITHUB_ENV, k + "=" + v + "\n");
+            }
+          '
+
+      - name: Refuser les valeurs non renseignées
+        run: |
+          for v in "$MODELE_SHA256" "$LLAMA_TAG" "$LLAMA_COMMIT"; do
+            if [ "$v" = "A_REMPLIR_AVANT_TEST" ]; then
+              echo "config/modele.json contient encore A_REMPLIR_AVANT_TEST : arrêt." >&2
+              exit 1
+            fi
+          done
+
+      - name: Cache du build llama.cpp
+        id: cache-llama
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: llama.cpp/build/bin
+          key: llama-cpp-${{ runner.os }}-${{ env.LLAMA_COMMIT }}
+
+      - name: Compiler llama.cpp à la version épinglée
+        if: steps.cache-llama.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 --branch "$LLAMA_TAG" "$LLAMA_DEPOT" llama.cpp
+          cd llama.cpp
+          reel="$(git rev-parse HEAD)"
+          if [ "$reel" != "$LLAMA_COMMIT" ]; then
+            echo "Le commit de $LLAMA_TAG ($reel) ne correspond pas au commit attendu." >&2
+            exit 1
+          fi
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF -DGGML_NATIVE=OFF -DBUILD_SHARED_LIBS=OFF
+          cmake --build build --config Release -j "$(nproc)" --target llama-server
+
+      - name: Cache du modèle
+        id: cache-modele
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: modeles
+          key: modele-${{ env.MODELE_SHA256 }}
+
+      - name: Télécharger le modèle
+        if: steps.cache-modele.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p modeles
+          curl --fail --location --retry 3 --output "modeles/$MODELE_FICHIER" "$MODELE_URL"
+
+      - name: Vérifier le sha256 du modèle (échec si différent)
+        run: echo "$MODELE_SHA256  modeles/$MODELE_FICHIER" | sha256sum --check --strict -
+
+      - name: Démarrer llama-server (local, sans outil, sans accès sortant)
+        run: |
+          nohup llama.cpp/build/bin/llama-server -m "modeles/$MODELE_FICHIER" \
+            --host 127.0.0.1 --port 8080 -c 8192 > llama-server.log 2>&1 &
+          for i in $(seq 1 120); do
+            if curl --silent --fail http://127.0.0.1:8080/health > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          echo "llama-server n'a pas démarré" >&2
+          tail -n 50 llama-server.log >&2
+          exit 1
+
+      - name: Lancer le pipeline
+        run: node bin/lancer.js --symboles "$SYMBOLES"
+
+      - name: Valider les résultats produits
+        run: |
+          node -e '
+            const fs = require("fs");
+            import("./src/valider-resultats.js").then(({ validerResultats }) => {
+              for (const f of fs.readdirSync("resultats").filter((x) => x.endsWith(".json"))) {
+                const r = validerResultats(fs.readFileSync("resultats/" + f, "utf8"));
+                if (!r.ok) { console.error(f, r.erreurs); process.exit(1); }
+              }
+            });
+          '
+
+      - name: Commiter resultats/ et journaux/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultats journaux
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git commit -m "Extraction automatique des objectifs long terme"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

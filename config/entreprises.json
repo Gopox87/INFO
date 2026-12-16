@@ -1,0 +1,15 @@
+{
+  "_note": "CIK/LEI laissés à null lorsqu'ils ne sont pas connus avec certitude.",
+  "entreprises": [
+    { "symbole": "ASML",    "nom": "ASML Holding N.V.",     "cik": "0000937966", "lei": null },
+    { "symbole": "AZN",     "nom": "AstraZeneca PLC",       "cik": null, "lei": null },
+    { "symbole": "AMD",     "nom": "Advanced Micro Devices, Inc.", "cik": "0000002488", "lei": null },
+    { "symbole": "NVS",     "nom": "Novartis AG",           "cik": "0001114448", "lei": null },
+    { "symbole": "RHM",     "nom": "Rheinmetall AG",        "cik": null, "lei": null },
+    { "symbole": "IDR",     "nom": "Indra Sistemas, S.A.",  "cik": null, "lei": null },
+    { "symbole": "HEXA-B",  "nom": "Hexagon AB",            "cik": null, "lei": null },
+    { "symbole": "DTG",     "nom": "Daimler Truck Holding AG", "cik": null, "lei": null },
+    { "symbole": "MSFT",    "nom": "Microsoft Corporation", "cik": "0000789019", "lei": null },
+    { "symbole": "NESN",    "nom": "Nestlé S.A.",           "cik": null, "lei": null }
+  ]
+}
