@@ -1,12 +1,12 @@
 # Journal ASML
 
-Démarré le 2026-12-17T13:27:57.662Z — durée 1127896 ms
+Démarré le 2026-12-17T13:58:28.069Z — durée 487798 ms
 
 ## Notes
 
-- 4 objectif(s) remplacé(s) par une version plus récente.
+- 1 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 80 sur 80 — candidats trouvés : 68 — envoyés au juge : 36
+Documents lus : 80 sur 80 — candidats trouvés : 52 — envoyés au juge : 18
 
 ## Documents trouvés (tous examinés) (80)
 
@@ -15,7 +15,7 @@ Documents lus : 80 sur 80 — candidats trouvés : 68 — envoyés au juge : 36
 - 6-K — 2026-04-23 — https://www.sec.gov/Archives/edgar/data/937966/000162828026026703/form6-kagmdisclosureofagmr.htm — 0 candidat(s)
 - 6-K — 2026-04-15 — https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm — 0 candidat(s)
 - 6-K — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/form6-kagm.htm — 0 candidat(s)
-- 20-F — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm — 1 candidat(s)
+- 20-F — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm — 0 candidat(s)
 - 6-K — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/form6-kannualreportbasedon.htm — 0 candidat(s)
 - 6-K — 2026-01-28 — https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm — 0 candidat(s)
 - 6-K — 2025-10-15 — https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/form6-kquarterlyfilings.htm — 0 candidat(s)
@@ -46,7 +46,7 @@ Documents lus : 80 sur 80 — candidats trouvés : 68 — envoyés au juge : 36
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/agenda_inclxexplanatoryx.htm — 0 candidat(s)
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/noticeannualgeneralmeeti.htm — 0 candidat(s)
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/pressrelease_asmlpublish.htm — 0 candidat(s)
-- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm — PRIORITAIRE — 2 candidat(s)
+- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm — PRIORITAIRE — 1 candidat(s)
 - PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asmlpublishes2025annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-01-28 — https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2026-01-28 — https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/financialstatementsusgaa.htm — 0 candidat(s)
@@ -61,77 +61,41 @@ Documents lus : 80 sur 80 — candidats trouvés : 68 — envoyés au juge : 36
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/pressreleasequarterlyresul.htm — 0 candidat(s)
-- PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm — PRIORITAIRE — 5 candidat(s)
+- PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm — PRIORITAIRE — 6 candidat(s)
 - PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/asmlpublishes2024annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-01-29 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/a2025_01x29presentationi.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2025-01-29 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2025-01-29 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/pressreleasequarterlyresul.htm — 0 candidat(s)
 - PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit991.htm — PRIORITAIRE — 0 candidat(s)
-- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit992.htm — PRIORITAIRE — 5 candidat(s)
-- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm — PRIORITAIRE — 5 candidat(s)
-- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit994.htm — PRIORITAIRE — 7 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit992.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit994.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit995.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit996.htm — PRIORITAIRE — 1 candidat(s)
-- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm — PRIORITAIRE — 8 candidat(s)
-- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit998.htm — PRIORITAIRE — 5 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm — PRIORITAIRE — 9 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit998.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000024/pressreleaseinvestorday2024.htm — PRIORITAIRE — 2 candidat(s)
 - PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000022/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000022/presentationinvestorrela.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000022/pressreleasequarterlyresul.htm — 0 candidat(s)
 - PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/asmlstatutoryinterimrepo.htm — 0 candidat(s)
 - PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/financialstatementsusgaapq.htm — 0 candidat(s)
-- PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
+- PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/presentationinvestorrela.htm — PRIORITAIRE — 4 candidat(s)
 - PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/pressreleasequarterlyresul.htm — 0 candidat(s)
 - PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/financialstatementsusgaapq.htm — 0 candidat(s)
-- PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
+- PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/presentationinvestorrela.htm — PRIORITAIRE — 4 candidat(s)
 - PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/pressreleasequarterlyresul.htm — 0 candidat(s)
-- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/a2023annualreportbasedon.htm — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/a2023annualreportbasedon.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/asmlpublishes2023annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/financialstatementsusgaapq.htm — 0 candidat(s)
-- PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
+- PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/presentationinvestorrela.htm — PRIORITAIRE — 4 candidat(s)
 - PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/pressreleasequarterlyresul.htm — 0 candidat(s)
 
-## Candidats (36)
-
-### d58-c3 — chiffre_affaires — score 9.5
-
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 43428 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility Agricultural innovation Smarter use of limited resources We reconfirm our view calling for global semi sales >$1T by 2030 Major investments are on-going in AI, the exact pace of its roll-out to consu…
-```
-
-Valeurs candidates : 40 % — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=400, valeur_max=1000
-
-Contexte envoyé :
-```
-Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility Agricultural innovation Smarter use of limited resources We reconfirm our view calling for global semi sales >$1T by 2030 Major investments are on-going in AI, the exact pace of its roll-out to consumer products is still unknown >1T$ 2030 Semi Sales 2015 100 200 300 400 500 600 700 800 900 1000 2016 2017 2018 2019 2020 2021 2022 2023 2024 S e m i S a le s [ B $ ] 0 High performance compute 40% Other IoT Automotive Mobile Data AI power compute (+memory) Page 6 *Source: Kevin Zhang, TSMC, Semiconductor Industry: Present and Future, IEEE solid state Circuit Conference, Feb 2024 *Source: WSTS and Gartner Global data center and edge AI demands are expected to grow significantly year on year to represent >40% of semi sales demand in 2030 and generate some upside for our industry Connecting IoT Sensors Mainstream edge compute AI ? *Source: McKinsey and Company, GenAI: The next S-curve for the semiconductor industry? | March 2024November 14, 2024
-```
-
-### d58-c4 — chiffre_affaires — score 9.5
-
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 43425 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility Agricultural innovation Smarter use of limited resources We reconfirm our view calling for global semi sales >$1T by 2030 Major investments are on-going in AI, the exact pace of its roll-out to consu…
-```
-
-Valeurs candidates : 40 à … % — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=400
-
-Contexte envoyé :
-```
-Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility Agricultural innovation Smarter use of limited resources We reconfirm our view calling for global semi sales >$1T by 2030 Major investments are on-going in AI, the exact pace of its roll-out to consumer products is still unknown >1T$ 2030 Semi Sales 2015 100 200 300 400 500 600 700 800 900 1000 2016 2017 2018 2019 2020 2021 2022 2023 2024 S e m i S a le s [ B $ ] 0 High performance compute 40% Other IoT Automotive Mobile Data AI power compute (+memory) Page 6 *Source: Kevin Zhang, TSMC, Semiconductor Industry: Present and Future, IEEE solid state Circuit Conference, Feb 2024 *Source: WSTS and Gartner Global data center and edge AI demands are expected to grow significantly year on year to represent >40% of semi sales demand in 2030 and generate some upside for our industry Connecting IoT Sensors Mainstream edge compute AI ? *Source: McKinsey and Company, GenAI: The next S-curve for the semiconductor industry? | March 2024November 14, 2024
-```
+## Candidats (18)
 
 ### d37-c3 — chiffre_affaires — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 65886 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 79460 ms
 
 Extrait de l’algorithme :
 ```
@@ -150,7 +114,7 @@ Contexte envoyé :
 
 ### d39-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 40517 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 32930 ms
 
 Extrait de l’algorithme :
 ```
@@ -166,51 +130,9 @@ Contexte envoyé :
 Page 4January 28, 2026 Public Investor key messages1 • The semiconductor industry remains strong, driven by artificial intelligence adoption across an expanding applications space and is expected to surpass $1 trillion in revenue by 2030 • The industry will require major innovations to address AI power consumption and cost challenges • Our customers remain at the core of our strategy and we believe that lithography will remain at the heart of their innovation. We anticipate that an increased number of critical lithography exposures for advanced logic and memory processes will be required • Our flexible and versatile portfolio is well positioned to address all customer needs as we extend holistic lithography to support 3D integration, improve DUV and EUV performance and cost effectiveness and scale EUV technology well into the next decade • Based on different market and lithography intensity scenarios, as presented during our Investor Day in November 2024, we see an opportunity to achieve 2030 annual revenue between approximately €44 billion and €60 billion with a gross margin between approximately 56% and 60% • ASML values the strong industry partnerships which are critical to our success and our collective commitment to a leadership position in ESG • We expect to continue to return significant amounts of cash to our shareholders through growing dividends and share buybacks 1 Investor key messages as presented during our Investor Day in November 2024
 ```
 
-### d58-c5 — cagr — score 9
-
-> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
-
-> remplacé par une version plus récente (2026-02-25, d6-c1)
-
-Verdict : **corrigé : 10 à 20 % — 2029 → 10 à 20 % — 2029** — élargissement jusqu’à l’étape 0 — 20638 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low high low low high NXE 0.33 NA low high # o f E U V 0 .3 3 N A E x p o s u re s # o f E U V 0 .3 3 N A E x p o s u re s 10-20% EUV spend CAGR 15-25% EUV spend CAGR DRAMLOGIC EUV lithography 0.33NA exp…
-```
-
-Valeurs candidates : 10 à 20 % — 2029
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low high low low high NXE 0.33 NA low high # o f E U V 0 .3 3 N A E x p o s u re s # o f E U V 0 .3 3 N A E x p o s u re s 10-20% EUV spend CAGR 15-25% EUV spend CAGR DRAMLOGIC EUV lithography 0.33NA exposures (weighted average) EUV lithography 0.33NA exposures (weighted average) November 14, 2024
-```
-
-### d58-c8 — cagr — score 6
-
-> écarté : périmé : année cible 2024 < 2026
-
-Verdict : **corrigé : 15 à 25 % — 2024 → 15 à 25 % — 2024** — élargissement jusqu’à l’étape 0 — 20636 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low high low low high NXE 0.33 NA low high # o f E U V 0 .3 3 N A E x p o s u re s # o f E U V 0 .3 3 N A E x p o s u re s 10-20% EUV spend CAGR 15-25% EUV spend CAGR DRAMLOGIC EUV lithography 0.33NA exp…
-```
-
-Valeurs candidates : 15 à 25 % — 2024
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low high low low high NXE 0.33 NA low high # o f E U V 0 .3 3 N A E x p o s u re s # o f E U V 0 .3 3 N A E x p o s u re s 10-20% EUV spend CAGR 15-25% EUV spend CAGR DRAMLOGIC EUV lithography 0.33NA exposures (weighted average) EUV lithography 0.33NA exposures (weighted average) November 14, 2024
-```
-
 ### d59-c2 — cagr — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 39608 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 34349 ms
 
 Extrait de l’algorithme :
 ```
@@ -226,49 +148,9 @@ Contexte envoyé :
 Public End Markets, Wafer Demand & Litho Spending The long-term outlook for the semiconductor industry remains promising, given the role of semis as mission-critical enablers of multiple megatrends. In particular, we believe that the emergence of AI creates a significant opportunity. As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030. Key messages End Markets Wafer Demand Lithography Spending This end-market outlook translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. Lastly, we expect 5-8% extra overall wafer capacity by 2030 on top of demand-driven additions, owing to strategic considerations. We expect Advanced Logic & DRAM shrink to drive further EUV litho layers & spending. For Advanced Logic, we expect a gradual ramp of High NA (0.55NA) layers over 2025-2030, translating into an EUV litho spending CAGR of 10-20%. On the DRAM side, we expect an increase in both Low NA (0.33NA) and High NA (0.55NA) layers over 2025-2030, translating into an EUV litho spending CAGR of 15-25%.
 ```
 
-### d59-c4 — chiffre_affaires — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20149 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will account for a small share of overall units AI Servers will drive most of the growth & account for an increasing share of the semi sales, due to higher content Page 12 2025 2026 2027 2028 2029 2030 S e rv…
-```
-
-Valeurs candidates : 4 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will account for a small share of overall units AI Servers will drive most of the growth & account for an increasing share of the semi sales, due to higher content Page 12 2025 2026 2027 2028 2029 2030 S e rv e r u n it s ( m ill io n ) Standard Server AI Inference AI Training 2025 2026 2027 2028 2029 2030 S e m ic o n d u c to r s a le s ( $ b n ) Standard Server AI Inference AI Training 4% 18% November 14, 2024 Source: ASML analysis
-```
-
-### d59-c5 — chiffre_affaires — score 9
-
-Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 20148 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will account for a small share of overall units AI Servers will drive most of the growth & account for an increasing share of the semi sales, due to higher content Page 12 2025 2026 2027 2028 2029 2030 S e rv…
-```
-
-Valeurs candidates : 18 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [carnet]
-
-Contexte envoyé :
-```
-Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will account for a small share of overall units AI Servers will drive most of the growth & account for an increasing share of the semi sales, due to higher content Page 12 2025 2026 2027 2028 2029 2030 S e rv e r u n it s ( m ill io n ) Standard Server AI Inference AI Training 2025 2026 2027 2028 2029 2030 S e m ic o n d u c to r s a le s ( $ b n ) Standard Server AI Inference AI Training 4% 18% November 14, 2024 Source: ASML analysis
-```
-
 ### d62-c1 — cagr — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
-
-> remplacé par une version plus récente (2026-02-25, d6-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 28704 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 24352 ms
 
 Extrait de l’algorithme :
 ```
@@ -286,7 +168,7 @@ Public Holistic Lithography Opportunity & Growth Drivers • Holistic Lithograph
 
 ### d63-c2 — marge_brute — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 27637 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 23780 ms
 
 Extrait de l’algorithme :
 ```
@@ -306,7 +188,7 @@ Public Business model and capital allocation strategy Our continued investments 
 
 > écarté : exclu : scénario (autre borne présentée comme objectif : d63-c2)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22434 ms — jugé en groupe de 3
+Verdict : **corrigé : 58 % — 2030 → 58 % — 2030** — élargissement jusqu’à l’étape 0 — 18450 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -315,7 +197,7 @@ This positive GM impact is partly offset by a change in product mix (more DUV dr
 
 Valeurs candidates : 58 % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -326,7 +208,7 @@ Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume 
 
 > écarté : périmé : année cible 2025 < 2026
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22435 ms — jugé en groupe de 3
+Verdict : **corrigé : 52 % — 2025 → 52 % — 2025** — élargissement jusqu’à l’étape 0 — 18452 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -335,74 +217,16 @@ This positive GM impact is partly offset by a change in product mix (more DUV dr
 
 Valeurs candidates : 52 % — 2025
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
 Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume growth and increased productivity in 0.33 NA systems positively impacting the overall GM. The volume growth in the 0.55 NA systems has a small dilutive effect on the overall GM • Non-EUV: GM increase is predominantly driven by the increase in volume. This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margin % ~52% 2025 Gross margin % FY30 GM%IBM*Non-EUVEUVFY25 GM% 2025-2030 GM% development ~4% ~1% ~1% November 14, 2024
-```
-
-### d63-c20 — marge_brute — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 22433 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margi…
-```
-
-Valeurs candidates : 4 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume growth and increased productivity in 0.33 NA systems positively impacting the overall GM. The volume growth in the 0.55 NA systems has a small dilutive effect on the overall GM • Non-EUV: GM increase is predominantly driven by the increase in volume. This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margin % ~52% 2025 Gross margin % FY30 GM%IBM*Non-EUVEUVFY25 GM% 2025-2030 GM% development ~4% ~1% ~1% November 14, 2024
-```
-
-### d64-c5 — cagr — score 9
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 25294 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). • The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. • We expect 5-8% extra overall wafer capacity by 2030 on top…
-```
-
-Valeurs candidates : 10 à 20 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public • The long-term outlook for the semiconductor industry remains promising, given the role of semis as mission-critical enablers of multiple megatrends. As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). • The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. • We expect 5-8% extra overall wafer capacity by 2030 on top of demand-driven additions, owing to strategic considerations. • We expect Advanced Logic & DRAM shrink to drive further EUV litho layers & spending. • For Advanced Logic, we expect an EUV litho spending CAGR of 10-20%. • For DRAM, we expect an EUV litho spending CAGR of 15-25%. • This expected growth in semiconductor end markets and increasing lithography spending on future nodes fuel demand for our products and services • Based on different market and lithography intensity scenarios, we see an opportunity to achieve 2030 annual revenue between approximately €44 billion and €60 billion with gross margin between approximately 56% and 60% • We expect to continue to return significant amounts of cash to our shareholders through a combination of growing dividends and share buybacks Industry dynamics continue to create opportunity for significant growth in revenue and profitability in this decade November 14, 2024 Page 3
-```
-
-### d64-c6 — cagr — score 9
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 25294 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). • The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. • We expect 5-8% extra overall wafer capacity by 2030 on top…
-```
-
-Valeurs candidates : 15 à 25 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public • The long-term outlook for the semiconductor industry remains promising, given the role of semis as mission-critical enablers of multiple megatrends. As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). • The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. • We expect 5-8% extra overall wafer capacity by 2030 on top of demand-driven additions, owing to strategic considerations. • We expect Advanced Logic & DRAM shrink to drive further EUV litho layers & spending. • For Advanced Logic, we expect an EUV litho spending CAGR of 10-20%. • For DRAM, we expect an EUV litho spending CAGR of 15-25%. • This expected growth in semiconductor end markets and increasing lithography spending on future nodes fuel demand for our products and services • Based on different market and lithography intensity scenarios, we see an opportunity to achieve 2030 annual revenue between approximately €44 billion and €60 billion with gross margin between approximately 56% and 60% • We expect to continue to return significant amounts of cash to our shareholders through a combination of growing dividends and share buybacks Industry dynamics continue to create opportunity for significant growth in revenue and profitability in this decade November 14, 2024 Page 3
 ```
 
 ### d71-c1 — marge_brute — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2024-11-18, d63-c2)
-
-> remplacé par une version plus récente (2024-11-18, d63-c2)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 34962 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 24799 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -411,6 +235,28 @@ Public Page 4July 17, 2024 Investor key messages • Global megatrends in the el
 
 Valeurs candidates : 54 à 56 % — 2030
 
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : marge_brute doit être en % (unité reçue : Md)
+
+Contexte envoyé :
+```
+Public Page 4July 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel growth across the semiconductor market • Growth in semiconductor end markets and increasing lithography intensity are driving demand for our products and services • ASML’s comprehensive product portfolio is aligned with our customers’ roadmaps, delivering cost effective solutions in support of all applications from leading edge to mature nodes • Based on different market scenarios1 as presented during our Investor Day in November 2022, we modeled an opportunity to reach annual revenue in 2025 between approximately €30 billion and €40 billion, with a gross margin between approximately 54% and 56% and in 2030 an annual revenue between approximately €44 billion and €60 billion, with a gross margin between approximately 56% and 60% • ASML and its supply chain partners are actively adding and improving capacity to meet current and future customer demand • We continue to execute our ESG Sustainability strategy and shared the latest progress and actions to reach our targets in our integrated Annual Report 2023, published on February 14, 2024 • We expect to continue to return significant amounts of cash to our shareholders through a combination of growing dividends and share buybacks 1 based on third party research and our assumptions
+```
+
+### d71-c4 — chiffre_affaires — score 8
+
+> écarté : exclu : remplacé par une version plus récente (2026-02-25, d37-c3)
+
+> remplacé par une version plus récente (2026-02-25, d37-c3)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 24798 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+Public Page 4July 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel growth across the semiconductor market • Growth in semiconductor end markets and increasing lithography intensity are driving demand for our products and services • ASML’s comprehensive product portfo…
+```
+
+Valeurs candidates : 30 à 40 Md EUR — 2025
+
 - étape 0 (avant 0, après 0) : validé — vérification finale : ok
 
 Contexte envoyé :
@@ -418,47 +264,9 @@ Contexte envoyé :
 Public Page 4July 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel growth across the semiconductor market • Growth in semiconductor end markets and increasing lithography intensity are driving demand for our products and services • ASML’s comprehensive product portfolio is aligned with our customers’ roadmaps, delivering cost effective solutions in support of all applications from leading edge to mature nodes • Based on different market scenarios1 as presented during our Investor Day in November 2022, we modeled an opportunity to reach annual revenue in 2025 between approximately €30 billion and €40 billion, with a gross margin between approximately 54% and 56% and in 2030 an annual revenue between approximately €44 billion and €60 billion, with a gross margin between approximately 56% and 60% • ASML and its supply chain partners are actively adding and improving capacity to meet current and future customer demand • We continue to execute our ESG Sustainability strategy and shared the latest progress and actions to reach our targets in our integrated Annual Report 2023, published on February 14, 2024 • We expect to continue to return significant amounts of cash to our shareholders through a combination of growing dividends and share buybacks 1 based on third party research and our assumptions
 ```
 
-### d37-c19 — croissance — score 8.5
-
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 52792 ms
-
-Extrait de l’algorithme :
-```
-STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action: Our Climate Transition Plan (continued) 2019 2020 2021 2022 2023 2024 2030 2040 -26 60 54 50 49 46 33 26 Actual gross emissions (kt CO2e) 0% 11% 17% 19% 24% 46% 56% 75% 90% Emission reduction vs. b…
-```
-
-Valeurs candidates : 25.2 % — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=-25.2, valeur_max=-25.2
-
-Contexte envoyé :
-```
-Our pathway toward our scope 1 and 2 emission targets 1. Historic values shown in the visual reflect the current reporting scope and calculation methodology, and may deviate from reported values in previous Annual Reports that were based on the reporting scopes and calculation methodologies used in the respective years. 2. In addition to our SBTi-validated target from 2021, the SB has applied an LTI performance measure on scope 1 and 2 emissions for the 2023-2025 period. Read more in Corporate governance – Remuneration report 3. The description of avoided and reduced emissions is on ASML’s company (being consolidated group) level. This differs from the guidance by the GHG Protocol on estimating and reporting avoided emissions, which is on product level. STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action: Our Climate Transition Plan (continued) 2019 2020 2021 2022 2023 2024 2030 2040 -26 60 54 50 49 46 33 26 Actual gross emissions (kt CO2e) 0% 11% 17% 19% 24% 46% 56% 75% 90% Emission reduction vs. base year (%) Scope 1 historic emissions1 Reducing energy use Scope 2 historic emissions1 Using renewable energy ASML’s SBTi emission target trajectory Emissions compensated 2025 SBTi target2 -25.2% emissions 2030 SBTi target -75% emissions 2040 SBTi target -90% emissions Growth at constant emission intensity Avoided/reduced emissions3 
-[… tronqué dans le journal …]
-```
-
-### d76-c11 — chiffre_affaires — score 8.5
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 99879 ms
-
-Extrait de l’algorithme :
-```
-Martin: We aim for R&D spend to be in the 10-15% range of revenue.
-```
-
-Valeurs candidates : 10 à 15 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-Q Is shrink still the most important driver of innovation? Martin: In line with Moore’s Law, shrink has long played a key role in innovation, and although this is inevitably becoming more and more challenging, it will continue because shrink is the only way to effectively reduce costs. However, it’s important to put this into context. What we are looking at today is whole-system integration shrink, not just of the chips themselves. For example, 3D system integration – vertically stacking different chips together into a single package – requires innovative lithography solutions to handle the increasingly dense interconnections. We have been working with both Logic and Memory customers on how to shrink these connections from chip to chip. As is always the case with innovation on this scale and in this industry, we are engaging with core solution providers, such as bonding suppliers, to find the answers. Cost is closely aligned with shrink. As shrink becomes more challenging over time, and as technology continues to demand more energy-efficient transistors per chip, the industry will need to produce more silicon but at lower cost. The cost-productivity ratio is now a key aspect of our roadmap because we understand the cost pressures that our customers and suppliers are facing. Moving forward, we have clear parameters for R&D to work within so that future innovations take account of the technology limits of our supplier base and, where possible, reduce any risks of suppliers maki
-[… tronqué dans le journal …]
-```
-
 ### d52-c12 — chiffre_affaires — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 49442 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 42345 ms
 
 Extrait de l’algorithme :
 ```
@@ -475,49 +283,9 @@ Our purpose is to unlock the potential of people and society by pushing technolo
 [… tronqué dans le journal …]
 ```
 
-### d59-c19 — chiffre_affaires — score 7
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18531 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0…
-```
-
-Valeurs candidates : 0.6 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0.6% 0.8% 1980 1990 2000 2010 2020 2030 S e m ic o n d u c to r s a le s a s % o f n o m in a l G D P Semiconductor sales as % of global nominal GDP have steadily grown across the previous computing waves
-```
-
-### d59-c20 — chiffre_affaires — score 7
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18531 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0…
-```
-
-Valeurs candidates : 0.8 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0.6% 0.8% 1980 1990 2000 2010 2020 2030 S e m ic o n d u c to r s a le s a s % o f n o m in a l G D P Semiconductor sales as % of global nominal GDP have steadily grown across the previous computing waves
-```
-
 ### d63-c16 — croissance — score 7
 
-> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
-
-> remplacé par une version plus récente (2026-02-25, d6-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 29348 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 24673 ms
 
 Extrait de l’algorithme :
 ```
@@ -533,289 +301,184 @@ Contexte envoyé :
 Public Wafer capacity will be driven by both wafer demand & strategic considerations As a result, we expect 5-8% extra overall capacity by 2030 on top of demand-driven additions Page 12 • Tech sovereignty leading to less efficient use of the installed capacity as countries/regions aim to (re)gain fab footprint. • Increased emphasis on supply security resulting in geographically diversified ownership profile, in turn making load balancing more difficult. • Intensified competition could lead to period with overcapacity as players try to capture market share. Strategic considerationsWafer capacity: Million wafer starts/month (Mwspm) 11.2 15.1 2025 2030 5% 5-8% Growth 2025-2030 (Kwspm/yr.) Total wafer demand 780 Strategic considerations 85 Total wafer capacity 865 November 14, 2024 Source: ASML analysis
 ```
 
-### d52-c14 — chiffre_affaires — score 6.5
+### d52-c17 — cagr — score 6
 
-> écarté : exclu : horizon court (année cible 2024 < 2027 (document 2025))
+> écarté : périmé : année cible 2025 < 2026
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+Verdict : **corrigé : 5 % — 2025 → 5 % — 2025** — élargissement jusqu’à l’étape 0 — 15334 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
-STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both lo…
 ```
 
-Valeurs candidates : 28.3 Md EUR — 2030
+Valeurs candidates : 5 % — 2025
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
-Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
-[… tronqué dans le journal …]
+3. Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both low-power and high-bandwidth connectivity, sensors High-end processors for autonomous driving and power electronics for engine electrification Connectivity, edge processors, sensors, power (control) electronics for the energy transition, and high- end processing for robotics Continued innovation to increase bandwidth and reduce latency, requiring high-end processing AI requiring high-end processing and DRAM, and cloud processing requiring advanced processing, NAND and DRAM 2025 estimated market size ($bn) Total 149 92 70 76 84 53 156 679 2030 estimated market size ($bn) 192 112 83 114 120 70 361 1,051 Outlook CAGR 2025–2030 (%) 5% 4% 3% 9% 7% 6% 18% 9% Source: Based on ASML analysis STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 38 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our marketplace (continued)
 ```
 
-### d52-c15 — chiffre_affaires — score 6.5
+### d52-c18 — cagr — score 6
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+> écarté : périmé : année cible 2025 < 2026
+
+Verdict : **corrigé : 4 % — 2025 → 4 % — 2025** — élargissement jusqu’à l’étape 0 — 15334 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
-STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both lo…
 ```
 
-Valeurs candidates : 50.5 % — 2030
+Valeurs candidates : 4 % — 2025
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+3. Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both low-power and high-bandwidth connectivity, sensors High-end processors for autonomous driving and power electronics for engine electrification Connectivity, edge processors, sensors, power (control) electronics for the energy transition, and high- end processing for robotics Continued innovation to increase bandwidth and reduce latency, requiring high-end processing AI requiring high-end processing and DRAM, and cloud processing requiring advanced processing, NAND and DRAM 2025 estimated market size ($bn) Total 149 92 70 76 84 53 156 679 2030 estimated market size ($bn) 192 112 83 114 120 70 361 1,051 Outlook CAGR 2025–2030 (%) 5% 4% 3% 9% 7% 6% 18% 9% Source: Based on ASML analysis STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 38 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our marketplace (continued)
+```
+
+### d52-c19 — cagr — score 6
+
+> écarté : périmé : année cible 2025 < 2026
+
+Verdict : **corrigé : 3 % — 2025 → 3 % — 2025** — élargissement jusqu’à l’étape 0 — 15334 ms — jugé en groupe de 4
+
+Extrait de l’algorithme :
+```
+Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both lo…
+```
+
+Valeurs candidates : 3 % — 2025
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+3. Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both low-power and high-bandwidth connectivity, sensors High-end processors for autonomous driving and power electronics for engine electrification Connectivity, edge processors, sensors, power (control) electronics for the energy transition, and high- end processing for robotics Continued innovation to increase bandwidth and reduce latency, requiring high-end processing AI requiring high-end processing and DRAM, and cloud processing requiring advanced processing, NAND and DRAM 2025 estimated market size ($bn) Total 149 92 70 76 84 53 156 679 2030 estimated market size ($bn) 192 112 83 114 120 70 361 1,051 Outlook CAGR 2025–2030 (%) 5% 4% 3% 9% 7% 6% 18% 9% Source: Based on ASML analysis STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 38 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our marketplace (continued)
+```
+
+### d52-c20 — cagr — score 6
+
+> écarté : périmé : année cible 2025 < 2026
+
+Verdict : **corrigé : 9 % — 2025 → 9 % — 2025** — élargissement jusqu’à l’étape 0 — 15334 ms — jugé en groupe de 4
+
+Extrait de l’algorithme :
+```
+Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both lo…
+```
+
+Valeurs candidates : 9 % — 2025
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+3. Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconductor content including image sensors and edge AI processors High-end compute and Memory, fast conversion to solid-state drive (SSD), edge AI processors Both low-power and high-bandwidth connectivity, sensors High-end processors for autonomous driving and power electronics for engine electrification Connectivity, edge processors, sensors, power (control) electronics for the energy transition, and high- end processing for robotics Continued innovation to increase bandwidth and reduce latency, requiring high-end processing AI requiring high-end processing and DRAM, and cloud processing requiring advanced processing, NAND and DRAM 2025 estimated market size ($bn) Total 149 92 70 76 84 53 156 679 2030 estimated market size ($bn) 192 112 83 114 120 70 361 1,051 Outlook CAGR 2025–2030 (%) 5% 4% 3% 9% 7% 6% 18% 9% Source: Based on ASML analysis STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 38 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our marketplace (continued)
+```
+
+### d63-c17 — chiffre_affaires — score 6
+
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17722 ms — jugé en groupe de 3
+
+Extrait de l’algorithme :
+```
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Gui…
+```
+
+Valeurs candidates : 14 % — 2024
 
 - étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
 
 Contexte envoyé :
 ```
-Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
-[… tronqué dans le journal …]
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Guidance range area ~13% CAGR 2020 2024 2030 Growth drivers: Installed Base Management: services and upgrades November 14, 2024
 ```
 
-### d52-c16 — marge_brute — score 6.5
+### d63-c18 — cagr — score 6
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+> écarté : périmé : année cible 2024 < 2026
+
+Verdict : **corrigé : 11 à 13 aucune EUR — 2024 → 11 à 13 % — 2024** — élargissement jusqu’à l’étape 0 — 17721 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
-STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Gui…
 ```
 
-Valeurs candidates : 3 Md EUR — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
-
-Contexte envoyé :
-```
-Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
-[… tronqué dans le journal …]
-```
-
-### d6-c1 — cagr — score 7
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14825 ms
-
-Extrait de l’algorithme :
-```
-of a 9% CAGR between 2025-2030, projected
-```
-
-Valeurs candidates : 9 % — 2030
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-of a 9% CAGR between 2025-2030, projected
-```
-
-### d63-c14 — cagr — score 8
-
-> écarté : périmé : année cible 2025 < 2026
-
-Verdict : **corrigé : 15 à 25 % — 2025 → 15 à 25 % — 2025** — élargissement jusqu’à l’étape 0 — 32157 ms
-
-Extrait de l’algorithme :
-```
-Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Logic: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 10-20% November 14, 2024 ; * Source: ASML analysis; * EUV exposures are 0.33NA equivalents, which can also include 0.55NA e…
-```
-
-Valeurs candidates : 15 à 25 % — 2025
+Valeurs candidates : 11 à 13 aucune EUR — 2024
 
 - étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
-Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Logic: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 10-20% November 14, 2024 ; * Source: ASML analysis; * EUV exposures are 0.33NA equivalents, which can also include 0.55NA exposures at a ratio of one 0.55NA exposure to two 0.33NA exposures 2025 2030 19-21 25-30 DRAM: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 15-25% 2025 2030 5 7-10 4-6Expected average High NA (0.55NA) Exposures 2-3Expected average High NA (0.55NA) Exposures
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Guidance range area ~13% CAGR 2020 2024 2030 Growth drivers: Installed Base Management: services and upgrades November 14, 2024
 ```
 
-### d58-c7 — croissance — score 6
+### d63-c19 — cagr — score 6
 
-> écarté : exclu : métrique non liée (aucun mot « croissance » à moins de 8 mots du chiffre)
-
-Verdict : **corrigé : 26 % — 2024 → 18 à 26 % — 2025** — élargissement jusqu’à l’étape 0 — 29556 ms
+Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 17721 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
-Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRAM Page 18 D R A M G b p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ’15-’23: 18% DRAM Source: Logic history: ASML end market model, DRAM history: WSTS, projections: ASML 10 100 1000 2015 2020 2025 2030…
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Gui…
 ```
 
-Valeurs candidates : 26 % — 2024
+Valeurs candidates : 13 % — 2024
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : rejeté [carnet]
 
 Contexte envoyé :
 ```
-Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRAM Page 18 D R A M G b p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ’15-’23: 18% DRAM Source: Logic history: ASML end market model, DRAM history: WSTS, projections: ASML 10 100 1000 2015 2020 2025 2030 T ra n s is to rs p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ‘15-’23: 26% Logic November 14, 2024
-```
-
-### d60-c1 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 0 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c2 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 50 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c3 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 100 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c4 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 150 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c5 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 200 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c6 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 250 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
-```
-
-### d60-c7 — chiffre_affaires — score 6
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 32789 ms
-
-Extrait de l’algorithme :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
-```
-
-Valeurs candidates : 300 % — 2024
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based services • Upgrades: design for extendibility, enabling performance upgrades in the field Page 15 * Installed Base Management equals our net service and field option sales ~14% CAGR 3.7B€ ~6.2B€ 11-13B€ Guidance range area ~13% CAGR 2020 2024 2030 Growth drivers: Installed Base Management: services and upgrades November 14, 2024
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (32)</summary>
+<summary>Candidats écartés au pré-tri (34)</summary>
 
+- doublon d’un candidat mieux classé (rang 3) — chiffre_affaires 1 T USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 4) — chiffre_affaires 1 T USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 5) — chiffre_affaires 1 T USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 6) — chiffre_affaires 1 T USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 7) — chiffre_affaires 1 T USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 8) — chiffre_affaires 1 T USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 9) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 11) — cagr 1 aucune USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 13) — cagr 1 aucune USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 14) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 16) — cagr 1 aucune USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 18) — cagr 1 aucune USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 21) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 22) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 23) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 24) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 26) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 27) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 28) — marge_brute 54 à 56 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 29) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 30) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 31) — marge_brute 54 à 56 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 32) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 33) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 35) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 15) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 16) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 17) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 19) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 20) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 21) — marge_brute 54 à 56 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 22) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 23) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 24) — marge_brute 54 à 56 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 25) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 26) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 27) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 28) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 29) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 30) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 31) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 32) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 33) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 34) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 35) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 36) — marge_brute 56 à 60 % — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 37) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 38) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 39) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 40) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 41) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 42) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 43) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 44) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 45) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 46) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 48) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 39) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 44) — chiffre_affaires 30 à 40 Md EUR — 2025 — score 8
+- doublon d’un candidat mieux classé (rang 45) — chiffre_affaires 30 à 40 Md EUR — 2025 — score 8
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (523)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (539)</summary>
 
 - [horizon court] chiffre_affaires — Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%", press release dated October 14, 2026
 - [horizon court] marge_brute — Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%", press release dated October 14, 2026
@@ -823,6 +486,7 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [horizon court] marge_brute — ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%", press release dated July 15, 2026
 - [horizon court] chiffre_affaires — ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%", press release dated April 15, 2026
 - [horizon court] marge_brute — ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%", press release dated April 15, 2026
+- [marche] cagr — of a 9% CAGR between 2025-2030, projected
 - [horizon court] chiffre_affaires — expect global semi sales to grow at 9% CAGR
 - [horizon court] chiffre_affaires — ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%", press release dated January 28, 2026
 - [horizon court] marge_brute — ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%", press release dated January 28, 2026
@@ -956,18 +620,19 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [marché] croissance — This translates into an expected overall wafer demand growth of 780K wafer starts per month per year (2025-2030), on average.
 - [marché] cagr — For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
 - [marché] cagr — For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
-- [métrique non liée] chiffre_affaires — emissions 45 kt by 2025 (SBTi) 26 kt Net scope 3 CO2e emissions (Mt) GHG neutral by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-
-- [métrique non liée] chiffre_affaires — l by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-80% suppliers (based on CO2e emissions) to reduce their CO2e footprint by 2030 
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
-- [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 156 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] chiffre_affaires — emissions 45 kt by 2025 (SBTi) 26 kt Net scope 3 CO2e emissions (Mt) GHG neutral by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-
+- [climat/risque] chiffre_affaires — l by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-80% suppliers (based on CO2e emissions) to reduce their CO2e footprint by 2030 
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
+- [climat/risque] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 156 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
 - [trimestriel] chiffre_affaires — ASML 2025 fourth-quarter and full-year results Veldhoven, the Netherlands January 28, 2026 ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025 ASML expects 2026 total net sa
 - [trimestriel] chiffre_affaires — ASML 2025 fourth-quarter and full-year results Veldhoven, the Netherlands January 28, 2026 ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025 ASML expects 2026 total net sa
 - [trimestriel] chiffre_affaires — ASML 2025 fourth-quarter and full-year results Veldhoven, the Netherlands January 28, 2026 ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025 ASML expects 2026 total net sa
@@ -1088,10 +753,9 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [horizon court] croissance — In addition, we started the execution of the following projects per region: Veldhoven (the Netherlands): • Investigation of improving waste management at our main Veldhoven campus to accommodate furth
 - [marché] chiffre_affaires — our people Powering technology forward... with With the semiconductor industry projected to grow to $1 trillion in sales by 2030, ASML will need to grow to meet customer and market demand – and our ne
 - [marché] croissance — We continue to invest heavily in R&D, positioning ourselves to capitalize on the anticipated growth in the semiconductor market, which could exceed $1 trillion by 2030, driven largely by AI advancemen
-- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
-- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
-- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
-- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
+- [année absente du texte] chiffre_affaires — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transitio
+- [année absente du texte] chiffre_affaires — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transitio
+- [année absente du texte] marge_brute — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transitio
 - [trimestriel] chiffre_affaires — ASML 2024 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 29, 2025 ASML reports €28.3 billion total net sales and €7.6 billion net income in 2024 2025 total net sales expected 
 - [trimestriel] chiffre_affaires — ASML 2024 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 29, 2025 ASML reports €28.3 billion total net sales and €7.6 billion net income in 2024 2025 total net sales expected 
 - [trimestriel] chiffre_affaires — ASML 2024 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 29, 2025 ASML reports €28.3 billion total net sales and €7.6 billion net income in 2024 2025 total net sales expected 
@@ -1115,24 +779,40 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [marche] ebit — Public Page 7 Semi Equipment Hardware ASML Peers Semi Non-Semi Loss in 2023 The semiconductor ecosystem has considerable means to drive innovation Despite a market downturn, the ecosystem generated ov
 - [marché] chiffre_affaires — Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility 
 - [marché] chiffre_affaires — Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility 
+- [métrique non liée] chiffre_affaires — Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility 
+- [métrique non liée] chiffre_affaires — Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility 
+- [année absente du texte] cagr — Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low 
 - [métrique non liée] croissance — Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRA
+- [métrique non liée] croissance — Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRA
+- [année absente du texte] cagr — Public Logic and DRAM are expected to drive further critical lithography exposures We expect EUV 0.33 NA layers to continue to increase node on node Page 27 2025 2029 - 2030 2025 2029 - 2030 high low 
 - [marche] croissance — Key messages End Markets Wafer Demand Lithography Spending This end-market outlook translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030).
 - [marche] croissance — Key messages End Markets Wafer Demand Lithography Spending This end-market outlook translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030).
 - [marché] chiffre_affaires — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030.
 - [marché] chiffre_affaires — Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will acco
+- [métrique non liée] chiffre_affaires — Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will acco
+- [métrique non liée] chiffre_affaires — Public We see Servers, Datacenters & Storage as the key initial beneficiary of AI As a result, we now expect the semi sales associated with this end market crossing $350bn by 2030 AI Servers will acco
 - [marché] cagr — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
 - [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($b
 - [métrique non liée] croissance — Public AI expected to drive stronger DRAM wafer demand growth towards 2030 We estimate that DRAM demand from AI Servers alone could reach ~1 million wspm by 2030 Page 19 Nvidia AI scaling roadmap: rap
 - [marché] cagr — For Advanced Logic, we expect a gradual ramp of High NA (0.55NA) layers over 2025-2030, translating into an EUV litho spending CAGR of 10-20%.
 - [marché] cagr — On the DRAM side, we expect an increase in both Low NA (0.33NA) and High NA (0.55NA) layers over 2025-2030, translating into an EUV litho spending CAGR of 15-25%.
 - [marché] croissance — Public Translating to expected growth of wafer demand in all segments Going forward, we will classify Logic as Mainstream Logic (>7nm) and Advanced Logic (<=7nm) Page 18 CMD 2022 Million wafer starts/
 - [métrique non liée] chiffre_affaires — Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data 
+- [métrique non liée] chiffre_affaires — Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data 
+- [métrique non liée] chiffre_affaires — Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data 
+- [métrique non liée] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [métrique non liée] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [métrique non liée] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [année absente du texte] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [année absente du texte] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [année absente du texte] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
+- [année absente du texte] chiffre_affaires — Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime P
 - [marche] cagr — Public Market share assumptions: EUV 100%, ArF immersion 90%, Dry 65% Model assumptions 2030 Page 14 Advanced Logic (≤ 7nm) DRAM NAND Market Low - High Transistor CAGR (2025-2030): • Low: 28% • High: 
 - [marche] cagr — Public Market share assumptions: EUV 100%, ArF immersion 90%, Dry 65% Model assumptions 2030 Page 14 Advanced Logic (≤ 7nm) DRAM NAND Market Low - High Transistor CAGR (2025-2030): • Low: 28% • High: 
 - [marche] cagr — Public Market share assumptions: EUV 100%, ArF immersion 90%, Dry 65% Model assumptions 2030 Page 14 Advanced Logic (≤ 7nm) DRAM NAND Market Low - High Transistor CAGR (2025-2030): • Low: 28% • High: 
@@ -1172,20 +852,21 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [marche] marge_brute — Accounts payable, inventories and vendor advance payments; all divided by total cost of sales * 365 days. *** Estimated Effective Tax Rate is based on 2024 tax legislation, and currently expected chan
 - [marche] marge_brute — Accounts payable, inventories and vendor advance payments; all divided by total cost of sales * 365 days. *** Estimated Effective Tax Rate is based on 2024 tax legislation, and currently expected chan
 - [marché] cagr — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
 - [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
-- [marché] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
+- [métrique non liée] croissance — Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 11 Smartphone ($b
 - [métrique non liée] cagr — Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Lo
-- [horizon court] chiffre_affaires — Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based service
-- [horizon court] cagr — Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based service
-- [horizon court] cagr — Public Installed Base Management* growing installed base provides opportunity for double digit growth in service and upgrades • Growing installed base population • Service: move to value-based service
+- [métrique non liée] cagr — Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Lo
+- [année absente du texte] marge_brute — This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades
 - [marché] chiffre_affaires — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030)
 - [marché] croissance — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030)
 - [marché] croissance — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030)
+- [marché] cagr — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030)
+- [marché] cagr — As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030)
 - [marche] chiffre_affaires — (ASML) provides an update on its long-term strategy as well as global market and technology trends, confirming potential 2030 scenarios for annual revenue between approximately €44 billion and €60 bil
 - [marche] marge_brute — (ASML) provides an update on its long-term strategy as well as global market and technology trends, confirming potential 2030 scenarios for annual revenue between approximately €44 billion and €60 bil
 - [marche] chiffre_affaires — These developments are expected to help fuel global semiconductor sales to over $1 trillion by 2030, which translates into an annual semiconductor market growth rate of approximately 9% in the period 
@@ -1237,7 +918,6 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [trimestriel] marge_brute — Public Page 12July 17, 2024 Outlook Q3 • Total net sales between €6.7 billion and €7.3 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% •
 - [trimestriel] chiffre_affaires — Public Page 12July 17, 2024 Outlook Q3 • Total net sales between €6.7 billion and €7.3 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% •
 - [trimestriel] marge_brute — Public Page 12July 17, 2024 Outlook Q3 • Total net sales between €6.7 billion and €7.3 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% •
-- [horizon court] chiffre_affaires — Public Page 4July 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel g
 - [trimestriel] marge_brute — • ASML expects Q3 2024 total net sale s between €6.7 billion and €7.3 billion and a gross margin between 50% and 51%
 - [trimestriel] marge_brute — • ASML expects Q3 2024 total net sale s between €6.7 billion and €7.3 billion and a gross margin between 50% and 51%
 - [trimestriel] chiffre_affaires — " Our second-quarter total net sales came in at €6.2 billion, at the high-end of our guidance, with a gross margin of 51.5% which is above guidance, both primarily driv en by more immersion systems sa
@@ -1261,7 +941,6 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [trimestriel] marge_brute — Public Page 13April 17, 2024 Outlook Q2 • Total net sales between €5.7 billion and €6.2 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% 
 - [trimestriel] chiffre_affaires — Public Page 13April 17, 2024 Outlook Q2 • Total net sales between €5.7 billion and €6.2 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% 
 - [trimestriel] marge_brute — Public Page 13April 17, 2024 Outlook Q2 • Total net sales between €5.7 billion and €6.2 billion, including ◦ Installed Base Management1 sales of around €1.4 billion • Gross margin between 50% and 51% 
-- [horizon court] chiffre_affaires — Public Page 4April 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel 
 - [trimestriel] chiffre_affaires — • ASML expects Q2 2024 total net sales between €5.7 billion and €6.2 billion and a gross margin between 50% and 51%
 - [trimestriel] marge_brute — • ASML expects Q2 2024 total net sales between €5.7 billion and €6.2 billion and a gross margin between 50% and 51%
 - [trimestriel] chiffre_affaires — " Our first-quarter total net sales came in at €5.3 billion, at the midpoint of our guidance, with a gross margin of 51.0% which is above guidance, primarily driv en by product mix and one-offs.
@@ -1297,16 +976,17 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
-- [métrique non liée] chiffre_affaires — in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 
+- [marché] chiffre_affaires — in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 
+- [réalisé/passé] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [climat/risque] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [climat/risque] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [climat/risque] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [climat/risque] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
-- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
-- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
-- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
-- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
-- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [année absente du texte] chiffre_affaires — Martin: We aim for R&D spend to be in the 10-15% range of revenue.
 - [métrique non liée] chiffre_affaires — As our revenue increases rapidly, so too does our financial commitment to supporting innovation – in 2023, we invested €4.0 billion (based on US GAAP) in R&D.
 - [marché] croissance — The semiconductor end markets, such as automotive, data centers, industrial and consumer electronics, are expected to grow, and we expect the total semiconductor market to grow around 9%1 year-on-year
 - [financement] fcf — Carl Zeiss SMT GmbH a minimum adjusted free cash flow floor in an annual period, if certain criteria are met • A commitment from ASML to finance the capital expenditures of Carl Zeiss SMT GmbH up to €
@@ -1333,7 +1013,6 @@ Public EUV Installed Base will further grow in coming years, >20 years lifetime 
 - [trimestriel] marge_brute — Public Page 15January 24, 2024 Outlook Q1 • Net sales between €5.0 billion and €5.5 billion, including ◦ Installed Base Management1 sales of around €1.3 billion • Gross margin between 48% and 49% • R&
 - [trimestriel] chiffre_affaires — Public Page 15January 24, 2024 Outlook Q1 • Net sales between €5.0 billion and €5.5 billion, including ◦ Installed Base Management1 sales of around €1.3 billion • Gross margin between 48% and 49% • R&
 - [trimestriel] marge_brute — Public Page 15January 24, 2024 Outlook Q1 • Net sales between €5.0 billion and €5.5 billion, including ◦ Installed Base Management1 sales of around €1.3 billion • Gross margin between 48% and 49% • R&
-- [horizon court] chiffre_affaires — Public Page 4January 24, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fue
 - [trimestriel] chiffre_affaires — • ASML expects Q1 2024 net sales between €5.0 billion and €5.5 billion and a gross margin between 48% and 49%
 - [trimestriel] marge_brute — • ASML expects Q1 2024 net sales between €5.0 billion and €5.5 billion and a gross margin between 48% and 49%
 - [trimestriel] chiffre_affaires — " Our fourth-quarter net sales came in at €7.2 billion with a gross margin of 51.4%, both slightly above our guidance.

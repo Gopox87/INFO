@@ -1,18 +1,18 @@
 # Journal NVS
 
-Démarré le 2026-12-17T13:28:29.141Z — durée 929140 ms
+Démarré le 2026-12-17T13:58:26.882Z — durée 420152 ms
 
 ## Notes
 
 - 6 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 36
+Documents lus : 132 sur 132 — candidats trouvés : 46 — envoyés au juge : 21
 
 ## Documents trouvés (tous examinés) (132)
 
 - 6-K — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm — 0 candidat(s)
 - 6-K — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm — 0 candidat(s)
-- 6-K — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm — PRIORITAIRE — 6 candidat(s)
+- 6-K — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm — PRIORITAIRE — 4 candidat(s)
 - 6-K — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_6k.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm — 0 candidat(s)
 - 6-K — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm — PRIORITAIRE — 1 candidat(s)
@@ -26,7 +26,7 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - 6-K — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-6k.htm — 0 candidat(s)
 - 20-F — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm — 0 candidat(s)
 - 6-K — 2025-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007547/f6k_112425.htm — 0 candidat(s)
-- 6-K — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm — PRIORITAIRE — 4 candidat(s)
+- 6-K — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm — PRIORITAIRE — 2 candidat(s)
 - 6-K — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1114448/000110465925107058/tm2529850d5_6k.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1114448/000111444825000003/a251028-6k.htm — 0 candidat(s)
 - 6-K — 2025-10-27 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm — PRIORITAIRE — 3 candidat(s)
@@ -42,7 +42,7 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - 6-K — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-6k.htm — 0 candidat(s)
 - 20-F — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm — 0 candidat(s)
 - 6-K — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324007096/f6k_123024.htm — 0 candidat(s)
-- 6-K — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm — PRIORITAIRE — 8 candidat(s)
+- 6-K — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm — PRIORITAIRE — 6 candidat(s)
 - 6-K — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324005855/f6k_102924.htm — 0 candidat(s)
 - 6-K — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-6k.htm — 0 candidat(s)
 - 6-K — 2024-09-18 — https://www.sec.gov/Archives/edgar/data/1114448/000110465924100991/tm2423681d8_6k.htm — PRIORITAIRE — 0 candidat(s)
@@ -56,7 +56,7 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - 6-K — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324000110/f6k_010824.htm — 0 candidat(s)
 - PIECE — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/0001171843-26-008043.txt — 0 candidat(s)
 - PIECE — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/0001171843-26-007768.txt — 0 candidat(s)
-- PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/0001171843-26-007584.txt — PRIORITAIRE — 6 candidat(s)
+- PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/0001171843-26-007584.txt — PRIORITAIRE — 4 candidat(s)
 - PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_ex1-1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_ex4-1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_ex4-2.htm — PRIORITAIRE — 0 candidat(s)
@@ -90,7 +90,7 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - PIECE — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_1.htm — 1 candidat(s)
 - PIECE — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-99_2.htm — 0 candidat(s)
 - PIECE — 2025-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007547/0001171843-25-007547.txt — 0 candidat(s)
-- PIECE — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/0001171843-25-007445.txt — PRIORITAIRE — 4 candidat(s)
+- PIECE — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/0001171843-25-007445.txt — PRIORITAIRE — 2 candidat(s)
 - PIECE — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1114448/000110465925107058/tm2529850d5_ex1-1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1114448/000110465925107058/tm2529850d5_ex4-1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1114448/000110465925107058/tm2529850d5_ex4-2.htm — PRIORITAIRE — 0 candidat(s)
@@ -115,11 +115,11 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - PIECE — 2025-04-03 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325001979/0001171843-25-001979.txt — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1114448/000117184325001805/0001171843-25-001805.txt — 0 candidat(s)
 - PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000008/a250131-99_1.pdf — PRIORITAIRE — 2 candidat(s)
-- PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000008/a250131-99_2.pdf — PRIORITAIRE — 4 candidat(s)
+- PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000008/a250131-99_2.pdf — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-99_1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-99_2.htm — 0 candidat(s)
 - PIECE — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324007096/0001171843-24-007096.txt — 0 candidat(s)
-- PIECE — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/0001171843-24-006547.txt — PRIORITAIRE — 8 candidat(s)
+- PIECE — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/0001171843-24-006547.txt — PRIORITAIRE — 6 candidat(s)
 - PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324005855/0001171843-24-005855.txt — 0 candidat(s)
 - PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-99_1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-99_2.htm — 0 candidat(s)
@@ -137,17 +137,17 @@ Documents lus : 132 sur 132 — candidats trouvés : 67 — envoyés au juge : 3
 - PIECE — 2024-07-18 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000019/nvs-20240630-99_2.htm — 0 candidat(s)
 - PIECE — 2024-04-23 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_1.htm — 0 candidat(s)
 - PIECE — 2024-04-23 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-99_2.htm — 0 candidat(s)
-- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_1.pdf — PRIORITAIRE — 1 candidat(s)
-- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf — PRIORITAIRE — 9 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_1.pdf — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf — PRIORITAIRE — 2 candidat(s)
 - PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_1.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_2.htm — 0 candidat(s)
 - PIECE — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/1114448/000117184324000110/0001171843-24-000110.txt — 0 candidat(s)
 
-## Candidats (36)
+## Candidats (21)
 
 ### d6-c1 — chiffre_affaires — score 9.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 37950 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 30043 ms
 
 Extrait de l’algorithme :
 ```
@@ -165,7 +165,7 @@ Contexte envoyé :
 
 ### d3-c1 — cagr — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16473 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 13712 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -183,7 +183,7 @@ Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating 
 
 ### d3-c2 — marge — score 9
 
-Verdict : **corrigé : 40 % — 2029 → 40 % — 2029** — élargissement jusqu’à l’étape 0 — 16471 ms — jugé en groupe de 2
+Verdict : **corrigé : 40 % — 2029 → 40 % — 2029** — élargissement jusqu’à l’étape 0 — 13711 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -201,7 +201,7 @@ Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating 
 
 ### d3-c3 — croissance — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16543 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 13570 ms
 
 Extrait de l’algorithme :
 ```
@@ -219,7 +219,7 @@ Contexte envoyé :
 
 ### d3-c4 — chiffre_affaires — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 22375 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 18001 ms
 
 Extrait de l’algorithme :
 ```
@@ -237,7 +237,7 @@ Contexte envoyé :
 
 ### d17-c1 — marge — score 9
 
-Verdict : **corrigé : 41.2 % — 2029 → 40 % — 2029** — élargissement jusqu’à l’étape 0 — 19532 ms
+Verdict : **corrigé : 41.2 % — 2029 → 40 % — 2029** — élargissement jusqu’à l’étape 0 — 15913 ms
 
 Extrait de l’algorithme :
 ```
@@ -259,7 +259,7 @@ Novartis delivered a core operating income margin 1 of 41.2% in the first nine m
 
 > remplacé par une version plus récente (2026-11-19, d3-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 11114 ms — jugé en groupe de 3
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 9197 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
@@ -281,7 +281,7 @@ Contexte envoyé :
 
 > remplacé par une version plus récente (2026-11-19, d3-c1)
 
-Verdict : **corrigé : 6 % — 2029 → 5 à 6 % — 2029** — élargissement jusqu’à l’étape 0 — 11114 ms — jugé en groupe de 3
+Verdict : **corrigé : 6 % — 2029 → 5 à 6 % — 2029** — élargissement jusqu’à l’étape 0 — 9197 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
@@ -299,7 +299,7 @@ Contexte envoyé :
 
 ### d20-c3 — croissance — score 9
 
-Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 11114 ms — jugé en groupe de 3
+Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 9197 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
@@ -317,7 +317,7 @@ Contexte envoyé :
 
 ### d106-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 52722 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 42272 ms
 
 Extrait de l’algorithme :
 ```
@@ -336,7 +336,7 @@ Meanwhile, across all regions, a potential increase in sales driven by climate-r
 
 ### d33-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 12944 ms
+Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 10680 ms
 
 Extrait de l’algorithme :
 ```
@@ -354,7 +354,7 @@ Contexte envoyé :
 
 ### d129-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 30563 ms — jugé en groupe de 3
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 30503 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -373,7 +373,11 @@ Health inequities remain entrenched Billions of people around the world struggle
 
 ### d129-c2 — marge — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 30563 ms — jugé en groupe de 3
+> écarté : exclu : remplacé par une version plus récente (2026-11-19, d3-c2)
+
+> remplacé par une version plus récente (2026-11-19, d3-c2)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 30503 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -382,93 +386,17 @@ We aim to increase our core margins to the 40%+ range by 2027.
 
 Valeurs candidates : 40 % — 2027
 
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
 
 Contexte envoyé :
 ```
 Health inequities remain entrenched Billions of people around the world struggle to get the medicines and healthcare services they need. Many of the issues are in low- and middle- income countries (LMICs), where people face the dual burden of infectious and non- communicable diseases, as well as fragile and under- resourced health systems. Health inequities also affect people in higher-income countries, however, where causes are often linked to structural health system issues as well as demographic, social and economic challenges. Source: EY Global Consumer Health Survey, 2023 Source: National Center for Health Statistics Source: Deloitte, 2023 Source: WHO, 2022 14 Novartis in Society Integrated Report 2023 Who we are Our operating environment and strategy Our performance in 2023 Governance, risk management and compensation Appendix Our strategy Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches. The aim of our strategy is to create long- term value — to contribute to continued advances in human health, to deliver returns to shareholders and to benefit society. We focus on four core therapeutic areas with strong growth potential and high unmet patient needs: cardiovascular, renal and metabolic; immunology; neuroscience; Our focus areas Our priorities Core therapeutic areas: Cardiovascular, renal and metabolic; immunology; neuroscience; oncology Technology platforms:
-[… tronqué dans le journal …]
-```
-
-### d129-c6 — croissance — score 8.5
-
-Verdict : **corrigé : 4 à 6 % — 2028 → 4 à 6 % — 2028** — élargissement jusqu’à l’étape 0 — 30564 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Over the longer term, we aim to achieve mid-single-digit growth through delivering high-value medicines that sustain and replace our existing growth drivers.
-```
-
-Valeurs candidates : 4 à 6 % — 2028
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Health inequities remain entrenched Billions of people around the world struggle to get the medicines and healthcare services they need. Many of the issues are in low- and middle- income countries (LMICs), where people face the dual burden of infectious and non- communicable diseases, as well as fragile and under- resourced health systems. Health inequities also affect people in higher-income countries, however, where causes are often linked to structural health system issues as well as demographic, social and economic challenges. Source: EY Global Consumer Health Survey, 2023 Source: National Center for Health Statistics Source: Deloitte, 2023 Source: WHO, 2022 14 Novartis in Society Integrated Report 2023 Who we are Our operating environment and strategy Our performance in 2023 Governance, risk management and compensation Appendix Our strategy Our strategy is to deliver high-value medicines that alleviate society’s greatest disease burdens through technology leadership in R&D and novel access approaches. The aim of our strategy is to create long- term value — to contribute to continued advances in human health, to deliver returns to shareholders and to benefit society. We focus on four core therapeutic areas with strong growth potential and high unmet patient needs: cardiovascular, renal and metabolic; immunology; neuroscience; Our focus areas Our priorities Core therapeutic areas: Cardiovascular, renal and metabolic; immunology; neuroscience; oncology Technology platforms:
-[… tronqué dans le journal …]
-```
-
-### d129-c3 — chiffre_affaires — score 9
-
-Verdict : **corrigé : 4 à 13 M USD — 2040 → 4 à 13 M USD — 2040** — élargissement jusqu’à l’étape 0 — 24613 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…
-```
-
-Valeurs candidates : 4 à 13 M USD — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million USD 0 – 19 million Own operations (operational cost increase potential) Own operations (operational cost increase potential with emission reductions in line with our targets) Supply chain (operational cost increase potential without emission reductions) Supply chain (operational cost increase potential with emission reductions in line with our targets) We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. We plan to reduce our energy demand by adopting new and advanced manufacturing technologies. At the same time, we are transitioning to clean energy solutions. For example, we already source 100% of our electricity in the US, Canada and the EU from renewable sources. This risk would likely impact us indirectly through higher overall costs passed through from our upstream suppliers. We focus our engagement on emissions with suppliers on the reduction of our Scope 3 emissions. We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. Currently, our risk exposure is to one jurisdiction. We continue to mon
-[… tronqué dans le journal …]
-```
-
-### d129-c4 — chiffre_affaires — score 9
-
-Verdict : **corrigé : 13 à 59 M USD — 2040 → 13 à 59 M USD — 2040** — élargissement jusqu’à l’étape 0 — 24613 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…
-```
-
-Valeurs candidates : 13 à 59 M USD — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million USD 0 – 19 million Own operations (operational cost increase potential) Own operations (operational cost increase potential with emission reductions in line with our targets) Supply chain (operational cost increase potential without emission reductions) Supply chain (operational cost increase potential with emission reductions in line with our targets) We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. We plan to reduce our energy demand by adopting new and advanced manufacturing technologies. At the same time, we are transitioning to clean energy solutions. For example, we already source 100% of our electricity in the US, Canada and the EU from renewable sources. This risk would likely impact us indirectly through higher overall costs passed through from our upstream suppliers. We focus our engagement on emissions with suppliers on the reduction of our Scope 3 emissions. We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. Currently, our risk exposure is to one jurisdiction. We continue to mon
-[… tronqué dans le journal …]
-```
-
-### d129-c5 — chiffre_affaires — score 9
-
-Verdict : **corrigé : 0 à 19 M USD — 2040 → 0 à 19 M USD — 2040** — élargissement jusqu’à l’étape 0 — 24612 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…
-```
-
-Valeurs candidates : 0 à 19 M USD — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million USD 0 – 19 million Own operations (operational cost increase potential) Own operations (operational cost increase potential with emission reductions in line with our targets) Supply chain (operational cost increase potential without emission reductions) Supply chain (operational cost increase potential with emission reductions in line with our targets) We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. We plan to reduce our energy demand by adopting new and advanced manufacturing technologies. At the same time, we are transitioning to clean energy solutions. For example, we already source 100% of our electricity in the US, Canada and the EU from renewable sources. This risk would likely impact us indirectly through higher overall costs passed through from our upstream suppliers. We focus our engagement on emissions with suppliers on the reduction of our Scope 3 emissions. We have a target to achieve net-zero emissions by 2040 and a transition plan to reach this target. Currently, our risk exposure is to one jurisdiction. We continue to mon
 [… tronqué dans le journal …]
 ```
 
 ### d130-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 14420 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 12245 ms
 
 Extrait de l’algorithme :
 ```
@@ -490,7 +418,7 @@ Updated mid-term guidance – Net sales expected to grow 5% cc CAGR 2023-2028 wi
 
 > remplacé par une version plus récente (2026-11-19, d3-c1)
 
-Verdict : **corrigé : 5 % — 2027 → 5 % — 2028** — élargissement jusqu’à l’étape 0 — 21379 ms
+Verdict : **corrigé : 5 % — 2027 → 5 % — 2028** — élargissement jusqu’à l’étape 0 — 17595 ms
 
 Extrait de l’algorithme :
 ```
@@ -506,27 +434,9 @@ Contexte envoyé :
 Basel, January 31, 2024 - commenting on 2023 results, Vas Narasimhan, CEO of Novartis, said: “Novartis completed its strategic transformation into a pure-play innovative medicines company and continued its relentless pursuit of sustainable shareholder value creation. Our robust operational performance continues, with strong double-digit top and bottom-line growth, for the quarter and full year. We delivered ten positive Ph3 readouts on assets with significant sales potential, over the past year. The very strong performance of our key growth drivers and pipeline underscores the confidence in our growth (5% cc CAGR 2023-2028) and margin (40%+ by 2027) mid-term guidance.”
 ```
 
-### d3-c5 — chiffre_affaires — score 8.5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18105 ms
-
-Extrait de l’algorithme :
-```
-Together, these are expected to support sustained mid-single-digit sales growth over the long term.
-```
-
-Valeurs candidates : 4 à 6 % — 2031
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Beyond its in-market portfolio, Novartis expects 35+ potentially submission-enabling readouts through 2031. The pipeline includes 30+ potential high-value assets across four core therapeutic areas and three advanced technology platforms: 20+ in registration, Phase III or Phase II, and 10+ currently in or entering Phase I. Ten of the assets in late-stage development have multi-billion-dollar peak sales guidance. Together, these are expected to support sustained mid-single-digit sales growth over the long term.
-```
-
 ### d33-c2 — chiffre_affaires — score 8.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 13686 ms — jugé en groupe de 2
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 11158 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -548,7 +458,7 @@ Basel, November 21, 2024 – Today Novartis announced an upgrade to its mid-term
 
 > remplacé par une version plus récente (2026-11-19, d3-c1)
 
-Verdict : **corrigé : 6 % — 2030 → 6 % — 2030** — élargissement jusqu’à l’étape 0 — 13687 ms — jugé en groupe de 2
+Verdict : **corrigé : 6 % — 2030 → 6 % — 2030** — élargissement jusqu’à l’étape 0 — 11158 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -570,7 +480,7 @@ Basel, November 21, 2024 – Today Novartis announced an upgrade to its mid-term
 
 > remplacé par une version plus récente (2026-11-19, d3-c1)
 
-Verdict : **corrigé : 5 à … % — 2029 → 5 à … % — 2029** — élargissement jusqu’à l’étape 0 — 53201 ms
+Verdict : **corrigé : 5 à … % — 2029 → 5 à … % — 2029** — élargissement jusqu’à l’étape 0 — 41002 ms
 
 Extrait de l’algorithme :
 ```
@@ -587,104 +497,9 @@ We consistently delivered strong financial and operational performance, signific
 [… tronqué dans le journal …]
 ```
 
-### d106-c7 — chiffre_affaires — score 6.5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 52916 ms
-
-Extrait de l’algorithme :
-```
-For pipeline products, we calculated the revenue impact based on every future USD 1 million sales for the product in one year.
-```
-
-Valeurs candidates : 1 M USD — 2100
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-BNEF high-quality bifurcation scenario (inelastic demand) and BNEF’s direct air capture offset cost scenario Medium term (2030), Long term (2040), Long term (2050) IEA Global Energy and Climate (GEC) Model scenarios; IEA carbon prices, levelized cost of energy (LCOE) costs, electricity generation, World Energy Outlook 2023 & 2024; BNEF long-term carbon offsets outlook – Carbon pricing: full Scope 1 and 2 coverage across Novartis sites and purchased energy; >84% of Scope 3 (category 1, purchased goods and services, and category 2, capital goods) – Carbon certificates pricing: full Scope 1, 2 and 3 coverage – Electricity costs: electricity consumed by Novartis sites globally Carbon pricing, carbon certificates pricing and electricity costs 1 Across the following categories: market, policy and legal, reputational, technological, energy source, resource efficiency, products and services 68Novartis in Society Integrated Report 2024 About Novartis Strategy and business model Business review AppendixSustainability matters Corporate governance, risk management and compensation Changing demand for healthcare Factors including changing temperature and pollution patterns are increasingly being analyzed for their correlation to the prevalence or severity of some diseases. To measure our exposure to such changes, we started with a longlist of products (top growth commercial products up to 2030 and our pipeline), and used IHME and other scientific literature to establish whether climate ri
-[… tronqué dans le journal …]
-```
-
-### d128-c3 — chiffre_affaires — score 6.5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 57815 ms
-
-Extrait de l’algorithme :
-```
-Novartis has initiated the process of participating in negotiations because manufacturers that refuse to participate are subject to an excise tax of up to 95% of sales.
-```
-
-Valeurs candidates : … à 95 % — 2026
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Due to increasing political pressure and governmental budget constraints, we expect these mechanisms to remain robust – and potentially even be strengthened – and to have a continued negative inluence on the prices we are able to charge for our products. Direct governmental eforts to control prices United States: The Inlation Reduction Act of 2022 (IRA), signed into law in August 2022, mandates the negotia- tion of eligible Medicare Part B and Part D drugs; rede- signed the Medicare Part D beneit, including a USD 2 000 out-of-pocket cap for Medicare beneicia- ries; and imposed penalties for Medicare drugs that increase in price faster than the rate of inlation. Under the IRA, the US government will set Medicare prices for selected products it has deined as single-sourced small-molecule drugs that have been on the market for seven years following FDA approval as well as sin- gle-sourced biologics that have been on the market for 11 years after FDA approval. Medicare drugs with the highest total cost to the US government are being selected for the program as they become eligible. Exemptions include orphan drugs with an indication for one rare disease or condition, drugs with a total cost to the US government of less than USD 200 million, and plasma-derived drugs. The price set by the government will be publicly avail- able and will become efective for selected drugs nine years after FDA approval for eligible small molecules and 13 years after FDA approval for eligible biologics
-[… tronqué dans le journal …]
-```
-
-### d129-c10 — croissance — score 6.5
-
-Verdict : **corrigé : 1 Md USD — 2040 → 50 % — 2040** — élargissement jusqu’à l’étape 0 — 35320 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Pluvicto, our radioligand therapy (RLT) for metastatic castration-resistant prostate cancer (mCRPC), an advanced form of prostate cancer that currently has few treatment options, saw continued growth with USD 1.0 billion in sales, up 261% (cc), driven by US growth.
-```
-
-Valeurs candidates : 1 Md USD — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-28 Business review Novartis in Society Integrated Report 2023 Who we are Our operating environment and strategy Our performance in 2023 Governance, risk management and compensation Appendix ÄNeuroscience Key medicine: Kesimpta Diseases of the nervous system have a dramatic impact on patients and their families. We aim to restore possibility for people living with severe neurological conditions through innovative medicines by changing the course of disease progression. Kesimpta has now been approved in 87 countries with more than 85 000 patients treated People with multiple sclerosis (MS), a chronic inflammatory disease of the central nervous system, experience a wide range of life-limiting symptoms, ranging from problems with vision, movement and sensation to fatigue, pain and issues with memory and thinking. Kesimpta, our treatment for relapsing forms of MS, has been shown to reduce the risk of worsening disability from MS for up to five years. The medicine, which patients can self-administer at home, has now been approved in 87 countries with more than 85 000 patients treated. In 2023, Kesimpta sales grew 99% (cc) to USD 2.2 billion. ÀOncology Key medicines: Kisqali, Pluvicto, Scemblix Cancer is the second leading cause of death worldwide and is a growing health issue in low- and middle-income countries (LMICs). The World Health Organization (WHO) estimates there will be 50% more new cancer cases in 2040 than there are today. Sales of Kisqali (ribociclib) grew 75% (cc) to U
-[… tronqué dans le journal …]
-```
-
-### d129-c11 — chiffre_affaires — score 6.5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 35319 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Pluvicto, our radioligand therapy (RLT) for metastatic castration-resistant prostate cancer (mCRPC), an advanced form of prostate cancer that currently has few treatment options, saw continued growth with USD 1.0 billion in sales, up 261% (cc), driven by US growth.
-```
-
-Valeurs candidates : 261 % — 2040
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-28 Business review Novartis in Society Integrated Report 2023 Who we are Our operating environment and strategy Our performance in 2023 Governance, risk management and compensation Appendix ÄNeuroscience Key medicine: Kesimpta Diseases of the nervous system have a dramatic impact on patients and their families. We aim to restore possibility for people living with severe neurological conditions through innovative medicines by changing the course of disease progression. Kesimpta has now been approved in 87 countries with more than 85 000 patients treated People with multiple sclerosis (MS), a chronic inflammatory disease of the central nervous system, experience a wide range of life-limiting symptoms, ranging from problems with vision, movement and sensation to fatigue, pain and issues with memory and thinking. Kesimpta, our treatment for relapsing forms of MS, has been shown to reduce the risk of worsening disability from MS for up to five years. The medicine, which patients can self-administer at home, has now been approved in 87 countries with more than 85 000 patients treated. In 2023, Kesimpta sales grew 99% (cc) to USD 2.2 billion. ÀOncology Key medicines: Kisqali, Pluvicto, Scemblix Cancer is the second leading cause of death worldwide and is a growing health issue in low- and middle-income countries (LMICs). The World Health Organization (WHO) estimates there will be 50% more new cancer cases in 2040 than there are today. Sales of Kisqali (ribociclib) grew 75% (cc) to U
-[… tronqué dans le journal …]
-```
-
-### d129-c16 — chiffre_affaires — score 6.5
-
-Verdict : **corrigé : 53 à 78 M USD — 2030 → 53 à 78 M USD — 2030** — élargissement jusqu’à l’étape 0 — 57266 ms
-
-Extrait de l’algorithme :
-```
-Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropical cyclones could cause interruptions at our sites (e.g., property damage, equipment repairs) or disruption in the supply chain such as across transport networks (e.g., delaying delivery of raw materi…
-```
-
-Valeurs candidates : 53 à 78 M USD — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Description and approach Potential financial impact in 2030 Potential financial impact in 2050 We are implementing water management practices to reduce the risk of flooding, such as constructing retention basins, installing rain gardens and improving stormwater drainage. We have an active energy management system to optimize energy consumption based on site-specific requirements. We are also implementing energy-efficiency initiatives across our operations to reduce energy demand. Some of the key initiatives include optimizing heating, ventilation and air conditioning, proactive maintenance for chillers, upgrading to energy-efficient equipment, and improving building insulation. We are creating shaded areas using trees and other structures to provide relief from direct sunlight. Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropical cyclones could cause interruptions at our sites (e.g., property damage, equipment repairs) or disruption in the supply chain such as across transport networks (e.g., delaying delivery of raw materials to sites or finished products). To calculate the potential financial impact to operations, we estimated the additional number of days of business interruption expected based on projected changes in annual damage from tropical cyclones. Separately, we also applied annual CEL3 rates to net asset values for ea
-[… tronqué dans le journal …]
-```
-
 ### d98-c1 — croissance — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20019 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 15579 ms
 
 Extrait de l’algorithme :
 ```
@@ -700,107 +515,9 @@ Contexte envoyé :
 “ Novartis delivered another strong quarter, with double-digit sales and core operating income growth. We continue to drive strong performance on our ongoing launches for Kisqali , Pluvicto , and Scemblix , demonstrating the replacement power in our portfolio. We also delivered important pipeline milestones including a third positive Phase III readout for Pluvicto in hormone-sensitive prostate cancer and global filings for OAV101 IT in SMA. Our robust balance sheet and confidence in our mid and long-term growth enable us to initiate an up-to USD 10 billion share buyback as part of our commitment to balanced capital allocation."
 ```
 
-### d3-c6 — cagr — score 6
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18724 ms
-
-Extrait de l’algorithme :
-```
-Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029.
-```
-
-Valeurs candidates : 5 % — 2026
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029. The updated outlook will be featured at the Meet Novartis Management event in London and reflects continued momentum from in-market growth drivers as well as upcoming launches.
-```
-
-### d17-c3 — cagr — score 6
-
-> écarté : périmé : année cible 2025 < 2026
-
-Verdict : **corrigé : 5 à 6 % — 2025 → 5 à 6 % — 2025** — élargissement jusqu’à l’étape 0 — 12323 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
-```
-
-Valeurs candidates : 5 à 6 % — 2025
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
-```
-
-### d17-c4 — cagr — score 6
-
-> écarté : périmé : année cible 2025 < 2026
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 12324 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
-```
-
-Valeurs candidates : 6 % — 2025
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
-```
-
-### d33-c6 — cagr — score 6
-
-> écarté : exclu : remplacé par une version plus récente (2026-11-19, d3-c1)
-
-> remplacé par une version plus récente (2026-11-19, d3-c1)
-
-Verdict : **corrigé : 6 % — 2024 → 6 % — 2028** — élargissement jusqu’à l’étape 0 — 11653 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
-```
-
-Valeurs candidates : 6 % — 2024
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
-```
-
-### d33-c7 — cagr — score 6
-
-Verdict : **corrigé : 5 % — 2024 → 5 % — 2029** — élargissement jusqu’à l’étape 0 — 11652 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
-```
-
-Valeurs candidates : 5 % — 2024
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
-```
-
 ### d33-c8 — chiffre_affaires — score 6
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17629 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 13904 ms
 
 Extrait de l’algorithme :
 ```
@@ -818,7 +535,7 @@ Rolling forward its mid-term guidance with strong 2024 performance as the base y
 
 ### d78-c2 — chiffre_affaires — score 6
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17821 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 14048 ms
 
 Extrait de l’algorithme :
 ```
@@ -835,7 +552,7 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (31)</summary>
+<summary>Candidats écartés au pré-tri (25)</summary>
 
 - doublon d’un candidat mieux classé (rang 2) — chiffre_affaires 5 à 6 % — 2030 — score 9.5
 - doublon d’un candidat mieux classé (rang 7) — cagr 5 % — 2031 — score 9
@@ -849,32 +566,28 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - doublon d’un candidat mieux classé (rang 19) — cagr 6 % — 2029 — score 9
 - doublon d’un candidat mieux classé (rang 20) — croissance 4 à 6 % — 2029 — score 9
 - doublon d’un candidat mieux classé (rang 23) — chiffre_affaires 4 à 6 % — 2029 — score 9
-- doublon d’un candidat mieux classé (rang 30) — marge 40 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 33) — chiffre_affaires 4 à 6 % — 2031 — score 8.5
-- doublon d’un candidat mieux classé (rang 36) — chiffre_affaires 5 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 37) — cagr 6 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 40) — marge 40 % — 2029 — score 7
-- doublon d’un candidat mieux classé (rang 41) — croissance 5 à … % — 2029 — score 7
-- doublon d’un candidat mieux classé (rang 42) — marge 40 % — 2029 — score 7
-- doublon d’un candidat mieux classé (rang 43) — marge 40 % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 44) — croissance 4 à 6 % — 2029 — score 7
-- doublon d’un candidat mieux classé (rang 45) — marge 40 % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 46) — croissance 4 à 6 % — 2029 — score 7
-- doublon d’un candidat mieux classé (rang 52) — croissance 5 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 53) — marge 40 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 56) — cagr 5 % — 2026 — score 6
-- doublon d’un candidat mieux classé (rang 59) — cagr 5 à 6 % — 2025 — score 6
-- doublon d’un candidat mieux classé (rang 60) — cagr 6 % — 2025 — score 6
-- doublon d’un candidat mieux classé (rang 64) — cagr 6 % — 2024 — score 6
-- doublon d’un candidat mieux classé (rang 65) — cagr 5 % — 2024 — score 6
-- doublon d’un candidat mieux classé (rang 66) — chiffre_affaires 5 % — 2024 — score 6
+- doublon d’un candidat mieux classé (rang 27) — marge 40 % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 31) — chiffre_affaires 5 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 32) — cagr 6 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 34) — marge 40 % — 2029 — score 7
+- doublon d’un candidat mieux classé (rang 35) — croissance 5 à … % — 2029 — score 7
+- doublon d’un candidat mieux classé (rang 36) — marge 40 % — 2029 — score 7
+- doublon d’un candidat mieux classé (rang 37) — marge 40 % — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 38) — croissance 4 à 6 % — 2029 — score 7
+- doublon d’un candidat mieux classé (rang 39) — marge 40 % — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 40) — croissance 4 à 6 % — 2029 — score 7
+- doublon d’un candidat mieux classé (rang 41) — croissance 5 % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 42) — marge 40 % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 45) — chiffre_affaires 5 % — 2024 — score 6
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (473)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (489)</summary>
 
 - [marche] chiffre_affaires — Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential
+- [année absente du texte] chiffre_affaires — Together, these are expected to support sustained mid-single-digit sales growth over the long term.
+- [année absente du texte] cagr — Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return t
 - [horizon court] chiffre_affaires — This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple scl
 - [remuneration] chiffre_affaires — 2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party
 - [remuneration] chiffre_affaires — 2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party
@@ -917,6 +630,8 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [horizon court] marge — d acquisition of Avidity Biosciences (closing expected in H1 2026), and the acquisitions of Anthos Therapeutics and Tourmaline Bio.Significantly aboveExecute on operational excellence & productivity (
 - [horizon court] marge — nces (closing expected in H1 2026), and the acquisitions of Anthos Therapeutics and Tourmaline Bio.Significantly aboveExecute on operational excellence & productivity (10%)•Delivered a core margin of 
 - [horizon court] marge — erscoring both the strength of our business performance and our disciplined focus on cost management and productivity.•Delivered significantly above the Technical Operations productivity target (USD +
+- [année absente du texte] cagr — Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
+- [année absente du texte] cagr — Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
 - [remuneration] chiffre_affaires — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
 - [remuneration] chiffre_affaires — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
 - [remuneration] chiffre_affaires — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
@@ -931,8 +646,6 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [remuneration] cagr — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
 - [remuneration] cagr — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
 - [remuneration] cagr — 2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThir
-- [remuneration] chiffre_affaires — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
-- [remuneration] croissance — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
 - [remuneration] chiffre_affaires — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
 - [remuneration] chiffre_affaires — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
 - [remuneration] chiffre_affaires — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
@@ -952,9 +665,13 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [réalisé/passé] marge_operationnelle — The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7
 - [réalisé/passé] marge_operationnelle — The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7
 - [métrique non liée] marge_operationnelle — The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7
+- [horizon court] chiffre_affaires — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
+- [horizon court] croissance — TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 targ
 - [horizon court] croissance — Entresto (USD 7.8 billion, +30%, +31% cc) sustained robust, demand-led growth.
 - [horizon court] croissance — Entresto (USD 7.8 billion, +30%, +31% cc) sustained robust, demand-led growth.
 - [horizon court] croissance — Entresto (USD 7.8 billion, +30%, +31% cc) sustained robust, demand-led growth.
+- [année absente du texte] cagr — Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
+- [année absente du texte] cagr — Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
 - [remuneration] chiffre_affaires — 2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd 
 - [remuneration] chiffre_affaires — 2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd 
 - [remuneration] chiffre_affaires — 2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd 
@@ -1022,9 +739,11 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [horizon court] chiffre_affaires — Novartis has initiated the process of participating in negotiations because manufacturers that refuse to participate are subject to an excise tax of up to 95% of sales.
 - [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw continued sales growth in the US.
 - [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw continued sales growth in the US.
-- [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw continued sales growth in the US.
+- [réalisé/passé] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw continued sales growth in the US.
 - [financement] ebitda — Novartis also has a committed credit facility of USD 6.0 billion.
 - [marche] chiffre_affaires — Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential
+- [année absente du texte] chiffre_affaires — Together, these are expected to support sustained mid-single-digit sales growth over the long term.
+- [année absente du texte] cagr — Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return t
 - [horizon court] chiffre_affaires — This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple scl
 - [horizon court] chiffre_affaires — Net sales Expected to grow low single-digit
 - [horizon court] chiffre_affaires — Net sales Expected to grow low single-digit
@@ -1076,9 +795,11 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [horizon court] chiffre_affaires — Reve- nue, defined as net sales from continuing operations, and operating expenses, defined as net sales from continu- ing operations plus other revenues minus operating income from continuing operati
 - [réalisé/passé] chiffre_affaires — Commercially rel- evant disease areas identified as affected by cli- mate-related risk factors are ischemic heart disease, lung cancer, chronic kidney disease and asthma, which together represent appr
 - [horizon court] marge_operationnelle — These are: • Unchanged market share and commercial regions per disease area • Unchanged footprint of operating sites and ware- houses (anticipated changes that have been publicly announced are taken i
-- [horizon court] marge_operationnelle — These are: • Unchanged market share and commercial regions per disease area • Unchanged footprint of operating sites and ware- houses (anticipated changes that have been publicly announced are taken i
+- [climat/risque] marge_operationnelle — These are: • Unchanged market share and commercial regions per disease area • Unchanged footprint of operating sites and ware- houses (anticipated changes that have been publicly announced are taken i
 - [horizon court] chiffre_affaires — 2026 guidance 2 – Net sales expected to grow low single-digit and core operating income expected to decline low single-digit
 - [horizon court] chiffre_affaires — “Novartis delivered strong performance in 2025, with high single-digit sales growth and core margin expansion despite significant US generic entries.
+- [année absente du texte] cagr — Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
+- [année absente du texte] cagr — Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1
 - [financement] marge — Thereafter, the interest rate for any Interest Period will be Compounded SOFR, as determined on the applicable date that is the second U.S. Government Securities Business Day (as defined below) preced
 - [horizon court] chiffre_affaires — Sales expected to grow high single-digit
 - [horizon court] chiffre_affaires — Novartis remains confident in Cosentyx USD 8 billion+ peak sales guidance.
@@ -1165,13 +886,14 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [horizon court] chiffre_affaires — 5 Financial measures are net sales (24%), core operating income (18%) and free cash flow (18%) 6 Strategic objectives are aligned with the most important priorities in any performance year 7 CAGR = co
 - [horizon court] chiffre_affaires — 5 Financial measures are net sales (24%), core operating income (18%) and free cash flow (18%) 6 Strategic objectives are aligned with the most important priorities in any performance year 7 CAGR = co
 - [horizon court] fcf — 5 Financial measures are net sales (24%), core operating income (18%) and free cash flow (18%) 6 Strategic objectives are aligned with the most important priorities in any performance year 7 CAGR = co
+- [année absente du texte] chiffre_affaires — For pipeline products, we calculated the revenue impact based on every future USD 1 million sales for the product in one year.
+- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
+- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
+- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
+- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
 - [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
 - [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
 - [horizon court] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
-- [horizon court] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
-- [horizon court] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
-- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
-- [réalisé/passé] chiffre_affaires — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
 - [réalisé/passé] fcf — 2024 net sales from continuing operations by geographical region (% of net sales and in USD millions) 42% US 21 146 20% Asia, Africa, Australasia 10 021 31% Europe 15 557 7% Canada, Latin America 3 59
 - [horizon court] chiffre_affaires — In total, we found suppliers representing USD 119 million of revenue to be at risk.3 Main activities in 2024 Our actions to ensure the resilience of our own sites and supply chain are regularly monito
 - [horizon court] chiffre_affaires — 2025 guidance 2 – Net sales expected to grow mid- to high-single digit and core operating income expected to grow high single to low double-digit
@@ -1180,6 +902,8 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [horizon court] croissance — Entresto (USD 2 180 million, +33%, +34% cc) sustained robust, demand-led growth.
 - [horizon court] croissance — Entresto (USD 2 180 million, +33%, +34% cc) sustained robust, demand-led growth.
 - [horizon court] croissance — Entresto (USD 2 180 million, +33%, +34% cc) sustained robust, demand-led growth.
+- [année absente du texte] cagr — Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
+- [année absente du texte] cagr — Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029
 - [trimestriel] chiffre_affaires — Novartis continues strong momentum in Q3 with 10% sales growth, 20% core operating income growth, and important innovation milestones; raises FY 2024 guidance
 - [trimestriel] croissance — Novartis continues strong momentum in Q3 with 10% sales growth, 20% core operating income growth, and important innovation milestones; raises FY 2024 guidance
 - [horizon court] fcf — Net cash flows from operating activities for total Company amounted to USD 6.3 billion and free cash flow amounted to USD 6.0 billion.
@@ -1270,13 +994,14 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [remuneration] cagr — Grant formula At the start of the performance cycle, PSUs are granted under the LTPP, as follows: Target opportunity • CEO: 325% of annual base salary • Other Executive Committee members: between 180%
 - [horizon court] cagr — PERFORMANCE MEASURES TRACKING 3rd party sales CAGR (25%) T Core operating income CAGR (25%) T Innovation (25%) T Relative TSR (25%) T 2023-2025 LTPP cycle After the irst year of the three-year LTPP cy
 - [horizon court] cagr — PERFORMANCE MEASURES TRACKING 3rd party sales CAGR (25%) T Core operating income CAGR (25%) T Innovation (25%) T Relative TSR (25%) T T On or ahead of target Item 6.
+- [année absente du texte] chiffre_affaires — Novartis has initiated the process of participating in negotiations because manufacturers that refuse to participate are subject to an excise tax of up to 95% of sales.
 - [marché] croissance — Entresto (USD 6.0 billion, +30%, +31% cc) sustained robust demand-led growth.
 - [marché] croissance — Entresto (USD 6.0 billion, +30%, +31% cc) sustained robust demand-led growth.
 - [marché] croissance — Entresto (USD 6.0 billion, +30%, +31% cc) sustained robust demand-led growth.
 - [horizon court] chiffre_affaires — The draft Business in Europe: Framework for Income Taxation (BEFIT) directive pro- vides common rules for determining the corporate tax base for EU-based entities that are part of a group with global 
 - [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw con- tinued sales growth in the US.
 - [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw con- tinued sales growth in the US.
-- [horizon court] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw con- tinued sales growth in the US.
+- [réalisé/passé] chiffre_affaires — Pluvicto (USD 1.0 billion, +262%, +261% cc) saw con- tinued sales growth in the US.
 - [horizon court] chiffre_affaires — It includes all subsidiaries, associated companies and consolidated foundations with total assets or net sales to third parties in excess of USD 25 million.
 - [horizon court] cagr — Target: 5.8% (CAGR) Actual: 12.3% (CAGR) Target: 8.4% (CAGR) Item 6.
 - [horizon court] cagr — Target: 5.8% (CAGR) Actual: 12.3% (CAGR) Target: 8.4% (CAGR) Item 6.
@@ -1324,22 +1049,24 @@ On December 19, 2025, Novartis reached an agreement with the US government that 
 - [remuneration] cagr — Strategic objectives – 40% of total Annual Incentive, comprising: Advance our new focused strategy Above Maintain growth momentum and ensure successful launches Significantly above Deliver pipeline an
 - [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
 - [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
-- [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
-- [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
-- [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
-- [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
-- [remuneration] chiffre_affaires — Financial quantification The financial ranges that we apply to determine substantive impact for the aggregate climate risk are less than 1% (Insignificant), 1-1.5% (Minor), more than 1.5–2% (Moderate)
+- [climat/risque] chiffre_affaires — Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero heal
+- [climat/risque] chiffre_affaires — Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero heal
+- [climat/risque] chiffre_affaires — Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero heal
+- [année absente du texte] croissance — Over the longer term, we aim to achieve mid-single-digit growth through delivering high-value medicines that sustain and replace our existing growth drivers.
 - [réalisé/passé] chiffre_affaires — To calculate this CRRO, we looked at countries accounting for ≥0.1% of 2022 sales (61 countries with combined sales of USD 40.6 billion) and identified those with net-zero targets in line with or more
 - [réalisé/passé] chiffre_affaires — To calculate this CRRO, we looked at countries accounting for ≥0.1% of 2022 sales (61 countries with combined sales of USD 40.6 billion) and identified those with net-zero targets in line with or more
 - [horizon court] chiffre_affaires — Own operations (electricity cost decrease potential) Own operations (sales increase/decrease potential) – Commercial products2 Own operations (sales increase/decrease potential) – Global Health pipeli
-- [métrique non liée] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
-- [métrique non liée] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
-- [métrique non liée] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
-- [métrique non liée] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
+- [réalisé/passé] croissance — Pluvicto, our radioligand therapy (RLT) for metastatic castration-resistant prostate cancer (mCRPC), an advanced form of prostate cancer that currently has few treatment options, saw continued growth 
+- [réalisé/passé] chiffre_affaires — Pluvicto, our radioligand therapy (RLT) for metastatic castration-resistant prostate cancer (mCRPC), an advanced form of prostate cancer that currently has few treatment options, saw continued growth 
+- [climat/risque] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
+- [climat/risque] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
+- [climat/risque] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
+- [climat/risque] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
+- [climat/risque] chiffre_affaires — Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropica
 - [horizon court] chiffre_affaires — Kesimpta, our treatment for relapsing multiple sclerosis, continued to show strong momentum with sales of USD 2.2 billion, up 99% (cc) from the prior year, with growth across all regions.
-- [horizon court] chiffre_affaires — Kesimpta, our treatment for relapsing multiple sclerosis, continued to show strong momentum with sales of USD 2.2 billion, up 99% (cc) from the prior year, with growth across all regions.
+- [réalisé/passé] chiffre_affaires — Kesimpta, our treatment for relapsing multiple sclerosis, continued to show strong momentum with sales of USD 2.2 billion, up 99% (cc) from the prior year, with growth across all regions.
 - [horizon court] chiffre_affaires — Pluvicto, our radioligand therapy for progressive metastatic castration-resistant prostate cancer, registered sales of USD 1.0 billion, up 261% (cc).
-- [horizon court] chiffre_affaires — Pluvicto, our radioligand therapy for progressive metastatic castration-resistant prostate cancer, registered sales of USD 1.0 billion, up 261% (cc).
+- [réalisé/passé] chiffre_affaires — Pluvicto, our radioligand therapy for progressive metastatic castration-resistant prostate cancer, registered sales of USD 1.0 billion, up 261% (cc).
 - [horizon court] chiffre_affaires — 2024 guidance 3 – Net sales expected to grow mid single digit and core operating income expected to grow high single digit
 - [horizon court] chiffre_affaires — 2024 guidance 3 – Net sales expected to grow mid single digit and core operating income expected to grow high single digit
 - [horizon court] croissance — Entresto (USD 1 635 million, +27%, +26% cc) sustained robust demand-led growth.

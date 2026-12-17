@@ -1,6 +1,6 @@
 {
   "symbole": "AZN",
-  "demarre_le": "2026-12-17T13:28:33.051Z",
+  "demarre_le": "2026-12-17T13:58:34.944Z",
   "documents": [
     {
       "type": "6-K",
@@ -1800,7 +1800,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -2688,7 +2688,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -3120,7 +3120,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 7
+      "nb_candidats": 4
     },
     {
       "type": "6-K",
@@ -5520,7 +5520,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -6396,7 +6396,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -6660,7 +6660,7 @@
       "tronque": false,
       "plafonne": true,
       "nb_caracteres_convertis": 3375212,
-      "nb_candidats": 8
+      "nb_candidats": 4
     },
     {
       "type": "PIECE",
@@ -6828,7 +6828,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 7
+      "nb_candidats": 4
     },
     {
       "type": "PIECE",
@@ -7272,7 +7272,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 19
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -7438,6 +7438,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465926086846/azn-20260630x6k.htm",
       "metrique": "chiffre_affaires",
       "extrait": "On track to deliver ambition of $80 billion in Total Revenue in 2030",
+      "contexte_regles": "On track to deliver ambition of $80 billion in Total Revenue in 2030",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7491,7 +7492,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 37878
+      "duree_ms": 35633
     },
     {
       "id": "d152-c3",
@@ -7499,6 +7500,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495425008260/a9509r.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Today the US represents 42% of our Total Revenue with an ambition to reach 50% by 2030.",
+      "contexte_regles": "Today the US represents 42% of our Total Revenue with an ambition to reach 50% by 2030.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7540,7 +7542,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 15665
+      "duree_ms": 14986
     },
     {
       "id": "d260-c2",
@@ -7548,6 +7550,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Today AstraZeneca revealed its bold ambition to deliver $80 billion in Total Revenue by 2030, up from $45.8 billion in 2023.",
+      "contexte_regles": "Today AstraZeneca revealed its bold ambition to deliver $80 billion in Total Revenue by 2030, up from $45.8 billion in 2023.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7601,7 +7604,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 19633,
+      "duree_ms": 19272,
       "remplace_par": "2026-07-27, d44-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-07-27, d44-c1)"
     },
@@ -7611,6 +7614,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
       "metrique": "marge_operationnelle",
       "extrait": "AstraZeneca will maintain its strategic commitment to R&D while focusing on productivity throughout the Company, driving operating leverage and enabling the delivery of its ambition for a mid-30s percentage Core operating margin by 2026.",
+      "contexte_regles": "AstraZeneca will maintain its strategic commitment to R&D while focusing on productivity throughout the Company, driving operating leverage and enabling the delivery of its ambition for a mid-30s percentage Core operating margin by 2026.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7664,81 +7668,15 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17277
-    },
-    {
-      "id": "d260-c4",
-      "rang": 17,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "In 2023 we delivered the ambitious $45 billion revenue goal set a decade ago.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Pascal Soriot, Chief Executive Officer, AstraZeneca said: \"Today AstraZeneca announces a new era of growth. In 2023 we delivered the ambitious $45 billion revenue goal set a decade ago. With the exciting growth of our innovative pipeline, which has the potential to transform millions of lives, we are now aiming for $80 billion by 2030.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 80,
-        "valeur_max": 80,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
-      "groupe": null,
-      "duree_ms": 17697
+      "duree_ms": 16931
     },
     {
       "id": "d260-c6",
-      "rang": 19,
+      "rang": 17,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
       "metrique": "chiffre_affaires",
       "extrait": "We are planning to launch 20 new medicines by 2030, many with the potential to generate more than $5 billion in peak year revenues.",
+      "contexte_regles": "We are planning to launch 20 new medicines by 2030, many with the potential to generate more than $5 billion in peak year revenues.",
       "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7773,14 +7711,15 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 15605
+      "duree_ms": 15202
     },
     {
       "id": "d293-c1",
-      "rang": 21,
+      "rang": 19,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
       "metrique": "croissance",
       "extrait": "De-risking of the investment strategy took place over 2023, as the Fund moved ahead of its long-term target, with the benchmark allocation to Growth Assets reducing from 62.5 % to 47.5 %.",
+      "contexte_regles": "De-risking of the investment strategy took place over 2023, as the Fund moved ahead of its long-term target, with the benchmark allocation to Growth Assets reducing from 62.5 % to 47.5 %.",
       "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -7839,147 +7778,16 @@
         "annee_cible": null
       },
       "groupe": null,
-      "duree_ms": 19216,
+      "duree_ms": 18141,
       "statut_final": "exclu : horizon court (année cible 2023 < 2026 (document 2024))"
     },
     {
-      "id": "d224-c3",
-      "rang": 22,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014095/a8036l.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "The US is AstraZeneca's largest market, generating 44% of its Total Revenue.",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 44,
-        "valeur_max": 44,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "These US investments are the first of a series of important steps to help deliver AstraZeneca's ambition to achieve $80 billion in Total Revenue by 2030 as set out in May this year . A key element of our strategy is accelerating the Company's development in the United States. The US is AstraZeneca's largest market, generating 44% of its Total Revenue. 1",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 17820
-    },
-    {
-      "id": "d260-c7",
-      "rang": 24,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period.",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 68,
-        "valeur_max": 68,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "As AstraZeneca continues to grow across all therapy areas, it will continue to decouple its carbon emissions from its increase in revenue. The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period. By 2026 the Company will be carbon zero for Scope 1 and 2 emissions and by 2030 halve its Scope 3 emissions, on the way to science-based net zero by 2045 at the latest.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 14593
-    },
-    {
-      "id": "d260-c8",
-      "rang": 25,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period.",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 85,
-        "valeur_max": 85,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "As AstraZeneca continues to grow across all therapy areas, it will continue to decouple its carbon emissions from its increase in revenue. The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period. By 2026 the Company will be carbon zero for Scope 1 and 2 emissions and by 2030 halve its Scope 3 emissions, on the way to science-based net zero by 2045 at the latest.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 14593
-    },
-    {
       "id": "d1-c1",
-      "rang": 28,
+      "rang": 20,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
       "metrique": "bpa",
       "extrait": "The transaction is expected to be dilutive to core EPS by a low to mid single digit percentage through 2029 and become accretive from 2030 and beyond, adding a strong source of earnings growth through the next decade.",
+      "contexte_regles": "The transaction is expected to be dilutive to core EPS by a low to mid single digit percentage through 2029 and become accretive from 2030 and beyond, adding a strong source of earnings growth through the next decade.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -8021,14 +7829,15 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 16671
+      "duree_ms": 15838
     },
     {
       "id": "d136-c1",
-      "rang": 30,
+      "rang": 22,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925094039/tm2526326-11_6k.htm",
       "metrique": "chiffre_affaires",
       "extrait": "A significant part of this growth has been generated from the expansion of the Company in the US, which as at year-end 2024 accounted for 43% of Total Revenue and is expected to represent 50% of our revenue by 2030.",
+      "contexte_regles": "A significant part of this growth has been generated from the expansion of the Company in the US, which as at year-end 2024 accounted for 43% of Total Revenue and is expected to represent 50% of our revenue by 2030.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -8070,14 +7879,15 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 13392
+      "duree_ms": 13026
     },
     {
       "id": "d136-c2",
-      "rang": 31,
+      "rang": 23,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925094039/tm2526326-11_6k.htm",
       "metrique": "chiffre_affaires",
       "extrait": "A significant part of this growth has been generated from the expansion of the Company in the US, which as at year-end 2024 accounted for 43% of Total Revenue and is expected to represent 50% of our revenue by 2030.",
+      "contexte_regles": "A significant part of this growth has been generated from the expansion of the Company in the US, which as at year-end 2024 accounted for 43% of Total Revenue and is expected to represent 50% of our revenue by 2030.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -8119,958 +7929,15 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 13391
-    },
-    {
-      "id": "d606-c1",
-      "rang": 40,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "chiffre_affaires",
-      "extrait": "2 AstraZeneca Annual Report & Form 20-F Information 2023 Strategic Report Chair’s Statement $45.8bnTotal Revenue (2022: $44.4bn) 56Regulatory events – submissions or approvals in major markets “Our vision for health is not a short-term one.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 45.8,
-        "valeur_max": 45.8,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Leif and I share the view that a board has three core roles: maintaining good governance, oversight of strategy and development of people. As your new Chair, I look forward to focusing on these priorities and, building on my own experience in other organisations, working with the Board to unlock the full potential of what AstraZeneca has to offer. A clear strategy and ambitious goals AstraZeneca’s achievements and returns to shareholders are built on the successful delivery of our Growth Through Innovation strategy and our strategic priorities. We have ambitious plans for the future and are relentless in our focus to push the boundaries of science to deliver life-changing medicines. By living our Values and realising our strategic goals, we aim to transform patient outcomes, deliver industry-leading revenue growth, and ensure we remain a great place to work. Between 2023 and 2030, we aim to launch at least 15 new medicines and become carbon negative, thereby making an even bigger difference for people, society and the planet. AstraZeneca is focused on delivering its Purpose and has ambitious plans for the future. 2 AstraZeneca Annual Report & Form 20-F Information 2023 Strategic Report Chair’s Statement $45.8bnTotal Revenue (2022: $44.4bn) 56Regulatory events – submissions or approvals in major markets “Our vision for health is not a short-term one. While maintaining our focus on discovering new small and large molecules, we are also increasing investment behind new modalities…” Innovating in science AstraZeneca has one of the leading development pipelines in the sector and its strength in 2023 was evidenced by first approvals for three new medicines – the first year in our eight-year goal of launching at least 15 new molecular entities (NMEs) between 2023 and 2030. Airsupra was approved for the first time in January 2023 for use as an as-needed treatment to reduce risk of asthma exacerbations. In November, Truqap in combination with Faslodex was approved for certain patients with advanced HR-positive breast cancer. And, right at the end of 2023, AstraZeneca and Ionis’ Wainua was approved for the treatment of the polyneuropathy of hereditary transthyretin-mediated amyloidosis in adults. It is the only approved treatment that can be self-administered with an auto-injector. The good news continued in January 2024 with first approval of Voydeya, a first-in-class oral, Factor D inhibitor developed as an add-on to proven standard of care Ultomiris or Soliris to address the needs of a small subset of patients with paroxysmal nocturnal haemoglobinuria. The broad strength of our pipeline was exemplified by the fact that we achieved 56 regulatory events during the year, either submissions or approvals for our medicines in major markets. Additionally, we recorded 30 pipeline progression events, either NME Phase II starts or Phase III investment decisions. Of course, pushing boundaries sometimes means setbacks and, while we had some clinical trials during the year that did not meet their primary objectives, we are committed to improving health outcomes and learn from all our trials. Overall, 2023 was predominantly a year of scientific success and our pipeline progress indicates our ability to deliver longer-term sustainable growth. 2023 was a year of strong growth and execution of our long-term growth strategy as Total Revenue increased by 3% (6% at CER) to $45.8 billion.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 45.8,
-        "valeur_max": 45.8,
-        "unite": "M",
-        "devise": "USD",
-        "annee_cible": 2022,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 45.8,
-        "valeur_max": 45.8,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
-      "groupe": null,
-      "duree_ms": 60699,
-      "statut_final": "exclu : horizon court (année cible 2022 < 2026 (document 2024))"
-    },
-    {
-      "id": "d606-c3",
-      "rang": 41,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 81,
-        "valeur_max": 81,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 25695
-    },
-    {
-      "id": "d606-c4",
-      "rang": 42,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 97,
-        "valeur_max": 97,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 96,
-        "valeur_max": 96,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 97,
-        "valeur_max": 97,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030
-      },
-      "groupe": 6,
-      "duree_ms": 25695
-    },
-    {
-      "id": "d606-c5",
-      "rang": 43,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 96,
-        "valeur_max": 96,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 9,
-        "valeur_max": 9,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 96,
-        "valeur_max": 96,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030
-      },
-      "groupe": 6,
-      "duree_ms": 25696
-    },
-    {
-      "id": "d606-c6",
-      "rang": 44,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 84,
-        "valeur_max": 84,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 84,
-        "valeur_max": 84,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 84,
-        "valeur_max": 84,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030
-      },
-      "groupe": 6,
-      "duree_ms": 25695
-    },
-    {
-      "id": "d606-c7",
-      "rang": 45,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 9,
-        "valeur_max": 9,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 25694
-    },
-    {
-      "id": "d606-c8",
-      "rang": 46,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 26,
-        "valeur_max": 26,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 25694
-    },
-    {
-      "id": "d606-c9",
-      "rang": 47,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 32,
-        "valeur_max": 32,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26276
-    },
-    {
-      "id": "d606-c10",
-      "rang": 48,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 15,
-        "valeur_max": 15,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26275
-    },
-    {
-      "id": "d606-c11",
-      "rang": 49,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 33,
-        "valeur_max": 33,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26275
-    },
-    {
-      "id": "d606-c12",
-      "rang": 50,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 37,
-        "valeur_max": 37,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26275
-    },
-    {
-      "id": "d606-c13",
-      "rang": 51,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26275
-    },
-    {
-      "id": "d606-c14",
-      "rang": 52,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 64,
-        "valeur_max": 64,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 26275
-    },
-    {
-      "id": "d606-c15",
-      "rang": 53,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "croissance",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 24,
-        "valeur_max": 24,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : aucune)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27363
-    },
-    {
-      "id": "d606-c16",
-      "rang": 54,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "bpa",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 3.84,
-        "valeur_max": 3.84,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27362
-    },
-    {
-      "id": "d606-c17",
-      "rang": 55,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "bpa",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 2.12,
-        "valeur_max": 2.12,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27362
-    },
-    {
-      "id": "d606-c18",
-      "rang": 56,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "bpa",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0.08,
-        "valeur_max": 0.08,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27362
-    },
-    {
-      "id": "d606-c19",
-      "rang": 57,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "bpa",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 7.26,
-        "valeur_max": 7.26,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27362
-    },
-    {
-      "id": "d606-c20",
-      "rang": 58,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "metrique": "bpa",
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 6.66,
-        "valeur_max": 6.66,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Research and development phases – duration: 5-15 years 11AstraZeneca Annual Report & Form 20-F Information 2023 Corporate Governance Additional InformationFinancial StatementsStrategic Report Our Purpose, Values and Business Model KPI key Used for remuneration of Executive Directors 2030 Bold Ambition Our bold aspiration is to be pioneers in science, lead in our disease areas, and transform patient outcomes. Between 2023 and 2030, we aim to deliver at least 15 new medicines, industry-leading growth and be carbon negative. Our 2030 Bold Ambition workstreams focus on accelerating our strategic priorities, exploring new ones and building for the future. Our Key Performance Indicators and remuneration We measure our productivity and success against our Key Performance Indicators (KPIs), which are aligned to our strategic priorities. Several KPIs in this section are used to measure the remuneration of Executive Directors, allowing us to disclose aggregated targets without disclosing sensitive commercial information at the individual KPI level. Any variances between the KPI and values used in determining remuneration are explained in the Directors’ Remuneration Report from page 102. Since 2021, we have included the delivery of our Ambition Zero Carbon commitments in our executive incentive arrangements. Achieve Group Financial Targets Key Performance Indicators Cash generation is a key driver of long-term shareholder returns and facilitates reinvestment in our pipeline, which is critical for delivering new medicines and future value. Earnings per share (EPS) is an important profitability metric and a key driver of shareholder value. Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities Our ambition is to launch at least 15 new medicines by 2030. Three were approved in 2023. We have three strategic priorities, whose effective delivery will help us achieve our financial targets. Our capital allocation priorities include investing in the business and pipeline, including potentially value-enhancing business development opportunities; maintaining a strong, investment-grade credit rating; and supporting a progressive dividend policy, balancing opportunities for growth and maintaining a strong balance sheet. Our Growth Through Innovation strategy is built on the fact that AstraZeneca: > is science and innovation led > is focused on our chosen therapy areas: Oncology; BioPharmaceuticals (comprising Cardiovascular, Renal & Metabolism (CVRM), Respiratory & Immunology (R&I) and Vaccines & Immune Therapies (V&I)); and Rare Disease > is focused on patients and a diversified portfolio that spans across primary care, specialty care and rare disease > has global strength with a balanced presence across regions > has a commitment to people, society and the planet. 2. Growth and Therapy Area Leadership 1. Science and Innovation 3. People and Sustainability Achieve Group Financial Targets For more information on our Core measures, see the Financial Review from page 58. For details of how Achieve Group Financial Targets are considered when calculating the annual bonus, see page 111.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 6,
-      "duree_ms": 27362
+      "duree_ms": 13025
     },
     {
       "id": "d555-c5",
-      "rang": 59,
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
       "metrique": "marge",
       "extrait": "</table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td…",
+      "contexte_regles": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\"> maturing in February 2027</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td style=\"padding:0pt;\"><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">$1,250</span><span",
       "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -9105,14 +7972,15 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 49825
+      "duree_ms": 44855
     },
     {
       "id": "d555-c8",
-      "rang": 60,
+      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
       "metrique": "marge",
       "extrait": "</table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td…",
+      "contexte_regles": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\"> maturing in February 2029</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td style=\"padding:0pt;\"><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">$1,000</span><span",
       "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -9147,44 +8015,39 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 49825
+      "duree_ms": 44855
     },
     {
-      "id": "d150-c5",
-      "rang": 61,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
-      "metrique": "croissance",
-      "extrait": "As we enter our next phase of growth, we have pledged $50 billion to continue to grow in the US, which includes the largest manufacturing investment in AstraZeneca's history, set for Virginia.",
-      "score": 6.5,
+      "id": "d555-c10",
+      "rang": 34,
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
+      "metrique": "marge",
+      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…",
+      "contexte_regles": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td style=\"padding:0pt;\"><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">$1,500</span><span",
+      "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
+        "année cible >= année du document +3",
         "horizon >= 2 ans +1"
       ],
       "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
+        "valeur_min": 100,
+        "valeur_max": 100,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
         "horizon": null
       },
       "decision": "rejete",
-      "raison": "autre_metrique",
+      "raison": "chiffre_historique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "As we enter our next phase of growth, we have pledged $50 billion to continue to grow in the US, which includes the largest manufacturing investment in AstraZeneca's history, set for Virginia. This landmark investment reflects not only America's importance but also our confidence in our innovative medicines to transform global health and power AstraZeneca's ambition to deliver $80 billion revenue by 2030.”",
+          "contexte_envoye": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;padding:0pt;\">-</td><td style=\"padding:0pt;\"><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">$1,500</span><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">m of fixed-rate notes with a coupon of </span><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\">5%</span><span style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;font-style:normal;font-weight:normal;\"> maturing in February 2034</span></td></tr></table><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;text-align:justify;margin:0pt 0pt 0pt 36pt;\"><span style=\"margin-bottom:12pt;margin-left:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt 0pt 10pt 0pt;\">AstraZeneca repaid two bonds of carrying value $2,569m in Q2 2024 included in the cash outflow from Repayment of loans and borrowings of $2,643m. AstraZeneca also issued Commercial paper during the half year and the balance as at 30 June 2024 is $2,453m (H1 2023: $nil).</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt 0pt 10pt 0pt;\">The Group has agreements with some bank counterparties whereby the parties agree to post cash collateral on financial derivatives, for the benefit of the other, equivalent to the market valuation of the derivative positions above a predetermined threshold. The carrying value of such cash collateral held by the Group at 30 June 2024 was $202m (31 December 2023: $215m) and the carrying value of such cash collateral posted by the Group at 30 June 2024 was $97m (31 December 2023: $102m). </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt 0pt 10pt 0pt;\">The equivalent GAAP measure to Net debt is ‘liabilities arising from financing activities’, which excludes the amounts for cash and overdrafts, other investments and non-financing derivatives shown above and includes the Acerta Pharma share purchase liability of $nil (31 December 2023: $833m). </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:8pt;text-align:justify;margin:0pt 0pt 10pt 0pt;\"><span style=\"font-size:9pt;\">During the six months ended 30 June 2024, there have been no changes to the Company’s solicited long term credit ratings. Moody’s credit ratings were long term: A2; short term: P-1. </span><span style=\"font-size:9pt;\">Standard and Poor’s credit ratings were long term: A;",
           "verdict": "rejete",
-          "raison": "autre_metrique",
+          "raison": "chiffre_historique",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -9195,217 +8058,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 18535
-    },
-    {
-      "id": "d555-c13",
-      "rang": 63,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "metrique": "marge",
-      "extrait": "mily:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p st…",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 2.32,
-        "valeur_max": 2.32,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2068,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144m. Intangible assets relating to products in development comprise the FPI-2265 ($848m), FPI-2059 ($165m) and AZD2068 ($313m) programmes. These were fair valued using the multi-period excess earnings method, which uses several estimates regarding the amount and timing of future cash flows. The key assumptions in the cash flows are PTRS, peak year sales and revenue erosion profiles. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The net deferred tax liability of $246m principally arises from the deferred tax impact of the uplift in fair value of intangible assets.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Goodwill recognised comprises a number of not individually quantifiable elements. These include the premium attributable to a pre-existing well positioned business in the innovation intensive biopharmaceuticals market with a highly skilled workforce, unidentified potential products that future research and development may yield, and the core capabilities and knowledge base of the company including radioisotope supply and manufacturing expertise. Goodwill is not expected to be deductible for tax purposes. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Fusion’s results have been consolidated into the Group’s results from 4 June 2024.</p> <p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collapse:collapse;font-size:16pt;height:max-content;margin-left:auto;margin-right:auto;padding-left:0pt;padding-right:0pt;width:100%;\"><tr style=\"height:1pt;\"><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 5,
-      "duree_ms": 27283
-    },
-    {
-      "id": "d555-c14",
-      "rang": 64,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "metrique": "marge",
-      "extrait": "le=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div>…",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2068,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144m. Intangible assets relating to products in development comprise the FPI-2265 ($848m), FPI-2059 ($165m) and AZD2068 ($313m) programmes. These were fair valued using the multi-period excess earnings method, which uses several estimates regarding the amount and timing of future cash flows. The key assumptions in the cash flows are PTRS, peak year sales and revenue erosion profiles. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The net deferred tax liability of $246m principally arises from the deferred tax impact of the uplift in fair value of intangible assets.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Goodwill recognised comprises a number of not individually quantifiable elements. These include the premium attributable to a pre-existing well positioned business in the innovation intensive biopharmaceuticals market with a highly skilled workforce, unidentified potential products that future research and development may yield, and the core capabilities and knowledge base of the company including radioisotope supply and manufacturing expertise. Goodwill is not expected to be deductible for tax purposes. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Fusion’s results have been consolidated into the Group’s results from 4 June 2024.</p> <p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collapse:collapse;font-size:16pt;height:max-content;margin-left:auto;margin-right:auto;padding-left:0pt;padding-right:0pt;width:100%;\"><tr style=\"height:1pt;\"><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 5,
-      "duree_ms": 27283
-    },
-    {
-      "id": "d555-c15",
-      "rang": 65,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "metrique": "marge",
-      "extrait": "nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;…",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 100,
-        "valeur_max": 100,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2068,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144m. Intangible assets relating to products in development comprise the FPI-2265 ($848m), FPI-2059 ($165m) and AZD2068 ($313m) programmes. These were fair valued using the multi-period excess earnings method, which uses several estimates regarding the amount and timing of future cash flows. The key assumptions in the cash flows are PTRS, peak year sales and revenue erosion profiles. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The net deferred tax liability of $246m principally arises from the deferred tax impact of the uplift in fair value of intangible assets.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Goodwill recognised comprises a number of not individually quantifiable elements. These include the premium attributable to a pre-existing well positioned business in the innovation intensive biopharmaceuticals market with a highly skilled workforce, unidentified potential products that future research and development may yield, and the core capabilities and knowledge base of the company including radioisotope supply and manufacturing expertise. Goodwill is not expected to be deductible for tax purposes. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Fusion’s results have been consolidated into the Group’s results from 4 June 2024.</p> <p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collapse:collapse;font-size:16pt;height:max-content;margin-left:auto;margin-right:auto;padding-left:0pt;padding-right:0pt;width:100%;\"><tr style=\"height:1pt;\"><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 5,
-      "duree_ms": 27283
-    },
-    {
-      "id": "d555-c16",
-      "rang": 66,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "metrique": "marge",
-      "extrait": "mily:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p s…",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 11.74,
-        "valeur_max": 11.74,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2068,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144m. Intangible assets relating to products in development comprise the FPI-2265 ($848m), FPI-2059 ($165m) and AZD2068 ($313m) programmes. These were fair valued using the multi-period excess earnings method, which uses several estimates regarding the amount and timing of future cash flows. The key assumptions in the cash flows are PTRS, peak year sales and revenue erosion profiles. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The net deferred tax liability of $246m principally arises from the deferred tax impact of the uplift in fair value of intangible assets.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Goodwill recognised comprises a number of not individually quantifiable elements. These include the premium attributable to a pre-existing well positioned business in the innovation intensive biopharmaceuticals market with a highly skilled workforce, unidentified potential products that future research and development may yield, and the core capabilities and knowledge base of the company including radioisotope supply and manufacturing expertise. Goodwill is not expected to be deductible for tax purposes. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Fusion’s results have been consolidated into the Group’s results from 4 June 2024.</p> <p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collapse:collapse;font-size:16pt;height:max-content;margin-left:auto;margin-right:auto;padding-left:0pt;padding-right:0pt;width:100%;\"><tr style=\"height:1pt;\"><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 5,
-      "duree_ms": 27283
-    },
-    {
-      "id": "d555-c17",
-      "rang": 67,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "metrique": "marge",
-      "extrait": "e=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 85.93,
-        "valeur_max": 85.93,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2068,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144m. Intangible assets relating to products in development comprise the FPI-2265 ($848m), FPI-2059 ($165m) and AZD2068 ($313m) programmes. These were fair valued using the multi-period excess earnings method, which uses several estimates regarding the amount and timing of future cash flows. The key assumptions in the cash flows are PTRS, peak year sales and revenue erosion profiles. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The net deferred tax liability of $246m principally arises from the deferred tax impact of the uplift in fair value of intangible assets.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Goodwill recognised comprises a number of not individually quantifiable elements. These include the premium attributable to a pre-existing well positioned business in the innovation intensive biopharmaceuticals market with a highly skilled workforce, unidentified potential products that future research and development may yield, and the core capabilities and knowledge base of the company including radioisotope supply and manufacturing expertise. Goodwill is not expected to be deductible for tax purposes. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Fusion’s results have been consolidated into the Group’s results from 4 June 2024.</p> <p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collapse:collapse;font-size:16pt;height:max-content;margin-left:auto;margin-right:auto;padding-left:0pt;padding-right:0pt;width:100%;\"><tr style=\"height:1pt;\"><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 5,
-      "duree_ms": 27283
+      "duree_ms": 59582
     }
   ],
   "ecartes": [
@@ -9594,21 +8247,6 @@
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 20,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
         "valeur_min": 5,
         "valeur_max": null,
         "unite": "Md",
@@ -9620,52 +8258,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 23,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014095/0001654954-24-014095.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 44,
-        "valeur_max": 44,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 26,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 68,
-        "valeur_max": 68,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 27,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 85,
-        "valeur_max": 85,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 29,
+      "rang": 21,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/0001654954-26-010534.txt",
       "metrique": "bpa",
       "valeurs": {
@@ -9680,7 +8273,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 32,
+      "rang": 24,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925094039/0001104659-25-094039.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9695,7 +8288,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 33,
+      "rang": 25,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925094039/0001104659-25-094039.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9710,7 +8303,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 34,
+      "rang": 26,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9725,7 +8318,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 35,
+      "rang": 27,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/0001104659-25-071432.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9740,7 +8333,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 36,
+      "rang": 28,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/a1107w.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9755,7 +8348,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 37,
+      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495425001189/0001654954-25-001189.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9770,7 +8363,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 38,
+      "rang": 30,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/azn-20240630x6k.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9785,7 +8378,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 39,
+      "rang": 31,
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -9797,21 +8390,6 @@
         "horizon": null
       },
       "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 62,
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/0001104659-25-071432.txt",
-      "metrique": "croissance",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 6.5,
       "motif": "doublon d’un candidat mieux classé"
     }
   ],
@@ -10322,6 +8900,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
+      "raison": "année absente du texte",
+      "metrique": "croissance",
+      "extrait": "As we enter our next phase of growth, we have pledged $50 billion to continue to grow in the US, which includes the largest manufacturing investment in AstraZeneca's history, set for Virginia."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/azn-20250630x6k.htm",
       "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "AstraZeneca's European revenue includes a mid single-digit percentage royalty on Daiichi Sankyo's sales in Japan, recorded as Alliance Revenue."
@@ -10603,6 +9187,12 @@
       "extrait": "This includes $2 billion of new investment creating more than a thousand new, high-skilled jobs contributing to the growth of the US economy."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014095/a8036l.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "The US is AstraZeneca's largest market, generating 44% of its Total Revenue."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014089/a7967l.htm",
       "raison": "trimestriel",
       "metrique": "bpa",
@@ -10754,9 +9344,27 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "In 2023 we delivered the ambitious $45 billion revenue goal set a decade ago."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "With the exciting growth of our innovative pipeline, which has the potential to transform millions of lives, we are now aiming for $80 billion by 2030."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424004975/a9413l.htm",
@@ -10856,7 +9464,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "AstraZeneca has recorded $1,022 million of Alliance Revenue in relation to this product in 2023 (2022: $523 million;"
     },
@@ -10868,7 +9476,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "In addition to any Product Sales, AstraZeneca has also recorded $245 million of Collaboration Revenue in relation to this product in 2023 (2022: $355 million;"
     },
@@ -10886,19 +9494,19 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "AstraZeneca has recorded $259 million of Alliance Revenue in relation to this product in 2023 (2022: $79 million;"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "AstraZeneca has recorded $nil of Alliance Revenue in relation to this product in 2023 (2022: $76 million;"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025553/azn-20211231x20f.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "AstraZeneca has recorded $nil of Collaboration Revenue in relation to this product in 2023 (2022: $62 million;"
     },
@@ -11504,6 +10112,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/0001104659-25-071432.txt",
+      "raison": "année absente du texte",
+      "metrique": "croissance",
+      "extrait": "As we enter our next phase of growth, we have pledged $50 billion to continue to grow in the US, which includes the largest manufacturing investment in AstraZeneca's history, set for Virginia."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465925071432/0001104659-25-071432.txt",
       "raison": "horizon court",
       "metrique": "marge",
       "extrait": "A hearing is scheduled for January 2026.</p></td><td style=\"vertical-align:bottom;white-space:nowrap;width:0.05%;margin:0pt;padding:0pt;\"></td></tr><tr><td style=\"vertical-align:top;width:40.46%;border-bottom:1px solid #000000;margin:0pt;padding:0pt;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-style:italic;font-weight:bold;\">Soliris </span…"
@@ -11797,6 +10411,12 @@
       "extrait": "This includes $2 billion of new investment creating more than a thousand new, high-skilled jobs contributing to the growth of the US economy."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014095/0001654954-24-014095.txt",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "The US is AstraZeneca's largest market, generating 44% of its Total Revenue."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424014089/0001654954-24-014089.txt",
       "raison": "trimestriel",
       "metrique": "bpa",
@@ -11894,24 +10514,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
       "raison": "horizon court",
       "metrique": "marge",
       "extrait": "Additionally, there are a further $2.0bn undrawn committed bank facilities available until February 2025. </p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt;\"><span style=\"margin-bottom:12pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt 0pt 12pt 0pt;\">The Group’…"
@@ -11948,7 +10550,19 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "métrique non liée",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "2031</span></td></tr></table><table style=\"border-collapse:collapse;font-family:'Arial','Helvetica','sans-serif';font-size:9pt;line-height:1.31;margin-bottom:0pt;margin-top:0pt;table-layout:fixed;text-align:justify;width:100%;border:0pt;\"><tr><td style=\"width:18pt;\"></td><td style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;vertical-align:text-top;white-space:nowrap;width:18pt;pad…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
+      "raison": "année absente du texte",
       "metrique": "marge",
       "extrait": "style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:9pt;visibility:hidden;\">​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">The total consideration fair value of $2,195m includes cash consideration of $2,051m and future regulatory milestone-based consideration of $144…"
     },
@@ -11966,27 +10580,57 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "horizon court",
+      "raison": "année absente du texte",
       "metrique": "marge",
-      "extrait": "​</span></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=…"
+      "extrait": "mily:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p st…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "horizon court",
+      "raison": "année absente du texte",
       "metrique": "marge",
-      "extrait": "erif';font-size:9pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\">Immediately prior to the acquisition, AstraZeneca held an approximately 1% shareholding in Fusion considered to have a fair value of $24m.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;text-align:justify;margin:0pt -1.2pt 0pt 0pt;\"><span style=\"font-size:9pt;margin-right:0pt;visibility:hidden;\">​</span><…"
+      "extrait": "le=\"vertical-align:middle;white-space:nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div>…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
-      "raison": "horizon court",
+      "raison": "année absente du texte",
       "metrique": "marge",
-      "extrait": "Net debt is a non-GAAP financial measure.</p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:9pt;text-align:justify;margin:0pt 0pt 8pt 0pt;\"><b style=\"font-weight:bold;\">Table 23: Net debt</b></p><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;min-height:0.0pt;margin:0pt;\"><span style=\"font-size:0pt;visibility:hidden;\">​</span></p><table style=\"border-collap…"
+      "extrait": "nowrap;width:2.32%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p style=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
+      "raison": "année absente du texte",
+      "metrique": "marge",
+      "extrait": "mily:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td><td style=\"vertical-align:middle;white-space:nowrap;width:11.74%;margin:0pt;padding:0pt;\"><div style=\"height:1pt;overflow:hidden;overflow-wrap:break-word;position:relative;\"><div style=\"position:absolute;top:50%;transform:translate(0,-50%);width:100%;\"><p s…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924082531/0001104659-24-082531.txt",
+      "raison": "année absente du texte",
+      "metrique": "marge",
+      "extrait": "e=\"font-family:'Arial','Helvetica','sans-serif';font-size:10pt;margin:0pt;\"><span style=\"font-size:1pt;visibility:hidden;\">​</span></p></div></div></td></tr><tr><td style=\"vertical-align:middle;width:85.93%;margin:0pt;padding:0pt;\"><p"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "In 2023 we delivered the ambitious $45 billion revenue goal set a decade ago."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "With the exciting growth of our innovative pipeline, which has the potential to transform millions of lives, we are now aiming for $80 billion by 2030."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/0001654954-24-006698.txt",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company has already reduced its greenhouse gas emissions (Scopes 1 and 2) by 68% from its 2015 baseline while growing Total Revenue by 85% over the same period."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424004975/0001654954-24-004975.txt",
@@ -12458,9 +11102,123 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
-      "raison": "métrique non liée",
+      "raison": "année absente du texte",
       "metrique": "chiffre_affaires",
       "extrait": "2 AstraZeneca Annual Report & Form 20-F Information 2023 Strategic Report Chair’s Statement $45.8bnTotal Revenue (2022: $44.4bn) 56Regulatory events – submissions or approvals in major markets “Our vision for health is not a short-term one."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "2 AstraZeneca Annual Report & Form 20-F Information 2023 Strategic Report Chair’s Statement $45.8bnTotal Revenue (2022: $44.4bn) 56Regulatory events – submissions or approvals in major markets “Our vision for health is not a short-term one."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "bpa",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "bpa",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "bpa",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "bpa",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf",
+      "raison": "réalisé/passé",
+      "metrique": "bpa",
+      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495424001467/0001654954-24-001467.txt",
@@ -12526,13 +11284,6 @@
       "extrait": "De-risking of the investment strategy took place over 2023, as the Fund moved ahead of its long-term target, with the benchmark allocation to Growth Assets reducing from 62.5 % to 47.5 %."
     },
     {
-      "id": "d606-c1",
-      "raison": "horizon court",
-      "detail": "année cible 2022 < 2026 (document 2024)",
-      "metrique": "chiffre_affaires",
-      "extrait": "2 AstraZeneca Annual Report & Form 20-F Information 2023 Strategic Report Chair’s Statement $45.8bnTotal Revenue (2022: $44.4bn) 56Regulatory events – submissions or approvals in major markets “Our vision for health is not a short-term one."
-    },
-    {
       "id": "d260-c2",
       "raison": "remplacé par une version plus récente",
       "detail": "2026-07-27, d44-c1",
@@ -12542,9 +11293,9 @@
   ],
   "stats": {
     "documents_lus": 619,
-    "candidats_trouves": 67,
-    "candidats_envoyes": 40,
-    "candidats_exclus": 450
+    "candidats_trouves": 34,
+    "candidats_envoyes": 12,
+    "candidats_exclus": 480
   },
   "notes": [
     "Texte plafonné (PIECE 2026-07-27 0001104659-26-086846.txt) : 3252244 -> 1071734 caractères (début + passages d’objectifs conservés).",
@@ -12556,5 +11307,5 @@
     "1 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 1237153
+  "duree_ms": 479642
 }

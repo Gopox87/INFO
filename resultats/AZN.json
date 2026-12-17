@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "AZN",
-  "genere_le": "2026-12-17T13:49:10Z",
+  "genere_le": "2026-12-17T14:06:34Z",
   "objectifs": [
     {
       "metrique": "chiffre_affaires",
@@ -32,51 +32,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm"
       },
       "extrait": "AstraZeneca will maintain its strategic commitment to R&D while focusing on productivity throughout the Company, driving operating leverage and enabling the delivery of its ambition for a mid-30s percentage Core operating margin by 2026."
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 96,
-      "valeur_max": 96,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2024-02-20",
-        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf"
-      },
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 9,
-      "valeur_max": 9,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2024-02-20",
-        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf"
-      },
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 84,
-      "valeur_max": 84,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2024-02-20",
-        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465924025540/tm2333142d3_ex99-1.pdf"
-      },
-      "extrait": "Actual growth 2023 +81% 2022 n/m 2021 -97% CER growth 2023 +96% 2022 n/m 2021 -84% Actual growth 2023 +9% 2022 +26% 2021 +32% CER growth 2023 +15% 2022 +33% 2021 +37% Actual growth 2023 +5% 2022 +64% 2021 +24% 2023 2022 2021 $3.84 $2.12 $0.08 $3.84 Reported EPS 2023 2022 2021 $7.26 $6.66 $5.29 $7.26 Core EPS 2023 2022 2021 $10,345m $9,808m $5,963m $10,345m Net cash flow from operating activities…"
     }
   ]
 }

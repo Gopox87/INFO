@@ -1,6 +1,6 @@
 {
   "symbole": "AMD",
-  "demarre_le": "2026-12-17T13:28:02.413Z",
+  "demarre_le": "2026-12-17T13:58:39.385Z",
   "documents": [
     {
       "type": "8-K",
@@ -600,7 +600,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -684,7 +684,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -1335,8 +1335,335 @@
       "nb_candidats": 0
     }
   ],
-  "candidats": [],
-  "ecartes": [],
+  "candidats": [
+    {
+      "id": "d50-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…",
+      "contexte_regles": "// 534 0.32 544 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 3471,
+        "valeur_max": 3471,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (3) Change in fair value of warrant liability relating to the quarterly remeasurement of warrants issued to certain customers is driven by changes in AMD’s stock price and other valuation assumptions. (4) Loss (income) from discontinued operations pertained to ZT Systems' manufacturing business which was divested in Q4’25 and included the impact from measurement period adjustments in Q1'26. $ in millions, except per share data (Unaudited) Q3’26 Q2’26 Q3’25 GAAP net income / earnings per share $ 2,428 $ 1.46 $ 2,297 $ 1.38 $ 1,243 $ 0.75 Stock-based compensation 523 0.31 503 0.30 419 0.26 Amortization of acquisition-related intangibles 534 0.32 544 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 3471,
+        "valeur_max": 3471,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 3471,
+        "valeur_max": 3471,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "groupe": 3,
+      "duree_ms": 38866,
+      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+    },
+    {
+      "id": "d50-c2",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…",
+      "contexte_regles": "// 544 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2.09,
+        "valeur_max": 2.09,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (3) Change in fair value of warrant liability relating to the quarterly remeasurement of warrants issued to certain customers is driven by changes in AMD’s stock price and other valuation assumptions. (4) Loss (income) from discontinued operations pertained to ZT Systems' manufacturing business which was divested in Q4’25 and included the impact from measurement period adjustments in Q1'26. $ in millions, except per share data (Unaudited) Q3’26 Q2’26 Q3’25 GAAP net income / earnings per share $ 2,428 $ 1.46 $ 2,297 $ 1.38 $ 1,243 $ 0.75 Stock-based compensation 523 0.31 503 0.30 419 0.26 Amortization of acquisition-related intangibles 534 0.32 544 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 2.09,
+        "valeur_max": 2.09,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 2.09,
+        "valeur_max": 2.09,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "groupe": 3,
+      "duree_ms": 38865,
+      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+    },
+    {
+      "id": "d50-c3",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…",
+      "contexte_regles": "// 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2760,
+        "valeur_max": 2760,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (3) Change in fair value of warrant liability relating to the quarterly remeasurement of warrants issued to certain customers is driven by changes in AMD’s stock price and other valuation assumptions. (4) Loss (income) from discontinued operations pertained to ZT Systems' manufacturing business which was divested in Q4’25 and included the impact from measurement period adjustments in Q1'26. $ in millions, except per share data (Unaudited) Q3’26 Q2’26 Q3’25 GAAP net income / earnings per share $ 2,428 $ 1.46 $ 2,297 $ 1.38 $ 1,243 $ 0.75 Stock-based compensation 523 0.31 503 0.30 419 0.26 Amortization of acquisition-related intangibles 534 0.32 544 0.33 562 0.34 Recovery of inventory loss at contract manufacturer (1) – – – – (67) (0.04) Acquisition-related and other costs (2) 27 0.02 41 0.02 43 0.03 Loss contingency on legal matters 7 – 17 0.01 12 0.01 (Gains) loss on long-term investments, net (67) (0.04) (483) (0.29) (26) (0.02) Change in fair value of warrant liability (3) 1,097 0.66 – – – – Equity income in investee (5) – (6) – (10) – Income tax provision (1,073) (0.64) (161) (0.10) (140) (0.09) Loss (income) from discontinued operations, net of tax (4) – – 8 0.01 (71) (0.04) Non-GAAP net income / earnings per share $ 3,471 $ 2.09 $ 2,760 $ 1.66 $ 1,965 $ 1.20",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 2760,
+        "valeur_max": 2760,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 2760,
+        "valeur_max": 2760,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "groupe": 3,
+      "duree_ms": 38865,
+      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+    },
+    {
+      "id": "d57-c2",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
+      "metrique": "bpa",
+      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…",
+      "contexte_regles": "// 0.30 369 0.23 Amortization of acquisition-related intangibles 544 0.33 551 0.33 568 0.35 Acquisition-related and other costs (1) 41 0.02 27 0.02 96 0.05 Loss contingency on legal matters 17 0.01 – – – – (Gains) loss on long-term investments, net (483) (0.29) (66) (0.04) (61) (0.04) Equity income in investee (6) – (6) – (8) – Release of reserves for uncertain tax positions (2) – – – – (853) (0.52) Income tax provision (161) (0.10) (100) (0.07) (98) (0.06) Loss (income) from discontinued operations, net of tax (3) 8 0.01 (11) (0.01) (104) (0.07) Non-GAAP net income / earnings per share $ 2,760 $ 1.66 $ 2,265 $ 1.37 $ 781 $ 0.48",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1.66,
+        "valeur_max": 1.66,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the reasonable cause relief related to dual consolidated losses approved by the Internal Revenue Service in Q2’25. (3) Loss (income) from discontinued operations relates to ZT Systems' manufacturing business which was divested in Q4'25, and includes impact from measurement period adjustments in Q1'26. $ in millions, except per share data (Unaudited) Q2’26 Q1’26 Q2’25 GAAP net income / earnings per share $ 2,297 $ 1.38 $ 1,383 $ 0.84 $ 872 $ 0.54 Stock-based compensation 503 0.30 487 0.30 369 0.23 Amortization of acquisition-related intangibles 544 0.33 551 0.33 568 0.35 Acquisition-related and other costs (1) 41 0.02 27 0.02 96 0.05 Loss contingency on legal matters 17 0.01 – – – – (Gains) loss on long-term investments, net (483) (0.29) (66) (0.04) (61) (0.04) Equity income in investee (6) – (6) – (8) – Release of reserves for uncertain tax positions (2) – – – – (853) (0.52) Income tax provision (161) (0.10) (100) (0.07) (98) (0.06) Loss (income) from discontinued operations, net of tax (3) 8 0.01 (11) (0.01) (104) (0.07) Non-GAAP net income / earnings per share $ 2,760 $ 1.66 $ 2,265 $ 1.37 $ 781 $ 0.48",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 2265,
+        "valeur_max": 2265,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 1.66,
+        "valeur_max": 1.66,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "groupe": 2,
+      "duree_ms": 33734,
+      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+    },
+    {
+      "id": "d57-c3",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
+      "metrique": "bpa",
+      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…",
+      "contexte_regles": "// 0.23 Amortization of acquisition-related intangibles 544 0.33 551 0.33 568 0.35 Acquisition-related and other costs (1) 41 0.02 27 0.02 96 0.05 Loss contingency on legal matters 17 0.01 – – – – (Gains) loss on long-term investments, net (483) (0.29) (66) (0.04) (61) (0.04) Equity income in investee (6) – (6) – (8) – Release of reserves for uncertain tax positions (2) – – – – (853) (0.52) Income tax provision (161) (0.10) (100) (0.07) (98) (0.06) Loss (income) from discontinued operations, net of tax (3) 8 0.01 (11) (0.01) (104) (0.07) Non-GAAP net income / earnings per share $ 2,760 $ 1.66 $ 2,265 $ 1.37 $ 781 $ 0.48",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2265,
+        "valeur_max": 2265,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "rejete",
+      "raison": "carnet",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the reasonable cause relief related to dual consolidated losses approved by the Internal Revenue Service in Q2’25. (3) Loss (income) from discontinued operations relates to ZT Systems' manufacturing business which was divested in Q4'25, and includes impact from measurement period adjustments in Q1'26. $ in millions, except per share data (Unaudited) Q2’26 Q1’26 Q2’25 GAAP net income / earnings per share $ 2,297 $ 1.38 $ 1,383 $ 0.84 $ 872 $ 0.54 Stock-based compensation 503 0.30 487 0.30 369 0.23 Amortization of acquisition-related intangibles 544 0.33 551 0.33 568 0.35 Acquisition-related and other costs (1) 41 0.02 27 0.02 96 0.05 Loss contingency on legal matters 17 0.01 – – – – (Gains) loss on long-term investments, net (483) (0.29) (66) (0.04) (61) (0.04) Equity income in investee (6) – (6) – (8) – Release of reserves for uncertain tax positions (2) – – – – (853) (0.52) Income tax provision (161) (0.10) (100) (0.07) (98) (0.06) Loss (income) from discontinued operations, net of tax (3) 8 0.01 (11) (0.01) (104) (0.07) Non-GAAP net income / earnings per share $ 2,760 $ 1.66 $ 2,265 $ 1.37 $ 781 $ 0.48",
+          "verdict": "rejete",
+          "raison": "carnet",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 33732
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 2760,
+        "valeur_max": 2760,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
   "exclus": [
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
@@ -1544,37 +1871,19 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
     },
@@ -1610,37 +1919,19 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "bpa",
       "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
     },
@@ -2953,14 +3244,43 @@
       "extrait": "Non-GAAP gross margin is expected to be approximately 52%."
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "id": "d50-c1",
+      "raison": "horizon court",
+      "detail": "année cible 2026 < 2028 (document 2026)",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
+    },
+    {
+      "id": "d50-c2",
+      "raison": "horizon court",
+      "detail": "année cible 2026 < 2028 (document 2026)",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
+    },
+    {
+      "id": "d50-c3",
+      "raison": "horizon court",
+      "detail": "année cible 2026 < 2028 (document 2026)",
+      "metrique": "bpa",
+      "extrait": "23 | Q3 2026 FINANCIAL RESULTS – November 3, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Recovery of inventory loss at contract manufacturer was related to the recovery of losses incurred as a result of an incident at a third-party contract manufacturing facility that occurred in Q1’24. (2) Acquisition-related and other costs primarily included t…"
+    },
+    {
+      "id": "d57-c2",
+      "raison": "horizon court",
+      "detail": "année cible 2026 < 2028 (document 2026)",
+      "metrique": "bpa",
+      "extrait": "23 | Q2 2026 FINANCIAL RESULTS – August 4, 2026 Appendices Reconciliation of GAAP to Non-GAAP Net Income / Diluted Earnings Per Share (1) Acquisition-related and other costs primarily include transaction costs, purchase price fair value adjustments for inventory, certain compensation charges, and workforce rebalancing charges. (2) Release of reserves for uncertain tax positions pertains to the re…"
+    }
+  ],
   "stats": {
     "documents_lus": 111,
-    "candidats_trouves": 0,
-    "candidats_envoyes": 0,
-    "candidats_exclus": 269
+    "candidats_trouves": 6,
+    "candidats_envoyes": 5,
+    "candidats_exclus": 263
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 27274
+  "duree_ms": 216265
 }

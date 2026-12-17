@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "NVS",
-  "genere_le": "2026-12-17T13:43:58Z",
+  "genere_le": "2026-12-17T14:05:27Z",
   "objectifs": [
     {
       "metrique": "cagr",
@@ -32,111 +32,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
       },
       "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 4,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2028,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Over the longer term, we aim to achieve mid-single-digit growth through delivering high-value medicines that sustain and replace our existing growth drivers."
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 4,
-      "valeur_max": 13,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2040,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…"
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 13,
-      "valeur_max": 59,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2040,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…"
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 0,
-      "valeur_max": 19,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2040,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Medium emissions pathway: IEA Announced Pledges Scenario (peak temperature rise +1.7°C) High emissions pathway: IEA Stated Policies Scenario (peak temperature rise +2.5°C) Carbon pricing Net-zero healthcare Change in input material prices Own operations (operational cost increase potential without emission reductions) Own operations (sales loss potential) USD 4 – 13 million USD 13 – 59 million US…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 50,
-      "valeur_max": 50,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2040,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Pluvicto, our radioligand therapy (RLT) for metastatic castration-resistant prostate cancer (mCRPC), an advanced form of prostate cancer that currently has few treatment options, saw continued growth with USD 1.0 billion in sales, up 261% (cc), driven by US growth."
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 53,
-      "valeur_max": 78,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
-      },
-      "extrait": "Risk treatment USD 19 – 39 million USD 2.7 – 2.8 million Precipitation stress: 27.3 – 27.5% River flood: 25.4 – 25.6% USD 53 – 78 million Tropical cyclones Own operations (sales loss potential)Tropical cyclones could cause interruptions at our sites (e.g., property damage, equipment repairs) or disruption in the supply chain such as across transport networks (e.g., delaying delivery of raw materi…"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 5,
-      "valeur_max": 5,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-11-19",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
-      },
-      "extrait": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029."
     }
   ]
 }
