@@ -265,7 +265,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     const propres = [];
     for (const cand of ex.candidats.slice(0, maxCandidats)) {
       // Règles déterministes avant le juge (horizon court, marché, réalisé/passé, métrique non liée) : le juge n'y gaspille pas son budget.
-      const f = raisonFiltre(cand, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole });
+      const f = raisonFiltre(cand, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles });
       if (f) exclusTous.push({ raison: f.raison, metrique: cand.metrique, extrait: cand.extrait, document: doc.url, detail: f.detail });
       else propres.push(cand);
     }
@@ -368,7 +368,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       }
       if (!obj) continue;
       // Règles déterministes après le juge (il peut avoir corrigé l'année ou les valeurs).
-      const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole });
+      const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles });
       if (filtre) {
         journal.exclusion(idJ(e), filtre.raison, filtre.detail, cand);
         continue;

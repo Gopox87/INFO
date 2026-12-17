@@ -3,6 +3,7 @@
 // Les données récupérées restent inertes : ce module ne fait que lire des chaînes et comparer.
 
 import { cleFamille } from './familles.js';
+import { nombresPresents, cleNombre } from './nombres.js';
 
 const L = 'A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF';
 const re = (src, flags = 'i') => new RegExp(src.replace(/\{L\}/g, L), flags);
@@ -16,6 +17,9 @@ export const RAISON_REALISE = 'réalisé/passé';
 export const RAISON_ANNEE = 'année absente du texte';
 export const RAISON_SCENARIO = 'scénario';
 export const RAISON_DOUBLON = 'doublon';
+export const RAISON_CLIMAT = 'climat/risque';
+export const RAISON_VALEUR = 'valeur absente du texte';
+export const RAISON_TRONQUE = 'contexte tronqué';
 export const RAISON_REMPLACE = 'remplacé par une version plus récente';
 
 // ----------------------------------------------------------------------------------------- outils texte
@@ -143,6 +147,21 @@ const RE_REALISE = re(
 );
 const RE_ANNEE_VENTES = /(?<![\d.,])(20[0-4]\d)\s+(?:net\s+sales|sales|revenues?)(?![A-Za-z])/gi;
 
+// Produit / chiffre de ventes réalisé : « Pluvicto … saw continued growth with USD 1.0 billion in sales, up 261% (cc) ».
+const RE_REALISE_PRODUIT = re(
+  "(?<![{L}])saw\\s+[^.;]{0,100}?(?:growth|increase|sales)|(?<![{L}])(?:up|down)\\s+\\d+(?:\\.\\d+)?\\s?%\\s*\\((?:cc|cer|usd|constant)|in\\s+sales,\\s+(?:up|down)\\s+\\d"
+);
+// Libellés de tableaux de résultats historiques.
+const RE_TABLE_PASSE = re("(?<![{L}])(?:Actual\\s+growth|CER\\s+growth|Reported\\s+EPS|Reported\\s+growth|%\\s+change|n/m)(?![{L}])");
+
+// Analyse de risque climatique / scénarios climatiques : jamais un objectif financier.
+const RE_CLIMAT = re(
+  "(?<![{L}])(?:(?:GHG\\s+)?emissions?|pathways?|IEA|(?:announced\\s+pledges|stated\\s+policies|net[\\s-]zero(?:\\s+emissions)?|sustainable\\s+development)\\s+scenario|(?:climate|transition|physical)\\s+(?:scenarios?|risks?|change)|scenario\\s+analys[ie]s|carbon\\s+(?:pricing|tax|price)|net[\\s-]zero|physical\\s+risks?|precipitation|(?:river\\s+|coastal\\s+|flash\\s+)?flood(?:s|ing)?|(?:tropical\\s+)?cyclones?|temperature\\s+(?:rise|increase)|TCFD|climate[\\s-]related|water\\s+stress|heat\\s+stress|sea[\\s-]level)(?![{L}])"
+);
+
+// Croissance du groupe exprimée sans mot de chiffre d'affaires (« we aim to achieve mid-single-digit growth »).
+// (voir familles.js : classée croissance_ca)
+
 // Objectif présenté comme tel (par opposition à un scénario / une prévision).
 const RE_EXPLICITE = re("opportunity\\s+to\\s+achieve|(?<![{L}])(?:targets?|ambitions?|objectives?|goals?|opportunity)(?![{L}])");
 
@@ -163,6 +182,48 @@ function horizonExplicite(extrait, annee) {
   return false;
 }
 
+const MOIS = 'Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?';
+const RE_CA_MOT = re("(?<![{L}])(?:revenues?|net\\s+sales|sales|turnover)(?![{L}])");
+
+/**
+ * Texte où chaque période d'années (« 2026-2031 », « 2025 to 2030 », « between 2025 and 2030 ») est remplacée par son année de fin
+ * et où la date complète du document (« November 19, 2026 », « 2026-11-19 ») est supprimée.
+ */
+export function texteSansPeriodes(texte, anneeDoc = null) {
+  let t = texte;
+  if (anneeDoc !== null) {
+    const d = String(anneeDoc);
+    t = t.replace(new RegExp('\\b(?:' + MOIS + ')\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+' + d + '(?!\\d)', 'gi'), ' ');
+    t = t.replace(new RegExp('\\b\\d{1,2}(?:st|nd|rd|th)?\\s+(?:of\\s+)?(?:' + MOIS + ')\\.?,?\\s+' + d + '(?!\\d)', 'gi'), ' ');
+    t = t.replace(new RegExp('(?<![\\d.,])' + d + '-\\d\\d-\\d\\d(?!\\d)', 'g'), ' ');
+  }
+  const fin = (a, b) => (b.length === 2 ? a.slice(0, 2) + b : b);
+  t = t.replace(/between\s+(?:FY\s?)?(20\d\d)\s+and\s+(?:FY\s?)?(20\d\d)(?!\d)/gi, (m, a, b) => b);
+  t = t.replace(/(?<![\d.,])(?:FY\s?)?(20\d\d)\s*(?:[-–—]|to|through|until|thru)\s*(?:FY\s?)?(20\d\d|\d\d)(?![\d%])/gi, (m, a, b) => fin(a, b));
+  return t;
+}
+
+/** Horizon explicite compatible avec l'année cible : « 3-5 years » (année du document + 3..5, ±1) ou « this decade ». */
+function horizonCompatible(texte, annee, anneeDoc) {
+  if (/(?<![A-Za-z])(?:this|the\s+current|the\s+next|end\s+of\s+the)\s+decade(?![A-Za-z])/i.test(texte) && annee % 10 === 0) return true;
+  const m = texte.match(/(\d+)\s*(?:(?:[-–]|to|à|bis)\s*(\d+))?\s*(?:years|ans|Jahre|a[ñn]os)(?![A-Za-z])/i);
+  if (m) {
+    const lo = Number(m[1]);
+    const hi = Number(m[2] || m[1]);
+    if (hi >= 2) return anneeDoc === null || (annee >= anneeDoc + lo - 1 && annee <= anneeDoc + hi + 1);
+  }
+  return false;
+}
+
+/** Première suite d'au moins 3 années consécutives décroissantes (« 2023 +81% 2022 n/m 2021 »), passées ; null sinon. */
+function suiteAnneesDecroissantes(texte, anneeDoc) {
+  const ys = [...texte.matchAll(/(?<![\d.,])(20\d\d)(?!\d)/g)].map((x) => Number(x[1]));
+  for (let k = 0; k + 2 < ys.length; k++) {
+    if (ys[k] - 1 === ys[k + 1] && ys[k + 1] - 1 === ys[k + 2] && (anneeDoc === null || ys[k] <= anneeDoc)) return ys[k] + ' ' + ys[k + 1] + ' ' + ys[k + 2];
+  }
+  return null;
+}
+
 // ----------------------------------------------------------------------------------------- règle principale
 
 /**
@@ -173,7 +234,8 @@ function horizonExplicite(extrait, annee) {
  * @returns {{raison:string, detail:string}|null}
  */
 export function raisonFiltre(o, extrait, ctx = {}) {
-  const texte = String(extrait || '').replace(/\s+/g, ' ').trim();
+  // Les règles voient le contexte complet de la phrase (contexte_regles) ; l'extrait affiché peut être plus court.
+  const texte = String(ctx.contexte || extrait || '').replace(/\s+/g, ' ').trim();
   const ws = mots(texte);
   const i = ws.length ? positionValeur(texte, ws, o) : -1;
   const anneeDoc = anneeDe(ctx.date);
@@ -196,22 +258,39 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   // --- 5. chiffre réalisé / passé (clause du chiffre, sinon tout l'extrait)
   {
     let seg = texte;
+    let large = texte;
     if (i >= 0) {
       const [lo, hi] = fenetre(ws, i, 40, true);
       seg = texte.slice(ws[lo].d, ws[hi].f);
+      const [lo2, hi2] = fenetre(ws, i, 30, false);
+      large = texte.slice(ws[lo2].d, ws[hi2].f);
     }
     const m = seg.match(RE_REALISE);
     if (m) return { raison: RAISON_REALISE, detail: '« ' + m[0] + ' »' };
+    const prod = seg.match(RE_REALISE_PRODUIT);
+    if (prod) return { raison: RAISON_REALISE, detail: 'ventes réalisées « ' + prod[0].trim() + ' »' };
+    const tab = large.match(RE_TABLE_PASSE);
+    if (tab) return { raison: RAISON_REALISE, detail: 'tableau de résultats passés « ' + tab[0] + ' »' };
+    const suite = suiteAnneesDecroissantes(large, anneeDoc);
+    if (suite) return { raison: RAISON_REALISE, detail: 'suite d’années décroissantes « ' + suite + ' » (tableau de résultats passés)' };
+    if (i >= 0 && anneeDoc !== null) {
+      const avant = /(?<![\d.,])(20\d\d)\s*[:(]?\s*$/.exec(texte.slice(Math.max(0, ws[i].d - 14), ws[i].d));
+      if (avant && Number(avant[1]) < anneeDoc) return { raison: RAISON_REALISE, detail: 'valeur collée à l’année passée ' + avant[1] };
+    }
     const r = new RegExp(RE_ANNEE_VENTES.source, 'gi');
     let y;
     while ((y = r.exec(seg)) !== null) if (anneeDoc !== null && Number(y[1]) < anneeDoc) return { raison: RAISON_REALISE, detail: '« ' + y[0] + ' » (année passée)' };
   }
 
-  // --- 5 bis. année cible absente du texte (incertains : l'année doit figurer dans l'extrait ou découler d'un horizon explicite)
-  if (o.statut === 'incertain' && o.annee_cible) {
-    const a = o.annee_cible;
-    const present = new RegExp('(?<![\\d.,])' + a + '(?!\\d)').test(texte) || new RegExp("(?<![A-Za-z\\d])(?:FY|GJ|AF)\\s?['’]?" + String(a).slice(2) + '(?!\\d)', 'i').test(texte) || new RegExp("['’]" + String(a).slice(2) + '(?!\\d)').test(texte);
-    if (!present && !horizonExplicite(texte, null)) return { raison: RAISON_ANNEE, detail: 'année cible ' + a + ' absente de l’extrait' };
+  // --- 0 bis. analyse de risque climatique / scénarios climatiques
+  {
+    let seg = texte;
+    if (i >= 0) {
+      const [lo, hi] = fenetre(ws, i, 40, false);
+      seg = texte.slice(ws[lo].d, ws[hi].f);
+    }
+    const m = seg.match(RE_CLIMAT);
+    if (m) return { raison: RAISON_CLIMAT, detail: '« ' + m[0].trim() + ' »' };
   }
 
   // --- 1. horizon long terme
@@ -245,6 +324,34 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   if (i >= 0 && MOTS_METRIQUE[o.metrique]) {
     const [lo, hi] = fenetre(ws, i, 8);
     if (!occurrences(texte, ws, lo, hi, re('(?<![{L}])(?:' + MOTS_METRIQUE[o.metrique] + ')(?![{L}])')).length) return { raison: RAISON_NON_LIEE, detail: 'aucun mot « ' + o.metrique + ' » à moins de 8 mots du chiffre' };
+  }
+  // --- 5 bis. année cible : doit figurer dans le contexte de la valeur (tous statuts) ou découler d'un horizon explicite.
+  // Une période « 2026-2031 », « 2025 to 2030 », « from 2026 to 2031 » ne vaut que par son année de fin ; la date du document
+  // (« November 19, 2026 ») n'est jamais l'année cible.
+  if (o.annee_cible) {
+    const a = o.annee_cible;
+    const t2 = texteSansPeriodes(texte, anneeDoc);
+    const present = new RegExp('(?<![\\d.,])' + a + '(?!\\d)').test(t2) || new RegExp("(?<![A-Za-z\\d])(?:FY|GJ|AF)\\s?['’]?" + String(a).slice(2) + '(?!\\d)', 'i').test(t2) || new RegExp("['’]" + String(a).slice(2) + '(?!\\d)').test(t2);
+    if (!present && !horizonCompatible(texte, a, anneeDoc)) {
+      const debut = new RegExp('(?<![\\d.,])' + a + '\\s*(?:[-–—]|to|through|until)\\s*(?:20)?\\d\\d(?!\\d)', 'i').test(texte);
+      return { raison: RAISON_ANNEE, detail: 'année cible ' + a + (debut ? ' = début d’une période (l’année cible est l’année de fin)' : ' absente du texte') };
+    }
+  }
+
+  // --- 5 ter. la valeur retenue doit figurer dans le contexte (« mid-30s » donne 34 et 36)
+  {
+    const presents = nombresPresents(texte);
+    for (const champ of ['valeur_min', 'valeur_max']) {
+      const v = o[champ];
+      if (typeof v === 'number' && Number.isFinite(v) && !presents.has(cleNombre(v))) return { raison: RAISON_VALEUR, detail: champ + ' = ' + v + ' absente du contexte' };
+    }
+  }
+
+  // --- 5 quater. fragment tronqué (« of a 9% CAGR between 2025-2030 ») sans sujet : on ne sait pas de qui est la croissance
+  if ((o.metrique === 'cagr' || o.metrique === 'croissance') && /^[a-z\u00DF-\u00FF]/.test(texte)) {
+    const noms0 = [ctx.symbole, ...String(ctx.nom || '').split(/[\s,.]+/)].filter((x) => x && x.length >= 4);
+    const sujet = RE_NOUS.test(texte) || RE_NOTRE.test(texte) || RE_ENTREPRISE_FORTE.test(texte) || RE_CA_MOT.test(texte) || noms0.some((n) => new RegExp('(?<![A-Za-z])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![A-Za-z])', 'i').test(texte));
+    if (!sujet) return { raison: RAISON_TRONQUE, detail: 'fragment commençant en minuscule, sans sujet (marché ou entreprise ?)' };
   }
   return null;
 }
@@ -386,7 +493,7 @@ export function rejouerObjectifs(objectifs, ctx = {}, remplacer = null) {
   const exclus = [];
   let reste = [];
   for (const o of objectifs) {
-    const f = raisonFiltre(o, o.extrait, { ...ctx, date: o.source && o.source.date });
+    const f = raisonFiltre(o, o.extrait, { ...ctx, date: o.source && o.source.date, contexte: o.contexte_regles });
     if (f) exclus.push({ objet: o, raison: f.raison, detail: f.detail });
     else reste.push(o);
   }

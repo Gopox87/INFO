@@ -45,7 +45,7 @@ test('horizon : « As provided on July 29, 2026 » (MSFT, prévisions par segmen
   for (const [min, max] of [[89.85, 90.95], [36.7, 37], [12.2, 12.7]]) assert.equal(f(o('chiffre_affaires', min, max, 'Md', 2026, ex, '2026-09-02')).raison, 'horizon court');
 });
 test('horizon : seuil année du document + 2, horizon pluriannuel explicite accepté, marqueurs trimestriels, FY à un an', () => {
-  const t = (annee, extrait = 'We target net sales of €50 billion.') => f(o('chiffre_affaires', 50, 50, 'Md', annee, extrait, '2026-03-01'));
+  const t = (annee, extrait = 'By ' + annee + ', we target net sales of €50 billion.') => f(o('chiffre_affaires', 50, 50, 'Md', annee, extrait, '2026-03-01'));
   assert.equal(t(2027).raison, 'horizon court');
   assert.equal(t(2028), null);
   assert.equal(t(2030, 'By 2030, we target net sales of €50 billion.'), null);

@@ -493,6 +493,37 @@ export const MAX_EXCLUS_EXTRAITS = 1000;
 /** Phrases voisines (de chaque côté) consultées pour retrouver une année dans le même paragraphe. */
 const MAX_VOISINES = 6;
 
+/** Contexte maximal transmis aux règles déterministes (hors affichage). */
+export const CONTEXTE_REGLES_MAX = 1400;
+const RAYON_REGLES = 400;
+
+/**
+ * Contexte des règles déterministes : la phrase complète de la valeur (bornée aux limites de phrase), ramenée à ± RAYON_REGLES
+ * caractères autour de la valeur si elle est très longue (alignés sur des espaces). Un fragment qui commence par une minuscule
+ * (phrase coupée par la mise en page : « of a 9% CAGR… ») est précédé de la phrase / du bloc précédent, pour ne pas perdre le sujet.
+ * `avant` : texte qui précède la phrase (phrase précédente du bloc, ou fin du bloc précédent), éventuellement vide.
+ */
+export function contexteRegles(phrase, posVal, finVal, avant = '') {
+  let s = phrase;
+  let a = 0;
+  let b = s.length;
+  if (s.length > 2 * RAYON_REGLES + 200) {
+    a = Math.max(0, posVal - RAYON_REGLES);
+    b = Math.min(s.length, finVal + RAYON_REGLES);
+    if (a > 0) {
+      const k = s.indexOf(' ', a);
+      if (k >= 0 && k < posVal) a = k + 1;
+    }
+    if (b < s.length) {
+      const k = s.lastIndexOf(' ', b);
+      if (k > finVal) b = k;
+    }
+  }
+  let out = s.slice(a, b);
+  if (a === 0 && /^\s*[a-z\u00DF-\u00FF]/.test(out) && avant) out = avant.slice(-RAYON_REGLES) + ' ' + out;
+  return out.replace(/\s+/g, ' ').trim().slice(0, CONTEXTE_REGLES_MAX);
+}
+
 function bornerMots(mots, a, b) {
   // `mots` triés par début : plage [a, b) par recherche dichotomique
   let lo = 0;
@@ -557,7 +588,7 @@ export function extraire(texte, opts = {}) {
 
   const titreDe = (b) => (b.section >= 0 && blocs[b.section] ? blocs[b.section].texte : '');
 
-  const ajouter = (b, v, extraitBrut, note, entetes, phraseExcl) => {
+  const ajouter = (b, v, extraitBrut, note, entetes, phraseExcl, ctxRegles = '') => {
     if (!note || note.score < seuil) return;
     // Hors sujet (rémunération, marché, carnet de commandes, trimestriel) : jamais transmis au juge.
     const raisonExcl = raisonExclusion(phraseExcl, titreDe(b));
@@ -585,6 +616,7 @@ export function extraire(texte, opts = {}) {
       annee_cible: note.anneeCible,
       horizon: note.horizon,
       extrait: tronquer(extraitBrut),
+      contexte_regles: ctxRegles || tronquer(extraitBrut),
       position: { bloc: b.idx, debut: b.debut, fin: b.fin },
       score,
       details_score: note.detail,
@@ -658,7 +690,15 @@ export function extraire(texte, opts = {}) {
           annees: w.annees,
           kt: ktBloc,
         });
-        ajouter(b, v, w.extrait, note, [], w.phrase);
+        // Contexte des règles : phrase complète (et phrase / bloc précédent si le fragment commence en minuscule).
+        const sphr = b.texte.slice(ph[0], ph[1]);
+        let avantTxt = '';
+        if (/^\s*[a-z\u00DF-\u00FF]/.test(sphr)) {
+          if (idxPh > 0) avantTxt = b.texte.slice(phrases[idxPh - 1][0], phrases[idxPh - 1][1]);
+          else for (let k = b.idx - 1, n = 0; k >= 0 && n < 20; k--, n++) if (blocs[k].type !== 'titre') { avantTxt = blocs[k].texte; break; }
+        }
+        const ctxR = contexteRegles(sphr, v.debut - ph[0], v.fin - ph[0], avantTxt);
+        ajouter(b, v, w.extrait, note, [], ctxR, ctxR);
       }
     } else {
       const entete = entetesTab.get(b.tableau);
@@ -699,7 +739,7 @@ export function extraire(texte, opts = {}) {
             kt: ktLigne,
           });
           const extrait = (enteteCells.length ? enteteJoint.slice(0, 600) + ' // ' : '') + b.texte.slice(0, 2000);
-          ajouter(b, v, extrait, note, enteteCells, w.phrase + ' ' + enteteTexte);
+          ajouter(b, v, extrait, note, enteteCells, w.phrase + ' ' + enteteTexte, (enteteJoint.slice(0, 300) + ' // ' + w.phrase).replace(/\s+/g, ' ').trim().slice(0, CONTEXTE_REGLES_MAX));
         }
       }
     }

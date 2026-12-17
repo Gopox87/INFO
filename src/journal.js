@@ -95,6 +95,7 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
         document: extra.document || null,
         metrique: candidat.metrique,
         extrait: candidat.extrait,
+        contexte_regles: candidat.contexte_regles ? masquerAdresses(String(candidat.contexte_regles)) : null,
         score: candidat.score,
         details_score: candidat.details_score || [],
         valeurs: {
