@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "symbole": "ASML",
+  "genere_le": "2026-12-17T14:06:35Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 44,
+      "valeur_max": 60,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-02-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm"
+      },
+      "extrait": "In line with our 2024 Investor Day announcements, we expect a 2030 revenue opportunity between €44 billion and €60 billion."
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 15,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2024-11-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit996.htm"
+      },
+      "extrait": "Public Holistic Lithography Opportunity & Growth Drivers • Holistic Lithography focuses on improving Accuracy and Patterning Yield for our customers. • Accuracy: drive improvements in Overlay and Edge Placement Error (EPE) via Computational Lithography (physical models & AI), Metrology & Inspection and Scanner Optimization. • Patterning Yield: drive cost effective metrology and inspection solutio…"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 56,
+      "valeur_max": 60,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2024-11-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm"
+      },
+      "extrait": "Investments create value We expect substantial growth opportunities in this decade Based on different market and technology scenarios, we see an opportunity to achieve the following by 2030: • Annual revenue between approximately €44 billion and €60 billion with gross margin between approximately 56% and 60% Market and technology opportunity Expected growth in semiconductor end markets and increa…"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 5,
+      "valeur_max": 8,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2024-11-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm"
+      },
+      "extrait": "Strategic considerationsWafer capacity: Million wafer starts/month (Mwspm) 11.2 15.1 2025 2030 5% 5-8% Growth 2025-2030 (Kwspm/yr.) Total wafer demand 780 Strategic considerations 85 Total wafer capacity 865 November 14, 2024 Source: ASML analysis"
+    }
+  ]
+}

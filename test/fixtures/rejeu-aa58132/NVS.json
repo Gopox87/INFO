@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "symbole": "NVS",
+  "genere_le": "2026-12-17T12:18:58Z",
+  "objectifs": [
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": 40,
+      "valeur_max": 40,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
+    }
+  ]
+}

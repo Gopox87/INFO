@@ -347,6 +347,15 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     }
   }
 
+  // --- 5 ter bis. croissance d'un segment / d'une activité (« The Holistic Lithography business is expected to grow at >15% CAGR »)
+  // sans possessif ni sujet groupe : opportunité de segment, pas un objectif clairement rattaché à l'entreprise.
+  if ((o.metrique === 'cagr' || o.metrique === 'croissance') && i >= 0) {
+    const [lo] = fenetre(ws, i, 14, true);
+    const avant = texte.slice(ws[lo].d, ws[i].d);
+    const seg = /\bthe\s+(?:(?!our\b|company\b|group\b)[^\s,;.]+\s+){1,5}?(?:business|segment|division|unit|opportunity|franchise)\s+(?:is|are|will|should|could|may)\s+(?:be\s+)?(?:expected\s+to\s+)?(?:grow|expand)/i.exec(avant);
+    if (seg && !RE_NOUS.test(avant) && !RE_NOTRE.test(avant) && !RE_ENTREPRISE_FORTE.test(avant)) return { raison: RAISON_MARCHE, detail: 'croissance d’un segment / d’une activité « ' + seg[0].trim() + ' », non rattachée à un objectif du groupe' };
+  }
+
   // --- 5 quater. fragment tronqué (« of a 9% CAGR between 2025-2030 ») sans sujet : on ne sait pas de qui est la croissance
   if ((o.metrique === 'cagr' || o.metrique === 'croissance') && /^[a-z\u00DF-\u00FF]/.test(texte)) {
     const noms0 = [ctx.symbole, ...String(ctx.nom || '').split(/[\s,.]+/)].filter((x) => x && x.length >= 4);
@@ -364,6 +373,16 @@ function marcheLocal(texte, ws, i, o, reNom) {
     const [lo, hi] = fenetre(ws, i, 8);
     const marches = occurrences(texte, ws, lo, hi, RE_MARCHE_LOC);
     const metriques = occurrences(texte, ws, lo, hi, RE_TOUTE_METRIQUE).filter((k) => Math.abs(k - i) <= 6);
+    // Chiffre de tableau (≥ 4 nombres voisins : « 11.2 15.1 2025 2030 5% 5-8% Growth ») dont la légende est un mot de marché
+    // (« Wafer capacity: … ») : sans sujet entreprise hors mention de source (« Source: ASML analysis »), c'est le marché.
+    if (metriques.length) {
+      const nb = ws.slice(Math.max(0, i - 6), Math.min(ws.length, i + 7)).filter((w) => /^[\p{Sc}~<>≈]?\d[\d.,]*(?:[-–]\d[\d.,]*)?%?\W*$/u.test(w.t)).length;
+      if (nb >= 4) {
+        const sansSource = texte.replace(/\bSources?\s*:.*$/i, ' ');
+        const sujetE = RE_NOUS.test(sansSource) || RE_NOTRE.test(sansSource) || RE_ENTREPRISE_FORTE.test(sansSource) || (reNom && reNom.test(sansSource));
+        if (!sujetE) return 'chiffre de tableau avec mot de marché « ' + globalMarche[0] + ' » sans sujet entreprise';
+      }
+    }
     if (metriques.length) {
       // Un mot de marché accolé (± 3 mots) à une métrique proche du chiffre, sans possessif / nom d'entreprise plus près.
       let meilleur = null;

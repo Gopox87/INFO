@@ -140,7 +140,7 @@ test('scénario : marge brute ASML 52–58 % écartée au profit de 56–60 % (�
 
 // ---- rejeu global sur les extraits réels
 test('rejeu : ASML 13 -> 2, AMD -> 0, MSFT -> 0, NVS -> 2, AZN garde le 80 Md', () => {
-  const lire = (s) => JSON.parse(readFileSync(new URL('../resultats/' + s + '.json', import.meta.url), 'utf8')).objectifs;
+  const lire = (s) => JSON.parse(readFileSync(new URL('./fixtures/rejeu-aa58132/' + s + '.json', import.meta.url), 'utf8')).objectifs;
   const noms = { ASML: 'ASML Holding N.V.', AMD: 'Advanced Micro Devices, Inc.', MSFT: 'Microsoft Corporation', NVS: 'Novartis AG', AZN: 'AstraZeneca PLC' };
   const rejeu = (s) => rejouerObjectifs(lire(s), { nom: noms[s], symbole: s }, dedoublonnerParDate).gardes;
   assert.deepEqual(rejeu('ASML').map((x) => x.metrique + x.valeur_min + '-' + x.valeur_max).sort(), ['chiffre_affaires44-60', 'marge_brute56-60']);
@@ -230,4 +230,31 @@ test('AZN mid-30s : le texte du 6-K 2024 dit « by 2026 » (aucun 2030) : l’an
   assert.ok(!/2030/.test(t));
   const c = extraire(t, { dateDocument: '2024-05-21' }).candidats.find((x) => x.valeur_min === 34 && x.valeur_max === 36);
   assert.equal(c.annee_cible, 2026);
+});
+
+// ---- rejeu figé sur le run 74d477b (fixtures, indépendant de resultats/)
+test('rejeu 74d477b : ASML 4 -> 2 (capacité de plaquettes et segment Holistic Lithography écartés), NVS 2, AZN 2, AMD 0, MSFT 0', () => {
+  const lire = (s) => JSON.parse(readFileSync(new URL('./fixtures/rejeu-74d477b/' + s + '.json', import.meta.url), 'utf8')).objectifs;
+  const noms = { ASML: 'ASML Holding N.V.', AMD: 'Advanced Micro Devices, Inc.', MSFT: 'Microsoft Corporation', NVS: 'Novartis AG', AZN: 'AstraZeneca PLC' };
+  const rejeu = (s) => rejouerObjectifs(lire(s), { nom: noms[s], symbole: s }, dedoublonnerParDate);
+  const asml = rejeu('ASML');
+  assert.deepEqual(asml.gardes.map((x) => x.metrique + x.valeur_min + '-' + x.valeur_max).sort(), ['chiffre_affaires44-60', 'marge_brute56-60']);
+  const raisons = asml.exclus.map((x) => x.raison).sort();
+  assert.equal(raisons.length, 2);
+  assert.deepEqual(raisons, ['année absente du texte', 'marché']);
+  assert.equal(rejeu('NVS').gardes.length, 2);
+  assert.equal(rejeu('AZN').gardes.length, 2);
+  assert.equal(rejeu('AMD').gardes.length, 0);
+  assert.equal(rejeu('MSFT').gardes.length, 0);
+});
+
+test('marché : légende « Wafer capacity » sur un chiffre de tableau, « Source: ASML analysis » ne vaut pas sujet entreprise', () => {
+  const t = 'Strategic considerationsWafer capacity: Million wafer starts/month (Mwspm) 11.2 15.1 2025 2030 5% 5-8% Growth 2025-2030 (Kwspm/yr.) Total wafer demand 780 Strategic considerations 85 Total wafer capacity 865 November 14, 2024 Source: ASML analysis';
+  assert.equal(f(o('croissance', 5, 8, '%', 2030, t, '2024-11-18'), { nom: 'ASML Holding N.V.', symbole: 'ASML' }).raison, 'marché');
+});
+test('segment : « The X business is expected to grow at >15% CAGR » écarté ; « we expect our business to grow » conservé', () => {
+  const seg = o('cagr', 15, null, '%', 2030, 'The Holistic Lithography business is expected to grow at >15% CAGR with strong gross margins from 2025 to 2030.', '2024-11-18');
+  assert.equal(f(seg, { nom: 'ASML Holding N.V.', symbole: 'ASML' }).raison, 'marché');
+  const nous = o('cagr', 15, null, '%', 2030, 'We expect our Services business to grow at 15% CAGR from 2025 to 2030.', '2024-11-18');
+  assert.equal(f(nous, { nom: 'ASML Holding N.V.', symbole: 'ASML' }), null);
 });

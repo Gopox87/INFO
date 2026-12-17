@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "symbole": "AZN",
+  "genere_le": "2026-12-17T08:49:34Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 80,
+      "valeur_max": 80,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465926086846/azn-20260630x6k.htm"
+      },
+      "extrait": "On track to deliver ambition of $80 billion in Total Revenue in 2030"
+    },
+    {
+      "metrique": "marge_operationnelle",
+      "valeur_min": 34,
+      "valeur_max": 36,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2024-05-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495424006698/a1880p.htm"
+      },
+      "extrait": "AstraZeneca will maintain its strategic commitment to R&D while focusing on productivity throughout the Company, driving operating leverage and enabling the delivery of its ambition for a mid-30s percentage Core operating margin by 2026."
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 1473,
+      "valeur_max": 1473,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "incertain",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-02-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014732/tm251208d3_ex99-1.pdf"
+      },
+      "extrait": "$1,473bn (+9.7%) Estimated pharmaceutical sales 2028."
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 71.7,
+      "valeur_max": 71.7,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "incertain",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-02-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014732/tm251208d3_ex99-1.pdf"
+      },
+      "extrait": "Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% Oceania $18.1bn 3.3% Southeast and East Asia $222.0bn 3.6% Middle East $26.8bn 7.7% Africa $22.7bn 5.7% Indian subcontinent $37.8bn 9.4% CIS4 $28.9bn 6.8% EU $290.1bn 6.3% North America2 $853.1bn 8.2% Latin America $94.1bn 14.3% Estimated pharmaceutical sales and market growth to 2028 A growing pharmaceutical sector The pharmaceut…"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 66.7,
+      "valeur_max": 66.7,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "incertain",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-02-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014732/tm251208d3_ex99-1.pdf"
+      },
+      "extrait": "Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% Oceania $18.1bn 3.3% Southeast and East Asia $222.0bn 3.6% Middle East $26.8bn 7.7% Africa $22.7bn 5.7% Indian subcontinent $37.8bn 9.4% CIS4 $28.9bn 6.8% EU $290.1bn 6.3% North America2 $853.1bn 8.2% Latin America $94.1bn 14.3% Estimated pharmaceutical sales and market growth to 2028 A growing pharmaceutical sector The pharmaceut…"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 159.9,
+      "valeur_max": 159.9,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "incertain",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-02-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014732/tm251208d3_ex99-1.pdf"
+      },
+      "extrait": "Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% Oceania $18.1bn 3.3% Southeast and East Asia $222.0bn 3.6% Middle East $26.8bn 7.7% Africa $22.7bn 5.7% Indian subcontinent $37.8bn 9.4% CIS4 $28.9bn 6.8% EU $290.1bn 6.3% North America2 $853.1bn 8.2% Latin America $94.1bn 14.3% Estimated pharmaceutical sales and market growth to 2028 A growing pharmaceutical sector The pharmaceut…"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 18.1,
+      "valeur_max": 18.1,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "incertain",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-02-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/901832/000110465925014732/tm251208d3_ex99-1.pdf"
+      },
+      "extrait": "Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% Oceania $18.1bn 3.3% Southeast and East Asia $222.0bn 3.6% Middle East $26.8bn 7.7% Africa $22.7bn 5.7% Indian subcontinent $37.8bn 9.4% CIS4 $28.9bn 6.8% EU $290.1bn 6.3% North America2 $853.1bn 8.2% Latin America $94.1bn 14.3% Estimated pharmaceutical sales and market growth to 2028 A growing pharmaceutical sector The pharmaceut…"
+    }
+  ]
+}

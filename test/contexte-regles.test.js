@@ -100,7 +100,7 @@ test('règle 7 : croissance « mid-single-digit » du groupe = croissance_ca ; l
 
 // ---- non-régression : rejeu sur les résultats du run a75ea61
 test('rejeu a75ea61 : AZN 2 (80 Md 2030 + marge mid-30s 2026), ASML 2, NVS 2 (5 % 2031, marge 40 % 2029), AMD 0', () => {
-  const lire = (s) => JSON.parse(readFileSync(new URL('../resultats/' + s + '.json', import.meta.url), 'utf8')).objectifs;
+  const lire = (s) => JSON.parse(readFileSync(new URL('./fixtures/rejeu-a75ea61/' + s + '.json', import.meta.url), 'utf8')).objectifs;
   const noms = { ASML: 'ASML Holding N.V.', AMD: 'Advanced Micro Devices, Inc.', NVS: 'Novartis AG', AZN: 'AstraZeneca PLC' };
   const rejeu = (s) => rejouerObjectifs(lire(s), { nom: noms[s], symbole: s }, dedoublonnerParDate).gardes.map((x) => `${x.metrique} ${x.valeur_min}-${x.valeur_max} ${x.annee_cible}`).sort();
   assert.deepEqual(rejeu('AZN'), ['chiffre_affaires 80-80 2030', 'marge_operationnelle 34-36 2026']);
