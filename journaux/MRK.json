@@ -1,0 +1,2346 @@
+{
+  "symbole": "MRK",
+  "demarre_le": "2026-12-17T19:46:38.910Z",
+  "documents": [
+    {
+      "type": "8-K",
+      "date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm",
+      "nb_caracteres": 3255,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/mrk-20261116.htm",
+      "nb_caracteres": 3482,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_8k.htm",
+      "nb_caracteres": 3864,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/mrk-20261009.htm",
+      "nb_caracteres": 4154,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_8k.htm",
+      "nb_caracteres": 3887,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926067509/tm2615833d1_8k.htm",
+      "nb_caracteres": 5217,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/mrk-20260522.htm",
+      "nb_caracteres": 6023,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_8k.htm",
+      "nb_caracteres": 3891,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "nb_caracteres": 637978,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 3
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_8k.htm",
+      "nb_caracteres": 3923,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/mrk-20251204.htm",
+      "nb_caracteres": 6305,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_8k.htm",
+      "nb_caracteres": 3895,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/mrk-20250909.htm",
+      "nb_caracteres": 5835,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_8k.htm",
+      "nb_caracteres": 5778,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925054131/tm2516491d1_8k.htm",
+      "nb_caracteres": 5429,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_8k.htm",
+      "nb_caracteres": 3890,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2025-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "nb_caracteres": 614215,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 4
+    },
+    {
+      "type": "8-K",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_8k.htm",
+      "nb_caracteres": 3944,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924122027/tm2429161d1_8k.htm",
+      "nb_caracteres": 5044,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_8k.htm",
+      "nb_caracteres": 3971,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_8k.htm",
+      "nb_caracteres": 3959,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/mrk-20240528.htm",
+      "nb_caracteres": 8839,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_8k.htm",
+      "nb_caracteres": 3745,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2024-04-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312524093194/d807955d10ka.htm",
+      "nb_caracteres": 29132,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2024-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "nb_caracteres": 606341,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 5
+    },
+    {
+      "type": "8-K",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924025524/tm246758d1_8k.htm",
+      "nb_caracteres": 3145,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-02-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_8k.htm",
+      "nb_caracteres": 4724,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257.txt",
+      "nb_caracteres": 49961,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/ex991.htm",
+      "nb_caracteres": 4840,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+      "nb_caracteres": 42285,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-2.htm",
+      "nb_caracteres": 15727,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000237/exhibit9911.htm",
+      "nb_caracteres": 4606,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "nb_caracteres": 42900,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-2.htm",
+      "nb_caracteres": 15248,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926067509/0001104659-26-067509.txt",
+      "nb_caracteres": 71809,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit41-8xkmay2026.htm",
+      "nb_caracteres": 62609,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit42-8xkmay2026.htm",
+      "nb_caracteres": 32658,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit43-8xkmay2026.htm",
+      "nb_caracteres": 33489,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit44-8xkmay2026.htm",
+      "nb_caracteres": 33515,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit45-8xkmay2026.htm",
+      "nb_caracteres": 33476,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit46-8xkmay2026.htm",
+      "nb_caracteres": 33425,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit47-8xkmay2026.htm",
+      "nb_caracteres": 33454,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit51-8xkmay2026.htm",
+      "nb_caracteres": 3467,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "nb_caracteres": 43853,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-2.htm",
+      "nb_caracteres": 10062,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-1.htm",
+      "nb_caracteres": 50483,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-2.htm",
+      "nb_caracteres": 16816,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit41-closing8xk.htm",
+      "nb_caracteres": 69286,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit42-closing8xk.htm",
+      "nb_caracteres": 39851,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit43-closing8xk.htm",
+      "nb_caracteres": 39855,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit44-closing8xk.htm",
+      "nb_caracteres": 39830,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit45-closing8xk.htm",
+      "nb_caracteres": 33546,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit46-closing8xk.htm",
+      "nb_caracteres": 39860,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit47-closing8xk.htm",
+      "nb_caracteres": 33544,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit48-closing8xk.htm",
+      "nb_caracteres": 39838,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit51-closing8xk.htm",
+      "nb_caracteres": 3507,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "nb_caracteres": 46679,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-2.htm",
+      "nb_caracteres": 16232,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit41-8xk0925.htm",
+      "nb_caracteres": 62711,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit42-8xk0925.htm",
+      "nb_caracteres": 32781,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit43-8xk0925.htm",
+      "nb_caracteres": 33570,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit44-8xk0925.htm",
+      "nb_caracteres": 33588,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit45-8xk0925.htm",
+      "nb_caracteres": 33614,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit46-8xk0925.htm",
+      "nb_caracteres": 33592,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit51-0925.htm",
+      "nb_caracteres": 3340,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "nb_caracteres": 44911,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-2.htm",
+      "nb_caracteres": 15454,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925054131/0001104659-25-054131.txt",
+      "nb_caracteres": 73866,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "nb_caracteres": 35830,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-2.htm",
+      "nb_caracteres": 9971,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-1.htm",
+      "nb_caracteres": 50801,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-2.htm",
+      "nb_caracteres": 16029,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924122027/tm2429161d1_ex99-1.htm",
+      "nb_caracteres": 4560,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924122027/tm2429161d1_ex3-1.htm",
+      "nb_caracteres": 64351,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm",
+      "nb_caracteres": 44286,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-2.htm",
+      "nb_caracteres": 15731,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "nb_caracteres": 39847,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-2.htm",
+      "nb_caracteres": 15793,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit41-8xk.htm",
+      "nb_caracteres": 217092,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit42-8xk.htm",
+      "nb_caracteres": 59575,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit43-8xk.htm",
+      "nb_caracteres": 59524,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit44-8xk.htm",
+      "nb_caracteres": 59527,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit45-8xk.htm",
+      "nb_caracteres": 59522,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit51-8xk.htm",
+      "nb_caracteres": 4259,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024025800/exhibit52-8xk.htm",
+      "nb_caracteres": 14286,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "nb_caracteres": 36327,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-04-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-2.htm",
+      "nb_caracteres": 10345,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924025524/0001104659-24-025524.txt",
+      "nb_caracteres": 71172,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-02-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "nb_caracteres": 49183,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-02-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-2.htm",
+      "nb_caracteres": 15771,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d14-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_8k.htm",
+      "metrique": "reduction_couts",
+      "extrait": "The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027.",
+      "contexte_regles": "The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1.7,
+        "valeur_max": 1.7,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Most actions contemplated under the 2025 Restructuring Program are expected to be largely completed by the end of 2027, with the exception of certain manufacturing actions, which are expected to be substantially completed by the end of 2029. The cumulative pretax costs to be incurred by the Company to implement the program are estimated to be approximately $3.0 billion, of which approximately 60% will be cash, relating primarily to employee separation expense and contractual termination costs. The remainder of the costs will be non-cash, relating primarily to the accelerated depreciation of facilities. The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027. The 2025 Restructuring Program is part of the Company’s multiyear optimization initiative anticipated to achieve $3.0 billion in annual cost savings by the end of 2027, which will be fully reinvested into strategic growth areas of the business.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 1.7,
+        "valeur_max": 1.7,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 53624
+    },
+    {
+      "id": "d66-c2",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "metrique": "reduction_couts",
+      "extrait": "This restructuring program is part of the multiyear optimization initiative expected to achieve $3.0 billion in annual cost savings by the end of 2027.",
+      "contexte_regles": "This restructuring program is part of the multiyear optimization initiative expected to achieve $3.0 billion in annual cost savings by the end of 2027.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 3,
+        "valeur_max": 3,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The Company expects the actions under the restructuring program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027. This restructuring program is part of the multiyear optimization initiative expected to achieve $3.0 billion in annual cost savings by the end of 2027.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 3,
+        "valeur_max": 3,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 18396
+    },
+    {
+      "id": "d25-c1",
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "metrique": "capex",
+      "extrait": "The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products.",
+      "contexte_regles": "The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 19,
+        "valeur_max": null,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Capital expenditures were $3.9 billion in 2023, $4.4 billion in 2022 and $4.4 billion in 2021. Expenditures in the U.S. were $2.5 billion in 2023, $2.7 billion in 2022 and $2.8 billion in 2021. The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "capex",
+        "valeur_min": 18,
+        "valeur_max": null,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 19,
+        "valeur_max": null,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027
+      },
+      "groupe": null,
+      "duree_ms": 24984,
+      "statut_final": "exclu : métrique non liée (aucun mot « capex » à moins de 8 mots du chiffre)"
+    },
+    {
+      "id": "d9-c2",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company pays an additional 2% royalty on worldwide net sales of Keytruda (and on Keytruda Qlex following regulatory approval) to another third party; this royalty expired in the U.S. in September 2024, expired in major European markets in the second half of 2025, but will continue to be paid on net sales of Keytruda and Keytruda Qlex in certain other international markets expiring at various…",
+      "contexte_regles": "The Company pays an additional 2% royalty on worldwide net sales of Keytruda (and on Keytruda Qlex following regulatory approval) to another third party; this royalty expired in the U.S. in September 2024, expired in major European markets in the second half of 2025, but will continue to be paid on net sales of Keytruda and Keytruda Qlex in certain other international markets expiring at various dates through 2035.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 2,
+        "valeur_max": 2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2035,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The Company is a party to license agreements pursuant to which the Company pays royalties on net sales of Keytruda . Under the terms of the more significant of these agreements, Merck paid a royalty of 6.5% on worldwide net sales of Keytruda through December 2023 to one third party, which declined to 2.5% in 2024. This royalty (which also applies to net sales of Keytruda Qlex ) will continue through 2026, terminating thereafter. The Company pays an additional 2% royalty on worldwide net sales of Keytruda (and on Keytruda Qlex following regulatory approval) to another third party; this royalty expired in the U.S. in September 2024, expired in major European markets in the second half of 2025, but will continue to be paid on net sales of Keytruda and Keytruda Qlex in certain other international markets expiring at various dates through 2035. The royalty expenses are included in",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 28376
+    },
+    {
+      "id": "d9-c3",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Under the terms of the more significant of these agreements, Merck pays a 7% royalty on net sales of Gardasil/Gardasil 9 in the U.S. to one third party (this royalty expires in December 2028).",
+      "contexte_regles": "Under the terms of the more significant of these agreements, Merck pays a 7% royalty on net sales of Gardasil/Gardasil 9 in the U.S. to one third party (this royalty expires in December 2028).",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "pas_un_objectif",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The Company is a party to license agreements pursuant to which the Company pays royalties on net sales of Gardasil/Gardasil 9. Under the terms of the more significant of these agreements, Merck pays a 7% royalty on net sales of Gardasil/Gardasil 9 in the U.S. to one third party (this royalty expires in December 2028). Merck paid an additional 7% royalty on worldwide net sales of Gardasil/Gardasil 9 to another third party; this royalty expired in December 2023. The royalty expenses are included in Cost of sales .",
+          "verdict": "rejete",
+          "raison": "pas_un_objectif",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 20455
+    },
+    {
+      "id": "d9-c5",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "metrique": "reduction_couts",
+      "extrait": "The Company anticipates the actions under the 2024 Restructuring Program will result in cumulative annual net cost savings of approximately $750 million by the end of 2031.",
+      "contexte_regles": "The Company anticipates the actions under the 2024 Restructuring Program will result in cumulative annual net cost savings of approximately $750 million by the end of 2031.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 750,
+        "valeur_max": 750,
+        "unite": "M",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "In January 2024, the Company approved a restructuring program (2024 Restructuring Program) intended to continue the optimization of the Company’s Human Health global manufacturing network as the future pipeline shifts to new modalities and also optimize the Animal Health global manufacturing network to improve supply reliability and increase efficiency. The actions contemplated under the 2024 Restructuring Program are expected to be substantially completed by the end of 2031, with the cumulative pretax costs to be incurred by the Company to implement the program estimated to be approximately $4.0 billion. Approximately 50% of the cumulative pretax costs will be non-cash, relating primarily to the accelerated depreciation of facilities to be closed or divested. The remainder of the costs will result in cash outlays, relating primarily to facility shut-down costs. The Company anticipates the actions under the 2024 Restructuring Program will result in cumulative annual net cost savings of approximately $750 million by the end of 2031.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 750,
+        "valeur_max": 750,
+        "unite": "M",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 28441
+    },
+    {
+      "id": "d25-c5",
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035.",
+      "contexte_regles": "Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 7.25,
+        "valeur_max": 7.25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Worldwide sales of Vaxneuvance , a vaccine to help protect against invasive pneumococcal disease, increased to $665 million in 2023 primarily due to continued uptake in the pediatric indication in the U.S. and launches in European markets. Vaxneuvance is currently launched in 19 markets with additional launches planned. Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035. The royalties are included in Cost of sales .",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 17485
+    },
+    {
+      "id": "d25-c6",
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035.",
+      "contexte_regles": "Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Worldwide sales of Vaxneuvance , a vaccine to help protect against invasive pneumococcal disease, increased to $665 million in 2023 primarily due to continued uptake in the pediatric indication in the U.S. and launches in European markets. Vaxneuvance is currently launched in 19 markets with additional launches planned. Merck is a party to a third-party license agreement pursuant to which the Company pays a royalty of 7.25% on net sales of Vaxneuvance through 2026; this royalty will decline to 2.5% on net sales from 2027 through 2035. The royalties are included in Cost of sales .",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 17485
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 1.7,
+        "valeur_max": 1.7,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_8k.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 3,
+        "valeur_max": 3,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 750,
+        "valeur_max": 750,
+        "unite": "M",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 750,
+        "valeur_max": 750,
+        "unite": "M",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 7.25,
+        "valeur_max": 7.25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The actions contemplated under the 2024 Restructuring Program are expected to be substantially completed by the end of 2031, with the cumulative pretax costs to be incurred by the Company to implement the program estimated to be approximately $4.0 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The Company plans to invest approximately $20 billion in capital projects from 2025-2029, more than $12 billion of which relates to investments in the U.S."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The Company plans to invest approximately $20 billion in capital projects from 2025-2029, more than $12 billion of which relates to investments in the U.S."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "engagement contractuel",
+      "metrique": "chiffre_affaires",
+      "extrait": "Pursuant to the amended agreement, Alteogen is eligible to receive regulatory approval milestone payments of up to $ 51 million, as well as annual and cumulative sales-based milestone payments of up to $ 1.0 billion in the aggregate."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "engagement contractuel",
+      "metrique": "chiffre_affaires",
+      "extrait": "Pursuant to the amended agreement, Alteogen is eligible to receive regulatory approval milestone payments of up to $ 51 million, as well as annual and cumulative sales-based milestone payments of up to $ 1.0 billion in the aggregate."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "After the achievement of all sales-based milestones, a low single digit royalty on net sales is payable to Alteogen."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Accordingly, Merck recorded a $ 930 million liability for these regulatory and sales-based milestone payments and a corresponding intangible asset related to Keytruda Qlex included in Other Intangibles, Net ."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The 2025 Restructuring Program is part of the Company’s multiyear optimization initiative anticipated to achieve $3.0 billion in annual cost savings by the end of 2027, which will be fully reinvested into strategic growth areas of the business."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Upon receipt of regulatory approval for an indication in the U.S. for first-line triple-negative-breast cancer (TroFuse-011 trial), Blackstone will be eligible to receive low-to-mid single-digit royalties on net sales of sac-TMT subsequent to such approval across all approved indications in Merck’s marketing territories."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck remains eligible to receive future contingent payments for the achievement of sales-based milestones of up to $ 235 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company recorded total pretax costs of $ 2.0 billion in 2025 related to the 2025 Restructuring Program, which includes charges of $ 910 million to Cost of sales for the accelerated depreciation of manufacturing lines at two sites."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company recorded total pretax costs of $ 2.0 billion in 2025 related to the 2025 Restructuring Program, which includes charges of $ 910 million to Cost of sales for the accelerated depreciation of manufacturing lines at two sites."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "The Company has a $6.0 billion credit facility that matures in May 2030."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "4.50% notes due 2033"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "5.00% notes due 2053"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "In February 2026, the Company entered into an additional interest rate swap with a notional amount of $250 million related to its 5.00% notes due 2053."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The actions contemplated under the 2024 Restructuring Program are expected to be substantially completed by the end of 2031, with the cumulative pretax costs to be incurred by the Company to implement the program estimated to be approximately $4.0 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The Company plans to invest approximately $20 billion in capital projects from 2024-2028, more than $11 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The Company plans to invest approximately $20 billion in capital projects from 2024-2028, more than $11 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Winrevair is the subject of a licensing agreement pursuant to which Merck pays a 22% royalty on sales of Winrevair to BMS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "A reasonably possible change of plus (minus) 25 basis points in the expected rate of return assumption, with other assumptions held constant, would have had an estimated $57 million favorable (unfavorable) impact on Merck’s net periodic benefit cost in 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In 2024, sales of Koselugo triggered a $ 100 million sales-based milestone payment from Merck to AstraZeneca."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck made a sales-based milestone payment to AstraZeneca of $ 400 million in 2022 (which had been previously accrued for)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Potential future sales-based milestone payments of $ 2.0 billion have not yet been accrued as they are not deemed by the Company to be probable at this time."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The agreement also provides for contingent payments from Merck to Daiichi Sankyo of up to an additional $ 5.5 billion for each DXd ADC upon the successful achievement of certain sales-based milestones."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "The Company has a $6.0 billion credit facility that matures in May 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "4.50% notes due 2033"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "In January 2025, the Company entered into an additional interest rate swap with a notional amount of $250 million related to its 5.00% notes due 2053."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/mrk-20241231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "In January 2025, the Company entered into an additional interest rate swap with a notional amount of $250 million related to its 5.00% notes due 2053."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "métrique non liée",
+      "metrique": "capex",
+      "extrait": "The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "métrique non liée",
+      "metrique": "capex",
+      "extrait": "The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "métrique non liée",
+      "metrique": "cagr",
+      "extrait": "The actions contemplated under the 2024 Restructuring Program are expected to be substantially completed by the end of 2031, with the cumulative pretax costs to be incurred by the Company to implement the program estimated to be approximately $4.0 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "cagr",
+      "extrait": "The Company expects to record a charge of approximately $650 million to Research and development expenses upon closing, or approximately $0.26 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "cagr",
+      "extrait": "The Company expects to record a charge of approximately $650 million to Research and development expenses upon closing, or approximately $0.26 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "A reasonably possible change of plus (minus) 25 basis points in the expected rate of return assumption, with other assumptions held constant, would have had an estimated $55 million favorable (unfavorable) impact on Merck’s net periodic benefit cost in 2023."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The agreement also provides for contingent payments from Merck to Daiichi Sankyo of up to an additional $ 5.5 billion for each DXd ADC upon the successful achievement of certain sales-based milestones."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "The Company has a $6.0 billion credit facility that matures in May 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/mrk-20231231.htm",
+      "raison": "financement",
+      "metrique": "cagr",
+      "extrait": "4.50% notes due 2033"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Both GAAP and non-GAAP EPS in the third quarter of 2025 include a charge of $0.10 per share for a milestone payment to LaNova Medicines Ltd. (LaNova, acquired by Sino Biopharmaceutical Limited) associated with the technology transfer for MK-2010."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $2.77 and $2.82, including a positive impact from foreign exchange of approximately $0.15 per share at mid-October 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $2.77 and $2.82, including a positive impact from foreign exchange of approximately $0.15 per share at mid-October 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "- | Narrows and Raises Expected Non-GAAP EPS Range To Be Between $2.77"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Both GAAP and non-GAAP EPS in the second quarter of 2025 include a charge of $0.07 per share for an upfront payment related to a license agreement with Jiangsu Hengrui Pharmaceutical Co., Ltd. (Hengrui Pharma)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company is raising and narrowing the range for its full-year sales outlook and now anticipates full-year 2026 sales to be between $66.3 billion and $67.3 billion, including a positive impact from foreign exchange of approximately 1% at mid-July 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company is raising and narrowing the range for its full-year sales outlook and now anticipates full-year 2026 sales to be between $66.3 billion and $67.3 billion, including a positive impact from foreign exchange of approximately 1% at mid-July 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $2.66 and $2.76, including a positive impact from foreign exchange of approximately $0.15 per share at mid-July 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $2.66 and $2.76, including a positive impact from foreign exchange of approximately $0.15 per share at mid-July 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "- | Narrows and Raises Expected Worldwide Sales Range To Be Between $66.3 Billion and $67.3 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "- | Now Expects Non-GAAP EPS To Be Between $2.66 and $2.76; Outlook Includes Charges of $2.43 per Share for the Acquisition of Terns,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926090045/tm2621496d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "- | Now Expects Non-GAAP EPS To Be Between $2.66 and $2.76; Outlook Includes Charges of $2.43 per Share for the Acquisition of Terns,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828026037738/exhibit41-8xkmay2026.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "Thereafter, the interest rate for any interest period will be Compounded SOFR, as determined on the applicable date that is the second U.S. Government Securities Business Day (as defined below) preceding such Floating Rate Interest Payment Date (the “Interest Determination Date”), plus a margin of 0.370%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $5.04 and $5.16, including a positive impact from foreign exchange of approximately $0.10 per share at mid-April 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects full-year 2026 non-GAAP EPS to be between $5.04 and $5.16, including a positive impact from foreign exchange of approximately $0.10 per share at mid-April 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "In addition, taking into consideration operational investment to advance TERN-701, as well as the cost of financing the transaction, the Company also anticipates EPS will be negatively impacted by approximately $0.12 over the remainder of 2026 following the close, which is expected in May."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Now Expects Sales To Be Between $65.8 Billion and $67.0 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926052081/tm2612241d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "and Raises Expected Non-GAAP EPS Range To Be Between $5.04 and $5.16"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company expects full-year 2026 non-GAAP EPS to be between $5.00 and $5.15, including a positive impact from foreign exchange of approximately $0.10 per share at mid-January 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company expects full-year 2026 non-GAAP EPS to be between $5.00 and $5.15, including a positive impact from foreign exchange of approximately $0.10 per share at mid-January 2026 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "- | Expects Non-GAAP EPS To Be Between $5.00 and $5.15; Outlook Reflects a One-Time Charge of Approximately $3.65 per Share for the Acquisition"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465926009495/tm264564d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "- | Expects Non-GAAP EPS To Be Between $5.00 and $5.15; Outlook Reflects a One-Time Charge of Approximately $3.65 per Share for the Acquisition"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000162828025055388/exhibit41-closing8xk.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "Thereafter, the interest rate for any interest period will be Compounded SOFR, as determined on the applicable date that is the second U.S. Government Securities Business Day (as defined below) preceding such Floating Rate Interest Payment Date (the “Interest Determination Date”), plus a margin of 0.570 %."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "GAAP and non-GAAP EPS in the third quarter of 2024 include a net charge of $0.79 per share in the aggregate for the acquisition of Eyebiotech Limited (EyeBio) and a related development milestone, the acquisition of MK-1045 from Curon Biopharmaceutical (Curon), as well as a payment received from Daiichi Sankyo related to the expansion of the existing development and commercialization agreement to…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "This investment is part of the Company’s commitment to dedicate more than $70 billion beginning in 2025 to expand domestic manufacturing and R&D — not including any future business development in R&D — to drive its long-term growth and strengthen the U.S. as a global leader in biopharmaceutical innovation."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company now expects full-year 2025 sales to be between $64.5 billion and $65.0 billion, including a negative impact of foreign exchange of approximately 0.5% at mid-October 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company now expects full-year 2025 sales to be between $64.5 billion and $65.0 billion, including a negative impact of foreign exchange of approximately 0.5% at mid-October 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Expects Worldwide Sales To Be Between $64.5 Billion and $65.0 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "and Narrows Expected Non-GAAP EPS Range To Be Between $8.93 and $8.98"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925103974/tm2529620d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects its full-year non-GAAP EPS to be between $8.93 and $8.98, including a negative impact of foreign exchange of approximately $0.15 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000047/exhibit41-8xk0925.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "Thereafter, the interest rate for any interest period will be Compounded SOFR, as determined on the applicable date that is the second U.S. Government Securities Business Day (as defined below) preceding such Floating Rate Interest Payment Date (the “Interest Determination Date”), plus a margin of 0.460%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects its full-year non-GAAP EPS to be between $8.87 and $8.97, including a revised negative impact of foreign exchange of approximately $0.15 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company now expects its full-year non-GAAP EPS to be between $8.87 and $8.97, including a revised negative impact of foreign exchange of approximately $0.15 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company now expects full-year 2025 sales to be between $64.3 billion and $65.3 billion, including a revised negative impact of foreign exchange of approximately 0.5% at mid-July 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company now expects full-year 2025 sales to be between $64.3 billion and $65.3 billion, including a revised negative impact of foreign exchange of approximately 0.5% at mid-July 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "o | Narrows Expected Worldwide Sales Range To Be Between $64.3 Billion and $65.3 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Narrows Expected Non-GAAP EPS Range To Be Between $8.87 and $8.97"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The Company launched a new multiyear optimization initiative to enable the transformation of its portfolio by generating an expected $3.0 billion in annual cost savings from productivity actions, which will be fully reinvested to support new product launches and its pipeline across multiple therapeutic areas."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "GAAP and non-GAAP EPS in the first quarter of 2024 include a charge of $0.26 per share for the acquisition of Harpoon Therapeutics, Inc. (Harpoon)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "This revised non-GAAP EPS range now reflects an anticipated one-time charge of $200 million, or approximately $0.06 per share, for an upfront payment to be made upon closing of the license agreement with Hengrui Pharma, which is expected in the second quarter of 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "This revised non-GAAP EPS range now reflects an anticipated one-time charge of $200 million, or approximately $0.06 per share, for an upfront payment to be made upon closing of the license agreement with Hengrui Pharma, which is expected in the second quarter of 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $8.82 and $8.97, including a negative impact of foreign exchange of more than $0.20 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $8.82 and $8.97, including a negative impact of foreign exchange of more than $0.20 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck continues to expect full-year 2025 sales to be between $64.1 billion and $65.6 billion, including a revised negative impact of foreign exchange of approximately 1% at mid-April 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck continues to expect full-year 2025 sales to be between $64.1 billion and $65.6 billion, including a revised negative impact of foreign exchange of approximately 1% at mid-April 2025 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "o | Continues To Expect Worldwide Sales To Be Between $64.1 Billion and $65.6 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925038301/tm2512885d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Now Expects Non-GAAP EPS To Be Between $8.82 and $8.97; Outlook Revised to Reflect Negative Impact From Anticipated One-Time Charge"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck expects full-year 2025 non-GAAP EPS to be between $8.88 and $9.03, including a negative impact of foreign exchange of approximately $0.35 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck expects full-year 2025 non-GAAP EPS to be between $8.88 and $9.03, including a negative impact of foreign exchange of approximately $0.35 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Expects Non-GAAP EPS To Be Between $8.88 and $9.03; Outlook Reflects a One-Time Charge of Approximately $0.09 per Share Related to"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465925008863/tm255059d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Expects Non-GAAP EPS To Be Between $8.88 and $9.03; Outlook Reflects a One-Time Charge of Approximately $0.09 per Share Related to"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck now expects its full-year sales to be between $63.6 billion and $64.1 billion, including a negative impact of foreign exchange of approximately 3 percentage points, at mid-October 2024 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "o | Narrows Expected Worldwide Sales Range To Be Between $63.6 Billion and $64.1 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $7.72 and $7.77."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924112841/tm2426878d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "This revised non-GAAP EPS range reflects a net charge of $0.24 per share for the following items not previously included in the outlook:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck now expects its full-year sales to be between $63.4 billion and $64.4 billion, including a negative impact of foreign exchange of approximately 3 percentage points, at mid-July 2024 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.4 Billion and $64.4 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Now Expects Non-GAAP EPS To Be Between $7.94 and $8.04; Outlook Reflects Negative Impact From One-Time Charge of Approximately $1.3"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $7.94 and $8.04, including one-time charges of $0.26 and $0.51 per share for the acquisitions of Harpoon and EyeBio, respectively."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $7.94 and $8.04, including one-time charges of $0.26 and $0.51 per share for the acquisitions of Harpoon and EyeBio, respectively."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924083722/tm2420272d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $7.94 and $8.04, including one-time charges of $0.26 and $0.51 per share for the acquisitions of Harpoon and EyeBio, respectively."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "GAAP and non-GAAP EPS in the first quarter of 2023 include charges of $0.52 per share related to the acquisition of Imago BioSciences, Inc. (Imago) and a collaboration and licensing agreement with Kelun-Biotech."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $8.53 and $8.65, including a charge of $0.26 per share for the acquisition of Harpoon that closed in the first quarter of 2024 and a negative impact of foreign exchange of approximately $0.30 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $8.53 and $8.65, including a charge of $0.26 per share for the acquisition of Harpoon that closed in the first quarter of 2024 and a negative impact of foreign exchange of approximately $0.30 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Merck now expects its full-year non-GAAP EPS to be between $8.53 and $8.65, including a charge of $0.26 per share for the acquisition of Harpoon that closed in the first quarter of 2024 and a negative impact of foreign exchange of approximately $0.30 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck now expects its full-year 2024 sales to be between $63.1 billion and $64.3 billion, including a negative impact of foreign exchange of approximately 3% at mid-April 2024 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Merck now expects its full-year 2024 sales to be between $63.1 billion and $64.3 billion, including a negative impact of foreign exchange of approximately 3% at mid-April 2024 exchange rates."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "o | Raises and Narrows Expected Worldwide Sales Range To Be Between $63.1 Billion and $64.3 Billion"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924051517/tm2412490d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Raises and Narrows Expected Non-GAAP EPS Range To Be Between $8.53 and $8.65"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Non-GAAP EPS excludes acquisition- and divestiture-related costs, including pretax intangible asset impairment research and development (R&D) charges of $779 million in the fourth quarter and full year of 2023 related to gefapixant, and $780 million and $1.7 billion in the fourth quarter and full year of 2022, respectively, primarily related to nemtabrutinib."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Non-GAAP EPS excludes acquisition- and divestiture-related costs, including pretax intangible asset impairment research and development (R&D) charges of $779 million in the fourth quarter and full year of 2023 related to gefapixant, and $780 million and $1.7 billion in the fourth quarter and full year of 2022, respectively, primarily related to nemtabrutinib."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "bpa",
+      "extrait": "Non-GAAP EPS excludes acquisition- and divestiture-related costs, including pretax intangible asset impairment research and development (R&D) charges of $779 million in the fourth quarter and full year of 2023 related to gefapixant, and $780 million and $1.7 billion in the fourth quarter and full year of 2022, respectively, primarily related to nemtabrutinib."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck expects full-year 2024 non-GAAP EPS to be between $8.44 and $8.59, including a negative impact of foreign exchange of approximately $0.25 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Merck expects full-year 2024 non-GAAP EPS to be between $8.44 and $8.59, including a negative impact of foreign exchange of approximately $0.25 per share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The impact of the transaction on expected full-year non-GAAP EPS is approximately $0.26 per share, which is included in the 2024 outlook."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/310158/000110465924009109/tm244517d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "o | Expects Non-GAAP EPS To Be Between $8.44 and $8.59"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "d25-c1",
+      "raison": "métrique non liée",
+      "detail": "aucun mot « capex » à moins de 8 mots du chiffre",
+      "metrique": "capex",
+      "extrait": "The Company invested more than $19 billion in capital expenditures from 2018-2022, more than half of which related to expenditures in the U.S. The Company plans to invest approximately $18 billion in capital projects from 2023-2027, more than $10 billion of which relates to investments in the U.S., including expanding manufacturing capacity for oncology, vaccine and animal health products."
+    }
+  ],
+  "stats": {
+    "documents_lus": 90,
+    "candidats_trouves": 16,
+    "candidats_envoyes": 8,
+    "candidats_exclus": 115
+  },
+  "notes": [],
+  "interruption": null,
+  "duree_ms": 229498
+}

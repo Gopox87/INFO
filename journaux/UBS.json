@@ -1,0 +1,4303 @@
+{
+  "symbole": "UBS",
+  "demarre_le": "2026-12-17T19:46:52.600Z",
+  "documents": [
+    {
+      "type": "6-K",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/investorpresotext2026.htm",
+      "nb_caracteres": 66927,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000112/edgar3q26ubspillar.htm",
+      "nb_caracteres": 135830,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000111/investorpreso20261028.htm",
+      "nb_caracteres": 1600,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000109/edgar3q26ubsgroupcap.htm",
+      "nb_caracteres": 28935,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000108/edgar3q26kubsgroupc.htm",
+      "nb_caracteres": 3030,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000106/edgar3q26ubsgroup.htm",
+      "nb_caracteres": 334815,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000104/edgar2q26ubspillar.htm",
+      "nb_caracteres": 276406,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000089/investorpresotext2026.htm",
+      "nb_caracteres": 58619,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000087/edgarq2q26kubsgroup.htm",
+      "nb_caracteres": 2800,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000086/edgar2q26ubsgroupcap.htm",
+      "nb_caracteres": 28398,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000085/edgar2q26ubsswitzer.htm",
+      "nb_caracteres": 18593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000084/edgar2q26ubsgroupag.htm",
+      "nb_caracteres": 11703,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000083/investorpreso20260729.htm",
+      "nb_caracteres": 1591,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/ubs-20260630.htm",
+      "nb_caracteres": 400082,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000056/aoa6k20260505ubsgroup.htm",
+      "nb_caracteres": 43384,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/investorpresotext2026.htm",
+      "nb_caracteres": 69008,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000048/edgar1q26ubspillar.htm",
+      "nb_caracteres": 140979,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000047/edgarq1q26kubsgroupagc.htm",
+      "nb_caracteres": 3567,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000046/edgar1q26ubsgroupcap.htm",
+      "nb_caracteres": 27914,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000045/investorpreso20260429.htm",
+      "nb_caracteres": 1591,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000044/edgar1q26ubsgroup.htm",
+      "nb_caracteres": 309685,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000043/newsrelease6k20260422.htm",
+      "nb_caracteres": 11136,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526133448/d142580d6k.htm",
+      "nb_caracteres": 2541,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526119205/d70450d6k.htm",
+      "nb_caracteres": 2437,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000039/agminvitation6k2026.htm",
+      "nb_caracteres": 5697,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/ubsgroupsustainabilit.htm",
+      "nb_caracteres": 480049,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000035/ar25pillar3ubs.htm",
+      "nb_caracteres": 432017,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000032/ar256kubsgroupagctr.htm",
+      "nb_caracteres": 3448,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000031/ar25ubsswitzerlandags.htm",
+      "nb_caracteres": 110280,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000028/ar25ubsgroupagstandal.htm",
+      "nb_caracteres": 73385,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "nb_caracteres": 1766279,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 3
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000016/newsrelease6k20260227.htm",
+      "nb_caracteres": 8046,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526059600/d105571d6k.htm",
+      "nb_caracteres": 5330,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "nb_caracteres": 103194,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000012/investorpreso20260204.htm",
+      "nb_caracteres": 1683,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000010/edgar4q25ubsgroupcap.htm",
+      "nb_caracteres": 27254,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm",
+      "nb_caracteres": 291364,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2026-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000003/newsrelease6k20260112.htm",
+      "nb_caracteres": 99037,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000122/newsrelease6k20251215.htm",
+      "nb_caracteres": 4566,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525269585/d11616d6k.htm",
+      "nb_caracteres": 23364,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525266746/d941574d6k.htm",
+      "nb_caracteres": 16406,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000121/edgar3q25ubsgroupil.htm",
+      "nb_caracteres": 144587,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000110/investorpresotext2025.htm",
+      "nb_caracteres": 74081,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525257494/d92145d6k.htm",
+      "nb_caracteres": 19233,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000108/investorpreso20251029.htm",
+      "nb_caracteres": 1599,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000107/edgar3q25ubsgroupcapit.htm",
+      "nb_caracteres": 26532,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000106/edgarq3q25kubsgroupagc.htm",
+      "nb_caracteres": 3739,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/edgar3q25ubsgroup.htm",
+      "nb_caracteres": 423411,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000103/newsrelease6k20251024.htm",
+      "nb_caracteres": 12199,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000099/tbtfpresotext6k202510.htm",
+      "nb_caracteres": 42084,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000097/tbtfpreso6k20250930.htm",
+      "nb_caracteres": 1525,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000096/newsrelease6k20250923.htm",
+      "nb_caracteres": 3991,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000094/shareholdersettlement.htm",
+      "nb_caracteres": 96525,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000092/edgar2q25ubsgrouppil.htm",
+      "nb_caracteres": 269925,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/edgar00significantreg.htm",
+      "nb_caracteres": 14798,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003776/edgar2q25ubsswitzerl.htm",
+      "nb_caracteres": 14039,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000089/newsrelease6k20250804.htm",
+      "nb_caracteres": 4205,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000086/investorpresotext2025.htm",
+      "nb_caracteres": 69829,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000084/investorpreso20250730.htm",
+      "nb_caracteres": 10012,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000083/edgar2q25ubsgroupcap.htm",
+      "nb_caracteres": 23840,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000082/edgar2q256kubsgroupc.htm",
+      "nb_caracteres": 3635,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000081/edgar2q25ubsgroupag.htm",
+      "nb_caracteres": 11520,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/ubs-20250630.htm",
+      "nb_caracteres": 401416,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000071/preso6k20250606.htm",
+      "nb_caracteres": 1419,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000069/newsrelease6k20250606.htm",
+      "nb_caracteres": 17235,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625001899/edgar1q25significan.htm",
+      "nb_caracteres": 13300,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625001898/edgar1q25ubspillar.htm",
+      "nb_caracteres": 151305,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000065/newsrelease6k20250505.htm",
+      "nb_caracteres": 5783,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000055/investorpresotext1q25.htm",
+      "nb_caracteres": 67943,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000054/edgarq1q25kubsgroupagc.htm",
+      "nb_caracteres": 3637,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000053/edgar1q25ubsgroupcap.htm",
+      "nb_caracteres": 23348,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000052/investorpreso20250430.htm",
+      "nb_caracteres": 1596,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000051/edgar1q25ubsgroup.htm",
+      "nb_caracteres": 365328,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000048/aoa6k20250417ubsgroup.htm",
+      "nb_caracteres": 1497,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000045/ubsgroupsustainabilit.htm",
+      "nb_caracteres": 477956,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000042/agminvitation6k2025.htm",
+      "nb_caracteres": 6029,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000041/UBSpillar3_2024ubs.htm",
+      "nb_caracteres": 438313,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000040/ar24ubsswitzerlandags.htm",
+      "nb_caracteres": 112559,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000028/ar246kubsgroupagctr.htm",
+      "nb_caracteres": 3535,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000025/ar24ubsgroupagstandal.htm",
+      "nb_caracteres": 71908,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "nb_caracteres": 1803866,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000015/newsrelease6k20250403.htm",
+      "nb_caracteres": 6531,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000004/6k20250205invpr.htm",
+      "nb_caracteres": 108158,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000003/investorpreso20250204.htm",
+      "nb_caracteres": 1684,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000002/edgar4q24ubsgroupcap.htm",
+      "nb_caracteres": 23668,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000001/edgar4q24ubsgroup.htm",
+      "nb_caracteres": 308309,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000171/edgar3q24ubsgroupp.htm",
+      "nb_caracteres": 139528,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000170/edgar00significantreg.htm",
+      "nb_caracteres": 14039,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000166/investorpreso20241101.htm",
+      "nb_caracteres": 80315,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000165/investorpreso20241101.htm",
+      "nb_caracteres": 80315,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000159/investorpreso20241030.htm",
+      "nb_caracteres": 1567,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000158/edgar3q24ubsgroupcap.htm",
+      "nb_caracteres": 23319,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000157/edgar3q24kubsgroupca.htm",
+      "nb_caracteres": 3898,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/edgar3q24ubsgroup.htm",
+      "nb_caracteres": 446684,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000155/bestofswitzerlandtran.htm",
+      "nb_caracteres": 49149,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000154/bestofswitzerlandpres.htm",
+      "nb_caracteres": 1610,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004276/supplementalsustainab.htm",
+      "nb_caracteres": 44568,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004275/edgarsignificantreg.htm",
+      "nb_caracteres": 12073,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004274/edgarq2q4ubsgrpillar.htm",
+      "nb_caracteres": 280332,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004272/edgarkubsagproforma.htm",
+      "nb_caracteres": 28949,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000147/investorpreso20240815.htm",
+      "nb_caracteres": 75990,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000146/investorpreso20240814.htm",
+      "nb_caracteres": 1574,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000145/edgar2q24ubsgroupcap.htm",
+      "nb_caracteres": 23020,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000144/edgar2q246kubsgrctr.htm",
+      "nb_caracteres": 4021,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000143/edgar2q24ubsgroupsta.htm",
+      "nb_caracteres": 14813,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000142/edgar2q24ubschstand.htm",
+      "nb_caracteres": 13344,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/ubs-20240630.htm",
+      "nb_caracteres": 455395,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000120/newsrelease6k20243105.htm",
+      "nb_caracteres": 6366,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000117/newsrelease6k20243005.htm",
+      "nb_caracteres": 9840,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000112/aoa6k20240513ubsgroup.htm",
+      "nb_caracteres": 1563,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000110/newsrelease6k20241305.htm",
+      "nb_caracteres": 4649,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000108/investorpresot20240508.htm",
+      "nb_caracteres": 79826,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000104/edgarq1q24kubsgroupagc.htm",
+      "nb_caracteres": 3681,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000103/edgar1q24ubsgroupcap.htm",
+      "nb_caracteres": 22924,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000102/edgarq1q24kubsagctr.htm",
+      "nb_caracteres": 4147,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000101/edgar1q24ubsgrouppil.htm",
+      "nb_caracteres": 183664,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000100/investorpreso20240206.htm",
+      "nb_caracteres": 1903,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000098/edgar1q24ubsgroup.htm",
+      "nb_caracteres": 430518,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000057/newsrelease6k20241604.htm",
+      "nb_caracteres": 6212,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000049/ubsgroupagproforma202.htm",
+      "nb_caracteres": 3012,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624001608/agminvitation6k2024.htm",
+      "nb_caracteres": 6108,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624001607/irannotice2024ubsgrou.htm",
+      "nb_caracteres": 977,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000047/edgar1december2023ubs.htm",
+      "nb_caracteres": 491006,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000045/ar236kubsgroupagctr.htm",
+      "nb_caracteres": 3777,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000044/ar23ubsswitzerlandags.htm",
+      "nb_caracteres": 94289,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000042/ar23ubsgroupagstandal.htm",
+      "nb_caracteres": 75374,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000041/ubs-20231231.htm",
+      "nb_caracteres": 1981027,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000156276224000073/sustainabilityreport2.htm",
+      "nb_caracteres": 590017,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/investorpreso20240207.htm",
+      "nb_caracteres": 119525,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000020/edgarq423ubsgroupcap.htm",
+      "nb_caracteres": 22207,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000019/investorpreso20240206.htm",
+      "nb_caracteres": 2007,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/edgarq23ubsgroupag.htm",
+      "nb_caracteres": 347306,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624000374/newsrelease6k20242401.htm",
+      "nb_caracteres": 7446,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000005/newsrelease6k20241201.htm",
+      "nb_caracteres": 5695,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/0001610520-26-000113.txt",
+      "nb_caracteres": 68382,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000112/0001610520-26-000112.txt",
+      "nb_caracteres": 195262,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000111/0001610520-26-000111.txt",
+      "nb_caracteres": 2193510,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000109/0001610520-26-000109.txt",
+      "nb_caracteres": 29850,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000108/0001610520-26-000108.txt",
+      "nb_caracteres": 3945,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000106/0001610520-26-000106.txt",
+      "nb_caracteres": 394235,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000104/0001610520-26-000104.txt",
+      "nb_caracteres": 339617,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000089/0001610520-26-000089.txt",
+      "nb_caracteres": 60074,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000087/0001610520-26-000087.txt",
+      "nb_caracteres": 4255,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000086/0001610520-26-000086.txt",
+      "nb_caracteres": 29313,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000085/0001610520-26-000085.txt",
+      "nb_caracteres": 81189,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000084/0001610520-26-000084.txt",
+      "nb_caracteres": 74297,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000083/0001610520-26-000083.txt",
+      "nb_caracteres": 2107903,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/0001610520-26-000082.txt",
+      "nb_caracteres": 1047756,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 8264456,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000056/0001610520-26-000056.txt",
+      "nb_caracteres": 51991,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/0001610520-26-000053.txt",
+      "nb_caracteres": 70371,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000048/0001610520-26-000048.txt",
+      "nb_caracteres": 203483,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000047/0001610520-26-000047.txt",
+      "nb_caracteres": 4391,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000046/0001610520-26-000046.txt",
+      "nb_caracteres": 28738,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000045/0001610520-26-000045.txt",
+      "nb_caracteres": 2607971,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000044/0001610520-26-000044.txt",
+      "nb_caracteres": 372177,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000043/0001610520-26-000043.txt",
+      "nb_caracteres": 14127,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526133448/0001193125-26-133448.txt",
+      "nb_caracteres": 3904,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526119205/0001193125-26-119205.txt",
+      "nb_caracteres": 3800,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000039/0001610520-26-000039.txt",
+      "nb_caracteres": 2073488,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/0001610520-26-000037.txt",
+      "nb_caracteres": 2601064,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000035/0001610520-26-000035.txt",
+      "nb_caracteres": 495138,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000032/0001610520-26-000032.txt",
+      "nb_caracteres": 4272,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000031/0001610520-26-000031.txt",
+      "nb_caracteres": 798757,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000028/0001610520-26-000028.txt",
+      "nb_caracteres": 633353,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000016/0001610520-26-000016.txt",
+      "nb_caracteres": 11037,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312526059600/0001193125-26-059600.txt",
+      "nb_caracteres": 6693,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "nb_caracteres": 104557,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000012/0001610520-26-000012.txt",
+      "nb_caracteres": 999964,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 3490178,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000010/0001610520-26-000010.txt",
+      "nb_caracteres": 28078,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/0001610520-26-000008.txt",
+      "nb_caracteres": 353856,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000003/0001610520-26-000003.txt",
+      "nb_caracteres": 1474844,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000122/0001610520-25-000122.txt",
+      "nb_caracteres": 7559,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525269585/0001193125-25-269585.txt",
+      "nb_caracteres": 26285,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525266746/0001193125-25-266746.txt",
+      "nb_caracteres": 19329,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000121/0001610520-25-000121.txt",
+      "nb_caracteres": 207093,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000110/0001610520-25-000110.txt",
+      "nb_caracteres": 75446,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000119312525257494/0001193125-25-257494.txt",
+      "nb_caracteres": 22223,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000108/0001610520-25-000108.txt",
+      "nb_caracteres": 2082743,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000107/0001610520-25-000107.txt",
+      "nb_caracteres": 27357,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000106/0001610520-25-000106.txt",
+      "nb_caracteres": 4564,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/0001610520-25-000105.txt",
+      "nb_caracteres": 485907,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000103/0001610520-25-000103.txt",
+      "nb_caracteres": 15192,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000099/0001610520-25-000099.txt",
+      "nb_caracteres": 43449,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000097/0001610520-25-000097.txt",
+      "nb_caracteres": 1519292,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000096/0001610520-25-000096.txt",
+      "nb_caracteres": 6984,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-08-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000094/0001610520-25-000094.txt",
+      "nb_caracteres": 134837,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000092/0001610520-25-000092.txt",
+      "nb_caracteres": 332431,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/0001114446-25-003777.txt",
+      "nb_caracteres": 68097,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003776/0001114446-25-003776.txt",
+      "nb_caracteres": 76545,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000089/0001610520-25-000089.txt",
+      "nb_caracteres": 7198,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000086/0001610520-25-000086.txt",
+      "nb_caracteres": 71194,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000084/0001610520-25-000084.txt",
+      "nb_caracteres": 2537969,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000083/0001610520-25-000083.txt",
+      "nb_caracteres": 24665,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000082/0001610520-25-000082.txt",
+      "nb_caracteres": 4460,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000081/0001610520-25-000081.txt",
+      "nb_caracteres": 74024,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/0001610520-25-000080.txt",
+      "nb_caracteres": 1039854,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 9074927,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000071/0001610520-25-000071.txt",
+      "nb_caracteres": 629313,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000069/0001610520-25-000069.txt",
+      "nb_caracteres": 20228,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625001899/0001114446-25-001899.txt",
+      "nb_caracteres": 66597,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625001898/0001114446-25-001898.txt",
+      "nb_caracteres": 211271,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000065/0001610520-25-000065.txt",
+      "nb_caracteres": 8774,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000055/0001610520-25-000055.txt",
+      "nb_caracteres": 68767,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000054/0001610520-25-000054.txt",
+      "nb_caracteres": 4461,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000053/0001610520-25-000053.txt",
+      "nb_caracteres": 24172,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000052/0001610520-25-000052.txt",
+      "nb_caracteres": 2080790,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000051/0001610520-25-000051.txt",
+      "nb_caracteres": 418615,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000048/0001610520-25-000048.txt",
+      "nb_caracteres": 999944,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 7378306,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000045/0001610520-25-000045.txt",
+      "nb_caracteres": 999983,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 3885834,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000042/0001610520-25-000042.txt",
+      "nb_caracteres": 2517490,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000041/0001610520-25-000041.txt",
+      "nb_caracteres": 771518,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000040/0001610520-25-000040.txt",
+      "nb_caracteres": 896811,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000028/0001610520-25-000028.txt",
+      "nb_caracteres": 4366,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000025/0001610520-25-000025.txt",
+      "nb_caracteres": 641755,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000015/0001610520-25-000015.txt",
+      "nb_caracteres": 9536,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000004/0001610520-25-000004.txt",
+      "nb_caracteres": 109535,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000003/0001610520-25-000003.txt",
+      "nb_caracteres": 999939,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 3347521,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000002/0001610520-25-000002.txt",
+      "nb_caracteres": 24499,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000001/0001610520-25-000001.txt",
+      "nb_caracteres": 361610,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000171/0001610520-24-000171.txt",
+      "nb_caracteres": 192431,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000170/0001610520-24-000170.txt",
+      "nb_caracteres": 67352,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000166/0001610520-24-000166.txt",
+      "nb_caracteres": 81694,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000165/0001610520-24-000165.txt",
+      "nb_caracteres": 81694,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000159/0001610520-24-000159.txt",
+      "nb_caracteres": 2057778,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000158/0001610520-24-000158.txt",
+      "nb_caracteres": 24151,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000157/0001610520-24-000157.txt",
+      "nb_caracteres": 4730,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/0001610520-24-000156.txt",
+      "nb_caracteres": 499989,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000155/0001610520-24-000155.txt",
+      "nb_caracteres": 50528,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000154/0001610520-24-000154.txt",
+      "nb_caracteres": 1507866,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004276/0001114446-24-004276.txt",
+      "nb_caracteres": 1125556,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004275/0001114446-24-004275.txt",
+      "nb_caracteres": 65386,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004274/0001114446-24-004274.txt",
+      "nb_caracteres": 450178,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624004272/0001114446-24-004272.txt",
+      "nb_caracteres": 198371,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000147/0001610520-24-000147.txt",
+      "nb_caracteres": 77369,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000146/0001610520-24-000146.txt",
+      "nb_caracteres": 2472126,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000145/0001610520-24-000145.txt",
+      "nb_caracteres": 23852,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000144/0001610520-24-000144.txt",
+      "nb_caracteres": 4853,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000143/0001610520-24-000143.txt",
+      "nb_caracteres": 65411,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000142/0001610520-24-000142.txt",
+      "nb_caracteres": 63944,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/0001610520-24-000141.txt",
+      "nb_caracteres": 1079713,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 6132330,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000120/0001610520-24-000120.txt",
+      "nb_caracteres": 9373,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000117/0001610520-24-000117.txt",
+      "nb_caracteres": 12847,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000112/0001610520-24-000112.txt",
+      "nb_caracteres": 999950,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 7368538,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000110/0001610520-24-000110.txt",
+      "nb_caracteres": 7108,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000108/0001610520-24-000108.txt",
+      "nb_caracteres": 81959,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000104/0001610520-24-000104.txt",
+      "nb_caracteres": 4512,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000103/0001610520-24-000103.txt",
+      "nb_caracteres": 23755,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000102/0001610520-24-000102.txt",
+      "nb_caracteres": 4978,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000101/0001610520-24-000101.txt",
+      "nb_caracteres": 237733,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000100/0001610520-24-000100.txt",
+      "nb_caracteres": 2140651,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000098/0001610520-24-000098.txt",
+      "nb_caracteres": 484577,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000057/0001610520-24-000057.txt",
+      "nb_caracteres": 907575,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000049/exhibit991.htm",
+      "nb_caracteres": 18434,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624001608/0001114446-24-001608.txt",
+      "nb_caracteres": 1599723,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624001607/0001114446-24-001607.txt",
+      "nb_caracteres": 1808,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000047/0001610520-24-000047.txt",
+      "nb_caracteres": 905615,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000045/0001610520-24-000045.txt",
+      "nb_caracteres": 4608,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000044/0001610520-24-000044.txt",
+      "nb_caracteres": 394008,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000042/0001610520-24-000042.txt",
+      "nb_caracteres": 334340,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000156276224000073/0001562762-24-000073.txt",
+      "nb_caracteres": 999964,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 4895809,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/0001610520-24-000026.txt",
+      "nb_caracteres": 121658,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000020/0001610520-24-000020.txt",
+      "nb_caracteres": 23038,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000019/0001610520-24-000019.txt",
+      "nb_caracteres": 999987,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": true,
+      "nb_caracteres_convertis": 3362895,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/0001610520-24-000018.txt",
+      "nb_caracteres": 401363,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000111444624000374/0001114446-24-000374.txt",
+      "nb_caracteres": 10451,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000005/0001610520-24-000005.txt",
+      "nb_caracteres": 8700,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d129-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/investorpreso20240207.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "<70% cost/income ratio by end-2026",
+      "contexte_regles": "<70% cost/income ratio by end-2026",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": null,
+        "valeur_max": 70,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "<70% cost/income ratio by end-2026",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "ratio_cout_revenu",
+        "valeur_min": null,
+        "valeur_max": 70,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 39963,
+      "remplace_par": "2026-02-04, d37-c1",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-02-04, d37-c1)"
+    },
+    {
+      "id": "d37-c1",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost / income ratio of around 65% in 2028;",
+      "contexte_regles": "reported cost / income ratio of around 65% in 2028;",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 65,
+        "valeur_max": 65,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "cost / income ratio of around 65% in 2028;",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "ratio_cout_revenu",
+        "valeur_min": 65,
+        "valeur_max": 65,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 15253,
+      "remplace_par": "2026-03-09, d31-c4",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-03-09, d31-c4)"
+    },
+    {
+      "id": "d86-c1",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000001/edgar4q24ubsgroup.htm",
+      "metrique": "roe",
+      "extrait": "RoCET1 of around 18% in 2028.",
+      "contexte_regles": "RoCET1 of around 18% in 2028.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 18,
+        "valeur_max": 18,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "RoCET1 of around 18% in 2028. Our targets and ambitions are based",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "roe",
+        "valeur_min": 18,
+        "valeur_max": 18,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 15858
+    },
+    {
+      "id": "d31-c2",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+      "contexte_regles": "and assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 14024
+    },
+    {
+      "id": "d31-c3",
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+      "contexte_regles": "and assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 67,
+        "valeur_max": 67,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "assuming a CET1 capital ratio of around 14%) and a reported cost / income ratio of around 67% in 2028.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 14023
+    },
+    {
+      "id": "d31-c4",
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "of net new assets per annum from 2028 and a reported cost / income ratio of around 68%;",
+      "contexte_regles": "assets by the end of 2028, more than USD 200bn of net new assets per annum from 2028 and a reported cost / income ratio of around 68%;",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 68,
+        "valeur_max": 68,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "of net new assets per annum from 2028 and a reported cost / income ratio of around 68%;",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "ratio_cout_revenu",
+        "valeur_min": 68,
+        "valeur_max": 68,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 68,
+        "valeur_max": 68,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028
+      },
+      "groupe": null,
+      "duree_ms": 16524
+    },
+    {
+      "id": "d34-c4",
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "And then secondly, on the slide where you talk about the through-the-cycle revenues over RWA, is the 10%, is",
+      "contexte_regles": "And then secondly, on the slide where you talk about the through-the-cycle revenues over RWA, is the 10%, is",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "through-the-cycle"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "And then secondly, on the slide where you talk about the through-the-cycle revenues over RWA, is the 10%, is",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 16265
+    },
+    {
+      "id": "d37-c2",
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "a reported cost / income ratio of around 48% in 2028 and a reported return",
+      "contexte_regles": "for Personal & Corporate Banking, a reported cost / income ratio of around 48% in 2028 and a reported return",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 48,
+        "valeur_max": 48,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "a reported cost / income ratio of around 48% in 2028 and a reported return",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 16810
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/0001610520-24-000026.txt",
+      "metrique": "ratio_cout_revenu",
+      "valeurs": {
+        "valeur_min": null,
+        "valeur_max": 70,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/0001610520-26-000008.txt",
+      "metrique": "ratio_cout_revenu",
+      "valeurs": {
+        "valeur_min": 65,
+        "valeur_max": 65,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000001/0001610520-25-000001.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 18,
+        "valeur_max": 18,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "through-the-cycle"
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/0001610520-26-000008.txt",
+      "metrique": "ratio_cout_revenu",
+      "valeurs": {
+        "valeur_min": 48,
+        "valeur_max": 48,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/edgarq23ubsgroupag.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 18,
+        "valeur_max": 18,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/0001610520-24-000018.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 18,
+        "valeur_max": 18,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/investorpresotext2026.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "And we remain on track to achieve our exit rate cost/income ratio target of less than 70%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/investorpresotext2026.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "So could we expect that actually a 20% PBT margin is probably something"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/ubs-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "other revenues of CHF 38m in the first half of 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/ubs-20260630.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "USD 158m increase in net interest income, primarily driven by higher loan volumes, and by higher deposit margins"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/ubs-20260630.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "revenues of USD 323m,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/ubs-20260630.htm",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "reflecting a net profit of USD 2,800m and"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/investorpresotext2026.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "capital and a 70% cost-income ratio keeping us on track to achieve our 2026 financial objectives."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/investorpresotext2026.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Second question, the PBT target excluding the US in terms of margin is to be above 40%, and Asia is a standout,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000043/newsrelease6k20260422.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "its target of achieving an underlying return on CET1 capital of around 15% and an underlying cost/income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/ubsgroupsustainabilit.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "scope includes corporate borrowers where more than 25% of their revenues are derived from in-scope activities (except for coal, which is 5%)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/ubsgroupsustainabilit.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "scope includes corporate borrowers where more than 25% of their revenues are derived from in-scope activities (except for coal, which is 5%)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "raison": "année absente du texte",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost / income ratio of less than 70% (exit rate)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "an expected growth rate of 7% per"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "(weighted 50%) and RoCET1 (weighted"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "raison": "question/transcription",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost/income ratio of 67% are targets, are they not?"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "a cost/income ratio when we report in 2027 below 70%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "with an ambition to realize around 3% net new money growth through the"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "contributes to the 18% return on CET1."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/investorpresotext4q25.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "less than 50% cost/income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "The revenues included a gain of USD 102m from"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "a net profit of USD 1,199m and other comprehensive"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/edgar3q25ubsgroup.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/edgar3q25ubsgroup.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/edgar00significantreg.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/edgar00significantreg.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/ubs-20250630.htm",
+      "raison": "année absente du texte",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost / income ratio of less than 70%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/ubs-20250630.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "operating expenses USD 739m of integration-related expenses and PPA effects and excluding from total revenues"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000069/newsrelease6k20250606.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost/income ratio of <70% by the end of 2026 (both on an exit"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000055/investorpresotext1q25.htm",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "question is the 50% cost to income ratio target"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "exit rate gross cost savings of around USD 13bn by the end of 2026, compared"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Additionally, we expect up to USD 1bn of funding cost savings"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "To date, captured almost 60% of our targeted USD 13bn gross cost savings."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "To date, captured almost 60% of our targeted USD 13bn gross cost savings."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000023/ubs-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "(weighted 50%) and RoCET1 (weighted"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000004/6k20250205invpr.htm",
+      "raison": "question/transcription",
+      "metrique": "marge",
+      "extrait": "15% PBT margin in 2027, you know, what is the kind of plan or"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/edgar3q24ubsgroup.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "The Group had a net income tax expense of USD 502m"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/edgar3q24ubsgroup.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "a net profit of USD 1,425m and other comprehensive income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000147/investorpreso20240815.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "You're now 55% guiding by end of 2024 of the total cost saving target of next"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/ubs-20240630.htm",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "The Group had a net income tax expense of USD 293m"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/ubs-20240630.htm",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "reflecting a net profit of USD 1,136m and other comprehensive income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000041/ubs-20231231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Global growth slowed only slightly, to 3.2%, in 2023, down from 3.4% in 2022."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000041/ubs-20231231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "Global growth slowed only slightly, to 3.2%, in 2023, down from 3.4% in 2022."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000041/ubs-20231231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "GDP growth slowed to 0.1% in 2023,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/investorpreso20240207.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "also around 4 billion in light of the zero revenue guidance I offered earlier."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/edgarq23ubsgroupag.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "1 capital (RoCET1) of around 15% (exit rate);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/edgarq23ubsgroupag.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "exit rate gross cost savings of approximately USD 13bn"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/edgarq23ubsgroupag.htm",
+      "raison": "année absente du texte",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "underlying cost / income ratio of less than 70%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/0001610520-26-000113.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "And we remain on track to achieve our exit rate cost/income ratio target of less than 70%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000113/0001610520-26-000113.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "So could we expect that actually a 20% PBT margin is probably something"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000083/0001610520-26-000083.txt",
+      "raison": "question/transcription",
+      "metrique": "bpa",
+      "extrait": "M[W48H]%4\"\\EM)9;U1$AF59$,BN00Y;Y68\\8/KGBDO?#,=I%);V_A^*\\T9+SS M?[)A$2)(IB4;E1BJ XU&=8&9E5!\\L3*QDQ\\OW7 ''&.A .KE=D3 3C/)'3 MK^'>I*RM7@FU#2HA!$WF&XMI2C$*0JRHS9^@!_*N;N_!X%N]W9:=$FK2WER\\ MUP)-DLD+F4A#(#N\"L\"@Q_#D''% '7W5[':SVD4BN6NIO)0J.AV,_/MA#2P6J M6TUS(A \\\\/6]KI?AU=&Q/*S6I$\" %K>1-_[IF7E MF4>OM3[N'5-;749KCP_/!\"T-NGV2XN(2]TJ2,TB?([* 5.!N;#9P F.:MUYV_AFZFT6\\@L= .EPS7DLD5F)H MU*(UFT>?D8JF7/13WSZUJ7?A:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000083/0001610520-26-000083.txt",
+      "raison": "question/transcription",
+      "metrique": "bpa",
+      "extrait": "M[W48H]%4\"\\EM)9;U1$AF59$,BN00Y;Y68\\8/KGBDO?#,=I%);V_A^*\\T9+SS M?[)A$2)(IB4;E1BJ XU&=8&9E5!\\L3*QDQ\\OW7 ''&.A .KE=D3 3C/)'3 MK^'>I*RM7@FU#2HA!$WF&XMI2C$*0JRHS9^@!_*N;N_!X%N]W9:=$FK2WER\\ MUP)-DLD+F4A#(#N\"L\"@Q_#D''% '7W5[':SVD4BN6NIO)0J.AV,_/MA#2P6J M6TUS(A \\\\/6]KI?AU=&Q/*S6I$\" %K>1-_[IF7E MF4>OM3[N'5-;749KCP_/!\"T-NGV2XN(2]TJ2,TB?([* 5.!N;#9P F.:MUYV_AFZFT6\\@L= .EPS7DLD5F)H MU*(UFT>?D8JF7/13WSZUJ7?A:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/0001610520-26-000082.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "other revenues of CHF 38m in the first half of 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/0001610520-26-000082.txt",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "USD 158m increase in net interest income, primarily driven by higher loan volumes, and by higher deposit margins"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/0001610520-26-000082.txt",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "revenues of USD 323m,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000082/0001610520-26-000082.txt",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "reflecting a net profit of USD 2,800m and"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/0001610520-26-000053.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "capital and a 70% cost-income ratio keeping us on track to achieve our 2026 financial objectives."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000053/0001610520-26-000053.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Second question, the PBT target excluding the US in terms of margin is to be above 40%, and Asia is a standout,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000045/0001610520-26-000045.txt",
+      "raison": "année absente du texte",
+      "metrique": "roe",
+      "extrait": "M(Y!..P&!U). !ZFN-TGPSJ5SX#\\075ROE^(O$MM-++YI(,!>,K#\"3M!"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000043/0001610520-26-000043.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "its target of achieving an underlying return on CET1 capital of around 15% and an underlying cost/income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/0001610520-26-000037.txt",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "scope includes corporate borrowers where more than 25% of their revenues are derived from in-scope activities (except for coal, which is 5%)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000037/0001610520-26-000037.txt",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "scope includes corporate borrowers where more than 25% of their revenues are derived from in-scope activities (except for coal, which is 5%)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "raison": "question/transcription",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost/income ratio of 67% are targets, are they not?"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "a cost/income ratio when we report in 2027 below 70%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "with an ambition to realize around 3% net new money growth through the"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "contributes to the 18% return on CET1."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000014/0001610520-26-000014.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "less than 50% cost/income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/0001610520-26-000008.txt",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "The revenues included a gain of USD 102m from"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/0001610520-26-000008.txt",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "a net profit of USD 1,199m and other comprehensive"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/0001610520-25-000105.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000105/0001610520-25-000105.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000097/0001610520-25-000097.txt",
+      "raison": "question/transcription",
+      "metrique": "fcf",
+      "extrait": "M [O+BSE!^6#R+0Q2+'DX61R[;^HZ!1G)QSP[4K349FCF MTR_AM9E!5A ZA9=F-[3R M12%ASP 8\\ 5%Y.G^5/CC[\\@ DR^;YGFNK?=QC$:)_[)G\\:KZA8:F]T;K2]1M[65D6-EN;4 MSQLH+'.%=\"#\\W!W8QG(.056/1O*%P%O)PTULD'FC;Y@92Y\\S.,;B9,],9'3' M%5)=$U2]MY/M^JVS7 &(&MK1HHQ\\R/B13(Q $KG5EG6ZO+\"7[3 R2O+8&1XY#$$S 3)^Z3(#;,, 7 0, $NB7!D-K!"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000097/0001610520-25-000097.txt",
+      "raison": "question/transcription",
+      "metrique": "fcf",
+      "extrait": "M [O+BSE!^6#R+0Q2+'DX61R[;^HZ!1G)QSP[4K349FCF MTR_AM9E!5A ZA9=F-[3R M12%ASP 8\\ 5%Y.G^5/CC[\\@ DR^;YGFNK?=QC$:)_[)G\\:KZA8:F]T;K2]1M[65D6-EN;4 MSQLH+'.%=\"#\\W!W8QG(.056/1O*%P%O)PTULD'FC;Y@92Y\\S.,;B9,],9'3' M%5)=$U2]MY/M^JVS7 &(&MK1HHQ\\R/B13(Q $KG5EG6ZO+\"7[3 R2O+8&1XY#$$S 3)^Z3(#;,, 7 0, $NB7!D-K!"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000097/0001610520-25-000097.txt",
+      "raison": "question/transcription",
+      "metrique": "fcf",
+      "extrait": "M [O+BSE!^6#R+0Q2+'DX61R[;^HZ!1G)QSP[4K349FCF MTR_AM9E!5A ZA9=F-[3R M12%ASP 8\\ 5%Y.G^5/CC[\\@ DR^;YGFNK?=QC$:)_[)G\\:KZA8:F]T;K2]1M[65D6-EN;4 MSQLH+'.%=\"#\\W!W8QG(.056/1O*%P%O)PTULD'FC;Y@92Y\\S.,;B9,],9'3' M%5)=$U2]MY/M^JVS7 &(&MK1HHQ\\R/B13(Q $KG5EG6ZO+\"7[3 R2O+8&1XY#$$S 3)^Z3(#;,, 7 0, $NB7!D-K!"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/0001114446-25-003777.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000111444625003777/0001114446-25-003777.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "share of the net profits of USD 368m (CHF 292m) for"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/0001610520-25-000080.txt",
+      "raison": "année absente du texte",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost / income ratio of less than 70%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000080/0001610520-25-000080.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "operating expenses USD 739m of integration-related expenses and PPA effects and excluding from total revenues"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000069/0001610520-25-000069.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost/income ratio of <70% by the end of 2026 (both on an exit"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000055/0001610520-25-000055.txt",
+      "raison": "horizon court",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "question is the 50% cost to income ratio target"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000004/0001610520-25-000004.txt",
+      "raison": "question/transcription",
+      "metrique": "marge",
+      "extrait": "15% PBT margin in 2027, you know, what is the kind of plan or"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/0001610520-24-000156.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "The Group had a net income tax expense of USD 502m"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000156/0001610520-24-000156.txt",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "a net profit of USD 1,425m and other comprehensive income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000147/0001610520-24-000147.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "You're now 55% guiding by end of 2024 of the total cost saving target of next"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/0001610520-24-000141.txt",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "The Group had a net income tax expense of USD 293m"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000141/0001610520-24-000141.txt",
+      "raison": "année absente du texte",
+      "metrique": "resultat_net",
+      "extrait": "reflecting a net profit of USD 1,136m and other comprehensive income"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000026/0001610520-24-000026.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "also around 4 billion in light of the zero revenue guidance I offered earlier."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/0001610520-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "1 capital (RoCET1) of around 15% (exit rate);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/0001610520-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "exit rate gross cost savings of approximately USD 13bn"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1610520/000161052024000018/0001610520-24-000018.txt",
+      "raison": "année absente du texte",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "underlying cost / income ratio of less than 70%"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "d129-c1",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-02-04, d37-c1",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "<70% cost/income ratio by end-2026"
+    },
+    {
+      "id": "d37-c1",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-03-09, d31-c4",
+      "metrique": "ratio_cout_revenu",
+      "extrait": "cost / income ratio of around 65% in 2028;"
+    }
+  ],
+  "stats": {
+    "documents_lus": 265,
+    "candidats_trouves": 15,
+    "candidats_envoyes": 8,
+    "candidats_exclus": 89
+  },
+  "notes": [
+    "Texte plafonné (PIECE 2026-07-29 0001610520-26-000082.txt) : 8264456 -> 1047756 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2026-02-04 0001610520-26-000012.txt) : 3490178 -> 999964 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2025-07-30 0001610520-25-000080.txt) : 9074927 -> 1039854 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2025-04-17 0001610520-25-000048.txt) : 7378306 -> 999944 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2025-03-17 0001610520-25-000045.txt) : 3885834 -> 999983 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2025-02-04 0001610520-25-000003.txt) : 3347521 -> 999939 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2024-08-14 0001610520-24-000141.txt) : 6132330 -> 1079713 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2024-05-13 0001610520-24-000112.txt) : 7368538 -> 999950 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2024-03-28 0001562762-24-000073.txt) : 4895809 -> 999964 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2024-02-06 0001610520-24-000019.txt) : 3362895 -> 999987 caractères (début + passages d’objectifs conservés).",
+    "2 objectif(s) remplacé(s) par une version plus récente."
+  ],
+  "interruption": null,
+  "duree_ms": 256570
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "symbole": "UBS",
+  "genere_le": "2026-12-17T19:51:09Z",
+  "objectifs": [
+    {
+      "metrique": "roe",
+      "valeur_min": 18,
+      "valeur_max": 18,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000001/edgar4q24ubsgroup.htm"
+      },
+      "extrait": "RoCET1 of around 18% in 2028."
+    },
+    {
+      "metrique": "ratio_cout_revenu",
+      "valeur_min": 68,
+      "valeur_max": 68,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2026-03-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052026000023/ubs-20251231.htm"
+      },
+      "extrait": "of net new assets per annum from 2028 and a reported cost / income ratio of around 68%;"
+    }
+  ]
+}

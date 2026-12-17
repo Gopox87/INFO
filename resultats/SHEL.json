@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "symbole": "SHEL",
+  "genere_le": "2026-12-17T20:10:00Z",
+  "objectifs": [
+    {
+      "metrique": "fcf_par_action",
+      "valeur_min": 10,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm"
+      },
+      "extrait": "We are on track to achieve our target to grow normalised free cash flow per share* by more than 10% per year [C] through to 2030, underpinned by the growth we expect from our Integrated Gas and LNG, Upstream and Marketing businesses, as well as the steps we are taking to turn around underperforming capital investment."
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 20,
+      "valeur_max": 22,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm"
+      },
+      "extrait": "More value At Capital Markets Day 2025, we set out a financial framework that will support us in delivering more value. We are driving improvements in free cash flow generation through disciplined capital allocation, the optimisation of our portfolio, cost efficiency and improved operational performance, including measures such as increasing asset availability and utilisation. This will support u…"
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 40,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm"
+      },
+      "extrait": "More value At Capital Markets Day 2025, we set out a financial framework that will support us in delivering more value. We are driving improvements in free cash flow generation through disciplined capital allocation, the optimisation of our portfolio, cost efficiency and improved operational performance, including measures such as increasing asset availability and utilisation. This will support u…"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm"
+      },
+      "extrait": "More value At Capital Markets Day 2025, we set out a financial framework that will support us in delivering more value. We are driving improvements in free cash flow generation through disciplined capital allocation, the optimisation of our portfolio, cost efficiency and improved operational performance, including measures such as increasing asset availability and utilisation. This will support u…"
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 40,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017027/shellannualreportandacco.htm"
+      },
+      "extrait": "Capital Markets Day 2025 presented an update to our financial targets. We are focused on driving performance, enhancing capital efficiency and unlocking value across our portfolio. Financial discipline and strategic focus Our strengthened financial framework positions us to drive long-term value creation, with disciplined capital allocation and a commitment to deliver resilient returns through th…"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 3,
+      "valeur_max": 3,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-03-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000026/shel-20231231.htm"
+      },
+      "extrait": "The IMF projects global growth to be around 3% over the medium term (2024-2028) — below the historical average of 3.8% over the past two decades."
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 40,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "horizon": "through the cycle",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-04-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326002729/f6k_042726.htm"
+      },
+      "extrait": "Our shareholder distribution policy remains unchanged, with distributions of 40-50% of CFFO through the cycle via our 4% progressive annual dividend growth and buybacks."
+    }
+  ]
+}

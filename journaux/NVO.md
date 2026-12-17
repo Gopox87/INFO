@@ -1,0 +1,1273 @@
+# Journal NVO
+
+Démarré le 2026-12-17T19:46:33.184Z — durée 255424 ms
+
+## Notes
+
+- Texte plafonné (PIECE 2024-02-22 0001171843-24-000903.txt) : 3620473 -> 999948 caractères (début + passages d’objectifs conservés).
+
+Documents lus : 444 sur 447 — candidats trouvés : 2 — envoyés au juge : 1
+
+## Documents trouvés (tous examinés) (447)
+
+- 6-K — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm — 0 candidat(s)
+- 6-K — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm — 0 candidat(s)
+- 6-K — 2026-12-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/f6k_120226.htm — 0 candidat(s)
+- 6-K — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/f6k_113026.htm — 0 candidat(s)
+- 6-K — 2026-11-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007637/f6k_112326.htm — 0 candidat(s)
+- 6-K — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007470/f6k_111626.htm — 0 candidat(s)
+- 6-K — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007260/f6k_110926.htm — 0 candidat(s)
+- 6-K — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007156/f6k_110526.htm — 0 candidat(s)
+- 6-K — 2026-11-04 — https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm — 0 candidat(s)
+- 6-K — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007060/f6k_110326.htm — 0 candidat(s)
+- 6-K — 2026-10-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006813/f6k_102626.htm — 0 candidat(s)
+- 6-K — 2026-10-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006685/f6k_101926.htm — 0 candidat(s)
+- 6-K — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006585/f6k_101226.htm — 0 candidat(s)
+- 6-K — 2026-10-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006440/f6k_100526.htm — 0 candidat(s)
+- 6-K — 2026-10-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006374/f6k_100226.htm — 0 candidat(s)
+- 6-K — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006248/f6k_092826.htm — 0 candidat(s)
+- 6-K — 2026-09-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006128/f6k_092126.htm — 0 candidat(s)
+- 6-K — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006088/f6k_091726.htm — 0 candidat(s)
+- 6-K — 2026-09-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006038/f6k_091426.htm — 0 candidat(s)
+- 6-K — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005925/f6k_090726.htm — 0 candidat(s)
+- 6-K — 2026-08-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005795/f6k_083126.htm — 0 candidat(s)
+- 6-K — 2026-08-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005715/f6k_082426.htm — 0 candidat(s)
+- 6-K — 2026-08-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005599/f6k_081726.htm — 0 candidat(s)
+- 6-K — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005376/f6k_081026.htm — 0 candidat(s)
+- 6-K — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005375/f6k_080626.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000023/caq22026.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005184/f6k_080426.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005172/f6k_080426.htm — 0 candidat(s)
+- 6-K — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-07-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004880/f6k_072726.htm — 0 candidat(s)
+- 6-K — 2026-07-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004788/f6k_072026.htm — 0 candidat(s)
+- 6-K — 2026-07-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004596/f6k_071326.htm — 0 candidat(s)
+- 6-K — 2026-07-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004469/f6k_070626.htm — 0 candidat(s)
+- 6-K — 2026-06-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004353/f6k_062926.htm — 0 candidat(s)
+- 6-K — 2026-06-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004275/f6k_062226.htm — 0 candidat(s)
+- 6-K — 2026-06-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004116/f6k_061526.htm — 0 candidat(s)
+- 6-K — 2026-06-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003963/f6k_060826.htm — 0 candidat(s)
+- 6-K — 2026-06-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003822/f6k_060126.htm — 0 candidat(s)
+- 6-K — 2026-05-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003710/f6k_052626.htm — 0 candidat(s)
+- 6-K — 2026-05-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003645/f6k_052226.htm — 0 candidat(s)
+- 6-K — 2026-05-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003634/f6k_052226.htm — 0 candidat(s)
+- 6-K — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003506/f6k_051826.htm — 0 candidat(s)
+- 6-K — 2026-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003349/f6k_051226.htm — 0 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000018/caq12026.htm — 0 candidat(s)
+- 6-K — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003010/f6k_050526.htm — 0 candidat(s)
+- 6-K — 2026-04-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002719/f6k_042726.htm — 0 candidat(s)
+- 6-K — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002554/f6k_042026.htm — 0 candidat(s)
+- 6-K — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002549/f6k_042026.htm — 0 candidat(s)
+- 6-K — 2026-04-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002394/f6k_041326.htm — 0 candidat(s)
+- 6-K — 2026-04-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002279/f6k_040726.htm — 0 candidat(s)
+- 6-K — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002013/f6k_033026.htm — 0 candidat(s)
+- 6-K — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001967/f6k_032726.htm — 0 candidat(s)
+- 6-K — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001959/f6k_032626.htm — 0 candidat(s)
+- 6-K — 2026-03-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001932/f6k_032626.htm — 0 candidat(s)
+- 6-K — 2026-03-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001842/f6k_032326.htm — 0 candidat(s)
+- 6-K — 2026-03-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001813/f6k_031926.htm — 0 candidat(s)
+- 6-K — 2026-03-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001613/f6k_031626.htm — 0 candidat(s)
+- 6-K — 2026-03-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001400/f6k_030926.htm — 0 candidat(s)
+- 6-K — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001236/f6k_030226.htm — 0 candidat(s)
+- 6-K — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001224/f6k_030226.htm — 0 candidat(s)
+- 6-K — 2026-02-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001001/f6k_022326.htm — 0 candidat(s)
+- 6-K — 2026-02-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000996/f6k_022326.htm — 0 candidat(s)
+- 6-K — 2026-02-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000959/f6k_022026.htm — 0 candidat(s)
+- 6-K — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000834/f6k_021626.htm — 0 candidat(s)
+- 6-K — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000749/f6k_021126.htm — 0 candidat(s)
+- 6-K — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000718/f6k_021026.htm — 0 candidat(s)
+- 6-K — 2026-02-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000691/f6k_020926.htm — 0 candidat(s)
+- 6-K — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000652/f6k_020426.htm — 0 candidat(s)
+- 6-K — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000651/f6k_020426.htm — 0 candidat(s)
+- 6-K — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000650/f6k_020426.htm — 0 candidat(s)
+- 20-F — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000012/nvo-20251231.htm — 0 candidat(s)
+- 6-K — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000009/novonordisk_remuneration.htm — 0 candidat(s)
+- 6-K — 2026-02-03 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000006/caq42025.htm — 0 candidat(s)
+- 6-K — 2026-02-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000596/f6k_020326.htm — 0 candidat(s)
+- 6-K — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000557/f6k_020226.htm — 0 candidat(s)
+- 6-K — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000549/f6k_020226.htm — 0 candidat(s)
+- 6-K — 2025-12-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184325008080/f6k_122225.htm — 0 candidat(s)
+- 6-K — 2025-11-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007566/f6k_112525.htm — 0 candidat(s)
+- 6-K — 2025-11-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007519/f6k_112425.htm — 0 candidat(s)
+- 6-K — 2025-11-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007383/f6k_111725.htm — 0 candidat(s)
+- 6-K — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007325/f6k_111425.htm — 0 candidat(s)
+- 6-K — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007307/f6k_111325.htm — 0 candidat(s)
+- 6-K — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007200/f6k_111125.htm — 0 candidat(s)
+- 6-K — 2025-11-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007120/f6k_110625.htm — 0 candidat(s)
+- 6-K — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm — 0 candidat(s)
+- 6-K — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006795/f6k_103025.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006551/f6k_102125.htm — 0 candidat(s)
+- 6-K — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006550/f6k_102125.htm — 0 candidat(s)
+- 6-K — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006370/f6k_100925.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005809/f6k_091025.htm — 0 candidat(s)
+- 6-K — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005478/f6k_081925.htm — 0 candidat(s)
+- 6-K — 2025-08-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005454/f6k_081525.htm — 0 candidat(s)
+- 6-K — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005391/f6k_081225.htm — 0 candidat(s)
+- 6-K — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005210/f6k_080825.htm — 0 candidat(s)
+- 6-K — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005208/f6k_080725.htm — 0 candidat(s)
+- 6-K — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/353278/000162828025038087/caq22025.htm — 0 candidat(s)
+- 6-K — 2025-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004986/f6k_080425.htm — 0 candidat(s)
+- 6-K — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004761/f6k_072925.htm — 0 candidat(s)
+- 6-K — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004760/f6k_072925.htm — 0 candidat(s)
+- 6-K — 2025-06-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003877/f6k_061225.htm — 0 candidat(s)
+- 6-K — 2025-05-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003274/f6k_051625.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003007/f6k_050925.htm — 0 candidat(s)
+- 6-K — 2025-05-07 — https://www.sec.gov/Archives/edgar/data/353278/000162828025022877/caq12025.htm — 0 candidat(s)
+- 6-K — 2025-04-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001981/f6k_040325.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001822/f6k_032725.htm — 0 candidat(s)
+- 6-K — 2025-03-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001350/f6k_031025.htm — 0 candidat(s)
+- 6-K — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001113/f6k_022725.htm — 0 candidat(s)
+- 6-K — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000689/f6k_020725.htm — 0 candidat(s)
+- 6-K — 2025-02-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000664/f6k_020625.htm — 0 candidat(s)
+- 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003924/caq42024.htm — 0 candidat(s)
+- 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003923/irannotice2024.htm — 0 candidat(s)
+- 20-F — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003920/nvo-20241231.htm — 0 candidat(s)
+- 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003906/novonordiskremunerationr.htm — 1 candidat(s)
+- 6-K — 2025-02-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000599/f6k_020425.htm — 0 candidat(s)
+- 6-K — 2025-01-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000429/f6k_012725.htm — 0 candidat(s)
+- 6-K — 2025-01-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000397/f6k_012425.htm — 0 candidat(s)
+- 6-K — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000328/f6k_012025.htm — 0 candidat(s)
+- 6-K — 2025-01-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000305/f6k_011725.htm — 0 candidat(s)
+- 6-K — 2025-01-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000262/f6k_011325.htm — 0 candidat(s)
+- 6-K — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324007024/f6k_122024.htm — 0 candidat(s)
+- 6-K — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324007023/f6k_122024.htm — 0 candidat(s)
+- 6-K — 2024-12-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006991/f6k_121824.htm — 0 candidat(s)
+- 6-K — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006956/f6k_121624.htm — 0 candidat(s)
+- 6-K — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006955/f6k_121424.htm — 0 candidat(s)
+- 6-K — 2024-12-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006920/f6k_121224.htm — 0 candidat(s)
+- 6-K — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006813/f6k_120924.htm — 0 candidat(s)
+- 6-K — 2024-12-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006787/f6k_120624.htm — 0 candidat(s)
+- 6-K — 2024-12-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006645/f6k_120224.htm — 0 candidat(s)
+- 6-K — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006549/f6k_112524.htm — 0 candidat(s)
+- 6-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006444/f6k_111924.htm — 0 candidat(s)
+- 6-K — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006420/f6k_111824.htm — 0 candidat(s)
+- 6-K — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006354/f6k_111324.htm — 0 candidat(s)
+- 6-K — 2024-11-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006304/f6k_111224.htm — 0 candidat(s)
+- 6-K — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006186/f6k_110824ca86.htm — 0 candidat(s)
+- 6-K — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006185/f6k_110824.htm — 0 candidat(s)
+- 6-K — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006184/f6k_110824ca84.htm — 0 candidat(s)
+- 6-K — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006182/f6k_110824.htm — 0 candidat(s)
+- 6-K — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006117/f6k_110724.htm — 0 candidat(s)
+- 6-K — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/353278/000162828024045439/caq32024.htm — 0 candidat(s)
+- 6-K — 2024-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006011/f6k_110524.htm — 0 candidat(s)
+- 6-K — 2024-11-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005952/f6k_110124.htm — 0 candidat(s)
+- 6-K — 2024-10-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005838/f6k_102824.htm — 0 candidat(s)
+- 6-K — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005710/f6k_102124.htm — 0 candidat(s)
+- 6-K — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005708/f6k_102124.htm — 0 candidat(s)
+- 6-K — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005606/f6k_101424.htm — 0 candidat(s)
+- 6-K — 2024-10-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005538/f6k_100724.htm — 0 candidat(s)
+- 6-K — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005399/f6k_093024.htm — 0 candidat(s)
+- 6-K — 2024-09-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005337/f6k_092324.htm — 0 candidat(s)
+- 6-K — 2024-09-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005287/f6k_092024.htm — 0 candidat(s)
+- 6-K — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005206/f6k_091624.htm — 0 candidat(s)
+- 6-K — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005122/f6k_0920924.htm — 0 candidat(s)
+- 6-K — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005121/f6k_0920924.htm — 0 candidat(s)
+- 6-K — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004992/f6k_083024.htm — 0 candidat(s)
+- 6-K — 2024-08-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004921/f6k_082624.htm — 0 candidat(s)
+- 6-K — 2024-08-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004870/f6k_082024.htm — 0 candidat(s)
+- 6-K — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004845/f6k_081924.htm — 0 candidat(s)
+- 6-K — 2024-08-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004779/f6k_081424.htm — 0 candidat(s)
+- 6-K — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004677/f6k_081224.htm — 0 candidat(s)
+- 6-K — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004674/f6k_081224.htm — 0 candidat(s)
+- 6-K — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004645/f6k_080924.htm — 0 candidat(s)
+- 6-K — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004628/f6k_080824.htm — 0 candidat(s)
+- 6-K — 2024-08-07 — https://www.sec.gov/Archives/edgar/data/353278/000162828024035364/caq22024.htm — 0 candidat(s)
+- 6-K — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004456/f6k_080624.htm — 0 candidat(s)
+- 6-K — 2024-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004197/f6k_072924.htm — 0 candidat(s)
+- 6-K — 2024-07-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004135/f6k_072524.htm — 0 candidat(s)
+- 6-K — 2024-07-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004057/f6k_072224.htm — 0 candidat(s)
+- 6-K — 2024-07-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003937/f6k_071524.htm — 0 candidat(s)
+- 6-K — 2024-07-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003877/f6k_071024.htm — 0 candidat(s)
+- 6-K — 2024-07-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003852/f6k_070824.htm — 0 candidat(s)
+- 6-K — 2024-07-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003752/f6k_070124.htm — 0 candidat(s)
+- 6-K — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003656/f6k_062624.htm — 0 candidat(s)
+- 6-K — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003595/f6k_062424.htm — 0 candidat(s)
+- 6-K — 2024-06-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003467/f6k_061724.htm — 0 candidat(s)
+- 6-K — 2024-06-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003361/f6k_061024.htm — 0 candidat(s)
+- 6-K — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003224/f6k_060324.htm — 0 candidat(s)
+- 6-K — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003104/f6k_052724.htm — 0 candidat(s)
+- 6-K — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002955/f6k_051724.htm — 0 candidat(s)
+- 6-K — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002901/f6k_051524.htm — 0 candidat(s)
+- 6-K — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002796/f6k_051324.htm — 0 candidat(s)
+- 6-K — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002768/f6k_050824.htm — 0 candidat(s)
+- 6-K — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002581/f6k_050624.htm — 0 candidat(s)
+- 6-K — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002580/f6k_050624.htm — 0 candidat(s)
+- 6-K — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002579/f6k_050624.htm — 0 candidat(s)
+- 6-K — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002543/f6k_050324.htm — 0 candidat(s)
+- 6-K — 2024-05-02 — https://www.sec.gov/Archives/edgar/data/353278/000162828024019781/caq12024.htm — 0 candidat(s)
+- 6-K — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002400/f6k_050124.htm — 0 candidat(s)
+- 6-K — 2024-04-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002273/f6k_042624.htm — 0 candidat(s)
+- 6-K — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002209/f6k_042424.htm — 0 candidat(s)
+- 6-K — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002204/f6k_042424.htm — 0 candidat(s)
+- 6-K — 2024-04-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002115/f6k_042224.htm — 0 candidat(s)
+- 6-K — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002043/f6k_041524.htm — 0 candidat(s)
+- 6-K — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002042/f6k_041524.htm — 0 candidat(s)
+- 6-K — 2024-04-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001898/f6k_040824.htm — 0 candidat(s)
+- 6-K — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001752/f6k_040224.htm — 0 candidat(s)
+- 6-K — 2024-04-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001732/f6k_032524.htm — 0 candidat(s)
+- 6-K — 2024-03-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001557/f6k_032124.htm — 0 candidat(s)
+- 6-K — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001523/f6k_032124.htm — 0 candidat(s)
+- 6-K — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001520/f6k_032124.htm — 0 candidat(s)
+- 6-K — 2024-03-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001397/f6k_031824.htm — 0 candidat(s)
+- 6-K — 2024-03-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001279/f6k_031124.htm — 0 candidat(s)
+- 6-K — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001257/f6k_030824.htm — 0 candidat(s)
+- 6-K — 2024-03-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001185/f6k_030524.htm — 0 candidat(s)
+- 6-K — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001151/f6k_030424.htm — 0 candidat(s)
+- 6-K — 2024-02-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000963/f6k_022624.htm — 0 candidat(s)
+- 6-K — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000903/f6k_022124.htm — 0 candidat(s)
+- 6-K — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000902/f6k_021924.htm — 0 candidat(s)
+- 6-K — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000781/f6k_021424.htm — 0 candidat(s)
+- 6-K — 2024-02-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000750/f6k_021224.htm — 0 candidat(s)
+- 6-K — 2024-02-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000726/f6k_021224.htm — 0 candidat(s)
+- 6-K — 2024-02-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000699/f6k_020824.htm — 0 candidat(s)
+- 6-K — 2024-02-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000627/f6k_020624.htm — 0 candidat(s)
+- 6-K — 2024-02-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000602/f6k_020624.htm — 0 candidat(s)
+- 6-K — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000577/f6k_020524.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000528/f6k_020124.htm — 0 candidat(s)
+- 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/caq42023.htm — 0 candidat(s)
+- 20-F — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/353278/000162828024002635/nvo-20231231.htm — 0 candidat(s)
+- 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/353278/000162828024002630/remunerationreport_2023.htm — 0 candidat(s)
+- 6-K — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000462/f6k_013024.htm — 0 candidat(s)
+- 6-K — 2024-01-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000331/f6k_012224.htm — 0 candidat(s)
+- 6-K — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000256/f6k_011524.htm — 0 candidat(s)
+- 6-K — 2024-01-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000214/f6k_010924.htm — 0 candidat(s)
+- 6-K — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000120/f6k_010824.htm — 0 candidat(s)
+- 6-K — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000118/f6k_010824.htm — 0 candidat(s)
+- 6-K — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184323007684/f6k_122223.htm — 0 candidat(s)
+- 6-K — 2023-12-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184323007603/f6k_121823.htm — 0 candidat(s)
+- PIECE — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/0001171843-26-008048.txt — 0 candidat(s)
+- PIECE — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/0001171843-26-007931.txt — 0 candidat(s)
+- PIECE — 2026-12-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007864/0001171843-26-007864.txt — 0 candidat(s)
+- PIECE — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007766/0001171843-26-007766.txt — 0 candidat(s)
+- PIECE — 2026-11-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007637/0001171843-26-007637.txt — 0 candidat(s)
+- PIECE — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007470/0001171843-26-007470.txt — 0 candidat(s)
+- PIECE — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007260/0001171843-26-007260.txt — 0 candidat(s)
+- PIECE — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007156/0001171843-26-007156.txt — 0 candidat(s)
+- PIECE — 2026-11-04 — https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/0001628280-26-069805.txt — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326007060/0001171843-26-007060.txt — 0 candidat(s)
+- PIECE — 2026-10-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006813/0001171843-26-006813.txt — 0 candidat(s)
+- PIECE — 2026-10-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006685/0001171843-26-006685.txt — 0 candidat(s)
+- PIECE — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006585/0001171843-26-006585.txt — 0 candidat(s)
+- PIECE — 2026-10-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006440/0001171843-26-006440.txt — 0 candidat(s)
+- PIECE — 2026-10-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006374/0001171843-26-006374.txt — 0 candidat(s)
+- PIECE — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006248/0001171843-26-006248.txt — 0 candidat(s)
+- PIECE — 2026-09-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006128/0001171843-26-006128.txt — 0 candidat(s)
+- PIECE — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006088/0001171843-26-006088.txt — 0 candidat(s)
+- PIECE — 2026-09-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326006038/0001171843-26-006038.txt — 0 candidat(s)
+- PIECE — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005925/0001171843-26-005925.txt — 0 candidat(s)
+- PIECE — 2026-08-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005795/0001171843-26-005795.txt — 0 candidat(s)
+- PIECE — 2026-08-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005715/0001171843-26-005715.txt — 0 candidat(s)
+- PIECE — 2026-08-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005599/0001171843-26-005599.txt — 0 candidat(s)
+- PIECE — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005376/0001171843-26-005376.txt — 0 candidat(s)
+- PIECE — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005375/0001171843-26-005375.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000023/0000353278-26-000023.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005184/0001171843-26-005184.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005172/0001171843-26-005172.txt — 0 candidat(s)
+- PIECE — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/0001171843-26-005109.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-07-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004880/0001171843-26-004880.txt — 0 candidat(s)
+- PIECE — 2026-07-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004788/0001171843-26-004788.txt — 0 candidat(s)
+- PIECE — 2026-07-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004596/0001171843-26-004596.txt — 0 candidat(s)
+- PIECE — 2026-07-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004469/0001171843-26-004469.txt — 0 candidat(s)
+- PIECE — 2026-06-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004353/0001171843-26-004353.txt — 0 candidat(s)
+- PIECE — 2026-06-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004275/0001171843-26-004275.txt — 0 candidat(s)
+- PIECE — 2026-06-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184326004116/0001171843-26-004116.txt — 0 candidat(s)
+- PIECE — 2026-06-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003963/0001171843-26-003963.txt — 0 candidat(s)
+- PIECE — 2026-06-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003822/0001171843-26-003822.txt — 0 candidat(s)
+- PIECE — 2026-05-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003710/0001171843-26-003710.txt — 0 candidat(s)
+- PIECE — 2026-05-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003645/0001171843-26-003645.txt — 0 candidat(s)
+- PIECE — 2026-05-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003634/0001171843-26-003634.txt — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003506/0001171843-26-003506.txt — 0 candidat(s)
+- PIECE — 2026-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003349/0001171843-26-003349.txt — 0 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000018/0000353278-26-000018.txt — 0 candidat(s)
+- PIECE — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326003010/0001171843-26-003010.txt — 0 candidat(s)
+- PIECE — 2026-04-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002719/0001171843-26-002719.txt — 0 candidat(s)
+- PIECE — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002554/0001171843-26-002554.txt — 0 candidat(s)
+- PIECE — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002549/0001171843-26-002549.txt — 0 candidat(s)
+- PIECE — 2026-04-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002394/0001171843-26-002394.txt — 0 candidat(s)
+- PIECE — 2026-04-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002279/0001171843-26-002279.txt — 0 candidat(s)
+- PIECE — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184326002013/0001171843-26-002013.txt — 0 candidat(s)
+- PIECE — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001967/0001171843-26-001967.txt — 0 candidat(s)
+- PIECE — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001959/0001171843-26-001959.txt — 0 candidat(s)
+- PIECE — 2026-03-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001932/0001171843-26-001932.txt — 0 candidat(s)
+- PIECE — 2026-03-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001842/0001171843-26-001842.txt — 0 candidat(s)
+- PIECE — 2026-03-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001813/0001171843-26-001813.txt — 0 candidat(s)
+- PIECE — 2026-03-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001613/0001171843-26-001613.txt — 0 candidat(s)
+- PIECE — 2026-03-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001400/0001171843-26-001400.txt — 0 candidat(s)
+- PIECE — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001236/0001171843-26-001236.txt — 0 candidat(s)
+- PIECE — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001224/0001171843-26-001224.txt — 0 candidat(s)
+- PIECE — 2026-02-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326001001/0001171843-26-001001.txt — 0 candidat(s)
+- PIECE — 2026-02-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000996/0001171843-26-000996.txt — 0 candidat(s)
+- PIECE — 2026-02-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000959/0001171843-26-000959.txt — 0 candidat(s)
+- PIECE — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000834/0001171843-26-000834.txt — 0 candidat(s)
+- PIECE — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000749/0001171843-26-000749.txt — 0 candidat(s)
+- PIECE — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000718/0001171843-26-000718.txt — 0 candidat(s)
+- PIECE — 2026-02-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000691/0001171843-26-000691.txt — 0 candidat(s)
+- PIECE — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000652/0001171843-26-000652.txt — 0 candidat(s)
+- PIECE — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000651/0001171843-26-000651.txt — 0 candidat(s)
+- PIECE — 2026-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000650/0001171843-26-000650.txt — 0 candidat(s)
+- PIECE — 2026-02-04 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000009/0000353278-26-000009.txt — 0 candidat(s)
+- PIECE — 2026-02-03 — https://www.sec.gov/Archives/edgar/data/353278/000035327826000006/0000353278-26-000006.txt — 0 candidat(s)
+- PIECE — 2026-02-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000596/0001171843-26-000596.txt — 0 candidat(s)
+- PIECE — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000557/0001171843-26-000557.txt — 0 candidat(s)
+- PIECE — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184326000549/0001171843-26-000549.txt — 0 candidat(s)
+- PIECE — 2025-12-23 — https://www.sec.gov/Archives/edgar/data/353278/000117184325008080/0001171843-25-008080.txt — 0 candidat(s)
+- PIECE — 2025-11-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007566/0001171843-25-007566.txt — 0 candidat(s)
+- PIECE — 2025-11-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007519/0001171843-25-007519.txt — 0 candidat(s)
+- PIECE — 2025-11-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007383/0001171843-25-007383.txt — 0 candidat(s)
+- PIECE — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007325/0001171843-25-007325.txt — 0 candidat(s)
+- PIECE — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007307/0001171843-25-007307.txt — 0 candidat(s)
+- PIECE — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007200/0001171843-25-007200.txt — 0 candidat(s)
+- PIECE — 2025-11-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184325007120/0001171843-25-007120.txt — 0 candidat(s)
+- PIECE — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/0000353278-25-000005.txt — 0 candidat(s)
+- PIECE — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006795/0001171843-25-006795.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006551/0001171843-25-006551.txt — 0 candidat(s)
+- PIECE — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006550/0001171843-25-006550.txt — 0 candidat(s)
+- PIECE — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184325006370/0001171843-25-006370.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005809/0001171843-25-005809.txt — 0 candidat(s)
+- PIECE — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005478/0001171843-25-005478.txt — 0 candidat(s)
+- PIECE — 2025-08-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005454/0001171843-25-005454.txt — 0 candidat(s)
+- PIECE — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005391/0001171843-25-005391.txt — 0 candidat(s)
+- PIECE — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005210/0001171843-25-005210.txt — 0 candidat(s)
+- PIECE — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184325005208/0001171843-25-005208.txt — 0 candidat(s)
+- PIECE — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/353278/000162828025038087/0001628280-25-038087.txt — 0 candidat(s)
+- PIECE — 2025-08-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004986/0001171843-25-004986.txt — 0 candidat(s)
+- PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004761/0001171843-25-004761.txt — 0 candidat(s)
+- PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184325004760/0001171843-25-004760.txt — 0 candidat(s)
+- PIECE — 2025-06-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003877/0001171843-25-003877.txt — 0 candidat(s)
+- PIECE — 2025-05-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003274/0001171843-25-003274.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184325003007/0001171843-25-003007.txt — 0 candidat(s)
+- PIECE — 2025-05-07 — https://www.sec.gov/Archives/edgar/data/353278/000162828025022877/0001628280-25-022877.txt — 0 candidat(s)
+- PIECE — 2025-04-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001981/0001171843-25-001981.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001822/0001171843-25-001822.txt — 0 candidat(s)
+- PIECE — 2025-03-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001350/0001171843-25-001350.txt — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184325001113/0001171843-25-001113.txt — 0 candidat(s)
+- PIECE — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000689/0001171843-25-000689.txt — 0 candidat(s)
+- PIECE — 2025-02-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000664/0001171843-25-000664.txt — 0 candidat(s)
+- PIECE — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003924/0001628280-25-003924.txt — 0 candidat(s)
+- PIECE — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003923/0001628280-25-003923.txt — 0 candidat(s)
+- PIECE — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000162828025003906/0001628280-25-003906.txt — 1 candidat(s)
+- PIECE — 2025-02-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000599/0001171843-25-000599.txt — 0 candidat(s) — ERREUR : HTTP 504 pour https://www.sec.gov/Archives/edgar/data/353278/000117184325000599/0001171843-25-000599.txt
+- PIECE — 2025-01-27 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000429/0001171843-25-000429.txt — 0 candidat(s)
+- PIECE — 2025-01-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000397/0001171843-25-000397.txt — 0 candidat(s)
+- PIECE — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000328/0001171843-25-000328.txt — 0 candidat(s)
+- PIECE — 2025-01-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000305/0001171843-25-000305.txt — 0 candidat(s)
+- PIECE — 2025-01-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184325000262/0001171843-25-000262.txt — 0 candidat(s)
+- PIECE — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324007024/0001171843-24-007024.txt — 0 candidat(s)
+- PIECE — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324007023/0001171843-24-007023.txt — 0 candidat(s)
+- PIECE — 2024-12-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006991/0001171843-24-006991.txt — 0 candidat(s)
+- PIECE — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006956/0001171843-24-006956.txt — 0 candidat(s)
+- PIECE — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006955/0001171843-24-006955.txt — 0 candidat(s)
+- PIECE — 2024-12-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006920/0001171843-24-006920.txt — 0 candidat(s)
+- PIECE — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006813/0001171843-24-006813.txt — 0 candidat(s)
+- PIECE — 2024-12-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006787/0001171843-24-006787.txt — 0 candidat(s)
+- PIECE — 2024-12-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006645/0001171843-24-006645.txt — 0 candidat(s)
+- PIECE — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006549/0001171843-24-006549.txt — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006444/0001171843-24-006444.txt — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006420/0001171843-24-006420.txt — 0 candidat(s)
+- PIECE — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006354/0001171843-24-006354.txt — 0 candidat(s)
+- PIECE — 2024-11-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006304/0001171843-24-006304.txt — 0 candidat(s)
+- PIECE — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006186/0001171843-24-006186.txt — 0 candidat(s)
+- PIECE — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006185/0001171843-24-006185.txt — 0 candidat(s)
+- PIECE — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006184/0001171843-24-006184.txt — 0 candidat(s)
+- PIECE — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006182/0001171843-24-006182.txt — 0 candidat(s)
+- PIECE — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006117/0001171843-24-006117.txt — 0 candidat(s)
+- PIECE — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/353278/000162828024045439/0001628280-24-045439.txt — 0 candidat(s)
+- PIECE — 2024-11-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324006011/0001171843-24-006011.txt — 0 candidat(s)
+- PIECE — 2024-11-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005952/0001171843-24-005952.txt — 0 candidat(s)
+- PIECE — 2024-10-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005838/0001171843-24-005838.txt — 0 candidat(s)
+- PIECE — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005710/0001171843-24-005710.txt — 0 candidat(s)
+- PIECE — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005708/0001171843-24-005708.txt — 0 candidat(s)
+- PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005606/0001171843-24-005606.txt — 0 candidat(s)
+- PIECE — 2024-10-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005538/0001171843-24-005538.txt — 0 candidat(s)
+- PIECE — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005399/0001171843-24-005399.txt — 0 candidat(s)
+- PIECE — 2024-09-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005337/0001171843-24-005337.txt — 0 candidat(s)
+- PIECE — 2024-09-20 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005287/0001171843-24-005287.txt — 0 candidat(s)
+- PIECE — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005206/0001171843-24-005206.txt — 0 candidat(s)
+- PIECE — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005122/0001171843-24-005122.txt — 0 candidat(s)
+- PIECE — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324005121/0001171843-24-005121.txt — 0 candidat(s)
+- PIECE — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004992/0001171843-24-004992.txt — 0 candidat(s)
+- PIECE — 2024-08-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004921/0001171843-24-004921.txt — 0 candidat(s)
+- PIECE — 2024-08-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004870/0001171843-24-004870.txt — 0 candidat(s)
+- PIECE — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004845/0001171843-24-004845.txt — 0 candidat(s)
+- PIECE — 2024-08-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004779/0001171843-24-004779.txt — 0 candidat(s)
+- PIECE — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004677/0001171843-24-004677.txt — 0 candidat(s)
+- PIECE — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004674/0001171843-24-004674.txt — 0 candidat(s)
+- PIECE — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004645/0001171843-24-004645.txt — 0 candidat(s)
+- PIECE — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004628/0001171843-24-004628.txt — 0 candidat(s)
+- PIECE — 2024-08-07 — https://www.sec.gov/Archives/edgar/data/353278/000162828024035364/0001628280-24-035364.txt — 0 candidat(s)
+- PIECE — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004456/0001171843-24-004456.txt — 0 candidat(s)
+- PIECE — 2024-07-29 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004197/0001171843-24-004197.txt — 0 candidat(s)
+- PIECE — 2024-07-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004135/0001171843-24-004135.txt — 0 candidat(s)
+- PIECE — 2024-07-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324004057/0001171843-24-004057.txt — 0 candidat(s)
+- PIECE — 2024-07-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003937/0001171843-24-003937.txt — 0 candidat(s)
+- PIECE — 2024-07-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003877/0001171843-24-003877.txt — 0 candidat(s)
+- PIECE — 2024-07-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003852/0001171843-24-003852.txt — 0 candidat(s)
+- PIECE — 2024-07-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003752/0001171843-24-003752.txt — 0 candidat(s)
+- PIECE — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003656/0001171843-24-003656.txt — 0 candidat(s)
+- PIECE — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003595/0001171843-24-003595.txt — 0 candidat(s)
+- PIECE — 2024-06-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003467/0001171843-24-003467.txt — 0 candidat(s)
+- PIECE — 2024-06-10 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003361/0001171843-24-003361.txt — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003224/0001171843-24-003224.txt — 0 candidat(s)
+- PIECE — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/353278/000117184324003104/0001171843-24-003104.txt — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002955/0001171843-24-002955.txt — 0 candidat(s) — ERREUR : HTTP 502 pour https://www.sec.gov/Archives/edgar/data/353278/000117184324002955/0001171843-24-002955.txt
+- PIECE — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002901/0001171843-24-002901.txt — 0 candidat(s)
+- PIECE — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002796/0001171843-24-002796.txt — 0 candidat(s)
+- PIECE — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002768/0001171843-24-002768.txt — 0 candidat(s)
+- PIECE — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002581/0001171843-24-002581.txt — 0 candidat(s)
+- PIECE — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002580/0001171843-24-002580.txt — 0 candidat(s)
+- PIECE — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002579/0001171843-24-002579.txt — 0 candidat(s)
+- PIECE — 2024-05-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002543/0001171843-24-002543.txt — 0 candidat(s)
+- PIECE — 2024-05-02 — https://www.sec.gov/Archives/edgar/data/353278/000162828024019781/0001628280-24-019781.txt — 0 candidat(s)
+- PIECE — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002400/0001171843-24-002400.txt — 0 candidat(s)
+- PIECE — 2024-04-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002273/0001171843-24-002273.txt — 0 candidat(s)
+- PIECE — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002209/0001171843-24-002209.txt — 0 candidat(s)
+- PIECE — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002204/0001171843-24-002204.txt — 0 candidat(s)
+- PIECE — 2024-04-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002115/0001171843-24-002115.txt — 0 candidat(s)
+- PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002043/0001171843-24-002043.txt — 0 candidat(s)
+- PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/353278/000117184324002042/0001171843-24-002042.txt — 0 candidat(s)
+- PIECE — 2024-04-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001898/0001171843-24-001898.txt — 0 candidat(s)
+- PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001752/0001171843-24-001752.txt — 0 candidat(s)
+- PIECE — 2024-04-01 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001732/0001171843-24-001732.txt — 0 candidat(s)
+- PIECE — 2024-03-25 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001557/0001171843-24-001557.txt — 0 candidat(s)
+- PIECE — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001523/0001171843-24-001523.txt — 0 candidat(s)
+- PIECE — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001520/0001171843-24-001520.txt — 0 candidat(s)
+- PIECE — 2024-03-18 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001397/0001171843-24-001397.txt — 0 candidat(s)
+- PIECE — 2024-03-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001279/0001171843-24-001279.txt — 0 candidat(s)
+- PIECE — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001257/0001171843-24-001257.txt — 0 candidat(s)
+- PIECE — 2024-03-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001185/0001171843-24-001185.txt — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/353278/000117184324001151/0001171843-24-001151.txt — 0 candidat(s)
+- PIECE — 2024-02-26 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000963/0001171843-24-000963.txt — 0 candidat(s)
+- PIECE — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000903/0001171843-24-000903.txt — 0 candidat(s) — TEXTE PLAFONNÉ (3620473 -> 999948 caractères)
+- PIECE — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000902/0001171843-24-000902.txt — 0 candidat(s)
+- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000781/0001171843-24-000781.txt — 0 candidat(s)
+- PIECE — 2024-02-13 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000750/0001171843-24-000750.txt — 0 candidat(s)
+- PIECE — 2024-02-12 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000726/0001171843-24-000726.txt — 0 candidat(s)
+- PIECE — 2024-02-09 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000699/0001171843-24-000699.txt — 0 candidat(s)
+- PIECE — 2024-02-07 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000627/0001171843-24-000627.txt — 0 candidat(s)
+- PIECE — 2024-02-06 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000602/0001171843-24-000602.txt — 0 candidat(s) — ERREUR : HTTP 504 pour https://www.sec.gov/Archives/edgar/data/353278/000117184324000602/0001171843-24-000602.txt
+- PIECE — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000577/0001171843-24-000577.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-02 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000528/0001171843-24-000528.txt — 0 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/353278/000162828024002639/0001628280-24-002639.txt — 0 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/353278/000162828024002630/0001628280-24-002630.txt — 0 candidat(s)
+- PIECE — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000462/0001171843-24-000462.txt — 0 candidat(s)
+- PIECE — 2024-01-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000331/0001171843-24-000331.txt — 0 candidat(s)
+- PIECE — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000256/0001171843-24-000256.txt — 0 candidat(s)
+- PIECE — 2024-01-11 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000214/0001171843-24-000214.txt — 0 candidat(s)
+- PIECE — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000120/0001171843-24-000120.txt — 0 candidat(s)
+- PIECE — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/353278/000117184324000118/0001171843-24-000118.txt — 0 candidat(s)
+- PIECE — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/353278/000117184323007684/0001171843-23-007684.txt — 0 candidat(s)
+- PIECE — 2023-12-19 — https://www.sec.gov/Archives/edgar/data/353278/000117184323007603/0001171843-23-007603.txt — 0 candidat(s)
+
+## Candidats (1)
+
+### d113-c1 — chiffre_affaires — score 7
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 57016 ms
+
+Extrait de l’algorithme :
+```
+16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02 3 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02 4 33% Sales…
+```
+
+Valeurs candidates : 33 % — 2027
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02 3 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02 4 33% Sales performance Fi na l ev al ua ti on Holding of 40%33% Operating profit performance 33% Non-financial performance 2022 202620252023 2027 20282024 Table 16 below shows the individual performance of the CEO and CFO in the STIP 2024, as assessed by the Board. Table 16 – Short-term incentive programme 2024 - Individual performances by the CEO and CFO Individual performance Target achievement 2024 performance CEO - Individual targets Lars Fruergaard J&oslash;rgensen continued to serve as an effective and respected CEO of Novo Nordisk, leading based on the company's values. He continued to set clear strategic direction, collaborated effectively with the Board, his team, and the broader organisation, and maintained a trusted dialogue with external stakeholders. 50% of max CFO - Individual targets Karsten Munk Knudsen continued to demonstrate his skills as an effective and respected CFO of Novo Nordisk. Under his strong personal leadership, his function continued to deliver strong financial management and drive efficiencies in a volatile business environment. 67% of max 3.6 Long-term incentive
+[… tronqué dans le journal …]
+```
+
+<details>
+<summary>Candidats écartés au pré-tri (1)</summary>
+
+- doublon d’un candidat mieux classé (rang 2) — chiffre_affaires 33 % — 2027 — score 7
+
+</details>
+
+<details>
+<summary>Candidats exclus avant le juge : hors sujet (779)</summary>
+
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -2% to +2% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -2% to +2% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be -2% to +2% at CER and adjusted operating profit growth is now expected to
+- [horizon court] capex — Capital expenditure is now expected to be a round DKK 50 billion in 2026 compared to DKK 60 billion in 2025.
+- [réalisé/passé] capex — Capital expenditure is now expected to be a round DKK 50 billion in 2026 compared to DKK 60 billion in 2025.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 9% at CER.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 12% at CER.
+- [horizon court] croissance — Adjusted operating profit growth is now expected to be -2% to +2% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 60-70 billion, reflecting the improved sales and operating profit outlook as well as
+- [trimestriel] croissance — Adjusted sales growth is now expected to be 0% to -6% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be 0% to -6% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively
+- [horizon court] capex — Capital expenditure is still expected to be a round DKK 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is still expected to be a round DKK 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] marge_brute — Gross profit | 61,388 | — | — | — | 61,388 | 0 | % | 2 | % // Gross margin | 78.2% | 78.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (14,997) | (14,997) | (14 | %) | (13 | %) // Percentage of sales | 19.1% | 19.1%
+- [horizon court] chiffre_affaires — Research and development costs | (17,787) | 6,328 | (11,459) | (2 | %) | (2 | %) // Percentage of sales | 22.7% | 14.6%
+- [horizon court] chiffre_affaires — Research and development costs | (17,787) | 6,328 | (11,459) | (2 | %) | (2 | %) // Percentage of sales | 22.7% | 14.6%
+- [horizon court] chiffre_affaires — Administrative costs | (1,309) | (1,309) | (1 | %) | 0 | % // Percentage of sales | 1.7% | 1.7%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 27,061 | — | 6,328 | — | 33,389 | 8 | % | 11 | % // Operating margin | 34.5% | 42.5%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 27,061 | — | 6,328 | — | 33,389 | 8 | % | 11 | % // Operating margin | 34.5% | 42.5%
+- [horizon court] marge_brute — The decline in gross margin is impacted by lower realised prices, one-time costs of around DKK 3 billion related to right-sizing of manufacturing capacity agreements, as well as a negative currency im
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 13% at CER.
+- [horizon court] marge_brute — Gross profit | 144,613 | (26,760) | — | — | 117,853 | (7 | %) | (2 | %) // Gross margin | 82.5% | 79.3%
+- [horizon court] marge_brute — Gross profit | 144,613 | (26,760) | — | — | 117,853 | (7 | %) | (2 | %) // Gross margin | 82.5% | 79.3%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (27,074) | (27,074) | (17 | %) | (13 | %) // Percentage of sales | 15.4% | 18.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (27,074) | (27,074) | (17 | %) | (13 | %) // Percentage of sales | 15.4% | 18.2%
+- [horizon court] chiffre_affaires — Research and development costs | (28,071) | 6,328 | (21,743) | (1 | %) | 1 | % // Percentage of sales | 16.0% | 14.6%
+- [horizon court] croissance — Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — Note: On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively.
+- [horizon court] croissance — Note: On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -4% to -12% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -4% to -12% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026, which excludes the 340B provision reversal, is now expected to be -4 to -12% at CER.
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 1% and 12%, respectively
+- [horizon court] chiffre_affaires — The reduction in sales is mainly driven by GLP-1 diabetes declining by 16% at CER, driven by lower volumes and lower realised prices for Ozempic ® and Rybelsus ® as well as insulin.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 13% at CER.
+- [horizon court] capex — Capital expenditure is still expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is still expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] croissance — • Adjusted operating profit growth, also excluding the 340B provision reversal, is now expected to be -4 to -12% at CER.
+- [horizon court] marge_brute — Gross profit | 83,225 | (26,760) | — | — | 56,465 | (13 | %) | (6 | %) // Gross margin | 85.9% | 80.6%
+- [horizon court] marge_brute — Gross profit | 83,225 | (26,760) | — | — | 56,465 | (13 | %) | (6 | %) // Gross margin | 85.9% | 80.6%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (12,077) | (12,077) | (19 | %) | (13 | %) // Percentage of sales | 12.5% | 17.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (12,077) | (12,077) | (19 | %) | (13 | %) // Percentage of sales | 12.5% | 17.2%
+- [horizon court] chiffre_affaires — Research and development costs | (10,284) | (10,284) | 0 | % | 4 | % // Percentage of sales | 10.6% | 14.7%
+- [horizon court] chiffre_affaires — Research and development costs | (10,284) | (10,284) | 0 | % | 4 | % // Percentage of sales | 10.6% | 14.7%
+- [horizon court] chiffre_affaires — Administrative costs | (1,140) | (1,140) | (7 | %) | (1 | %) // Percentage of sales | 1.2% | 1.6%
+- [horizon court] chiffre_affaires — Administrative costs | (1,140) | (1,140) | (7 | %) | (1 | %) // Percentage of sales | 1.2% | 1.6%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 59,618 | (26,760) | — | — | 32,858 | (15 | %) | (6 | %) // Operating margin | 61.6% | 46.9%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 59,618 | (26,760) | — | — | 32,858 | (15 | %) | (6 | %) // Operating margin | 61.6% | 46.9%
+- [horizon court] croissance — Adjusted operating profit growth is now expected to be -4% to -12% at CER .
+- [horizon court] fcf — The free cash flow is now expected to be DKK 36-46 billion, reflecting the improved sales and operating profit outlook.
+- [horizon court] chiffre_affaires — Thus, Novo Nordisk currently expects to modestly expand upon the current expenditure level of around 15-17% of sales in research and development activities going forward.
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [réalisé/passé] croissance — The average annual sales growth performance in 2023-2025 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — The average annual sales growth performance in 2023-2025 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2023-2025 of 25% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2023-2025 of 25% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [trimestriel] chiffre_affaires — This is introduced to exclude certain exceptional and non-recurring effects, primarily of non-cash nature, including the impact in the first quarter of 2026 from reversal of sales rebate provisions of
+- [trimestriel] croissance — Adjusted s ales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted s ales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5 to -13% at CER.
+- [horizon court] fcf — The free cash flow is expected to be DKK 35-45 billion, reflecting the lower sales, primarily within US Operations, and related cash flow implications amplified by the US gross-to-net system, combined
+- [horizon court] chiffre_affaires — • Adjusted sales growth for 2026, which excludes revenue from the reversal of 340B provisions, is expected to be -5 to -13% at CER.
+- [horizon court] croissance — On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] capex — Capital expenditure is expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] chiffre_affaires — Sales and operating profit for 2026 will be positively impacted by a reversal of sales rebate provisions of USD 4.2 billion related to the 340B Drug Pricing Program in the US (refer to section Legal m
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER .
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER .
+- [trimestriel] croissance — Adjusted sales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — On a non-adjusted basis, the mid- point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — On a non-adjusted basis, the mid- point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER.
+- [horizon court] croissance — Novo Nordisk currently expects an estimated negative low single-digit impact on global sales growth in 2026
+- [horizon court] croissance — For the coming years, Novo Nordisk has previously stated that the compound patent expiry of the semaglutide molecule in certain countries in International Operations is expected to have an estimated n
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.1% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 16.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 20.5% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 2.5% as a percentage of sales.
+- [horizon court] capex — Capital expenditure is now expected to be around DKK 60 billion in 2025 compared to DKK 65 billion previously, driven by adjustments to expansion plans.
+- [horizon court] capex — Capital expenditure is now expected to be around DKK 60 billion in 2025 compared to DKK 65 billion previously, driven by adjustments to expansion plans.
+- [horizon court] marge_brute — Gross profit | 57,072 | 60,003 | (5 | %) | 3 | % // Gross margin | 76.1% | 84.1%
+- [horizon court] marge_brute — Gross profit | 57,072 | 60,003 | (5 | %) | 3 | % // Gross margin | 76.1% | 84.1%
+- [horizon court] chiffre_affaires — Research and development costs | (15,393) | (9,488) | 62 | % | 65 | % // Percentage of sales | 20.5% | 13.3%
+- [horizon court] chiffre_affaires — Administrative costs | (1,884) | (1,382) | 36 | % | 40 | % // Percentage of sales | 2.5% | 1.9%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 23,682 | 33,822 | (30 | %) | (21 | %) // Operating margin | 31.6% | 47.4%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 23,682 | 33,822 | (30 | %) | (21 | %) // Operating margin | 31.6% | 47.4%
+- [horizon court] marge — Net profit | 20,006 | 27,301 | (27 | %) | N/A // Net profit margin | 26.7% | 38.3%
+- [horizon court] marge — Net profit | 20,006 | 27,301 | (27 | %) | N/A // Net profit margin | 26.7% | 38.3%
+- [horizon court] croissance — Sales growth is now expected to be 8-11% at CER.
+- [horizon court] croissance — For 2026, the acquisition is expected to lead to increased research and development costs, with an estimated negative impact on full year operating profit growth in 2026 of around 3%-points, depending
+- [horizon court] fcf — The free cash flow outlook for 2025 is expected to be negatively impacted by approximately 4 billion USD, reflecting the expected enterprise value at closing.
+- [horizon court] fcf — The implied 2025 free cash flow outlook is therefore 9-19 billion DKK depending on the timing of closing.
+- [horizon court] reduction_couts — The workforce reduction is expected across the Company, including staff areas and headquarters functions, and is expected to deliver total annualised savings of around DKK 8 billion by the end of 2026
+- [horizon court] croissance — restructuring costs of DKK 8bn leading to an updated full-year 2025 operating profit growth outlook of 4–10% at CER
+- [horizon court] croissance — restructuring costs of DKK 8bn leading to an updated full-year 2025 operating profit growth outlook of 4–10% at CER
+- [horizon court] croissance — Sales growth is now expected to be 8-14% at CER, and operating profit growth is now expected to be 10-16% at CER.
+- [horizon court] croissance — Sales growth is now expected to be 8-14% at CER, and operating profit growth is now expected to be 10-16% at CER.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: "While delivering 18% sales growth in the first half of 2025, we have lowered our full-year outlook due to lower growth expectations for our GLP-1 treatme
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 65 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] croissance — With more than one billion people living with obesity globally, including more than 100 million living in the US, and only a few million on treatment, I am confident that under Mike Doustdar's leaders
+- [horizon court] chiffre_affaires — Insulin sales are increasing by 17% at CER, and Rare disease products are growing by 23% at CER.
+- [horizon court] chiffre_affaires — Insulin sales are increasing by 17% at CER, and Rare disease products are growing by 23% at CER.
+- [horizon court] distributions — Novo Nordisk’s capital allocation principles focus on attractive internal growth investments, including the significant supply chain expansion, and a dividend payout ratio of around 50% of net profit.
+- [horizon court] marge_brute — Gross profit | 64,011 | 57,786 | 11 | % | 16 | % // Gross margin | 83.3% | 84.9%
+- [horizon court] marge_brute — Gross profit | 64,011 | 57,786 | 11 | % | 16 | % // Gross margin | 83.3% | 84.9%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (17,533) | (14,934) | 17 | % | 19 | % // Percentage of sales | 22.8% | 21.9%
+- [horizon court] chiffre_affaires — Research and development costs | (11,690) | (16,166) | (28 | %) | (26 | %) // Percentage of sales | 15.2% | 23.8%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,449 | 25,934 | 29 | % | 40 | % // Operating margin | 43.5% | 38.1%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,449 | 25,934 | 29 | % | 40 | % // Operating margin | 43.5% | 38.1%
+- [horizon court] marge — Net profit | 26,503 | 20,050 | 32 | % | N/A // Net profit margin | 34.5% | 29.5%
+- [horizon court] marge — Net profit | 26,503 | 20,050 | 32 | % | N/A // Net profit margin | 34.5% | 29.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 22.8% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 15.2% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.7% as a percentage of sales.
+- [horizon court] croissance — Operating profit growth is now expected to be 10% to 16% at CER.
+- [horizon court] croissance — Novo Nordisk has updated the full-year outlook for 2025, with sales growth now expected to be 8-14% and operating profit growth expected to be 10-16%, both at CER.
+- [horizon court] croissance — Novo Nordisk has updated the full-year outlook for 2025, with sales growth now expected to be 8-14% and operating profit growth expected to be 10-16%, both at CER.
+- [horizon court] croissance — A negative mid-single-digit operating profit growth impact related to the acquisition of the three former Catalent manufacturing sites remains included in the guidance.
+- [horizon court] fcf — Finally, the free cash flow is now expected to be DKK 35-45 billion, reflecting the lower-than- planned expected sales growth, mainly driven by lower volume growth of GLP-1-based treatments in the US 
+- [horizon court] croissance — • For the 2025 outlook, sales growth is now expected to be 13-21% at CER, and operating profit growth is now expected to be 16-24% at CER.
+- [horizon court] croissance — • For the 2025 outlook, sales growth is now expected to be 13-21% at CER, and operating profit growth is now expected to be 16-24% at CER.
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 65 billion in 2025, reflecting expansion of the global supply chain.
+- [horizon court] resultat_net — Novo Nordisk’s capital allocation principles focus on attractive internal growth investments, including the significant supply chain expansion, and a dividend pay-out ratio around 50% of net profit.
+- [horizon court] chiffre_affaires — In total, Lexicon will be eligible to receive USD 1 billion in upfront and potential development, regulatory and sales milestones payments.
+- [horizon court] croissance — Sales growth is now expected to be 13% to 21% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 16% to 24% at CER.
+- [horizon court] croissance — Within Manufacturing, investments are mainly related to ongoing scaling of capacity efforts, and a negative mid-single-digit operating profit growth impact related to the acquisition of the three Cata
+- [horizon court] fcf — The free cash flow is now expected t o be DKK 56-66 b illion reflecting the lower-than-planned sales growth, mainly driven by lower volume growth of GLP-1-based treatments in the US and related gross-
+- [horizon court] croissance — • For the 2025 outlook, sales growth is expected to be 16-24% at CER, and operating profit growth is expected to be 19-27% at CER.
+- [horizon court] croissance — • For the 2025 outlook, sales growth is expected to be 16-24% at CER, and operating profit growth is expected to be 19-27% at CER.
+- [horizon court] capex — Capital expenditure is expected to be around 65 billion DKK in 2025, reflecting expansion of the global supply chain.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: " We are pleased with the performance in 2024, where 26% sales growth reflects that more than 45 million people are now benefiting from our treatments.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: " We are pleased with the performance in 2024, where 26% sales growth reflects that more than 45 million people are now benefiting from our treatments.
+- [horizon court] distributions — The total dividend for 2024 corresponds to a payout ratio of 50.2% which is similar to the payout ratio for Novo Nordisk's peer group of comparable pharmaceutical companies in 2023.
+- [horizon court] resultat_net — Novo Nordisk’s capital allocation priorities focus on attractive internal growth investments, including the significant supply chain expansion and a dividend pay-out ratio around 50% of net profit.
+- [horizon court] croissance — Sales growth is expected to be 16% to 24% at CER.
+- [horizon court] croissance — Operating profit growth is expected to be 19% to 27% at CER.
+- [horizon court] croissance — Within Manufacturing, investments are mainly related to ongoing scaling of capacity efforts, and a negative mid-single-digit operating profit growth impact related to the acquisition of the three Cata
+- [horizon court] chiffre_affaires — Thus, Novo Nordisk currently expects to modestly expand upon the current expenditure l evel of around 14-16% of sales i n research and development activities going forward.
+- [remuneration] croissance — To maintain Novo Nordisk's competitive position and reflect Novo Nordisk's growth in size and complexity, the Annual General Meeting 2024 approved the following key adjustments to the Policy: – Increa
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [métrique non liée] chiffre_affaires — 16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02
+- [métrique non liée] chiffre_affaires — 16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02
+- [réalisé/passé] croissance — The average annual sales growth performance in 2022-2024 of 26% exceeded the performance level for maximum pay-out, resulting in a pay-out of 33%.
+- [horizon court] croissance — The average annual sales growth performance in 2022-2024 of 26% exceeded the performance level for maximum pay-out, resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2022-2024 of 28% exceeded the performance level for maximum pay-out, resulting in a pay-out of the maximum 33%.
+- [horizon court] croissance — Likewise, the average annual operating profit growth performance in 2022-2024 of 28% exceeded the performance level for maximum pay-out, resulting in a pay-out of the maximum 33%.
+- [horizon court] croissance — For 2025, the acquisition is expected to have a mid single-digit negative impact on operating profit growth.
+- [horizon court] croissance — Upon completion, the acquisition is expected to impact the financial outlook as issued on 6 November 2024, with a low single-digit negative impact on operating profit growth and to negatively impact f
+- [horizon court] fcf — Upon completion, the acquisition is expected to impact the financial outlook as issued on 6 November 2024, with a low single-digit negative impact on operating profit growth and to negatively impact f
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 23-27% at CER, and operating profit growth is now expected to be 21-27% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 23-27% at CER, and operating profit growth is now expected to be 21-27% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 45 billion in 2024, reflecting expansion of the global supply chain.
+- [horizon court] marge_brute — Gross profit | 60,003 | 49,018 | 22 | % | 24 | % // Gross margin | 84.1% | 83.5%
+- [horizon court] marge_brute — Gross profit | 60,003 | 49,018 | 22 | % | 24 | % // Gross margin | 84.1% | 83.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (15,210) | (12,819) | 19 | % | 20 | % // Percentage of sales | 21.3% | 21.8%
+- [horizon court] chiffre_affaires — Research and development costs | (9,488) | (8,128) | 17 | % | 17 | % // Percentage of sales | 13.3% | 13.8%
+- [horizon court] chiffre_affaires — Administrative costs | (1,382) | (1,256) | 10 | % | 10 | % // Percentage of sales | 1.9% | 2.1%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,822 | 26,913 | 26 | % | 28 | % // Operating margin | 47.4% | 45.8%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,822 | 26,913 | 26 | % | 28 | % // Operating margin | 47.4% | 45.8%
+- [horizon court] marge — Net profit | 27,301 | 22,478 | 21 | % | N/A // Net profit margin | 38.3% | 38.3%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 13.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.9% as a percentage of sales.
+- [horizon court] croissance — Sales growth is now expected to be 23% to 27% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 21% to 27% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 57-65 billion reflecting the sales growth, a favourable impact from rebates in the US, countered by investments in capital expenditure.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 22-28% at CER, and operating profit growth is now expected to be 20-28% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 22-28% at CER, and operating profit growth is now expected to be 20-28% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 45 billion in 2024, reflecting expansion of the global supply chain.
+- [horizon court] fcf — The impairment of the intangible asset ocedurenone of DKK 5.7 billion has no impact on free cash flow.
+- [horizon court] marge_brute — Gross profit | 57,786 | 46,444 | 24 | % | 24 | % // Gross margin | 84.9% | 85.5%
+- [horizon court] marge_brute — Gross profit | 57,786 | 46,444 | 24 | % | 24 | % // Gross margin | 84.9% | 85.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (14,934) | (14,342) | 4 | % | 4 | % // Percentage of sales | 21.9% | 26.4%
+- [horizon court] chiffre_affaires — Research and development costs | (16,166) | (7,127) | 127 | % | 126 | % // Percentage of sales | 23.8% | 13.1%
+- [horizon court] chiffre_affaires — Administrative costs | (1,157) | (1,072) | 8 | % | 8 | % // Percentage of sales | 1.7% | 2.0%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 25,934 | 23,888 | 9 | % | 8 | % // Operating margin | 38.1% | 44.0%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 25,934 | 23,888 | 9 | % | 8 | % // Operating margin | 38.1% | 44.0%
+- [horizon court] marge — Net profit | 20,050 | 19,428 | 3 | % | N/A // Net profit margin | 29.5% | 35.8%
+- [horizon court] marge — Net profit | 20,050 | 19,428 | 3 | % | N/A // Net profit margin | 29.5% | 35.8%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.9% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 23.8% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.7% as a percentage of sales.
+- [horizon court] croissance — Operating profit growth is impacted by the impairment loss related to ocedurenone of DKK 5.7 billion.
+- [horizon court] bpa — Net profit and diluted earnings per share are impacted by the impairment loss related to ocedurenone of DKK 5.7 billion.
+- [horizon court] croissance — Sales growth is now expected to be 22% to 28% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 19-27% at CER, and operating profit growth is now expected to be 22-30% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 19-27% at CER, and operating profit growth is now expected to be 22-30% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be aroun d DKK 45 billion in 2024 reflecting the expansion of the supply chain, including the previously communicated expansions of the manufacturing facilitie
+- [horizon court] croissance — Sales growth is now expected to be 19% to 27% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 22% to 30% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 57-67 billion reflecting the sales growth, a favourable impact from rebates in the US countered by investments in capital expenditure.
+- [horizon court] croissance — Contingent on the timing of closing, the acquisition is expected to have a low single-digit negative impact on operating profit growth in both 2024 and 2025.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is expected to be 18-26% at CER, and operating profit growth is expected to be 21-29% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is expected to be 18-26% at CER, and operating profit growth is expected to be 21-29% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity sales by 2025:
+- [horizon court] capex — Capital expenditure is expected to be aroun d DKK 45 billion in 2024 reflecting the expansion of the supply chain, including the previously communicated expansions of the manufacturing facilities in K
+- [horizon court] distributions — The total dividend for 2023 corresponds to a payout ratio of 50.2% which is similar to the payout ratio for Novo Nordisk's peer group of comparable pharmaceutical companies in 2022.
+- [horizon court] croissance — Sales growth is expected to be 18% to 26% at CER.
+- [horizon court] croissance — Operating profit growth is expected to be 21% to 29% at CER.
+- [horizon court] fcf — The free cash flow is expected to b e DKK 64-74 billion reflecting the sales growth, a favourable impact from rebates in the US countered by investments in capital expenditure.
+- [horizon court] chiffre_affaires — Thus, Novo Nordisk currently expects to modestly expand upon the current expenditure level of around 13-14% of sales in research and development activities going forward.
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — The average sales growth in the three-year vesting period was 22% (at constant exchange rates) which was above the maximum performance target set by the Board and consequently the number of the shares
+- [remuneration] croissance — The average sales growth in the three-year vesting period was 22% (at constant exchange rates) which was above the maximum performance target set by the Board and consequently the number of the shares
+- [réalisé/passé] croissance — The average annual sales growth performance in 2021-2023 of 22% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — The average annual sales growth performance in 2021-2023 of 22% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2021-2023 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -2% to +2% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -2% to +2% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be -2% to +2% at CER and adjusted operating profit growth is now expected to
+- [horizon court] capex — Capital expenditure is now expected to be a round DKK 50 billion in 2026 compared to DKK 60 billion in 2025.
+- [réalisé/passé] capex — Capital expenditure is now expected to be a round DKK 50 billion in 2026 compared to DKK 60 billion in 2025.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 9% at CER.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 12% at CER.
+- [horizon court] croissance — Adjusted operating profit growth is now expected to be -2% to +2% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 60-70 billion, reflecting the improved sales and operating profit outlook as well as
+- [trimestriel] croissance — Adjusted sales growth is now expected to be 0% to -6% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be 0% to -6% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — • Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively
+- [horizon court] capex — Capital expenditure is still expected to be a round DKK 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is still expected to be a round DKK 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] marge_brute — Gross profit | 61,388 | — | — | — | 61,388 | 0 | % | 2 | % // Gross margin | 78.2% | 78.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (14,997) | (14,997) | (14 | %) | (13 | %) // Percentage of sales | 19.1% | 19.1%
+- [horizon court] chiffre_affaires — Research and development costs | (17,787) | 6,328 | (11,459) | (2 | %) | (2 | %) // Percentage of sales | 22.7% | 14.6%
+- [horizon court] chiffre_affaires — Research and development costs | (17,787) | 6,328 | (11,459) | (2 | %) | (2 | %) // Percentage of sales | 22.7% | 14.6%
+- [horizon court] chiffre_affaires — Administrative costs | (1,309) | (1,309) | (1 | %) | 0 | % // Percentage of sales | 1.7% | 1.7%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 27,061 | — | 6,328 | — | 33,389 | 8 | % | 11 | % // Operating margin | 34.5% | 42.5%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 27,061 | — | 6,328 | — | 33,389 | 8 | % | 11 | % // Operating margin | 34.5% | 42.5%
+- [horizon court] marge_brute — The decline in gross margin is impacted by lower realised prices, one-time costs of around DKK 3 billion related to right-sizing of manufacturing capacity agreements, as well as a negative currency im
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 13% at CER.
+- [horizon court] marge_brute — Gross profit | 144,613 | (26,760) | — | — | 117,853 | (7 | %) | (2 | %) // Gross margin | 82.5% | 79.3%
+- [horizon court] marge_brute — Gross profit | 144,613 | (26,760) | — | — | 117,853 | (7 | %) | (2 | %) // Gross margin | 82.5% | 79.3%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (27,074) | (27,074) | (17 | %) | (13 | %) // Percentage of sales | 15.4% | 18.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (27,074) | (27,074) | (17 | %) | (13 | %) // Percentage of sales | 15.4% | 18.2%
+- [horizon court] chiffre_affaires — Research and development costs | (28,071) | 6,328 | (21,743) | (1 | %) | 1 | % // Percentage of sales | 16.0% | 14.6%
+- [horizon court] croissance — Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — Adjusted sales growth for 2026 is now expected to be 0% to -6% at CER and adjusted operating profit growth is now expected to be 0% to -6% at CER.
+- [horizon court] croissance — Note: On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively.
+- [horizon court] croissance — Note: On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 5% and 12%, respectively.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -4% to -12% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is now expected to be -4% to -12% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — • Adjusted sales growth for 2026, which excludes the 340B provision reversal, is now expected to be -4 to -12% at CER.
+- [horizon court] croissance — 1 On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be 1% and 12%, respectively
+- [horizon court] chiffre_affaires — The reduction in sales is mainly driven by GLP-1 diabetes declining by 16% at CER, driven by lower volumes and lower realised prices for Ozempic ® and Rybelsus ® as well as insulin.
+- [horizon court] chiffre_affaires — Sales and distribution costs decreas ed by 13% at CER.
+- [horizon court] capex — Capital expenditure is still expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is still expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] croissance — • Adjusted operating profit growth, also excluding the 340B provision reversal, is now expected to be -4 to -12% at CER.
+- [horizon court] marge_brute — Gross profit | 83,225 | (26,760) | — | — | 56,465 | (13 | %) | (6 | %) // Gross margin | 85.9% | 80.6%
+- [horizon court] marge_brute — Gross profit | 83,225 | (26,760) | — | — | 56,465 | (13 | %) | (6 | %) // Gross margin | 85.9% | 80.6%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (12,077) | (12,077) | (19 | %) | (13 | %) // Percentage of sales | 12.5% | 17.2%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (12,077) | (12,077) | (19 | %) | (13 | %) // Percentage of sales | 12.5% | 17.2%
+- [horizon court] chiffre_affaires — Research and development costs | (10,284) | (10,284) | 0 | % | 4 | % // Percentage of sales | 10.6% | 14.7%
+- [horizon court] chiffre_affaires — Research and development costs | (10,284) | (10,284) | 0 | % | 4 | % // Percentage of sales | 10.6% | 14.7%
+- [horizon court] chiffre_affaires — Administrative costs | (1,140) | (1,140) | (7 | %) | (1 | %) // Percentage of sales | 1.2% | 1.6%
+- [horizon court] chiffre_affaires — Administrative costs | (1,140) | (1,140) | (7 | %) | (1 | %) // Percentage of sales | 1.2% | 1.6%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 59,618 | (26,760) | — | — | 32,858 | (15 | %) | (6 | %) // Operating margin | 61.6% | 46.9%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 59,618 | (26,760) | — | — | 32,858 | (15 | %) | (6 | %) // Operating margin | 61.6% | 46.9%
+- [horizon court] croissance — Adjusted operating profit growth is now expected to be -4% to -12% at CER .
+- [horizon court] fcf — The free cash flow is now expected to be DKK 36-46 billion, reflecting the improved sales and operating profit outlook.
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 13 - Short-term incentive programme 2025 for the CEO, CFO and former CEO Measure Metric Weighting Min Target Max Performance 2025 CEO STIP outcome of maximum pay-out1 CFO STIP outcome of maximum
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2023 2024 2025 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [remuneration] croissance — Table 20 – Long-term incentive programme 2025 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2025 Performance 2026 Performance 2027 Track
+- [question/transcription] roe — HR"0P;'*C [T] M5-S-J&K6AU2 NCX@BNM0TOPXDUM9W M=Q+=(9HF8^0[?9Y2>=I.W/(X]*ZV@$'H:7M%I9!RGF::MJ]AIMC:6M[!9?N) MG!O)!&@N/-;-N2ROE4X4 $$K@@UM-=:U E:!U#5O[0N+C[;)Y$6J06BVPB38T;QQ%B3MW9R['((Z5UU('5F90 MP)4X8
+- [question/transcription] roe — HR"0P;'*C [T] M5-S-J&K6AU2 NCX@BNM0TOPXDUM9W M=Q+=(9HF8^0[?9Y2>=I.W/(X]*ZV@$'H:7M%I9!RGF::MJ]AIMC:6M[!9?N) MG!O)!&@N/-;-N2ROE4X4 $$K@@UM-=:U E:!U#5O[0N+C[;)Y$6J06BVPB38T;QQ%B3MW9R['((Z5UU('5F90 MP)4X8
+- [question/transcription] roe — HR"0P;'*C [T] M5-S-J&K6AU2 NCX@BNM0TOPXDUM9W M=Q+=(9HF8^0[?9Y2>=I.W/(X]*ZV@$'H:7M%I9!RGF::MJ]AIMC:6M[!9?N) MG!O)!&@N/-;-N2ROE4X4 $$K@@UM-=:U E:!U#5O[0N+C[;)Y$6J06BVPB38T;QQ%B3MW9R['((Z5UU('5F90 MP)4X8
+- [réalisé/passé] croissance — The average annual sales growth performance in 2023-2025 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — The average annual sales growth performance in 2023-2025 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2023-2025 of 25% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2023-2025 of 25% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [trimestriel] chiffre_affaires — This is introduced to exclude certain exceptional and non-recurring effects, primarily of non-cash nature, including the impact in the first quarter of 2026 from reversal of sales rebate provisions of
+- [trimestriel] croissance — Adjusted s ales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted s ales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5 to -13% at CER.
+- [horizon court] fcf — The free cash flow is expected to be DKK 35-45 billion, reflecting the lower sales, primarily within US Operations, and related cash flow implications amplified by the US gross-to-net system, combined
+- [horizon court] chiffre_affaires — • Adjusted sales growth for 2026, which excludes revenue from the reversal of 340B provisions, is expected to be -5 to -13% at CER.
+- [horizon court] croissance — On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — On a non-adjusted basis, the mid-point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] capex — Capital expenditure is expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [réalisé/passé] capex — Capital expenditure is expected to be around DK K 55 billion in 2026 compared to DKK 60 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] chiffre_affaires — Sales and operating profit for 2026 will be positively impacted by a reversal of sales rebate provisions of USD 4.2 billion related to the 340B Drug Pricing Program in the US (refer to section Legal m
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER .
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER .
+- [trimestriel] croissance — Adjusted sales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [trimestriel] croissance — Adjusted sales growth is expected to be -5% to -13% at CER, with fluctuations in growth rates expected across quarters.
+- [horizon court] croissance — On a non-adjusted basis, the mid- point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — On a non-adjusted basis, the mid- point of sales and operating profit growth guidance for 2026, both at CER, would be -1% and 11%, respectively.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER.
+- [horizon court] croissance — Adjusted operating profit growth is expected to be -5% to -13% at CER.
+- [horizon court] croissance — Novo Nordisk currently expects an estimated negative low single-digit impact on global sales growth in 2026
+- [horizon court] croissance — For the coming years, Novo Nordisk has previously stated that the compound patent expiry of the semaglutide molecule in certain countries in International Operations is expected to have an estimated n
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] croissance — • For the full-year 2025 outlook, sales growth is now expected to be 8-11% at CER with operating profit growth now expected to be 4-7% also at CER, including a negative full-year impact of around DKK 
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.1% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 16.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 20.5% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 2.5% as a percentage of sales.
+- [horizon court] capex — Capital expenditure is now expected to be around DKK 60 billion in 2025 compared to DKK 65 billion previously, driven by adjustments to expansion plans.
+- [horizon court] capex — Capital expenditure is now expected to be around DKK 60 billion in 2025 compared to DKK 65 billion previously, driven by adjustments to expansion plans.
+- [horizon court] marge_brute — Gross profit | 57,072 | 60,003 | (5 | %) | 3 | % // Gross margin | 76.1% | 84.1%
+- [horizon court] marge_brute — Gross profit | 57,072 | 60,003 | (5 | %) | 3 | % // Gross margin | 76.1% | 84.1%
+- [horizon court] chiffre_affaires — Research and development costs | (15,393) | (9,488) | 62 | % | 65 | % // Percentage of sales | 20.5% | 13.3%
+- [horizon court] chiffre_affaires — Administrative costs | (1,884) | (1,382) | 36 | % | 40 | % // Percentage of sales | 2.5% | 1.9%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 23,682 | 33,822 | (30 | %) | (21 | %) // Operating margin | 31.6% | 47.4%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 23,682 | 33,822 | (30 | %) | (21 | %) // Operating margin | 31.6% | 47.4%
+- [horizon court] marge — Net profit | 20,006 | 27,301 | (27 | %) | N/A // Net profit margin | 26.7% | 38.3%
+- [horizon court] marge — Net profit | 20,006 | 27,301 | (27 | %) | N/A // Net profit margin | 26.7% | 38.3%
+- [horizon court] croissance — Sales growth is now expected to be 8-11% at CER.
+- [horizon court] croissance — For 2026, the acquisition is expected to lead to increased research and development costs, with an estimated negative impact on full year operating profit growth in 2026 of around 3%-points, depending
+- [horizon court] fcf — The free cash flow outlook for 2025 is expected to be negatively impacted by approximately 4 billion USD, reflecting the expected enterprise value at closing.
+- [horizon court] fcf — The implied 2025 free cash flow outlook is therefore 9-19 billion DKK depending on the timing of closing.
+- [horizon court] reduction_couts — The workforce reduction is expected across the Company, including staff areas and headquarters functions, and is expected to deliver total annualised savings of around DKK 8 billion by the end of 2026
+- [horizon court] croissance — restructuring costs of DKK 8bn leading to an updated full-year 2025 operating profit growth outlook of 4–10% at CER
+- [horizon court] croissance — restructuring costs of DKK 8bn leading to an updated full-year 2025 operating profit growth outlook of 4–10% at CER
+- [horizon court] croissance — Sales growth is now expected to be 8-14% at CER, and operating profit growth is now expected to be 10-16% at CER.
+- [horizon court] croissance — Sales growth is now expected to be 8-14% at CER, and operating profit growth is now expected to be 10-16% at CER.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: "While delivering 18% sales growth in the first half of 2025, we have lowered our full-year outlook due to lower growth expectations for our GLP-1 treatme
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 65 billion in 2025, reflecting the expansion of the global supply chain.
+- [horizon court] croissance — With more than one billion people living with obesity globally, including more than 100 million living in the US, and only a few million on treatment, I am confident that under Mike Doustdar's leaders
+- [horizon court] chiffre_affaires — Insulin sales are increasing by 17% at CER, and Rare disease products are growing by 23% at CER.
+- [horizon court] chiffre_affaires — Insulin sales are increasing by 17% at CER, and Rare disease products are growing by 23% at CER.
+- [horizon court] distributions — Novo Nordisk’s capital allocation principles focus on attractive internal growth investments, including the significant supply chain expansion, and a dividend payout ratio of around 50% of net profit.
+- [horizon court] marge_brute — Gross profit | 64,011 | 57,786 | 11 | % | 16 | % // Gross margin | 83.3% | 84.9%
+- [horizon court] marge_brute — Gross profit | 64,011 | 57,786 | 11 | % | 16 | % // Gross margin | 83.3% | 84.9%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (17,533) | (14,934) | 17 | % | 19 | % // Percentage of sales | 22.8% | 21.9%
+- [horizon court] chiffre_affaires — Research and development costs | (11,690) | (16,166) | (28 | %) | (26 | %) // Percentage of sales | 15.2% | 23.8%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,449 | 25,934 | 29 | % | 40 | % // Operating margin | 43.5% | 38.1%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,449 | 25,934 | 29 | % | 40 | % // Operating margin | 43.5% | 38.1%
+- [horizon court] marge — Net profit | 26,503 | 20,050 | 32 | % | N/A // Net profit margin | 34.5% | 29.5%
+- [horizon court] marge — Net profit | 26,503 | 20,050 | 32 | % | N/A // Net profit margin | 34.5% | 29.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 22.8% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 15.2% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.7% as a percentage of sales.
+- [horizon court] croissance — Operating profit growth is now expected to be 10% to 16% at CER.
+- [horizon court] croissance — Novo Nordisk has updated the full-year outlook for 2025, with sales growth now expected to be 8-14% and operating profit growth expected to be 10-16%, both at CER.
+- [horizon court] croissance — Novo Nordisk has updated the full-year outlook for 2025, with sales growth now expected to be 8-14% and operating profit growth expected to be 10-16%, both at CER.
+- [horizon court] croissance — A negative mid-single-digit operating profit growth impact related to the acquisition of the three former Catalent manufacturing sites remains included in the guidance.
+- [horizon court] fcf — Finally, the free cash flow is now expected to be DKK 35-45 billion, reflecting the lower-than- planned expected sales growth, mainly driven by lower volume growth of GLP-1-based treatments in the US 
+- [horizon court] croissance — • For the 2025 outlook, sales growth is now expected to be 13-21% at CER, and operating profit growth is now expected to be 16-24% at CER.
+- [horizon court] croissance — • For the 2025 outlook, sales growth is now expected to be 13-21% at CER, and operating profit growth is now expected to be 16-24% at CER.
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 65 billion in 2025, reflecting expansion of the global supply chain.
+- [horizon court] resultat_net — Novo Nordisk’s capital allocation principles focus on attractive internal growth investments, including the significant supply chain expansion, and a dividend pay-out ratio around 50% of net profit.
+- [horizon court] chiffre_affaires — In total, Lexicon will be eligible to receive USD 1 billion in upfront and potential development, regulatory and sales milestones payments.
+- [horizon court] croissance — Sales growth is now expected to be 13% to 21% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 16% to 24% at CER.
+- [horizon court] croissance — Within Manufacturing, investments are mainly related to ongoing scaling of capacity efforts, and a negative mid-single-digit operating profit growth impact related to the acquisition of the three Cata
+- [horizon court] fcf — The free cash flow is now expected t o be DKK 56-66 b illion reflecting the lower-than-planned sales growth, mainly driven by lower volume growth of GLP-1-based treatments in the US and related gross-
+- [horizon court] croissance — • For the 2025 outlook, sales growth is expected to be 16-24% at CER, and operating profit growth is expected to be 19-27% at CER.
+- [horizon court] croissance — • For the 2025 outlook, sales growth is expected to be 16-24% at CER, and operating profit growth is expected to be 19-27% at CER.
+- [horizon court] capex — Capital expenditure is expected to be around 65 billion DKK in 2025, reflecting expansion of the global supply chain.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: " We are pleased with the performance in 2024, where 26% sales growth reflects that more than 45 million people are now benefiting from our treatments.
+- [horizon court] croissance — Lars Fruergaard Jørgensen, president and CEO: " We are pleased with the performance in 2024, where 26% sales growth reflects that more than 45 million people are now benefiting from our treatments.
+- [horizon court] distributions — The total dividend for 2024 corresponds to a payout ratio of 50.2% which is similar to the payout ratio for Novo Nordisk's peer group of comparable pharmaceutical companies in 2023.
+- [horizon court] resultat_net — Novo Nordisk’s capital allocation priorities focus on attractive internal growth investments, including the significant supply chain expansion and a dividend pay-out ratio around 50% of net profit.
+- [horizon court] croissance — Sales growth is expected to be 16% to 24% at CER.
+- [horizon court] croissance — Operating profit growth is expected to be 19% to 27% at CER.
+- [horizon court] croissance — Within Manufacturing, investments are mainly related to ongoing scaling of capacity efforts, and a negative mid-single-digit operating profit growth impact related to the acquisition of the three Cata
+- [remuneration] croissance — To maintain Novo Nordisk's competitive position and reflect Novo Nordisk's growth in size and complexity, the Annual General Meeting 2024 approved the following key adjustments to the Policy: – Increa
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] chiffre_affaires — Remuneration of Executive Management ST IP 2 02 4 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 4 25% Operating profit performance 25% Non-financial performance 25% Individual tar
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 - final performance Performance LTIP outcome of maximum pay-outMeasure Metric Weighting 2022 2023 2024 3-year average Min Target Max Commercial Execution 
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Remuneration of Executive Management Table 20 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Pe
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [remuneration] croissance — Table 21 – Long-term incentive programme 2024 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2024 Performance 2025 Performance 2026 Track
+- [métrique non liée] chiffre_affaires — 16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02
+- [métrique non liée] chiffre_affaires — 16 LT IP 2 02 2 33% Sales performance Fi na l ev al ua ti on Holding of 50%33% Operating profit performance 33% Non-financial performance Non-financial performance Non-financial performance LT IP 2 02
+- [réalisé/passé] croissance — The average annual sales growth performance in 2022-2024 of 26% exceeded the performance level for maximum pay-out, resulting in a pay-out of 33%.
+- [horizon court] croissance — The average annual sales growth performance in 2022-2024 of 26% exceeded the performance level for maximum pay-out, resulting in a pay-out of 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2022-2024 of 28% exceeded the performance level for maximum pay-out, resulting in a pay-out of the maximum 33%.
+- [horizon court] croissance — Likewise, the average annual operating profit growth performance in 2022-2024 of 28% exceeded the performance level for maximum pay-out, resulting in a pay-out of the maximum 33%.
+- [horizon court] croissance — For 2025, the acquisition is expected to have a mid single-digit negative impact on operating profit growth.
+- [horizon court] croissance — Upon completion, the acquisition is expected to impact the financial outlook as issued on 6 November 2024, with a low single-digit negative impact on operating profit growth and to negatively impact f
+- [horizon court] fcf — Upon completion, the acquisition is expected to impact the financial outlook as issued on 6 November 2024, with a low single-digit negative impact on operating profit growth and to negatively impact f
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 23-27% at CER, and operating profit growth is now expected to be 21-27% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 23-27% at CER, and operating profit growth is now expected to be 21-27% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 45 billion in 2024, reflecting expansion of the global supply chain.
+- [horizon court] marge_brute — Gross profit | 60,003 | 49,018 | 22 | % | 24 | % // Gross margin | 84.1% | 83.5%
+- [horizon court] marge_brute — Gross profit | 60,003 | 49,018 | 22 | % | 24 | % // Gross margin | 84.1% | 83.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (15,210) | (12,819) | 19 | % | 20 | % // Percentage of sales | 21.3% | 21.8%
+- [horizon court] chiffre_affaires — Research and development costs | (9,488) | (8,128) | 17 | % | 17 | % // Percentage of sales | 13.3% | 13.8%
+- [horizon court] chiffre_affaires — Administrative costs | (1,382) | (1,256) | 10 | % | 10 | % // Percentage of sales | 1.9% | 2.1%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,822 | 26,913 | 26 | % | 28 | % // Operating margin | 47.4% | 45.8%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 33,822 | 26,913 | 26 | % | 28 | % // Operating margin | 47.4% | 45.8%
+- [horizon court] marge — Net profit | 27,301 | 22,478 | 21 | % | N/A // Net profit margin | 38.3% | 38.3%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 13.3% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.9% as a percentage of sales.
+- [horizon court] croissance — Sales growth is now expected to be 23% to 27% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 21% to 27% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 57-65 billion reflecting the sales growth, a favourable impact from rebates in the US, countered by investments in capital expenditure.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 22-28% at CER, and operating profit growth is now expected to be 20-28% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 22-28% at CER, and operating profit growth is now expected to be 20-28% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be around DKK 45 billion in 2024, reflecting expansion of the global supply chain.
+- [horizon court] fcf — The impairment of the intangible asset ocedurenone of DKK 5.7 billion has no impact on free cash flow.
+- [horizon court] marge_brute — Gross profit | 57,786 | 46,444 | 24 | % | 24 | % // Gross margin | 84.9% | 85.5%
+- [horizon court] marge_brute — Gross profit | 57,786 | 46,444 | 24 | % | 24 | % // Gross margin | 84.9% | 85.5%
+- [horizon court] chiffre_affaires — Sales and distribution costs | (14,934) | (14,342) | 4 | % | 4 | % // Percentage of sales | 21.9% | 26.4%
+- [horizon court] chiffre_affaires — Research and development costs | (16,166) | (7,127) | 127 | % | 126 | % // Percentage of sales | 23.8% | 13.1%
+- [horizon court] chiffre_affaires — Administrative costs | (1,157) | (1,072) | 8 | % | 8 | % // Percentage of sales | 1.7% | 2.0%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 25,934 | 23,888 | 9 | % | 8 | % // Operating margin | 38.1% | 44.0%
+- [horizon court] marge_operationnelle — Operating profit (EBIT) | 25,934 | 23,888 | 9 | % | 8 | % // Operating margin | 38.1% | 44.0%
+- [horizon court] marge — Net profit | 20,050 | 19,428 | 3 | % | N/A // Net profit margin | 29.5% | 35.8%
+- [horizon court] marge — Net profit | 20,050 | 19,428 | 3 | % | N/A // Net profit margin | 29.5% | 35.8%
+- [horizon court] chiffre_affaires — Sales and distribution costs amounted to 21.9% as a percentage of sales.
+- [horizon court] chiffre_affaires — Research and development costs amounted to 23.8% as a percentage of sales.
+- [horizon court] chiffre_affaires — Administration costs amounted to 1.7% as a percentage of sales.
+- [horizon court] croissance — Operating profit growth is impacted by the impairment loss related to ocedurenone of DKK 5.7 billion.
+- [horizon court] bpa — Net profit and diluted earnings per share are impacted by the impairment loss related to ocedurenone of DKK 5.7 billion.
+- [horizon court] croissance — Sales growth is now expected to be 22% to 28% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 19-27% at CER, and operating profit growth is now expected to be 22-30% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is now expected to be 19-27% at CER, and operating profit growth is now expected to be 22-30% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity care sales by 2025:
+- [horizon court] capex — Capital expenditure is still expected to be aroun d DKK 45 billion in 2024 reflecting the expansion of the supply chain, including the previously communicated expansions of the manufacturing facilitie
+- [horizon court] croissance — Sales growth is now expected to be 19% to 27% at CER.
+- [horizon court] croissance — Operating profit growth is now expected to be 22% to 30% at CER.
+- [horizon court] fcf — The free cash flow is now expected to be DKK 57-67 billion reflecting the sales growth, a favourable impact from rebates in the US countered by investments in capital expenditure.
+- [question/transcription] bpa — 2*9.&VSC=]Y1O*ZIKX3=5?XQ9L+6% M2EE#\:2E1$)]*2GU?6*U=66RXI)]SV\6]_Q_YX"/;1 (_CE?:):*MNN[]DX: M6IJ%%F%1Y$.3549I]UBJL7*6:MU 2T\Z&D*=2V0H]D@.A)/MI04GY2= :5M*0I"BA6TC9V!SMR- M CPD+3'8:92M:G5!M 2"M1[*4=#W))
+- [question/transcription] bpa — 2*9.&VSC=]Y1O*ZIKX3=5?XQ9L+6% M2EE#\:2E1$)]*2GU?6*U=66RXI)]SV\6]_Q_YX"/;1 (_CE?:):*MNN[]DX: M6IJ%%F%1Y$.3549I]UBJL7*6:MU 2T\Z&D*=2V0H]D@.A)/MI04GY2= :5M*0I"BA6TC9V!SMR- M CPD+3'8:92M:G5!M 2"M1[*4=#W))
+- [question/transcription] bpa — 2*9.&VSC=]Y1O*ZIKX3=5?XQ9L+6% M2EE#\:2E1$)]*2GU?6*U=66RXI)]SV\6]_Q_YX"/;1 (_CE?:):*MNN[]DX: M6IJ%%F%1Y$.3549I]UBJL7*6:MU 2T\Z&D*=2V0H]D@.A)/MI04GY2= :5M*0I"BA6TC9V!SMR- M CPD+3'8:92M:G5!M 2"M1[*4=#W))
+- [question/transcription] bpa — 2*9.&VSC=]Y1O*ZIKX3=5?XQ9L+6% M2EE#\:2E1$)]*2GU?6*U=66RXI)]SV\6]_Q_YX"/;1 (_CE?:):*MNN[]DX: M6IJ%%F%1Y$.3549I]UBJL7*6:MU 2T\Z&D*=2V0H]D@.A)/MI04GY2= :5M*0I"BA6TC9V!SMR- M CPD+3'8:92M:G5!M 2"M1[*4=#W))
+- [question/transcription] bpa — 2*9.&VSC=]Y1O*ZIKX3=5?XQ9L+6% M2EE#\:2E1$)]*2GU?6*U=66RXI)]SV\6]_Q_YX"/;1 (_CE?:):*MNN[]DX: M6IJ%%F%1Y$.3549I]UBJL7*6:MU 2T\Z&D*=2V0H]D@.A)/MI04GY2= :5M*0I"BA6TC9V!SMR- M CPD+3'8:92M:G5!M 2"M1[*4=#W))
+- [horizon court] croissance — Contingent on the timing of closing, the acquisition is expected to have a low single-digit negative impact on operating profit growth in both 2024 and 2025.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is expected to be 18-26% at CER, and operating profit growth is expected to be 21-29% at CER.
+- [horizon court] croissance — • For the 2024 outlook, sales growth is expected to be 18-26% at CER, and operating profit growth is expected to be 21-29% at CER.
+- [horizon court] chiffre_affaires — More than DKK 25 billion in Obesity sales by 2025:
+- [horizon court] capex — Capital expenditure is expected to be aroun d DKK 45 billion in 2024 reflecting the expansion of the supply chain, including the previously communicated expansions of the manufacturing facilities in K
+- [horizon court] distributions — The total dividend for 2023 corresponds to a payout ratio of 50.2% which is similar to the payout ratio for Novo Nordisk's peer group of comparable pharmaceutical companies in 2022.
+- [horizon court] croissance — Sales growth is expected to be 18% to 26% at CER.
+- [horizon court] croissance — Operating profit growth is expected to be 21% to 29% at CER.
+- [horizon court] fcf — The free cash flow is expected to b e DKK 64-74 billion reflecting the sales growth, a favourable impact from rebates in the US countered by investments in capital expenditure.
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] croissance — Table 13 – Short-term incentive programme 2023 for the CEO Measure Metric Weighting Target Performance 2023 STIP outcome of maximum pay-out Commercial Execution Sales growth 25% 16.9%1 37.4%1 25% Fina
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — ST IP 2 02 3 25% Sales performance Fi na l e va lu at io n by th e en d of 2 02 3 25% Operating profit performance 25% Non-financial performance 25% Individual targets 2023 Table 12 – Short-term incen
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] chiffre_affaires — Table 16 – Long-term incentive programme – programme design LT IP 2 02 1 33% Sales performance Fi na l ev al ua ti on Holding of 50% in 2024 and 25% in 2025 33% Operating profit performance 33% Non-fi
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 17 – Long-term incentive programme 2023 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2023 Performance 2024 Performance 2025 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 18 – Long-term incentive programme 2022 – interim update regarding ongoing long-term incentive performance cycle Measure Metric Weighting Performance 2022 Performance 2023 Performance 2024 Track
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — Table 19 – Long-term incentive programme 2021 - final performance Performance Measure Metric Weighting 2021 2022 2023 3 year average Min Target Max LTIP outcome of maximum pay-out Commercial Execution
+- [remuneration] croissance — The average sales growth in the three-year vesting period was 22% (at constant exchange rates) which was above the maximum performance target set by the Board and consequently the number of the shares
+- [remuneration] croissance — The average sales growth in the three-year vesting period was 22% (at constant exchange rates) which was above the maximum performance target set by the Board and consequently the number of the shares
+- [réalisé/passé] croissance — The average annual sales growth performance in 2021-2023 of 22% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — The average annual sales growth performance in 2021-2023 of 22% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+- [réalisé/passé] croissance — Likewise, the average annual operating profit growth performance in 2021-2023 of 24% exceeded the performance level for maximum pay-out resulting in a pay-out of the maximum 33%.
+
+</details>
+
