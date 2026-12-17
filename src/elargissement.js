@@ -161,11 +161,11 @@ function valeursFinales(candidat, sortie) {
 }
 
 /** Évalue un contexte donné ; renvoie une décision partielle. */
-async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '') {
+async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '', sortiePrecalculee = null) {
   const texte = contexte.texte + (texteAjoute ? '\n\n' + texteAjoute : '');
   let sortie;
   try {
-    sortie = await juge.evaluer({ contexte: texte, candidat, dateDocument });
+    sortie = sortiePrecalculee || (await juge.evaluer({ contexte: texte, candidat, dateDocument }));
   } catch (e) {
     sortie = { verdict: 'contexte_insuffisant', raison: 'aucune', valeurs: null, annee: null, erreur: String(e && e.message) };
   }
@@ -236,9 +236,10 @@ async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '')
 
 /**
  * Résout un candidat : élargissement progressif puis recherche ailleurs.
+ * `sortieEtape0` (facultatif) : sortie normalisée du juge pour l'étape 0, obtenue par un appel groupé.
  * @returns {{decision:'valide'|'corrige'|'rejete'|'incertain', raison, objectif, etapes:[], etape_max, ailleurs:[], avant}}
  */
-export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocument = null, maxEtapes = MAX_ETAPES }) {
+export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocument = null, maxEtapes = MAX_ETAPES, sortieEtape0 = null }) {
   const etapes = [];
   let precedent = null;
   let dernier = null;
@@ -253,7 +254,8 @@ export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocu
     precedent = ctx;
     dernier = ctx;
     etapeMax = e;
-    const r = await evaluer(juge, ctx, candidat, dateDocument);
+    // Étape 0 : le verdict peut venir d'un appel groupé (même paragraphe) déjà effectué ; ensuite, un appel par candidat.
+    const r = await evaluer(juge, ctx, candidat, dateDocument, '', e === 0 ? sortieEtape0 : null);
     etapes.push({ ...r.trace, nb_avant: ctx.nb_avant, nb_apres: ctx.nb_apres, titres: ctx.titres, notes: ctx.notes });
     if (r.type === 'valide' || r.type === 'corrige') {
       return { decision: r.type, raison: null, objectif: r.objectif, avant: r.avant, etapes, etape_max: etapeMax, ailleurs: [] };

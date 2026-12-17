@@ -1,6 +1,6 @@
 // Journal détaillé par entreprise (journaux/<SYM>.md + .json) et résumé global (journaux/RESUME.md).
 
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LIBELLES = {
@@ -87,6 +87,7 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
         ailleurs: resolution.ailleurs,
         apres: resolution.objectif || null,
         avant: resolution.avant ? { valeur_min: resolution.avant.valeur_min, valeur_max: resolution.avant.valeur_max, unite: resolution.avant.unite, devise: resolution.avant.devise, annee_cible: resolution.avant.annee_cible } : null,
+        groupe: extra.groupe > 1 ? extra.groupe : null,
         duree_ms: t0,
       });
     },
@@ -146,7 +147,7 @@ export function versMarkdown(j) {
   for (const c of j.candidats) {
     L.push('### ' + c.id + ' — ' + c.metrique + ' — score ' + c.score, '');
     if (c.remplace_par) L.push('> remplacé par une version plus récente (' + c.remplace_par + ')', '');
-    L.push('Verdict : **' + verdictCandidat(c) + '** — élargissement jusqu’à l’étape ' + c.etape_max + ' — ' + c.duree_ms + ' ms', '');
+    L.push('Verdict : **' + verdictCandidat(c) + '** — élargissement jusqu’à l’étape ' + c.etape_max + ' — ' + c.duree_ms + ' ms' + (c.groupe ? ' — jugé en groupe de ' + c.groupe : ''), '');
     L.push('Extrait de l’algorithme :', bloc(c.extrait), '');
     L.push('Valeurs candidates : ' + fmtValeurs(c.valeurs), '');
     for (const e of c.etapes) {
@@ -201,6 +202,21 @@ export function calculerStatistiques(journaux) {
     taux_contexte_insuffisant: n ? insuffisants / n : 0,
     elargissement_moyen: n ? totalEtapes / n : 0,
   };
+}
+
+/** Lit tous les journaux JSON (<SYM>.json) d'un dossier, triés par symbole ; ignore les fichiers non journaux. */
+export function lireJournaux(dossier) {
+  const journaux = [];
+  for (const f of readdirSync(dossier).filter((x) => x.endsWith('.json')).sort()) {
+    let j;
+    try {
+      j = JSON.parse(readFileSync(join(dossier, f), 'utf8'));
+    } catch {
+      continue;
+    }
+    if (j && typeof j.symbole === 'string' && Array.isArray(j.candidats) && Array.isArray(j.documents)) journaux.push(j);
+  }
+  return journaux.sort((a, b) => (a.symbole < b.symbole ? -1 : a.symbole > b.symbole ? 1 : 0));
 }
 
 export function ecrireResume(dossier, journaux) {

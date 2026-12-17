@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { listerDocuments, lireDocument, FENETRE_ANS } from './registres.js';
 import { extraire } from './extracteur.js';
-import { resoudre, SEUIL_INCERTAIN } from './elargissement.js';
+import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
 import { verifierCoherence } from './verification.js';
 import { creerJournal, ecrireResume } from './journal.js';
 import { construireResultats, ecrireResultats } from './resultats.js';
@@ -14,11 +14,34 @@ export const MAX_CANDIDATS_PAR_DOC = 20;
 /** Plafond global de candidats soumis au juge par entreprise (~35 s chacun sur GitHub : 40 ≈ 25 min). */
 export const PLAFOND_JUGE = 40;
 /** Budget de temps du juge par entreprise : au-delà, les candidats restants ne sont pas jugés (noté au journal). */
+/** Taille maximale d'un groupe (candidats du même paragraphe jugés en un seul appel). */
+export const MAX_GROUPE = 6;
 export const BUDGET_JUGE_MS = 25 * 60_000;
 
 // Documents « stratégiques » : nom de fichier ou début du texte.
 const RE_PRIORITE_DOC = /investor[\s_-]*day|capital[\s_-]*markets?[\s_-]*day|analyst[\s_-]*day|strateg(?:y|ic)|(?<![\d.,])20[3]\d(?!\d)|mid[\s_-]?term|medium[\s_-]?term/i;
 const DEBUT_TEXTE_PRIORITE = 2500;
+
+/**
+ * Regroupe les candidats retenus qui partagent le même contexte de départ (même document, même bloc/paragraphe).
+ * L'ordre du classement est conservé : un groupe est placé à la position de son membre le mieux classé.
+ * @returns {Array<Array>} groupes de 1 à `max` entrées
+ */
+export function grouperParParagraphe(retenus, max = MAX_GROUPE) {
+  const parCle = new Map();
+  const groupes = [];
+  for (const e of retenus) {
+    const cle = e.docIdx + ':' + e.cand.position.bloc;
+    let g = parCle.get(cle);
+    if (!g || g.length >= max) {
+      g = [];
+      parCle.set(cle, g);
+      groupes.push(g);
+    }
+    g.push(e);
+  }
+  return groupes;
+}
 
 export function lireEntreprises(chemin) {
   return JSON.parse(readFileSync(chemin, 'utf8')).entreprises;
@@ -191,26 +214,46 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   // 3. Juge, dans l'ordre du classement.
   const vus = new Set();
   const debutJuge = maintenant();
-  for (const [k, e] of retenus.entries()) {
+  const groupes = grouperParParagraphe(retenus);
+  let nbJuges = 0;
+  for (const g of groupes) {
     if (maintenant() - debutJuge > budgetMs) {
-      journal.note(`Budget de temps du juge atteint : ${retenus.length - k} candidat(s) non jugé(s) (rangs ${e.rang} et suivants).`);
+      const e = g[0];
+      journal.note(`Budget de temps du juge atteint : ${retenus.length - nbJuges} candidat(s) non jugé(s) (rangs ${e.rang} et suivants).`);
       break;
     }
-    const { doc, cand } = e;
-    const t0 = maintenant();
-    const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date });
-    journal.candidat(cand, res, { duree_ms: maintenant() - t0, document: doc.url, id: idJ(e), rang: e.rang });
-    let obj = null;
-    if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
-    else if (res.decision === 'incertain' && cand.score >= SEUIL_INCERTAIN) {
-      const coh = verifierCoherence(cand);
-      if (coh.ok) obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: coh.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
+    nbJuges += g.length;
+    // Un seul appel pour tous les candidats du paragraphe (étape 0) ; en cas d'échec, repli : un appel par candidat.
+    let sorties = null;
+    let partGroupe = 0;
+    if (g.length > 1 && typeof juge.evaluerGroupe === 'function') {
+      const tg = maintenant();
+      try {
+        const ctx0 = construireContexte(g[0].blocs, g[0].cand, 0);
+        const r = await juge.evaluerGroupe({ contexte: ctx0.texte, candidats: g.map((x) => x.cand), dateDocument: g[0].doc.date });
+        if (Array.isArray(r) && r.length === g.length) sorties = r;
+      } catch {
+        sorties = null;
+      }
+      if (sorties) partGroupe = Math.round((maintenant() - tg) / g.length);
     }
-    if (!obj) continue;
-    const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
-    if (vus.has(cle)) continue;
-    vus.add(cle);
-    objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
+    for (const [k, e] of g.entries()) {
+      const { doc, cand } = e;
+      const t0 = maintenant();
+      const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date, sortieEtape0: sorties ? sorties[k] : null });
+      journal.candidat(cand, res, { duree_ms: maintenant() - t0 + partGroupe, document: doc.url, id: idJ(e), rang: e.rang, groupe: sorties ? g.length : 1 });
+      let obj = null;
+      if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
+      else if (res.decision === 'incertain' && cand.score >= SEUIL_INCERTAIN) {
+        const coh = verifierCoherence(cand);
+        if (coh.ok) obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: coh.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
+      }
+      if (!obj) continue;
+      const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
+      if (vus.has(cle)) continue;
+      vus.add(cle);
+      objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
+    }
   }
   // 4. Dédoublonnage par date : version la plus récente.
   const { gardes, remplaces } = dedoublonnerParDate(objectifs);

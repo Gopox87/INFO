@@ -9,30 +9,56 @@ on:
         required: true
         type: string
 
+# Droits minimaux par défaut ; seul le job final reçoit contents: write.
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: extraction
   cancel-in-progress: false
 
 jobs:
-  extraction:
+  # 1. Valide la liste et produit la matrice (un job par symbole).
+  preparer:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      matrice: ${{ steps.matrice.outputs.matrice }}
     env:
       # Passé par l'environnement : jamais interpolé directement dans un script shell.
       SYMBOLES: ${{ inputs.symboles }}
-      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
     steps:
-      - name: Valider l'entrée symboles
+      - name: Valider l'entrée symboles et produire la matrice
+        id: matrice
         run: |
           re='^[A-Z0-9.,-]{1,200}$'
           if ! [[ "$SYMBOLES" =~ $re ]]; then
             echo "Entrée symboles invalide (attendu ^[A-Z0-9.,-]{1,200}$)." >&2
             exit 1
           fi
+          node -e '
+            const liste = [...new Set(process.env.SYMBOLES.split(",").filter(Boolean))];
+            if (!liste.length) { console.error("aucun symbole"); process.exit(1); }
+            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, "matrice=" + JSON.stringify({ symbole: liste }) + "\n");
+          '
 
+  # 2. Un job par symbole (jusqu'à 10 en parallèle) : chacun lance son propre llama-server.
+  extraction:
+    needs: preparer
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix: ${{ fromJSON(needs.preparer.outputs.matrice) }}
+    env:
+      # Symbole déjà validé par regex dans le job « preparer » ; lu par les scripts via l'environnement.
+      SYMBOLE: ${{ matrix.symbole }}
+    steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -111,7 +137,7 @@ jobs:
       - name: Démarrer llama-server (local, sans outil, sans accès sortant)
         run: |
           nohup llama.cpp/build/bin/llama-server -m "modeles/$MODELE_FICHIER" \
-            --host 127.0.0.1 --port 8080 -c 8192 > llama-server.log 2>&1 &
+            --host 127.0.0.1 --port 8080 -c 8192 -t "$(nproc)" --parallel 1 > llama-server.log 2>&1 &
           for i in $(seq 1 120); do
             if curl --silent --fail http://127.0.0.1:8080/health > /dev/null; then exit 0; fi
             sleep 2
@@ -120,8 +146,57 @@ jobs:
           tail -n 50 llama-server.log >&2
           exit 1
 
-      - name: Lancer le pipeline
-        run: node bin/lancer.js --symboles "$SYMBOLES"
+      - name: Lancer le pipeline pour le symbole
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: node bin/lancer.js --symboles "$SYMBOLE"
+
+      - name: Rassembler les fichiers du symbole
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p depot/resultats depot/journaux
+          cp "resultats/$SYMBOLE.json" depot/resultats/ 2>/dev/null || true
+          cp "journaux/$SYMBOLE.json" "journaux/$SYMBOLE.md" depot/journaux/ 2>/dev/null || true
+
+      - name: Téléverser résultats et journaux du symbole
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: resultat-${{ matrix.symbole }}
+          path: depot
+          if-no-files-found: warn
+          retention-days: 3
+
+  # 3. Un seul commit avec tous les symboles (même si certains jobs ont échoué).
+  finaliser:
+    needs: [preparer, extraction]
+    if: ${{ always() && needs.preparer.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Télécharger les artefacts de tous les symboles
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: resultat-*
+          path: artefacts
+          merge-multiple: true
+
+      - name: Copier resultats/ et journaux/ des artefacts
+        run: |
+          if [ -d artefacts/resultats ]; then mkdir -p resultats && cp -r artefacts/resultats/. resultats/; fi
+          if [ -d artefacts/journaux ]; then mkdir -p journaux && cp -r artefacts/journaux/. journaux/; fi
+
+      - name: Régénérer journaux/RESUME.md
+        run: node bin/resume.js
 
       - name: Valider les résultats produits
         run: |

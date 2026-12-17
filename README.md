@@ -19,12 +19,13 @@ des documents officiels des registres (SEC EDGAR, ESEF via filings.xbrl.org), av
 | `src/extracteur.js` | Extracteur B : blocs (titres, paragraphes, lignes de tableau), candidats, scores, zone de contexte. **Compatible Node 18 sans ICU.** |
 | `src/nombres.js` | Normaliseur de nombres (`€44–60bn`, `1.234,56`, `mid-30s`, `>35%`…). **Compatible Node 18 sans ICU.** |
 | `src/elargissement.js` | Élargissement progressif du contexte (4 étapes max, borné par la section), puis « chercher ailleurs » (5 zones max), sinon « incertain ». |
-| `src/juge.js` | Interface llama.cpp (`llama-server` HTTP local ou `llama-cli`), JSON schema, température 0, seed fixe ; juge factice pour les tests. |
+| `src/juge.js` | Interface llama.cpp (`llama-server` HTTP local ou `llama-cli`) et API OpenAI locale (LM Studio / Ollama), JSON schema, température 0, seed fixe ; **un appel par paragraphe** (candidats du même bloc jugés ensemble) ; consignes fixes en tête du prompt (cache du préfixe) ; juge factice pour les tests. |
 | `src/verification.js` | Chaque nombre et année de la sortie doit figurer (normalisé) dans le contexte envoyé, sinon rejet `non_verifie`. |
 | `src/journal.js` | Journaux `journaux/<SYM>.md` + `.json` et `journaux/RESUME.md`. |
 | `src/resultats.js`, `schema/resultats.schema.json`, `src/valider-resultats.js` | Contrat `resultats/<SYM>.json` (64 Ko max, URL https sec.gov / filings.xbrl.org, texte brut) et validateur sans dépendance, réutilisable par l'app (**Node 18 sans ICU**). |
 | `src/pipeline.js`, `bin/lancer.js` | Orchestration pour une liste de symboles (`config/entreprises.json`). |
-| `.github/workflows/extraction.yml` | Exécution manuelle (`workflow_dispatch`) uniquement. |
+| `src/lancement.js`, `bin/resume.js` | Lecture des arguments (`--symboles`, `--sortie`), choix du juge (`JUGE`), régénération de `journaux/RESUME.md` à partir de tous les journaux JSON. |
+| `.github/workflows/extraction.yml` | Exécution manuelle (`workflow_dispatch`) uniquement : un job par symbole (matrice, 10 en parallèle), puis un job final qui commit tout. |
 
 ### Boucle de décision (anti rejet en boucle)
 
@@ -50,8 +51,8 @@ Pour chaque candidat : contexte étape 0 (bloc) -> 1 (+1 paragraphe avant) -> 2 
 * Seuls les liens `https://www.sec.gov/` et `https://filings.xbrl.org/` sont suivis ou publiés ; le validateur refuse tout autre lien.
 * Dépôt public : aucune donnée personnelle, aucune clé, aucun secret. User-Agent SEC lu depuis la variable
   d'environnement `SEC_USER_AGENT`, à défaut `BourseLive-INFO/1.0 (recherche publique)`.
-* Workflow : `workflow_dispatch` uniquement, `permissions: contents: write`, actions épinglées par SHA complet,
-  entrée `symboles` validée par regex et passée par variable d'environnement.
+* Workflow : `workflow_dispatch` uniquement, `contents: read` partout sauf le job final (`contents: write`), actions épinglées par SHA complet,
+  entrée `symboles` validée par regex et passée par variable d'environnement ; `SEC_USER_AGENT` n'est lu que par l'étape qui lance le pipeline.
 * Les extraits sont destinés à un **affichage en texte brut** (pas de HTML).
 
 ## Licence du modèle — à confirmer avant usage
@@ -79,6 +80,48 @@ SEC_USER_AGENT="Nom de l'application (contact)" node bin/lancer.js --symboles AS
 ```
 
 Via GitHub : onglet Actions -> « Extraction des objectifs long terme » -> Run workflow, saisir les symboles.
+Le workflow lance **un job par symbole** (jusqu'à 10 en parallèle, chacun avec son propre `llama-server`) ; chaque job
+téléverse `resultats/<SYM>.json` et `journaux/<SYM>.{md,json}` en artefact, puis un job final les télécharge, régénère
+`journaux/RESUME.md` (`node bin/resume.js`), valide `resultats/` et fait un seul commit.
+
+### Vitesse du juge
+
+* **Un appel par paragraphe** : les candidats retenus du même document et du même bloc sont jugés en un seul appel
+  (prompt avec candidats numérotés, la réponse est un tableau de verdicts). Chaque verdict suit ensuite le chemin habituel
+  (vérification, cohérence, élargissement **par candidat** si `contexte_insuffisant`). Le journal garde une entrée par candidat
+  (« jugé en groupe de N »).
+* **Cache du préfixe** : les consignes fixes sont au début du prompt, identiques à chaque appel ; `cache_prompt: true` ;
+  `llama-server` est lancé avec `-t $(nproc) --parallel 1`.
+
+## Lancer sur son PC (Windows, RTX)
+
+Le juge tourne dans LM Studio (API compatible OpenAI, uniquement sur `127.0.0.1`/`localhost` : le juge reste local).
+
+1. Installer **Node.js 22** (https://nodejs.org).
+2. Installer **LM Studio** (https://lmstudio.ai).
+3. Dans LM Studio, télécharger **« Qwen2.5 7B Instruct GGUF »** en quantification **Q4_K_M**, puis le charger (déchargement GPU au maximum).
+4. Onglet « Developer » : **démarrer le serveur local** (par défaut `http://127.0.0.1:1234`).
+5. Dans PowerShell :
+   ```
+   git clone https://github.com/Gopox87/INFO
+   cd INFO
+   npm ci
+   $env:SEC_USER_AGENT="BourseLive votre-adresse"
+   $env:JUGE="openai"
+   $env:JUGE_MODELE="qwen2.5-7b-instruct"   # nom exact affiché par LM Studio
+   node bin/lancer.js --symboles ASML
+   ```
+   Variables : `JUGE=openai`, `JUGE_URL` (défaut `http://127.0.0.1:1234`), `JUGE_MODELE` (nom du modèle chargé).
+   Les résultats sont écrits dans `resultats/` et `journaux/` du dossier cloné.
+6. **Comparer des modèles** : même commande, autre `JUGE_MODELE`, et un dossier de sortie différent pour ne rien écraser :
+   ```
+   $env:JUGE_MODELE="autre-modele"
+   node bin/lancer.js --symboles ASML --sortie comparaison-autre-modele
+   ```
+   `--sortie <dossier>` écrit `<dossier>/resultats` et `<dossier>/journaux`.
+
+Ollama : fonctionne aussi via son API compatible OpenAI (`$env:JUGE_URL="http://127.0.0.1:11434"`, `JUGE_MODELE` = nom du modèle Ollama).
+Le format natif d'Ollama (`/api/chat` avec `format`) n'est pas géré. Toute URL autre que `http://127.0.0.1` / `http://localhost` est refusée.
 
 ## À faire avant le premier test
 
