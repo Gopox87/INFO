@@ -159,18 +159,108 @@ function decoderEntites(s) {
   });
 }
 
-/** HTML -> texte brut structuré : titres « # », paragraphes séparés, lignes de tableau « a | b ». */
+/**
+ * Supprime les couples ouvrant…fermant (commentaires, script/style/head/ix:header) en temps linéaire.
+ * Un ouvrant sans fermant est laissé tel quel (les balises seront retirées plus loin) ; une recherche de fermant
+ * qui a échoué depuis une position échoue pour toute position suivante (pas de rebalayage : pas de O(n²)).
+ */
+function retirerBlocs(s) {
+  const fin = (re) => {
+    let echecDepuis = Infinity;
+    return (pos) => {
+      if (pos >= echecDepuis) return null;
+      re.lastIndex = pos;
+      const m = re.exec(s);
+      if (!m) {
+        echecDepuis = pos;
+        return null;
+      }
+      return m.index + m[0].length;
+    };
+  };
+  const fermants = {
+    '!--': fin(/-->/g),
+    script: fin(/<\/script\s*>/gi),
+    style: fin(/<\/style\s*>/gi),
+    head: fin(/<\/head\s*>/gi),
+    'ix:header': fin(/<\/ix:header\s*>/gi),
+  };
+  const ouvrants = /<(!--|script\b|style\b|head\b|ix:header\b)/gi;
+  const morceaux = [];
+  let dernier = 0;
+  let m;
+  while ((m = ouvrants.exec(s))) {
+    const nom = m[1].toLowerCase();
+    const f = fermants[nom];
+    // Le commentaire se ferme après le « <!-- » (« <!-->» ne ferme pas) ; les autres après le nom de balise.
+    const e = f(m.index + m[0].length);
+    if (e === null) continue;
+    morceaux.push(s.slice(dernier, m.index), ' ');
+    dernier = e;
+    ouvrants.lastIndex = e;
+  }
+  morceaux.push(s.slice(dernier));
+  return morceaux.join('');
+}
+
+/** Retire toutes les balises « <…> » en temps linéaire (un « < » sans « > » ensuite reste du texte). */
+function retirerBalises(s, remplacement = ' ') {
+  const dernierGt = s.lastIndexOf('>');
+  if (dernierGt < 0) return s;
+  const morceaux = [];
+  let dernier = 0;
+  let pos = s.indexOf('<');
+  while (pos >= 0 && pos < dernierGt) {
+    const gt = s.indexOf('>', pos + 1);
+    if (gt < 0) break;
+    morceaux.push(s.slice(dernier, pos), remplacement);
+    dernier = gt + 1;
+    pos = s.indexOf('<', dernier);
+  }
+  morceaux.push(s.slice(dernier));
+  return morceaux.join('');
+}
+
+/** Titres <h1>…</h1> -> « # titre » en temps linéaire (un titre non fermé est laissé tel quel). */
+function convertirTitres(s) {
+  const ouvrant = /<h([1-6])\b[^>]*>/gi;
+  // Sans « > » après, `[^>]*` rebalaierait la fin du texte à chaque « <h1 » : on borne la recherche au dernier « > ».
+  const src = s.slice(0, s.lastIndexOf('>') + 1);
+  const echec = {};
+  const morceaux = [];
+  let dernier = 0;
+  let m;
+  while ((m = ouvrant.exec(src))) {
+    const n = m[1];
+    const debutCorps = m.index + m[0].length;
+    if (echec[n] !== undefined && debutCorps >= echec[n]) continue;
+    const re = new RegExp('</h' + n + '\\s*>', 'gi');
+    re.lastIndex = debutCorps;
+    const c = re.exec(s);
+    if (!c) {
+      echec[n] = debutCorps;
+      continue;
+    }
+    const corps = retirerBalises(s.slice(debutCorps, c.index)).replace(/\s+/g, ' ').trim();
+    morceaux.push(s.slice(dernier, m.index), '\n\n' + '#'.repeat(Number(n)) + ' ' + corps + '\n\n');
+    dernier = c.index + c[0].length;
+    ouvrant.lastIndex = dernier;
+  }
+  morceaux.push(s.slice(dernier));
+  return morceaux.join('');
+}
+
+/** HTML -> texte brut structuré : titres « # », paragraphes séparés, lignes de tableau « a | b ». Temps linéaire. */
 export function htmlVersTexte(html) {
   let s = String(html);
-  s = s.replace(/<!--[\s\S]*?-->/g, ' ');
-  s = s.replace(/<(script|style|head|ix:header)\b[\s\S]*?<\/\1\s*>/gi, ' ');
-  s = s.replace(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1\s*>/gi, (m, n, t) => '\n\n' + '#'.repeat(Number(n)) + ' ' + t.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim() + '\n\n');
+  s = retirerBlocs(s);
+  s = convertirTitres(s);
   s = s.replace(/<\/t[dh]\s*>/gi, ' | ');
   s = s.replace(/<\/tr\s*>/gi, '\n');
   s = s.replace(/<\/(?:table)\s*>/gi, '\n\n');
   s = s.replace(/<br\s*\/?>/gi, '\n');
   s = s.replace(/<\/(?:p|div|li|ul|ol|section|article|blockquote)\s*>/gi, '\n\n');
-  s = s.replace(/<[^>]*>/g, ' ');
+  s = retirerBalises(s);
   s = decoderEntites(s);
   s = s.replace(/[ \t\u00A0\u202F]+/g, ' ');
   // nettoyage des lignes de tableau : retire séparateurs vides
@@ -178,7 +268,10 @@ export function htmlVersTexte(html) {
     .split('\n')
     .map((l) => {
       let t = l.trim();
-      if (t.includes('|')) t = t.replace(/(?:\|\s*){2,}/g, '| ').replace(/^\|\s*/, '').replace(/\s*\|$/, '').trim();
+      if (t.includes('|')) {
+        t = t.replace(/(?:\|\s*){2,}/g, '| ').replace(/^\|\s*/, '').trim();
+        if (t.endsWith('|')) t = t.slice(0, -1).trimEnd();
+      }
       return t;
     })
     .join('\n');
@@ -210,6 +303,20 @@ export async function lireDocument(client, doc, opts = {}) {
     return { texte: htmlVersTexte(r.texte), tronque: r.tronque };
   }
   return { texte: htmlVersTexte(await client.texte(url)), tronque: false };
+}
+
+/**
+ * Récupère un document SANS le convertir (la conversion est faite dans le worker d'analyse, voir analyse.js) :
+ * {genre:'pdf', contenu:Uint8Array} ou {genre:'html', contenu:string, tronque}.
+ */
+export async function lireDocumentBrut(client, doc) {
+  const url = doc.url;
+  if (/\.pdf(?:$|\?)/i.test(url)) return { genre: 'pdf', contenu: await client.binaire(url), tronque: false };
+  if (typeof client.texteBorne === 'function') {
+    const r = await client.texteBorne(url);
+    return { genre: 'html', contenu: r.texte, tronque: r.tronque };
+  }
+  return { genre: 'html', contenu: await client.texte(url), tronque: false };
 }
 
 // ----------------------------------------------------------------------- SEC

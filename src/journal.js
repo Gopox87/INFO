@@ -53,6 +53,8 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
           erreur: d.erreur ? masquerAdresses(d.erreur) : null,
           prioritaire: !!d.prioritaire,
           tronque: !!d.tronque,
+          plafonne: !!d.plafonne,
+          nb_caracteres_convertis: d.nb_caracteres_convertis || null,
           nb_candidats: d.nb_candidats || 0,
         });
     },
@@ -166,7 +168,8 @@ export function versMarkdown(j) {
     L.push(
       '- ' + d.type + ' — ' + d.date + ' — ' + d.url +
         (d.prioritaire ? ' — PRIORITAIRE' : '') + ' — ' + d.nb_candidats + ' candidat(s)' +
-        (d.tronque ? ' — TRONQUÉ (60 premiers Mo seulement)' : '') + (d.erreur ? ' — ERREUR : ' + d.erreur : '')
+        (d.tronque ? ' — TRONQUÉ (60 premiers Mo seulement)' : '') +
+        (d.plafonne ? ' — TEXTE PLAFONNÉ (' + d.nb_caracteres_convertis + ' -> ' + d.nb_caracteres + ' caractères)' : '') + (d.erreur ? ' — ERREUR : ' + d.erreur : '')
     );
   L.push('', '## Candidats (' + j.candidats.length + ')', '');
   for (const c of j.candidats) {

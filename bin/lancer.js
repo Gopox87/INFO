@@ -30,4 +30,5 @@ await lancerPipeline(args.symboles, entreprises, {
   juge,
   dossierResultats: args.dossierResultats,
   dossierJournaux: args.dossierJournaux,
+  progression: (ligne) => console.error(ligne),
 });

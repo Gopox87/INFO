@@ -1,14 +1,15 @@
 // Orchestration : documents -> candidats (extracteur B) -> juge IA -> vérification -> résultats + journaux.
 
 import { readFileSync } from 'node:fs';
-import { listerDocuments, lireDocument, FENETRE_ANS, jourReference } from './registres.js';
+import { listerDocuments, lireDocumentBrut, FENETRE_ANS, jourReference } from './registres.js';
 import { cleFamille, metriqueConnue, anneeFin } from './familles.js';
 import { raisonFiltre, dedoublonnerIdentiques, departagerScenarios, RAISON_DOUBLON, RAISON_SCENARIO, RAISON_REMPLACE } from './regles.js';
-import { extraire, raisonExclusion } from './extracteur.js';
+import { raisonExclusion } from './extracteur.js';
+import { analyserDocument, RAISON_DELAI_ANALYSE } from './analyse.js';
 import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
 import { verifierCoherence } from './verification.js';
 import { estDelai } from './delai.js';
-import { creerJournal, ecrireResume } from './journal.js';
+import { creerJournal, ecrireResume, masquerAdresses } from './journal.js';
 import { construireResultats, ecrireResultats } from './resultats.js';
 
 export const RE_SYMBOLES = /^[A-Z0-9.,-]{1,200}$/;
@@ -160,8 +161,16 @@ export function dedoublonnerParDate(objectifs) {
  * -> cohérence métrique/unité -> dédoublonnage par date.
  * @returns {{journal, objectifs, ecrit:boolean}}
  */
-export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, budgetMs = BUDGET_JUGE_MS, delaiGlobalMs = DELAI_GLOBAL_MS, ans = FENETRE_ANS, dateReference = null, documents = null }) {
+export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, budgetMs = BUDGET_JUGE_MS, delaiGlobalMs = DELAI_GLOBAL_MS, ans = FENETRE_ANS, dateReference = null, documents = null, analyseur = analyserDocument, progression = () => {} }) {
   const journal = creerJournal(entreprise.symbole, { maintenant });
+  // Une ligne de progression par document et par groupe jugé (stderr via `progression`) : un blocage désigne son coupable dans le log.
+  const prog = (msg) => {
+    try {
+      progression(masquerAdresses('[' + entreprise.symbole + '] ' + msg));
+    } catch (e) {
+      /* la progression ne doit jamais interrompre le traitement */
+    }
+  };
   const objectifs = [];
   const debutGlobal = maintenant();
   let debutJuge = null;
@@ -184,6 +193,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     journal.note('Échec de récupération des documents : ' + String(e && e.message).slice(0, 200));
     docs = [];
   }
+  prog(docs.length + ' document(s) à lire et analyser');
   // 1. Lecture de tous les documents + extracteur (aucune IA).
   const infos = [];
   const entrees = [];
@@ -200,36 +210,57 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     }
     const info = { type: doc.type, date: doc.date, url: doc.url, nb_caracteres: 0, erreur: doc.erreur || null, prioritaire: false, tronque: !!doc.tronque, nb_candidats: 0 };
     infos.push(info);
-    let texte = doc.texte;
-    if (interrompu && typeof texte !== 'string') {
+    let entree = typeof doc.texte === 'string' && doc.texte ? { genre: 'texte', contenu: doc.texte } : null;
+    const nomDoc = String(doc.url || '').split('?')[0].split('/').pop() || '?';
+    const ligneDoc = (suite) => `document ${i + 1}/${docs.length} ${doc.type} ${doc.date} ${nomDoc} : ${suite}`;
+    const t0Lecture = maintenant();
+    if (interrompu && !entree && typeof doc.texte !== 'string') {
       info.erreur = 'non lu : ' + RAISON_DELAI_GLOBAL;
       continue;
     }
-    if (typeof texte !== 'string' && !doc.erreur && client) {
+    if (!entree && typeof doc.texte !== 'string' && !doc.erreur && client) {
       try {
-        const r = await lireDocument(client, doc, { esefParNom: true });
-        texte = r.texte;
+        const r = await lireDocumentBrut(client, doc);
+        entree = { genre: r.genre, contenu: r.contenu };
         if (r.tronque) info.tronque = true;
       } catch (e) {
         info.erreur = String(e && e.message).slice(0, 200);
+        prog(ligneDoc('lecture impossible (' + masquerAdresses(info.erreur) + ')'));
       }
     }
-    if (typeof texte !== 'string' || !texte) {
+    const dureeLecture = maintenant() - t0Lecture;
+    if (!entree) {
       prioParUrl.set(doc.url, documentPrioritaire(doc.url, ''));
+      if (!info.erreur && !doc.erreur) prog(ligneDoc('vide, ignoré'));
+      else if (doc.erreur) prog(ligneDoc('erreur : ' + String(doc.erreur).slice(0, 120)));
+      continue;
+    }
+    const tailleBrute = entree.contenu.length;
+    // Conversion en texte + extraction : dans un worker avec délai (un blocage synchrone ne peut pas être interrompu autrement).
+    const t0Analyse = maintenant();
+    let ex;
+    try {
+      ex = await analyseur({ ...entree, dateDocument: doc.date, typeDocument: doc.type });
+    } catch (e) {
+      const raison = estDelai(e) ? RAISON_DELAI_ANALYSE : 'analyse impossible : ' + String(e && e.message).slice(0, 150);
+      info.erreur = estDelai(e) ? RAISON_DELAI_ANALYSE + ' (document ignoré)' : raison;
+      prioParUrl.set(doc.url, documentPrioritaire(doc.url, ''));
+      journal.note('Document ignoré (' + doc.type + ' ' + doc.date + ' ' + nomDoc + ', ' + tailleBrute + ' octets/caractères) : ' + raison + '.');
+      prog(ligneDoc(raison + ' — document ignoré, ' + tailleBrute + ' octets/caractères, ' + ((maintenant() - t0Analyse) / 1000).toFixed(1) + ' s'));
       continue;
     }
     nbLus++;
-    info.nb_caracteres = texte.length;
-    // Une pièce annexe hérite de la priorité du dépôt parent (ex. 6-K « Investor Day » dont le contenu est dans les pièces).
-    info.prioritaire = documentPrioritaire(doc.url, texte) || !!(doc.parent && (prioParUrl.get(doc.parent) || documentPrioritaire(doc.parent, '')));
-    prioParUrl.set(doc.url, info.prioritaire);
-    let ex;
-    try {
-      ex = extraire(texte, { dateDocument: doc.date, typeDocument: doc.type });
-    } catch (e) {
-      info.erreur = 'extraction impossible : ' + String(e && e.message).slice(0, 150);
-      continue;
+    info.nb_caracteres = ex.nb_caracteres;
+    if (ex.plafonne) {
+      info.plafonne = true;
+      info.nb_caracteres_convertis = ex.nb_caracteres_convertis;
+      journal.note('Texte plafonné (' + doc.type + ' ' + doc.date + ' ' + nomDoc + ') : ' + ex.nb_caracteres_convertis + ' -> ' + ex.nb_caracteres + ' caractères (début + passages d’objectifs conservés).');
     }
+    if (ex.limites && (ex.limites.valeurs_non_notees || ex.limites.exclus_non_listes))
+      journal.note('Limites de sécurité atteintes (' + doc.type + ' ' + doc.date + ' ' + nomDoc + ') : ' + ex.limites.valeurs_non_notees + ' valeur(s) non notée(s), ' + ex.limites.exclus_non_listes + ' exclusion(s) non listée(s).');
+    // Une pièce annexe hérite de la priorité du dépôt parent (ex. 6-K « Investor Day » dont le contenu est dans les pièces).
+    info.prioritaire = documentPrioritaire(doc.url, ex.debut_texte) || !!(doc.parent && (prioParUrl.get(doc.parent) || documentPrioritaire(doc.parent, '')));
+    prioParUrl.set(doc.url, info.prioritaire);
     for (const x of ex.exclus || []) exclusTous.push({ ...x, document: doc.url });
     const propres = [];
     for (const cand of ex.candidats.slice(0, maxCandidats)) {
@@ -239,12 +270,14 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       else propres.push(cand);
     }
     info.nb_candidats = propres.length;
+    prog(ligneDoc(`${tailleBrute} ${entree.genre === 'pdf' ? 'octets' : 'caractères'} -> ${ex.nb_caracteres} caractères${ex.plafonne ? ' (plafonné)' : ''}, ${ex.candidats.length} candidat(s) extrait(s), ${propres.length} retenu(s) après règles, lecture ${(dureeLecture / 1000).toFixed(1)} s, analyse ${((maintenant() - t0Analyse) / 1000).toFixed(1)} s`));
     for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
   }
   journal.documents(infos);
   if (infos.some((d) => d.tronque)) journal.note('Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).');
   // 2. Pré-tri global : seuls les meilleurs candidats vont au juge.
   const { retenus, ecartes } = preTrier(entrees, plafond);
+  const x0 = (e) => String(e.doc.url || '').split('?')[0].split('/').pop() || '?';
   const idJ = (e) => 'd' + (e.docIdx + 1) + '-' + e.cand.id;
   journal.stats({ documents_lus: nbLus, candidats_trouves: entrees.length, candidats_envoyes: retenus.length, candidats_exclus: exclusTous.length });
   journal.exclus(exclusTous);
@@ -272,12 +305,21 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   const echec = (e, decision, raison, t0) => {
     journal.candidat(e.cand, { decision, raison, objectif: null, etapes: [], etape_max: 0, ailleurs: [] }, { duree_ms: maintenant() - t0, document: e.doc.url, id: idJ(e), rang: e.rang, groupe: 1 });
   };
-  groupes: for (const g of groupes) {
+  // Une ligne au démarrage de chaque groupe (le coupable d'un blocage est la dernière ligne « démarrage ») et une à sa fin.
+  let groupeEnCours = null;
+  const cloreGroupe = () => {
+    if (groupeEnCours) prog(`juge groupe ${groupeEnCours.n}/${groupes.length} terminé en ${((maintenant() - groupeEnCours.t0) / 1000).toFixed(1)} s (${nbJuges} candidat(s) jugé(s) au total)`);
+    groupeEnCours = null;
+  };
+  groupes: for (const [gi, g] of groupes.entries()) {
+    cloreGroupe();
     const arret0 = limite();
     if (arret0) {
       arreter(arret0);
       break;
     }
+    groupeEnCours = { n: gi + 1, t0: maintenant() };
+    prog(`juge groupe ${gi + 1}/${groupes.length} démarrage : rang ${g[0].rang}, ${g.length} candidat(s), ${[...new Set(g.map((x) => x.cand.metrique))].join('/')}, document ${x0(g[0])}`);
     // Un seul appel pour tous les candidats du paragraphe (étape 0) ; en cas d'échec, repli : un appel par candidat.
     let sorties = null;
     let partGroupe = 0;
@@ -342,6 +384,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
     }
   }
+  cloreGroupe();
   // 4. Doublons identiques, bornes de scénario, puis version la plus récente de la même famille.
   const ident = dedoublonnerIdentiques(objectifs);
   for (const r of ident.retires) journal.exclusion(r.objet._idj, RAISON_DOUBLON, 'identique à ' + r.par._idj + ' (' + r.par.source.date + ')', r.objet);

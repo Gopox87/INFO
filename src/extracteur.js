@@ -95,14 +95,20 @@ export function raisonExclusion(phrase, titre = '') {
 
 const ABREV = /^(?:approx|ca|c|Mrd|Mio|Mill|Md|Mds|bn|mn|vs|no|nr|inc|corp|ltd|co|etc|fig|pp?|St|Dr|Mr|Ms|Mrs|U\.S|U\.K|e\.g|i\.e)$/i;
 
-/** Découpe un texte en phrases, retourne des intervalles [debut, fin) relatifs au texte. */
+const MOT_LONG = 'mot-trop-long';
+
+/** Découpe un texte en phrases, retourne des intervalles [debut, fin) relatifs au texte. Linéaire (aucune copie du préfixe). */
 export function decouperPhrases(texte) {
   const coupures = [];
-  const rg = /[.!?;]+(?=\s+["“(]?[A-Z\u00C0-\u00DE0-9€$£])/g;
+  // (?<![.!?;]) : on ne démarre qu'au début d'une suite de ponctuation (sinon O(n²) sur « ........ »).
+  const rg = /(?<![.!?;])[.!?;]+(?=\s+["“(]?[A-Z\u00C0-\u00DE0-9€$£])/g;
   let m;
   while ((m = rg.exec(texte))) {
-    const avant = texte.slice(0, m.index);
-    const mot = (avant.match(/(\S+)$/) || [, ''])[1];
+    // Dernier mot avant la ponctuation, borné à 40 caractères (un mot plus long n'est jamais une abréviation).
+    let d = m.index;
+    const borne = Math.max(0, d - 40);
+    while (d > borne && !/\s/.test(texte[d - 1])) d--;
+    const mot = d === borne && d > 0 && !/\s/.test(texte[d - 1]) ? MOT_LONG : texte.slice(d, m.index);
     if (ABREV.test(mot) || /^[A-Z]$/.test(mot)) continue;
     coupures.push(m.index + m[0].length);
   }
@@ -114,6 +120,35 @@ export function decouperPhrases(texte) {
   }
   out.push([d, texte.length]);
   return out;
+}
+
+/** Taille maximale d'un bloc : au-delà, un paragraphe est découpé (document aplati, PDF sans sauts de ligne). */
+export const TAILLE_MAX_BLOC = 6000;
+const TAILLE_CIBLE_BLOC = 3500;
+/** Une « ligne de tableau » plus longue que cela est un texte aplati, pas une ligne de tableau. */
+const TAILLE_MAX_LIGNE_TABLEAU = 6000;
+
+/** Découpe un texte trop long en morceaux d'environ `cible` caractères (de préférence en fin de phrase, sinon à un espace). */
+export function decouperLong(t, max = TAILLE_MAX_BLOC, cible = TAILLE_CIBLE_BLOC) {
+  if (t.length <= max) return [t];
+  const out = [];
+  let d = 0;
+  while (t.length - d > max) {
+    const fin = d + cible;
+    let c = -1;
+    const zone = t.slice(d + Math.floor(cible * 0.6), fin);
+    const p = Math.max(zone.lastIndexOf('. '), zone.lastIndexOf('; '));
+    if (p >= 0) c = d + Math.floor(cible * 0.6) + p + 1;
+    else {
+      const e = t.slice(d, fin).lastIndexOf(' ');
+      c = e > 0 ? d + e : fin;
+    }
+    out.push(t.slice(d, c).trim());
+    d = c;
+  }
+  const reste = t.slice(d).trim();
+  if (reste) out.push(reste);
+  return out.filter(Boolean);
 }
 
 function estLigneTableau(ligne) {
@@ -187,13 +222,13 @@ export function decouperBlocs(texte) {
     const fermerPara = () => {
       if (para) {
         const t = para.parts.join(' ').replace(/\s+/g, ' ').trim();
-        if (t) push({ type: 'paragraphe', texte: t, debut: para.debut, fin: para.fin });
+        if (t) for (const morceau of decouperLong(t)) push({ type: 'paragraphe', texte: morceau, debut: para.debut, fin: para.fin });
         para = null;
       }
     };
     for (const l of lignes) {
       if (!l.t.trim()) continue;
-      if (estLigneTableau(l.t) && !/^#{1,6}\s/.test(l.t)) {
+      if (l.t.length <= TAILLE_MAX_LIGNE_TABLEAU && estLigneTableau(l.t) && !/^#{1,6}\s/.test(l.t)) {
         fermerPara();
         if (!dansTab) {
           tableauId++;
@@ -242,11 +277,16 @@ export function decouperBlocs(texte) {
   return blocs;
 }
 
+// Versions globales précompilées (une seule construction, lastIndex remis à 0 à chaque usage).
+const METRIQUES_G = METRIQUES.map(([metrique, rx]) => [metrique, new RegExp(rx.source, 'gi')]);
+
 function trouverMotsCles(texte) {
   const trouves = [];
-  const pris = [];
-  for (const [metrique, rx] of METRIQUES) {
-    const g = new RegExp(rx.source, 'gi');
+  // Occupation caractère par caractère : un mot-clé déjà couvert par un motif plus spécifique n'est pas compté deux fois
+  // (test en O(longueur du mot-clé), sans balayage des mots-clés déjà trouvés).
+  const occupe = new Uint8Array(texte.length);
+  for (const [metrique, g] of METRIQUES_G) {
+    g.lastIndex = 0;
     let m;
     while ((m = g.exec(texte))) {
       const d = m.index;
@@ -255,8 +295,13 @@ function trouverMotsCles(texte) {
         g.lastIndex++;
         continue;
       }
-      if (pris.some(([a, b]) => d < b && f > a)) continue;
-      pris.push([d, f]);
+      let pris = false;
+      for (let i = d; i < f; i++) if (occupe[i]) {
+        pris = true;
+        break;
+      }
+      if (pris) continue;
+      occupe.fill(1, d, f);
       trouves.push({ metrique, debut: d, fin: f });
     }
   }
@@ -300,7 +345,7 @@ function anneeDuDocument(opts) {
 }
 
 function tronquer(s, n = 400) {
-  s = s.replace(/\s+/g, ' ').trim();
+  s = s.slice(0, 4000).replace(/\s+/g, ' ').trim();
   return s.length <= n ? s : s.slice(0, n - 1).trimEnd() + '…';
 }
 
@@ -319,17 +364,17 @@ function choisirAnnee(futures, phrase, posVal) {
   return proche(neutres.length ? neutres : futures);
 }
 
-function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte, voisines = [] }) {
+function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte, voisines = [], mots: motsPre = null, annees: anneesPre = null, kt: ktPre = null }) {
   const detail = [];
   let score = 0;
-  const mots = trouverMotsCles(phrase);
+  const mots = motsPre || trouverMotsCles(phrase);
   const kw = metriquePlusProche(mots, posVal, finVal, phrase);
   let metrique = kw ? kw.metrique : null;
   if (kw) {
     score += 3;
     detail.push('mot-clé métrique dans la phrase +3');
   } else {
-    const kt = trouverMotsCles(entetesTexte + ' ' + (titreSection || ''));
+    const kt = ktPre || trouverMotsCles(entetesTexte + ' ' + (titreSection || ''));
     if (kt.length) {
       metrique = kt[0].metrique;
       score += 1;
@@ -339,7 +384,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   if (!metrique) return null;
 
   const minAn = anneeDoc || 2020;
-  const annees = anneesDe(phrase);
+  const annees = anneesPre || anneesDe(phrase);
   let anneeCible = null;
   let horizon = null;
   // année la plus proche de la valeur
@@ -356,7 +401,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   // Ordre de préférence pour l'année : même phrase, puis même paragraphe (phrases voisines), puis titre de section.
   let voisine = null;
   if (!futures.length) {
-    for (const vo of voisines) {
+    for (const vo of typeof voisines === 'function' ? voisines() : voisines) {
       const af = anneesDe(vo).filter((a) => a.annee >= minAn);
       if (af.length) {
         voisine = choisirAnnee(af, vo, 0);
@@ -431,17 +476,79 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   return { score, metrique, anneeCible, horizon, detail };
 }
 
+// ------------------------------------------------------------ bornes de travail (documents pathologiques)
+
+/** Phrase plus longue que cela (document aplati) : chaque valeur n'est notée que sur une fenêtre autour d'elle. */
+export const FENETRE_MAX = 1500;
+const RAYON_FENETRE = 600;
+/** Valeurs notées au plus par document (filet de sécurité : un tableau de millions de chiffres ne bloque pas l'extraction). */
+export const MAX_VALEURS_NOTEES = 40_000;
+/** Candidats conservés par document après dédoublonnage et tri / exclusions journalisées. */
+export const MAX_CANDIDATS_EXTRAITS = 500;
+export const MAX_EXCLUS_EXTRAITS = 1000;
+/** Phrases voisines (de chaque côté) consultées pour retrouver une année dans le même paragraphe. */
+const MAX_VOISINES = 6;
+
+function bornerMots(mots, a, b) {
+  // `mots` triés par début : plage [a, b) par recherche dichotomique
+  let lo = 0;
+  let hi = mots.length;
+  while (lo < hi) {
+    const m = (lo + hi) >> 1;
+    if (mots[m].debut < a) lo = m + 1;
+    else hi = m;
+  }
+  const out = [];
+  for (let i = lo; i < mots.length && mots[i].debut < b; i++) if (mots[i].fin <= b) out.push({ ...mots[i], debut: mots[i].debut - a, fin: mots[i].fin - a });
+  return out;
+}
+
+/**
+ * Prépare une phrase : mots-clés et années cherchés UNE fois (O(longueur)), puis une fenêtre par valeur.
+ * Phrase <= FENETRE_MAX : fenêtre = phrase entière (comportement inchangé). Au-delà : ± RAYON_FENETRE autour de la valeur.
+ */
+function creerFenetreur(phrase) {
+  const mots = trouverMotsCles(phrase);
+  const annees = anneesDe(phrase);
+  const long = phrase.length > FENETRE_MAX;
+  const motsTries = long ? [...mots].sort((x, y) => x.debut - y.debut) : null;
+  const anneesTriees = long ? [...annees].sort((x, y) => x.pos - y.pos) : null;
+  return (posVal, finVal) => {
+    if (!long) return { phrase, mots, annees, posVal, finVal, extrait: phrase };
+    let a = Math.max(0, posVal - RAYON_FENETRE);
+    let b = Math.min(phrase.length, finVal + RAYON_FENETRE);
+    if (a > 0) {
+      const k = phrase.indexOf(' ', a);
+      if (k >= 0 && k < posVal) a = k + 1;
+    }
+    if (b < phrase.length) {
+      const k = phrase.lastIndexOf(' ', b);
+      if (k > finVal) b = k;
+    }
+    const w = phrase.slice(a, b);
+    const ya = anneesTriees.filter((y) => y.pos >= a && y.pos < b).map((y) => ({ annee: y.annee, pos: y.pos - a }));
+    const e0 = Math.max(0, posVal - 200);
+    return { phrase: w, mots: bornerMots(motsTries, a, b), annees: ya, posVal: posVal - a, finVal: finVal - a, extrait: phrase.slice(e0, Math.min(phrase.length, finVal + 200)) };
+  };
+}
+
 /**
  * Extrait les candidats-objectifs d'un document.
  * opts : {dateDocument:'AAAA-MM-JJ', anneeDocument?, typeDocument?, seuil?}
- * Retourne {blocs, candidats} ; candidats triés par score décroissant.
+ * Retourne {blocs, candidats, exclus, limites} ; candidats triés par score décroissant.
+ * `limites` : bornes de sécurité atteintes (valeurs non notées, exclusions non listées), pour le journal.
+ * Coût linéaire en la taille du texte : blocs <= TAILLE_MAX_BLOC, mots-clés cherchés une fois par phrase,
+ * fenêtre bornée autour de chaque valeur, plafond de valeurs notées.
  */
 export function extraire(texte, opts = {}) {
   const blocs = decouperBlocs(texte);
   const anneeDoc = anneeDuDocument(opts);
   const seuil = opts.seuil ?? SEUIL_CANDIDAT;
-  const candidats = [];
+  const maxValeurs = opts.maxValeurs ?? MAX_VALEURS_NOTEES;
+  const meilleurs = new Map(); // dédoublonnage incrémental : même métrique + mêmes valeurs + même année/horizon, meilleur score
   const exclus = [];
+  const limites = { valeurs_non_notees: 0, exclus_non_listes: 0 };
+  let nbNotees = 0;
 
   const titreDe = (b) => (b.section >= 0 && blocs[b.section] ? blocs[b.section].texte : '');
 
@@ -450,14 +557,19 @@ export function extraire(texte, opts = {}) {
     // Hors sujet (rémunération, marché, carnet de commandes, trimestriel) : jamais transmis au juge.
     const raisonExcl = raisonExclusion(phraseExcl, titreDe(b));
     if (raisonExcl) {
-      exclus.push({ raison: raisonExcl, metrique: note.metrique, extrait: tronquer(extraitBrut), bloc: b.idx });
+      if (exclus.length < MAX_EXCLUS_EXTRAITS) exclus.push({ raison: raisonExcl, metrique: note.metrique, extrait: tronquer(extraitBrut), bloc: b.idx });
+      else limites.exclus_non_listes++;
       return;
     }
+    const cle = [note.metrique, v.min, v.max, v.unite, note.anneeCible, note.horizon].join('|');
+    const score = Math.round(note.score * 10) / 10;
+    const e = meilleurs.get(cle);
+    if (e && !(score > e.score)) return; // le premier de meilleur score l'emporte (comportement historique)
     const avant = [];
     const apres = [];
-    for (let i = b.idx - 1; i >= 0 && avant.length < 1; i--) if (blocs[i].type !== 'titre') avant.unshift(blocs[i].texte);
-    for (let i = b.idx + 1; i < blocs.length && apres.length < 1; i++) if (blocs[i].type !== 'titre') apres.push(blocs[i].texte);
-    candidats.push({
+    for (let i = b.idx - 1, n = 0; i >= 0 && avant.length < 1 && n < 20; i--, n++) if (blocs[i].type !== 'titre') avant.unshift(blocs[i].texte);
+    for (let i = b.idx + 1, n = 0; i < blocs.length && apres.length < 1 && n < 20; i++, n++) if (blocs[i].type !== 'titre') apres.push(blocs[i].texte);
+    meilleurs.set(cle, {
       metrique: note.metrique,
       valeur_min: v.min,
       valeur_max: v.max,
@@ -469,7 +581,7 @@ export function extraire(texte, opts = {}) {
       horizon: note.horizon,
       extrait: tronquer(extraitBrut),
       position: { bloc: b.idx, debut: b.debut, fin: b.fin },
-      score: Math.round(note.score * 10) / 10,
+      score,
       details_score: note.detail,
       contexte: {
         titre_section: titreDe(b),
@@ -487,66 +599,105 @@ export function extraire(texte, opts = {}) {
 
   for (const b of blocs) {
     if (b.type === 'titre') continue;
+    if (nbNotees >= maxValeurs) {
+      // Plafond atteint : les valeurs des blocs restants ne sont pas notées (comptées pour le journal).
+      limites.valeurs_non_notees += extraireValeurs(b.texte).length;
+      continue;
+    }
+    const titre = titreDe(b);
     if (b.type === 'paragraphe') {
       const phrases = decouperPhrases(b.texte);
       const vals = extraireValeurs(b.texte);
+      if (!vals.length) continue;
+      const ktBloc = trouverMotsCles(' ' + titre);
+      const fenetreurs = new Map();
+      const tout = [0, b.texte.length];
+      let p = 0;
       for (const v of vals) {
-        const ph = phrases.find(([d, f]) => v.debut >= d && v.debut < f) || [0, b.texte.length];
-        const phrase = b.texte.slice(ph[0], ph[1]);
-        const idxPh = phrases.indexOf(ph);
-        const voisines = [];
-        for (let k = 1; k < phrases.length; k++) {
-          for (const j of [idxPh + k, idxPh - k]) if (j >= 0 && j < phrases.length) voisines.push(b.texte.slice(phrases[j][0], phrases[j][1]));
+        if (nbNotees >= maxValeurs) {
+          limites.valeurs_non_notees++;
+          continue;
         }
+        while (p < phrases.length - 1 && phrases[p][1] <= v.debut) p++;
+        // Les valeurs sont triées par début : l'indice de phrase ne recule jamais.
+        const ph = v.debut >= phrases[p][0] && v.debut < phrases[p][1] ? phrases[p] : tout;
+        const idxPh = ph === phrases[p] ? p : -1;
+        let fen = fenetreurs.get(ph);
+        if (!fen) {
+          fen = creerFenetreur(b.texte.slice(ph[0], ph[1]));
+          fenetreurs.set(ph, fen);
+        }
+        const w = fen(v.debut - ph[0], v.fin - ph[0]);
+        // Aucun mot-clé de métrique ni dans la fenêtre, ni dans le titre : noter() renverrait null.
+        if (!w.mots.length && !ktBloc.length) continue;
+        nbNotees++;
+        const voisines = () => {
+          const out = [];
+          for (let k = 1; k <= MAX_VOISINES && idxPh >= 0; k++)
+            for (const j of [idxPh + k, idxPh - k]) if (j >= 0 && j < phrases.length) out.push(b.texte.slice(phrases[j][0], Math.min(phrases[j][1], phrases[j][0] + FENETRE_MAX)));
+          return out;
+        };
         const note = noter({
-          phrase,
+          phrase: w.phrase,
           voisines,
           v,
-          posVal: v.debut - ph[0],
-          finVal: v.fin - ph[0],
+          posVal: w.posVal,
+          finVal: w.finVal,
           anneeDoc,
-          titreSection: titreDe(b),
+          titreSection: titre,
           enTableau: false,
           entetesTexte: '',
+          mots: w.mots,
+          annees: w.annees,
+          kt: ktBloc,
         });
-        ajouter(b, v, phrase, note, [], phrase);
+        ajouter(b, v, w.extrait, note, [], w.phrase);
       }
     } else {
       const entete = entetesTab.get(b.tableau);
       const enteteCells = entete && entete.idx !== b.idx ? entete.cellules : [];
+      const enteteTexte = enteteCells.join(' ').slice(0, 2000);
       const etiquette = b.cellules[0] || '';
+      let ktLigne = null;
       for (let i = 0; i < b.cellules.length; i++) {
         const cell = b.cellules[i];
         const vals = extraireValeurs(cell);
         if (!vals.length) continue;
         // une cellule seule, ou étiquette + cellule : le tout dans la "phrase"
         const phrase = i === 0 ? cell : (enteteCells[i] ? enteteCells[i] + ' ' : '') + etiquette + ' ' + cell;
+        const fen = creerFenetreur(phrase);
+        if (ktLigne === null) ktLigne = trouverMotsCles(enteteTexte + ' ' + titre);
+        const enteteJoint = enteteCells.join(' | ');
         for (const v of vals) {
+          if (nbNotees >= maxValeurs) {
+            limites.valeurs_non_notees++;
+            continue;
+          }
           const posVal = phrase.length - cell.length + v.debut;
+          const w = fen(posVal, phrase.length - cell.length + v.fin);
+          if (!w.mots.length && !ktLigne.length) continue;
+          nbNotees++;
           const note = noter({
-            phrase,
+            phrase: w.phrase,
             v,
-            posVal,
-            finVal: phrase.length - cell.length + v.fin,
+            posVal: w.posVal,
+            finVal: w.finVal,
             anneeDoc,
-            titreSection: titreDe(b),
+            titreSection: titre,
             enTableau: true,
-            entetesTexte: enteteCells.join(' '),
+            entetesTexte: enteteTexte,
+            mots: w.mots,
+            annees: w.annees,
+            kt: ktLigne,
           });
-          const extrait = (enteteCells.length ? enteteCells.join(' | ') + ' // ' : '') + b.texte;
-          ajouter(b, v, extrait, note, enteteCells, phrase + ' ' + enteteCells.join(' '));
+          const extrait = (enteteCells.length ? enteteJoint.slice(0, 600) + ' // ' : '') + b.texte.slice(0, 2000);
+          ajouter(b, v, extrait, note, enteteCells, w.phrase + ' ' + enteteTexte);
         }
       }
     }
   }
-  // dédoublonnage : même métrique + mêmes valeurs + même année/horizon, on garde le meilleur score
-  const meilleurs = new Map();
-  for (const c of candidats) {
-    const cle = [c.metrique, c.valeur_min, c.valeur_max, c.unite, c.annee_cible, c.horizon].join('|');
-    const e = meilleurs.get(cle);
-    if (!e || c.score > e.score) meilleurs.set(cle, c);
-  }
   const res = [...meilleurs.values()].sort((a, b) => b.score - a.score || a.position.bloc - b.position.bloc);
+  if (res.length > MAX_CANDIDATS_EXTRAITS) res.length = MAX_CANDIDATS_EXTRAITS;
   res.forEach((c, i) => (c.id = 'c' + (i + 1)));
-  return { blocs, candidats: res, exclus };
+  return { blocs, candidats: res, exclus, limites };
 }

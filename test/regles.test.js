@@ -181,3 +181,46 @@ test('pipeline : prévision trimestrielle écartée avant le juge, objectif 2030
   assert.deepEqual(r.objectifs.map((x) => x.annee_cible), [2030]);
   assert.equal(compterExclusions([r.journal.donnees])['horizon court'], 1);
 });
+
+// ---- financement (AMD « SOFR plus a margin between 0.575% and 1.20% »)
+test('financement : marge de crédit SOFR (AMD) exclue, avant ET après le juge (raisonFiltre sert aux deux)', () => {
+  const amd = o('marge', 0.575, 1.2, '%', 2027, 'Each SOFR Loan will bear interest at a rate per annum equal to the applicable SOFR plus a margin between 0.575% and 1.20%.', '2025-02-05', 'confirme');
+  assert.equal(f(amd, { nom: 'Advanced Micro Devices, Inc.', symbole: 'AMD' }).raison, 'financement');
+  // candidat (avant le juge) : mêmes règles, extrait seul
+  assert.equal(raisonFiltre({ metrique: 'marge', valeur_min: 0.575, valeur_max: 1.2, unite: '%', annee_cible: 2027 }, amd.extrait, { date: '2025-02-05' }).raison, 'financement');
+  for (const t of [
+    'The revolving credit facility bears interest at LIBOR plus a margin of 1.5% through 2028.',
+    'The 4.5% senior notes due 2030 carry a coupon of 4.5% and a margin of 2.0% above the indenture reference rate.',
+    'The term loan margin is 1.25% per annum until 2029.',
+    'The credit agreement sets an applicable margin of 1.75% by 2027.',
+    'The spread is 150 basis points over SOFR, i.e. a margin of 2% by 2028.',
+  ])
+    assert.equal(f(o('marge', 2, 2, '%', 2028, t, '2025-02-05')).raison, 'financement', t);
+});
+test('financement : de vrais objectifs ne sont pas touchés (EBIT « before interest », notes de bas de tableau, bps d’objectif)', () => {
+  assert.equal(f(o('marge_operationnelle', 12, 12, '%', 2030, 'We target an EBIT margin (earnings before interest and taxes) of 12% by 2030.', '2026-01-10')), null);
+  assert.equal(f(o('marge_operationnelle', 30, 30, '%', 2030, 'Our operating margin target is 30% by 2030. Notes: 1 Core operating margin excludes amortization.', '2026-01-10')), null);
+  assert.equal(f(o('marge_brute', 56, 60, '%', 2030, 'We expect gross margin to improve by 200 basis points, reaching 56% to 60% by 2030.', '2026-01-10')), null);
+  assert.equal(f(o('chiffre_affaires', 80, 80, 'Md', 2030, 'On track to deliver ambition of $80 billion in Total Revenue in 2030', '2026-07-27'), { nom: 'AstraZeneca PLC', symbole: 'AZN' }), null);
+});
+
+// ---- marché sujet de la croissance (ASML « microchip market … grow … 9% CAGR »)
+test('marché : « the microchip market will continue to grow … 9% CAGR » exclu ; objectifs ASML / NVS / AZN conservés', () => {
+  const marche = 'We expect that the microchip market will continue to grow in line with a 9% CAGR from 2025 to 2030 and surpass $1 trillion by 2030.';
+  assert.equal(f(o('cagr', 9, 9, '%', 2030, marche, '2025-03-05'), ctxASML).raison, 'marché');
+  assert.ok(f(o('chiffre_affaires', 1, 1, 'T', 2030, marche, '2025-03-05'), ctxASML), 'le « $1 trillion » du marché est aussi écarté');
+  // le même verbe avec l'entreprise pour sujet reste un objectif
+  assert.equal(f(o('cagr', 9, 9, '%', 2030, 'We expect our revenue to grow in line with a 9% CAGR from 2025 to 2030.', '2025-03-05'), ctxASML), null);
+  assert.equal(f(o('chiffre_affaires', 44, 60, 'Md', 2030, 'In line with our 2024 Investor Day announcements, we expect a 2030 revenue opportunity between €44 billion and €60 billion.', '2026-02-25'), ctxASML), null);
+  assert.equal(f(o('marge_brute', 56, 60, '%', 2030, ASML_MARGE, '2024-11-18'), ctxASML), null);
+  assert.equal(f(o('cagr', 5, 5, '%', 2031, 'Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031', '2026-11-19'), { nom: 'Novartis AG', symbole: 'NVS' }), null);
+});
+
+// ---- AZN : l'année « mid-30s » vient du texte (« by 2026 »), pas de la vérité terrain
+import { extraire } from '../src/extracteur.js';
+test('AZN mid-30s : le texte du 6-K 2024 dit « by 2026 » (aucun 2030) : l’année 2026 est conservée, écart avec la vérité terrain signalé', () => {
+  const t = 'AstraZeneca will maintain its strategic commitment to R&D while focusing on productivity throughout the Company, driving operating leverage and enabling the delivery of its ambition for a mid-30s percentage Core operating margin by 2026. Beyond 2026, Core operating margin will be influenced by portfolio evolution and the company will target at least the mid-30s percentage range.';
+  assert.ok(!/2030/.test(t));
+  const c = extraire(t, { dateDocument: '2024-05-21' }).candidats.find((x) => x.valeur_min === 34 && x.valeur_max === 36);
+  assert.equal(c.annee_cible, 2026);
+});

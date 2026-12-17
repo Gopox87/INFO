@@ -10,6 +10,7 @@ const re = (src, flags = 'i') => new RegExp(src.replace(/\{L\}/g, L), flags);
 // Raisons journalisées (valeurs stables, reprises telles quelles dans RESUME.md).
 export const RAISON_HORIZON = 'horizon court';
 export const RAISON_MARCHE = 'marché';
+export const RAISON_FINANCEMENT = 'financement';
 export const RAISON_NON_LIEE = 'métrique non liée';
 export const RAISON_REALISE = 'réalisé/passé';
 export const RAISON_ANNEE = 'année absente du texte';
@@ -118,6 +119,15 @@ const RE_TOUTE_METRIQUE = re(
   "(?<![{L}])(?:revenues?|net\\s+sales|sales|turnover|growth|grow|grows|CAGR|TCAC|margins?|EBITDA|EBIT|EPS|earnings|income|cash[\\s-]*flow|FCF|ROIC|croissance|marges?|chiffre\\s+d['’]affaires)(?![{L}])"
 );
 
+// Financement : taux d'intérêt, marges de crédit, dette (« SOFR plus a margin between 0.575% and 1.20% »). Jamais un objectif.
+// Mots entiers uniquement ; « notes » seul est écarté (notes de bas de tableau) : seules les obligations (« senior notes », « notes due »).
+// « basis points » seul est un écart d'objectif légitime (« +200 bps de marge ») : on ne retient que « plus / over / above N bps ».
+const RE_FINANCEMENT = re(
+  "(?<![{L}])(?:interest|loans?|SOFR|LIBOR|EURIBOR|SONIA|credit\\s+(?:facilit(?:y|ies)|agreements?|lines?)|(?:senior|convertible|subordinated|unsecured|secured|promissory|fixed[\\s-]rate|floating[\\s-]rate|term|debt|bond)\\s+notes?|notes\\s+(?:due|payable|offering)|coupons?|per\\s+annum|indentures?|revolving|revolvers?|(?:plus|over|above|spread\\s+of|\\+)\\s*\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)|\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)\\s+(?:over|above|plus))(?![{L}])"
+);
+// « Earnings before interest and taxes » : définition de l'EBIT, pas un financement.
+const RE_DEF_EBIT = re("before\\s+(?:net\\s+)?interest|interest\\s*,?\\s*(?:and\\s+)?tax(?:es)?|interest\\s*,?\\s*(?:and\\s+)?depreciation");
+
 // Prévisions trimestrielles / à un an.
 const RE_TRIM = re(
   "(?<![{L}\\d])(?:next\\s+quarter|(?:first|second|third|fourth|current|coming|last|previous)\\s+quarter|for\\s+the\\s+quarter|quarter[\\s-]over[\\s-]quarter|sequential(?:ly)?|as\\s+provided\\s+on|Q[1-4]|[1-4]Q|(?:fiscal\\s+year|FY)\\s*['’]?\\d{2,4}\\s+(?:outlook|guidance))(?![{L}])"
@@ -163,6 +173,12 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   const ws = mots(texte);
   const i = ws.length ? positionValeur(texte, ws, o) : -1;
   const anneeDoc = anneeDe(ctx.date);
+
+  // --- 0. financement (intérêts, prêts, SOFR, dette) : jamais un objectif de l'entreprise
+  {
+    const f = texte.replace(RE_DEF_EBIT, ' ').match(RE_FINANCEMENT);
+    if (f) return { raison: RAISON_FINANCEMENT, detail: '« ' + f[0].trim() + ' »' };
+  }
 
   // --- 5. chiffre réalisé / passé (clause du chiffre, sinon tout l'extrait)
   {
@@ -251,6 +267,10 @@ function marcheLocal(texte, ws, i, o, reNom) {
         }
         return 'mot de marché « ' + meilleur.mot + ' » accolé à la métrique';
       }
+      // « the microchip market will continue to grow in line with a 9% CAGR » : le marché est le sujet du verbe de croissance,
+      // même s'il en est à plus de 3 mots (ni possessif ni nom d'entreprise entre les deux).
+      const sujet = marcheSujetCroissance(ws, metriques.filter((k) => k <= i));
+      if (sujet) return 'mot de marché « ' + sujet + ' » sujet de la croissance';
       return null;
     }
     // Aucune métrique à proximité (chiffre de tableau, « 5-8 % extra wafer capacity ») : un mot de marché proche suffit.
@@ -260,6 +280,32 @@ function marcheLocal(texte, ws, i, o, reNom) {
   // Repli (chiffre introuvable ou isolé) : mot de marché dans l'extrait et aucun sujet entreprise nulle part.
   const sujet = RE_NOUS.test(texte) || RE_NOTRE.test(texte) || RE_ENTREPRISE_FORTE.test(texte) || (reNom && reNom.test(texte));
   if (!sujet) return 'mot de marché « ' + globalMarche[0] + ' » sans sujet entreprise';
+  return null;
+}
+
+const RE_MOT_CROISSANCE = /^(?:grow|grows|growing|growth|CAGR|TCAC|expand|expands|expanding|croissance|Wachstum)\W*$/i;
+const RE_MOT_MARCHE = /^(?:markets?|industry|industries|sector|TAM|SAM|SOM|marchés?|Markt)\W*$/i;
+const RE_MOT_ENTREPRISE = /^(?:our|ours|notre|nos|unser|unsere|company['’]?s?|group['’]?s?|total)\W*$/i;
+
+/**
+ * Mot de marché sujet d'un verbe / nom de croissance : un mot de marché dans les 8 mots qui précèdent « grow / growth / CAGR »
+ * (même clause, sans ponctuation forte ni virgule entre les deux), sans possessif ni mot d'entreprise entre eux (ni dans les
+ * 2 mots avant le mot de marché). `metriques` = indices des mots de métrique proches du chiffre et qui le précèdent (un mot de croissance qui suit appartient à une autre proposition).
+ */
+function marcheSujetCroissance(ws, metriques) {
+  for (const km of metriques) {
+    if (!RE_MOT_CROISSANCE.test(ws[km].t)) continue;
+    for (let j = km - 1; j >= 0 && km - j <= 8; j--) {
+      if (FIN_CLAUSE.test(ws[j].t) && !RE_MOT_MARCHE.test(ws[j].t)) break;
+      if (RE_MOT_ENTREPRISE.test(ws[j].t)) break;
+      if (RE_MOT_MARCHE.test(ws[j].t)) {
+        const avant = [ws[j - 1], ws[j - 2]].filter(Boolean);
+        if (avant.some((w) => RE_MOT_ENTREPRISE.test(w.t))) break;
+        return ws[j].t.replace(/\W+$/, '');
+      }
+      if (j < km - 1 && FIN_CLAUSE.test(ws[j].t)) break;
+    }
+  }
   return null;
 }
 
