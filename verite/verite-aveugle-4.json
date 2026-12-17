@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "etabli_le": "2026-12-17",
+  "methode": "Recherche web (communiqués officiels et presse), établie avant l'analyse par le pipeline (test à l'aveugle). Les pages d'entreprises n'ont pas été ouvertes directement : valeurs issues des résumés de recherche, à confronter aux documents des registres. Une URL SEC n'est listée que si elle est apparue dans les résultats ; sinon sources vide = « non vérifié ».",
+  "entreprises": [
+    {
+      "symbole": "DEO",
+      "nom": "Diageo",
+      "objectifs": [
+        {
+          "metrique": "croissance_ca_organique_tcac",
+          "texte": "low-single-digit",
+          "periode": "exercices 2027-2029",
+          "annee": 2029,
+          "remarque": "accélération attendue sur la période (Amérique du Nord)",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "croissance_resultat_operationnel_organique",
+          "texte": "mid-single-digit",
+          "periode": "exercices 2027-2029",
+          "annee": 2029,
+          "remarque": "économies et mix",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "croissance_bpa",
+          "texte": "supérieure à celle du résultat opérationnel organique",
+          "periode": "exercices 2027-2029",
+          "annee": 2029,
+          "remarque": "à taux de change constants",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "free_cash_flow_cumule",
+          "valeur": 8,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "exercices 2027-2029",
+          "annee": 2029,
+          "remarque": "environ ; chiffre vu surtout via résumés",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "levier_dette_nette_ebitda",
+          "min": 2.5,
+          "max": 3.0,
+          "unite": "x",
+          "horizon": "fourchette cible",
+          "annee": null,
+          "remarque": "milieu de fourchette attendu fin exercice 2027, sous réserve des cessions EABL et RCB",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "economies_programmes",
+          "valeur": 1,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "3 ans",
+          "annee": null,
+          "remarque": "environ ; ~850 M$ cadre opérationnel (dont 40 % en FY27, solde FY28) + chaîne d'approvisionnement ; sources divergentes",
+          "confiance": "incertain"
+        }
+      ],
+      "annonce": "Capital Markets Day, 06.08.2026",
+      "registre_attendu": "SEC 6-K (RNS) — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Guidance exercice 2027 : CA organique quasi stable, Amérique du Nord en baisse à un chiffre moyen, résultat opérationnel organique +bas à moyen un chiffre, FCF ~2 Md$ après ~850 M$ de coûts exceptionnels",
+        "Coûts de restructuration ~1,2 Md$ : non un objectif de performance"
+      ],
+      "remarque": "Aucune cible de marge opérationnelle à moyen terme trouvée. Cadre jusqu'à l'exercice 2029 (clos juin 2029)."
+    },
+    {
+      "symbole": "BCS",
+      "nom": "Barclays",
+      "objectifs": [
+        {
+          "metrique": "rote",
+          "min": 14,
+          "unite": "%",
+          "annee": 2028,
+          "remarque": "supérieur à 14 % en 2028",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "distributions_actionnaires_cumulees",
+          "min": 15,
+          "unite": "Md",
+          "devise": "GBP",
+          "periode": "2026-2028",
+          "annee": 2028,
+          "remarque": "contre 10 Md£ pour 2024-2026",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "croissance_revenus_tcac",
+          "min": 5,
+          "unite": "%",
+          "periode": "2025-2028",
+          "annee": 2028,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "ratio_cout_revenu",
+          "texte": "bas des 50 %",
+          "unite": "%",
+          "annee": 2028,
+          "remarque": "inclut ~2 Md£ d'économies d'efficacité brutes sur 2026-2028",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "ratio_cet1",
+          "min": 13,
+          "max": 14,
+          "unite": "%",
+          "horizon": "fourchette cible",
+          "annee": null,
+          "remarque": "la direction vise le haut de fourchette",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "cout_du_risque",
+          "min": 50,
+          "max": 60,
+          "unite": "pb",
+          "horizon": "à travers le cycle",
+          "annee": null,
+          "remarque": "taux de pertes sur prêts du groupe",
+          "confiance": "probable"
+        }
+      ],
+      "annonce": "Résultats annuels 2025, 10.02.2026 ; réaffirmé aux T2 et T3 2026",
+      "registre_attendu": "SEC 6-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Cible RoTE > 12 % en 2026 : année en cours, guidance",
+        "RoTE 2025 : 11,3 % ; RoTE S1 2026 : 14,8 % : réalisations",
+        "Ratio coûts/revenus Barclays UK haut des 40 % en 2027 : segment, horizon court"
+      ],
+      "remarque": "Aucune cible 2028 par segment (Banque d'investissement) trouvée hors part de RWA ~50 %."
+    },
+    {
+      "symbole": "TTE",
+      "nom": "TotalEnergies",
+      "objectifs": [
+        {
+          "metrique": "croissance_free_cash_flow",
+          "valeur": 10,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "2025-2030",
+          "annee": 2030,
+          "remarque": "à deck de prix constant (> 4 $ par action) ; base 2025 (base 2024 dans l'édition précédente)",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "croissance_dividende",
+          "min": 5,
+          "unite": "% par an",
+          "periode": "exercices 2026-2030",
+          "annee": 2030,
+          "remarque": "supérieur à 5 % par an ; politique adoptée le 27.09.2026",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "retour_actionnaires",
+          "min": 40,
+          "unite": "% du cash flow",
+          "horizon": "maintenu avec gearing < 10 %",
+          "annee": null,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "croissance_production_energie",
+          "valeur": 4,
+          "unite": "% par an",
+          "periode": "jusqu'à 2030",
+          "annee": 2030,
+          "remarque": "environ ; pétrole et gaz > 3 % par an ; chiffres issus d'un résumé",
+          "confiance": "incertain"
+        },
+        {
+          "metrique": "roace_integrated_power",
+          "valeur": 12,
+          "unite": "%",
+          "annee": 2030,
+          "remarque": "segment Integrated Power ; FCF positif en 2027",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "economies_capex_opex",
+          "valeur": 7.5,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "2026-2030",
+          "annee": 2030,
+          "remarque": "annoncé en 2025, programme cumulé",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "investissements_nets",
+          "min": 14,
+          "max": 17,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "par an 2027-2032",
+          "annee": 2032,
+          "remarque": "fourchettes divergentes selon les sources (14-16 ou 14-17)",
+          "confiance": "incertain"
+        }
+      ],
+      "annonce": "Strategy & Outlook 2026, fin septembre 2026",
+      "registre_attendu": "SEC 6-K (TotalEnergies dépose un 20-F) — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Gearing < 10 % fin 2026 : échu/année en cours",
+        "Integrated Power FCF équilibré 2026, positif 2027 : court terme",
+        "Croissance production 2-3 % sur 2030-2035 : cible post-2030, non chiffrée finement"
+      ],
+      "remarque": "Valeurs vues via résumés et miroirs non officiels ; à confirmer sur le communiqué."
+    },
+    {
+      "symbole": "RACE",
+      "nom": "Ferrari",
+      "objectifs": [
+        {
+          "metrique": "chiffre_affaires",
+          "valeur": 9.0,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "remarque": "environ ; TCAC ~5 %",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "ebitda_ajuste",
+          "min": 3.6,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "marge_ebitda_ajustee",
+          "min": 40,
+          "unite": "%",
+          "annee": 2030,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "ebit_ajuste",
+          "min": 2.75,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "marge_ebit_ajustee",
+          "min": 30,
+          "unite": "%",
+          "annee": 2030,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "free_cash_flow_industriel_cumule",
+          "valeur": 8.0,
+          "unite": "Md",
+          "devise": "EUR",
+          "periode": "2026-2030",
+          "annee": 2030,
+          "remarque": "environ ; capex cumulé ~4,7 Md€",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "bpa_ajuste",
+          "min": 11.5,
+          "unite": "EUR",
+          "devise": "EUR",
+          "annee": 2030,
+          "remarque": "vu uniquement dans un titre de presse",
+          "confiance": "incertain"
+        }
+      ],
+      "annonce": "Capital Markets Day, 09.10.2025",
+      "registre_attendu": "SEC 6-K",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      ],
+      "hors_perimetre": [
+        "Guidance 2025 : CA ≥ 7,1 Md€, EBITDA ajusté ≥ 2,72 Md€ : exercice échu"
+      ],
+      "remarque": "Date du CMD déduite (octobre 2025), non confirmée dans les résultats. URL SEC vue dans les résultats de recherche."
+    },
+    {
+      "symbole": "STLA",
+      "nom": "Stellantis",
+      "objectifs": [
+        {
+          "metrique": "marge_operationnelle_courante",
+          "valeur": 7,
+          "unite": "%",
+          "annee": 2030,
+          "remarque": "marge AOI ; -0,5 % en 2025 selon une source",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "chiffre_affaires",
+          "valeur": 190,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "remarque": "contre 154 Md€ en 2025 ; vu dans un résumé",
+          "confiance": "incertain"
+        },
+        {
+          "metrique": "free_cash_flow_industriel",
+          "valeur": 6,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "remarque": "positif dès 2027 ; résumé secondaire, autre source associe 6 Md€ aux coûts",
+          "confiance": "incertain"
+        },
+        {
+          "metrique": "reduction_couts",
+          "valeur": 6,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2028,
+          "remarque": "run-rate vs 2025 ; ambiguïté avec la cible de FCF",
+          "confiance": "incertain"
+        },
+        {
+          "metrique": "aoi_services_financiers",
+          "min": 1.5,
+          "unite": "Md",
+          "devise": "EUR",
+          "annee": 2030,
+          "remarque": "Stellantis Financial Services",
+          "confiance": "probable"
+        }
+      ],
+      "annonce": "Investor Day 2026 (FaSTLAne 2030), 21-22.05.2026",
+      "registre_attendu": "SEC 6-K / 20-F (Stellantis dépose un 20-F) — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "60 lancements de modèles et 50 rafraîchissements d'ici 2030 : non financier",
+        "Plan stratégique de 60 Md€ : enveloppe d'investissement, non cible de performance"
+      ],
+      "remarque": "Cible intermédiaire de marge 2028 non trouvée. Chiffres secondaires à confirmer sur le communiqué."
+    },
+    {
+      "symbole": "LOGI",
+      "nom": "Logitech",
+      "objectifs": [
+        {
+          "metrique": "croissance_ca",
+          "min": 7,
+          "max": 10,
+          "unite": "%",
+          "horizon": "long terme (modèle)",
+          "annee": null,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "marge_brute_non_gaap",
+          "min": 40,
+          "unite": "%",
+          "horizon": "long terme (modèle)",
+          "annee": null,
+          "remarque": "40 % et plus",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "marge_operationnelle_non_gaap",
+          "min": 15,
+          "max": 18,
+          "unite": "%",
+          "horizon": "long terme (modèle)",
+          "annee": null,
+          "remarque": "visée haut de fourchette pour l'exercice 2027",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "charges_exploitation_ratio_ca",
+          "min": 24,
+          "max": 26,
+          "unite": "%",
+          "horizon": "long terme (modèle)",
+          "annee": null,
+          "remarque": "cité en mai 2026",
+          "confiance": "probable"
+        }
+      ],
+      "annonce": "Analyst & Investor Day, 05.03.2025 ; confirmé avec les résultats de l'exercice 2026 (mai 2026)",
+      "registre_attendu": "SEC 8-K (Logitech dépose un 10-K) — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "R&D ~6 % du CA exercice 2027 : court terme",
+        "Q2 exercice 2027 : CA +0-3 % : guidance",
+        "Pas de guidance annuelle exercice 2027"
+      ],
+      "remarque": "Modèle sans année cible. Nuance : la direction parle aussi de croissance « mid-to-high single digit » en 2026."
+    },
+    {
+      "symbole": "MDT",
+      "nom": "Medtronic",
+      "objectifs": [
+        {
+          "metrique": "croissance_ca_organique",
+          "min": 5,
+          "unite": "%",
+          "periode": "jusqu'à l'exercice 2030",
+          "annee": 2030,
+          "remarque": "supérieure à 5 %, normalisée",
+          "confiance": "probable"
+        },
+        {
+          "metrique": "expansion_marge_operationnelle",
+          "min": 50,
+          "unite": "pb par an",
+          "periode": "jusqu'à l'exercice 2030",
+          "annee": 2030,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "croissance_bpa",
+          "texte": "high-single-digit",
+          "periode": "jusqu'à l'exercice 2030",
+          "annee": 2030,
+          "confiance": "probable"
+        },
+        {
+          "metrique": "conversion_cash",
+          "valeur": 80,
+          "unite": "%",
+          "annee": 2030,
+          "remarque": "vu dans une seule source",
+          "confiance": "incertain"
+        }
+      ],
+      "annonce": "Investor Day, 10-11.12.2026",
+      "registre_attendu": "SEC 8-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Guidance exercice 2027 : croissance organique 7,25-7,75 %, BPA ajusté 5,94-6,00 $",
+        "Investissements M&A/capital-risque 2-3 Md$ par an : source unique et divergente"
+      ],
+      "remarque": "Événement de la semaine dernière ; chiffres issus de presse secondaire uniquement."
+    },
+    {
+      "symbole": "MMM",
+      "nom": "3M",
+      "objectifs": [
+        {
+          "metrique": "croissance_ca_organique",
+          "texte": "supérieure à la croissance macro",
+          "periode": "2026-2027",
+          "annee": 2027,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "marge_operationnelle",
+          "valeur": 25,
+          "unite": "%",
+          "annee": 2027,
+          "remarque": "environ ; la direction se dit en bonne voie pour atteindre ou dépasser",
+          "confiance": "sur"
+        },
+        {
+          "metrique": "croissance_bpa",
+          "texte": "high-single-digit",
+          "unite": "% par an",
+          "periode": "2026-2027",
+          "annee": 2027,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "conversion_free_cash_flow",
+          "min": 100,
+          "unite": "%",
+          "annee": 2027,
+          "confiance": "sur"
+        },
+        {
+          "metrique": "retour_actionnaires_cumule",
+          "min": 10,
+          "unite": "Md",
+          "devise": "USD",
+          "periode": "2025-2027",
+          "annee": 2027,
+          "confiance": "sur"
+        }
+      ],
+      "annonce": "Investor Day, 26.02.2025 ; réaffirmé avec les résultats T4 2025",
+      "registre_attendu": "SEC 8-K, exhibit 99.1 — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Pas de nouvel Investor Day en 2026 trouvé"
+      ],
+      "remarque": "Horizon fin 2027, soit ~1 an : au seuil de l'horizon demandé, listé car cadre pluriannuel officiel."
+    },
+    {
+      "symbole": "WMT",
+      "nom": "Walmart",
+      "objectifs": [
+        {
+          "metrique": "croissance_ca",
+          "valeur": 4,
+          "unite": "% par an",
+          "horizon": "3 à 5 ans",
+          "annee": null,
+          "remarque": "environ ; énoncé au meeting de 2023, croissance du résultat opérationnel plus rapide ; réitération explicite en 2025 non confirmée",
+          "confiance": "incertain"
+        },
+        {
+          "metrique": "croissance_resultat_operationnel",
+          "texte": "plus rapide que le chiffre d'affaires",
+          "horizon": "3 à 5 ans",
+          "annee": null,
+          "remarque": "qualitatif",
+          "confiance": "incertain"
+        }
+      ],
+      "annonce": "Investment Community Meeting, 04.04.2023 ; cadre repris qualitativement le 09.04.2025",
+      "registre_attendu": "SEC 8-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "Guidance exercice 2027 relevée au T3 : CA +4,9-5,2 %, résultat opérationnel ajusté +8,0-8,6 %, BPA ajusté 2,84-2,89 $",
+        "Résultats T1 et T3 exercice 2027 : réalisations"
+      ],
+      "remarque": "Pas de nouveau cadre chiffré 2026 trouvé. Cas test de faux positifs : cible 2023 peut être périmée."
+    },
+    {
+      "symbole": "SONY",
+      "nom": "Sony",
+      "objectifs": [],
+      "annonce": "Corporate Strategy Meeting / résultats, 08.05.2026",
+      "registre_attendu": "SEC 6-K / 20-F — non vérifié",
+      "sources": [],
+      "hors_perimetre": [
+        "5e plan à moyen terme (exercices 2024-2026, clos mars 2027) : croissance annuelle moyenne du résultat opérationnel ≥ 10 %, marge cumulée ≥ 10 % : échu/en cours, réalisation attendue 16 % et 11,7 %",
+        "Guidance exercice 2026 : CA 12 300 Md JPY, résultat opérationnel 1 600 Md JPY, résultat net 1 160 Md JPY, cash flow opérationnel 1 500 Md JPY",
+        "Taux de distribution total ~40 % en dernière année du plan",
+        "Marge 12-15 % exercices 2027-2029 vue dans un rapport pour un segment non identifié"
+      ],
+      "remarque": "Aucun objectif chiffré au niveau groupe pour l'après-mars 2027 trouvé. Le prochain plan démarre à l'exercice 2027 ; cible de segment non rattachée."
+    }
+  ]
+}
