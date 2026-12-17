@@ -1,8 +1,9 @@
 // Orchestration : documents -> candidats (extracteur B) -> juge IA -> vérification -> résultats + journaux.
 
 import { readFileSync } from 'node:fs';
-import { listerDocuments, lireDocument, FENETRE_ANS } from './registres.js';
-import { extraire } from './extracteur.js';
+import { listerDocuments, lireDocument, FENETRE_ANS, jourReference } from './registres.js';
+import { cleFamille, metriqueConnue, anneeFin } from './familles.js';
+import { extraire, raisonExclusion } from './extracteur.js';
 import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
 import { verifierCoherence } from './verification.js';
 import { creerJournal, ecrireResume } from './journal.js';
@@ -116,26 +117,32 @@ export function preTrier(entrees, plafond = PLAFOND_JUGE) {
 }
 
 /**
- * Dédoublonnage final : pour une même (métrique, année cible ou horizon), on garde l'objectif du document
- * le plus récent. Un objectif « confirmé » n'est pas remplacé par un « incertain ».
+ * Dédoublonnage final par FAMILLE de métrique (synonymes normalisés, voir familles.js) : un objectif est « remplacé »
+ * lorsqu'un document plus récent donne un objectif de la même famille (même unité) dont l'année de fin est >= la sienne,
+ * même si l'année cible diffère (ex. 2026–2031 remplace 2025–2030). Sans année de fin comparable des deux côtés, seule
+ * l'identité exacte (même année cible / même horizon) remplace. Un objectif « confirmé » n'est jamais remplacé par un « incertain ».
  * @returns {{gardes:[], remplaces:[{ancien, nouveau}]}}
  */
 export function dedoublonnerParDate(objectifs) {
-  const groupes = new Map();
-  for (const o of objectifs) {
-    const k = o.metrique + '|' + (o.annee_cible ? 'a' + o.annee_cible : 'h' + (o.horizon || ''));
-    if (!groupes.has(k)) groupes.set(k, []);
-    groupes.get(k).push(o);
-  }
   const remplaces = [];
   const supprimes = new Set();
-  for (const g of groupes.values()) {
-    for (const ancien of g) {
-      const nouveau = g.find((n) => n !== ancien && n.source.date > ancien.source.date && !(ancien.statut === 'confirme' && n.statut !== 'confirme'));
-      if (nouveau) {
-        supprimes.add(ancien);
-        remplaces.push({ ancien, nouveau });
-      }
+  const echeance = (o) => (o.annee_cible ? 'a' + o.annee_cible : 'h' + (o.horizon || ''));
+  const remplace = (ancien, n) => {
+    if (n === ancien || !(n.source.date > ancien.source.date)) return false;
+    if (ancien.statut === 'confirme' && n.statut !== 'confirme') return false;
+    if (cleFamille(n) !== cleFamille(ancien)) return false;
+    if (echeance(n) === echeance(ancien)) return true;
+    if ((n.unite || 'aucune') !== (ancien.unite || 'aucune')) return false;
+    const fn = anneeFin(n);
+    const fa = anneeFin(ancien);
+    if (fn === null && fa === null) return true;
+    return fn !== null && fa !== null && fn >= fa;
+  };
+  for (const ancien of objectifs) {
+    const nouveau = objectifs.find((n) => remplace(ancien, n));
+    if (nouveau) {
+      supprimes.add(ancien);
+      remplaces.push({ ancien, nouveau });
     }
   }
   return { gardes: objectifs.filter((o) => !supprimes.has(o)), remplaces };
@@ -165,6 +172,10 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   // 1. Lecture de tous les documents + extracteur (aucune IA).
   const infos = [];
   const entrees = [];
+  const exclusTous = [];
+  const prioParUrl = new Map();
+  // Année de référence (génération) : un objectif dont l'année cible est antérieure est périmé.
+  const anneeRef = Number(jourReference(dateReference || genereLe || null).slice(0, 4));
   let nbLus = 0;
   for (let i = 0; i < docs.length; i++) {
     const doc = docs[i];
@@ -180,10 +191,15 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
         info.erreur = String(e && e.message).slice(0, 200);
       }
     }
-    if (typeof texte !== 'string' || !texte) continue;
+    if (typeof texte !== 'string' || !texte) {
+      prioParUrl.set(doc.url, documentPrioritaire(doc.url, ''));
+      continue;
+    }
     nbLus++;
     info.nb_caracteres = texte.length;
-    info.prioritaire = documentPrioritaire(doc.url, texte);
+    // Une pièce annexe hérite de la priorité du dépôt parent (ex. 6-K « Investor Day » dont le contenu est dans les pièces).
+    info.prioritaire = documentPrioritaire(doc.url, texte) || !!(doc.parent && (prioParUrl.get(doc.parent) || documentPrioritaire(doc.parent, '')));
+    prioParUrl.set(doc.url, info.prioritaire);
     let ex;
     try {
       ex = extraire(texte, { dateDocument: doc.date, typeDocument: doc.type });
@@ -191,6 +207,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       info.erreur = 'extraction impossible : ' + String(e && e.message).slice(0, 150);
       continue;
     }
+    for (const x of ex.exclus || []) exclusTous.push({ ...x, document: doc.url });
     const propres = ex.candidats.slice(0, maxCandidats);
     info.nb_candidats = propres.length;
     for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
@@ -200,7 +217,8 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   // 2. Pré-tri global : seuls les meilleurs candidats vont au juge.
   const { retenus, ecartes } = preTrier(entrees, plafond);
   const idJ = (e) => 'd' + (e.docIdx + 1) + '-' + e.cand.id;
-  journal.stats({ documents_lus: nbLus, candidats_trouves: entrees.length, candidats_envoyes: retenus.length });
+  journal.stats({ documents_lus: nbLus, candidats_trouves: entrees.length, candidats_envoyes: retenus.length, candidats_exclus: exclusTous.length });
+  journal.exclus(exclusTous);
   journal.ecartes(
     ecartes.map((e) => ({
       rang: e.rang,
@@ -244,11 +262,23 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       journal.candidat(cand, res, { duree_ms: maintenant() - t0 + partGroupe, document: doc.url, id: idJ(e), rang: e.rang, groupe: sorties ? g.length : 1 });
       let obj = null;
       if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
-      else if (res.decision === 'incertain' && cand.score >= SEUIL_INCERTAIN) {
-        const coh = verifierCoherence(cand);
-        if (coh.ok) obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: coh.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
+      else if (res.decision === 'incertain') {
+        // Un incertain n'est publié que si sa métrique est une famille connue, qu'il n'est pas hors sujet et que son score suffit.
+        const exclu = raisonExclusion(cand.extrait, cand.contexte && cand.contexte.titre_section);
+        if (cand.score < SEUIL_INCERTAIN) journal.final(idJ(e), 'incertain non publié : score ' + cand.score + ' < ' + SEUIL_INCERTAIN + ' (journal seulement)');
+        else if (!metriqueConnue(cand)) journal.final(idJ(e), 'incertain non publié : métrique ambiguë (famille inconnue), journal seulement');
+        else if (exclu) journal.final(idJ(e), 'incertain non publié : hors sujet (' + exclu + '), journal seulement');
+        else {
+          const coh = verifierCoherence(cand);
+          if (coh.ok) obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: coh.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
+        }
       }
       if (!obj) continue;
+      // Objectif périmé : année cible antérieure à l'année de génération (l'année en cours reste valable).
+      if (obj.annee_cible && obj.annee_cible < anneeRef) {
+        journal.final(idJ(e), 'périmé : année cible ' + obj.annee_cible + ' < ' + anneeRef);
+        continue;
+      }
       const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
       if (vus.has(cle)) continue;
       vus.add(cle);

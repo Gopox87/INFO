@@ -18,6 +18,7 @@ des documents officiels des registres (SEC EDGAR, ESEF via filings.xbrl.org), av
 | `src/pipeline.js` (pré-tri) | Tous les documents sont lus et passés à l'extracteur sans IA ; seuls les 40 meilleurs candidats de l'entreprise (long terme, document Investor Day/strategy, score, date) vont au juge ; puis cohérence métrique/unité et dédoublonnage par date (version la plus récente). |
 | `src/extracteur.js` | Extracteur B : blocs (titres, paragraphes, lignes de tableau), candidats, scores, zone de contexte. **Compatible Node 18 sans ICU.** |
 | `src/nombres.js` | Normaliseur de nombres (`€44–60bn`, `1.234,56`, `mid-30s`, `>35%`…). **Compatible Node 18 sans ICU.** |
+| `src/familles.js` | Familles de métriques (synonymes : CAGR de ventes = croissance du CA ; marge core = marge opérationnelle) pour les versions successives et le statut « métrique connue » des objectifs incertains. |
 | `src/elargissement.js` | Élargissement progressif du contexte (4 étapes max, borné par la section), puis « chercher ailleurs » (5 zones max), sinon « incertain ». |
 | `src/juge.js` | Interface llama.cpp (`llama-server` HTTP local ou `llama-cli`) et API OpenAI locale (LM Studio / Ollama), JSON schema, température 0, seed fixe ; **un appel par paragraphe** (candidats du même bloc jugés ensemble) ; consignes fixes en tête du prompt (cache du préfixe) ; juge factice pour les tests. |
 | `src/verification.js` | Chaque nombre et année de la sortie doit figurer (normalisé) dans le contexte envoyé, sinon rejet `non_verifie`. |

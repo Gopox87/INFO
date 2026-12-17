@@ -3,7 +3,7 @@
 // Les documents récupérés sont des DONNÉES INERTES (texte), jamais des instructions.
 
 const RE_LIEN_DOC = /^https:\/\/(?:www\.sec\.gov|filings\.xbrl\.org)\/[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]*$/;
-const RE_API_SEC = /^https:\/\/data\.sec\.gov\/submissions\/CIK\d{10}\.json$/;
+const RE_API_SEC = /^https:\/\/data\.sec\.gov\/submissions\/CIK\d{10}(?:-submissions-\d{3})?\.json$/;
 const RE_API_ESEF = /^https:\/\/filings\.xbrl\.org\/api\/filings\?[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]*$/;
 
 export const DELAI_SEC_MS = 150;
@@ -12,6 +12,9 @@ export const TAILLE_MAX_DOC = 60 * 1024 * 1024;
 export const FENETRE_ANS = 3;
 export const UA_DEFAUT = 'BourseLive-INFO/1.0 (recherche publique)';
 export const FORMES_SEC = ['8-K', '6-K', '10-K', '20-F'];
+/** Pièces annexes lues par dépôt 8-K/6-K (hors document principal) et taille maximale de chacune. */
+export const MAX_PIECES = 10;
+export const TAILLE_MAX_PIECE = 15 * 1024 * 1024;
 
 /** User-Agent SEC : variable d'environnement SEC_USER_AGENT, sinon valeur générique. */
 export function userAgentSEC(env = process.env) {
@@ -202,7 +205,7 @@ export function cikSur10(cik) {
   return s.padStart(10, '0');
 }
 
-function jourReference(reference) {
+export function jourReference(reference) {
   if (reference instanceof Date) return reference.toISOString().slice(0, 10);
   if (typeof reference === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reference)) return reference.slice(0, 10);
   if (typeof reference === 'number') return new Date(reference).toISOString().slice(0, 10);
@@ -215,40 +218,98 @@ export function dateDepuis(reference, ans = FENETRE_ANS) {
   return String(Number(r.slice(0, 4)) - ans).padStart(4, '0') + r.slice(4);
 }
 
+// Fichiers d'un dépôt qui ne sont jamais du contenu lisible : XBRL (R1.htm, _lab/_pre/_cal/_def), FilingSummary, index, xsd/xml, images.
+const RE_PIECE_TECHNIQUE = /^R\d+\.html?$|_(?:lab|pre|cal|def)\.xml$|^FilingSummary|-index(?:-headers)?\.html?$|^index\.|\.(?:xsd|xml|json|xlsx?|zip|jpe?g|png|gif|svg|css|js)$/i;
+
 /**
- * Liste les dépôts (8-K, 6-K, 10-K, 20-F) des `ans` dernières années (date de référence injectable)
- * et leurs exhibits ex-99. Le JSON « submissions » (filings.recent) couvre environ 1000 dépôts.
+ * Pièces lisibles d'un dépôt (index.json) : tous les .htm/.html/.pdf (et .txt seulement s'il n'y a rien d'autre),
+ * hors document principal et fichiers techniques. Les pièces « ex99 » passent en premier ; plafond `max`.
+ * Une pièce « ex99 » garde le type EX-99 (compatibilité), les autres sont de type PIECE.
  */
-export async function listerDocumentsSEC(client, cik, { formes = FORMES_SEC, depuis = null, ans = FENETRE_ANS, reference = null, max = Infinity, exhibits = true } = {}) {
-  const c10 = cikSur10(cik);
-  const plancher = depuis || dateDepuis(reference, ans);
-  const sous = await client.json('https://data.sec.gov/submissions/CIK' + c10 + '.json');
-  const r = sous && sous.filings && sous.filings.recent;
-  if (!r || !Array.isArray(r.form)) return [];
-  const docs = [];
+export function piecesDepuisIndex(items, principal, max = MAX_PIECES) {
+  const lisibles = [];
+  const textes = [];
+  for (const it of items || []) {
+    const nom = String((it && it.name) || '');
+    if (!/^[A-Za-z0-9._-]+$/.test(nom) || nom === principal || RE_PIECE_TECHNIQUE.test(nom)) continue;
+    const taille = Number(it.size);
+    if (Number.isFinite(taille) && taille > TAILLE_MAX_PIECE) continue;
+    if (/\.(?:htm|html|pdf)$/i.test(nom)) lisibles.push(nom);
+    else if (/\.txt$/i.test(nom)) textes.push(nom);
+  }
+  const noms = lisibles.length ? lisibles : textes;
+  const ex = (n) => (/ex-?99/i.test(n) ? 0 : 1);
+  return noms
+    .map((n, i) => [n, i])
+    .sort((a, b) => ex(a[0]) - ex(b[0]) || a[1] - b[1])
+    .slice(0, max)
+    .map(([n]) => ({ nom: n, type: /ex-?99/i.test(n) ? 'EX-99' : 'PIECE' }));
+}
+
+/** Ajoute à `docs` les dépôts d'un tableau en colonnes (submissions « recent » ou fichier supplémentaire). */
+function ajouterDepots(docs, r, c10, { formes, plancher, max, vus }) {
+  if (!r || !Array.isArray(r.form)) return;
   for (let i = 0; i < r.form.length && docs.length < max; i++) {
-    const forme = r.form[i];
+    const brute = r.form[i];
+    // Les versions modifiées (« 8-K/A ») sont des dépôts à part entière : on les lit sous leur forme de base.
+    const forme = typeof brute === 'string' ? brute.replace(/\/A$/, '') : brute;
     if (!formes.includes(forme)) continue;
     const date = r.filingDate[i];
     if (!date || date < plancher) continue;
     const acc = String(r.accessionNumber[i]);
-    if (!/^\d{10}-\d{2}-\d{6}$/.test(acc)) continue;
+    if (!/^\d{10}-\d{2}-\d{6}$/.test(acc) || vus.has(acc)) continue;
     const prim = String(r.primaryDocument[i] || '');
     if (!/^[A-Za-z0-9._-]+$/.test(prim)) continue;
+    vus.add(acc);
     const base = 'https://www.sec.gov/Archives/edgar/data/' + String(Number(c10)) + '/' + acc.replace(/-/g, '') + '/';
-    docs.push({ type: forme, date, url: base + prim, base });
+    docs.push({ type: forme, date, url: base + prim, base, principal: prim });
   }
+}
+
+/**
+ * Liste les dépôts (8-K, 6-K, 10-K, 20-F et leurs versions /A) des `ans` dernières années (date de référence injectable)
+ * et leurs pièces annexes.
+ *
+ * Pagination SEC : « filings.recent » ne contient que les ~1000 derniers dépôts (ou au moins 1 an). Pour un émetteur
+ * très actif (AMD : formulaires 4, etc.) un 8-K vieux de plus d'un an (ex. Financial Analyst Day du 2025-11-11) peut être
+ * relégué dans « filings.files[] » (CIK##########-submissions-001.json…). Ces fichiers sont chargés dès que leur période
+ * (filingTo) recoupe la fenêtre ; un échec de chargement est signalé sur le premier document (erreur_pagination).
+ */
+export async function listerDocumentsSEC(client, cik, { formes = FORMES_SEC, depuis = null, ans = FENETRE_ANS, reference = null, max = Infinity, exhibits = true, maxPieces = MAX_PIECES } = {}) {
+  const c10 = cikSur10(cik);
+  const plancher = depuis || dateDepuis(reference, ans);
+  const sous = await client.json('https://data.sec.gov/submissions/CIK' + c10 + '.json');
+  const f = sous && sous.filings;
+  const r = f && f.recent;
+  if (!r || !Array.isArray(r.form)) return [];
+  const docs = [];
+  const vus = new Set();
+  const opt = { formes, plancher, max, vus };
+  ajouterDepots(docs, r, c10, opt);
+  let erreurPagination = null;
+  if (Array.isArray(f.files)) {
+    for (const fic of f.files) {
+      const nom = String((fic && fic.name) || '');
+      if (!/^CIK\d{10}-submissions-\d{3}\.json$/.test(nom)) continue;
+      // Fichier entièrement antérieur à la fenêtre : inutile (filingTo absent => on charge par prudence).
+      if (fic.filingTo && String(fic.filingTo) < plancher) continue;
+      try {
+        ajouterDepots(docs, await client.json('https://data.sec.gov/submissions/' + nom), c10, opt);
+      } catch (e) {
+        erreurPagination = 'pagination submissions : ' + String(e && e.message).slice(0, 120);
+      }
+    }
+  }
+  if (erreurPagination && docs.length) docs[0].erreur_pagination = erreurPagination;
+  docs.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   if (exhibits) {
     const extra = [];
     for (const d of docs.filter((x) => x.type === '8-K' || x.type === '6-K')) {
       try {
         const idx = await client.json(d.base + 'index.json');
         const items = (idx && idx.directory && idx.directory.item) || [];
-        for (const it of items) {
-          const nom = String(it.name || '');
-          if (/^[A-Za-z0-9._-]+$/.test(nom) && /ex-?99/i.test(nom) && /\.(?:htm|html|pdf)$/i.test(nom))
-            extra.push({ type: 'EX-99', date: d.date, url: d.base + nom, base: d.base });
-        }
+        for (const p of piecesDepuisIndex(items, d.principal, maxPieces))
+          extra.push({ type: p.type, date: d.date, url: d.base + p.nom, base: d.base, parent: d.url });
       } catch (e) {
         d.erreur_exhibits = String(e && e.message);
       }

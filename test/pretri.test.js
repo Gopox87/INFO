@@ -195,7 +195,7 @@ test('juge qui ajoute une devise à un pourcentage : devise retirée', async () 
 const obj = (v, date, statut = 'confirme', metrique = 'chiffre_affaires', annee = 2030) => ({ metrique, valeur_min: v, valeur_max: v, unite: 'Md', devise: 'EUR', annee_cible: annee, horizon: null, statut, source: { type: '6-K', date, url: 'https://www.sec.gov/x/' + date }, extrait: 'e', _idj: 'id' + v });
 
 test('dédoublonnage : même (métrique, année) -> document le plus récent (cas Rheinmetall)', () => {
-  const { gardes, remplaces } = dedoublonnerParDate([obj(40, '2024-03-01'), obj(50, '2026-03-01'), obj(7, '2025-01-01', 'confirme', 'ebit'), obj(45, '2025-01-01', 'confirme', 'chiffre_affaires', 2028)]);
+  const { gardes, remplaces } = dedoublonnerParDate([obj(40, '2024-03-01'), obj(50, '2026-03-01'), obj(7, '2025-01-01', 'confirme', 'ebit'), obj(45, '2025-01-01', 'confirme', 'chiffre_affaires', 2032)]);
   assert.deepEqual(gardes.map((o) => o.valeur_min), [50, 7, 45]);
   assert.equal(remplaces.length, 1);
   // un objectif confirmé n'est pas remplacé par un incertain plus récent

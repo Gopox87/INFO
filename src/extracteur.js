@@ -60,6 +60,39 @@ const RE_HORIZON = re(
 const RE_ANNEE = /(?<![\d.,€$£])(?:20[2-9]\d|2100)(?!\d)/g;
 const RE_ANNEE_FY = /(?<![A-Za-z\d])(?:FY|GJ|AF)\s?'?(\d{2})(?!\d)/gi;
 
+// ------------------------------------------------------------ hors sujet (exclu AVANT le juge)
+// Rémunération des dirigeants, marchés/industries, carnet de commandes, prévisions trimestrielles.
+const RE_REMUNERATION = re(
+  "(?<![{L}])(?:incentives?|compensation|payouts?|awards?|awarded|vesting|vested|vests|LTIPs?|PSUs?|RSUs?|change[\\s-]+(?:of|in)[\\s-]+control|bonus(?:es)?|remun[ée]ration|R[ée]mun[ée]ration|Verg[üu]tung)(?![{L}])|%\\s+of\\s+target|percent\\s+of\\s+target|performance[\\s-]+shares?"
+);
+const RE_MARCHE = re(
+  "(?<![{L}])(?:markets?|industry|industries|sector|TAM|SAM|SOM|total\\s+addressable|serviceable\\s+(?:addressable|available)|addressable|estimated\\s+pharmaceutical\\s+sales|pharmaceutical\\s+sales|semiconductor\\s+industry|march[ée]s?|Markt)(?![{L}])"
+);
+const RE_CAPITAL_MARKETS = re("capital\\s+markets?(?:\\s+day)?|marchés\\s+de\\s+capitaux|stock\\s+markets?|financial\\s+markets?", 'gi');
+// Sujet = l'entreprise elle-même : le chiffre est alors le sien, pas celui du marché.
+const RE_SUJET_ENTREPRISE = re("(?<![{L}])(?:we|our|ours|us|the\\s+company|the\\s+group|company['’]s|group['’]s|notre|nos|nous|le\\s+groupe|la\\s+soci[ée]t[ée]|wir|unser(?:e|en)?)(?![{L}])");
+const RE_CARNET = re(
+  "(?<![{L}])(?:backlog|order\\s+book|order\\s+backlog|orders\\s+backlog|remaining\\s+performance\\s+obligations?|RPO|carnet\\s+de\\s+commandes|Auftragsbestand|cartera\\s+de\\s+pedidos)(?![{L}])"
+);
+const RE_TRIMESTRIEL = re(
+  "(?<![{L}\\d])(?:Q[1-4]|[1-4]Q|(?:first|second|third|fourth|next|current|coming|last|previous)\\s+quarter|quarterly|quarters?|trimestr(?:e|es|iel|ielle|ielles)|Quartal|Quartals|quartal|trimestre)(?![{L}])"
+);
+
+/**
+ * Raison d'exclusion d'un candidat selon la phrase (et le titre de section) : 'remuneration' | 'marche' | 'carnet' |
+ * 'trimestriel' | null. Sert à écarter ces candidats AVANT le juge (et de raison de rejet si le juge en reçoit quand même).
+ */
+export function raisonExclusion(phrase, titre = '') {
+  const p = String(phrase || '');
+  const t = String(titre || '');
+  if (RE_REMUNERATION.test(p) || RE_REMUNERATION.test(t)) return 'remuneration';
+  if (RE_CARNET.test(p)) return 'carnet';
+  if (RE_TRIMESTRIEL.test(p)) return 'trimestriel';
+  const sansCM = p.replace(RE_CAPITAL_MARKETS, ' ');
+  if (RE_MARCHE.test(sansCM) && !RE_SUJET_ENTREPRISE.test(sansCM)) return 'marche';
+  return null;
+}
+
 const ABREV = /^(?:approx|ca|c|Mrd|Mio|Mill|Md|Mds|bn|mn|vs|no|nr|inc|corp|ltd|co|etc|fig|pp?|St|Dr|Mr|Ms|Mrs|U\.S|U\.K|e\.g|i\.e)$/i;
 
 /** Découpe un texte en phrases, retourne des intervalles [debut, fin) relatifs au texte. */
@@ -271,7 +304,22 @@ function tronquer(s, n = 400) {
   return s.length <= n ? s : s.slice(0, n - 1).trimEnd() + '…';
 }
 
-function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte }) {
+// Année « cible » : introduite par by/in/until/through/d'ici/en/bis… ; une année précédée de from/since/beyond/after/vs
+// (point de départ ou de comparaison) n'est une cible qu'à défaut d'autre.
+const RE_AVANT_CIBLE = /(?:\b(?:by|in|until|till|through|thru|for|to|than|d['’]ici|en|pour|jusqu['’]?(?:en|à|au)|bis|zum)|FY|GJ)\s*(?:the\s+(?:end\s+of|year)\s+)?['’]?$/i;
+const RE_AVANT_REPERE = /(?:\b(?:from|since|beyond|after|vs\.?|versus|compared\s+(?:to|with)|depuis|apr[èe]s|au-del[àa]\s+de|ab|seit)|[-–]\s*)\s*$/i;
+
+/** Choisit l'année cible parmi des années futures d'une phrase : cible explicite d'abord, puis la plus proche de la valeur. */
+function choisirAnnee(futures, phrase, posVal) {
+  const proche = (liste) => liste.reduce((x, y) => (Math.abs(x.pos - posVal) <= Math.abs(y.pos - posVal) ? x : y));
+  const avant = (a) => phrase.slice(Math.max(0, a.pos - 24), a.pos);
+  const explicites = futures.filter((a) => RE_AVANT_CIBLE.test(avant(a)) && !RE_AVANT_REPERE.test(avant(a)));
+  if (explicites.length) return proche(explicites);
+  const neutres = futures.filter((a) => !RE_AVANT_REPERE.test(avant(a)));
+  return proche(neutres.length ? neutres : futures);
+}
+
+function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte, voisines = [] }) {
   const detail = [];
   let score = 0;
   const mots = trouverMotsCles(phrase);
@@ -305,8 +353,27 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
     }
   }
   const futures = annees.filter((a) => a.annee >= minAn);
-  if (futures.length) {
-    const f = futures.reduce((x, y) => (Math.abs(x.pos - posVal) <= Math.abs(y.pos - posVal) ? x : y));
+  // Ordre de préférence pour l'année : même phrase, puis même paragraphe (phrases voisines), puis titre de section.
+  let voisine = null;
+  if (!futures.length) {
+    for (const vo of voisines) {
+      const af = anneesDe(vo).filter((a) => a.annee >= minAn);
+      if (af.length) {
+        voisine = choisirAnnee(af, vo, 0);
+        break;
+      }
+    }
+  }
+  if (!futures.length && voisine) {
+    anneeCible = voisine.annee;
+    score += 2.5;
+    detail.push('année cible dans le même paragraphe +2.5');
+    if (anneeDoc && voisine.annee >= anneeDoc + 2) {
+      score += 1;
+      detail.push('horizon >= 2 ans +1');
+    }
+  } else if (futures.length) {
+    const f = choisirAnnee(futures, phrase, posVal);
     anneeCible = f.annee;
     if (anneeDoc && f.annee === anneeDoc) {
       score += 1;
@@ -374,11 +441,18 @@ export function extraire(texte, opts = {}) {
   const anneeDoc = anneeDuDocument(opts);
   const seuil = opts.seuil ?? SEUIL_CANDIDAT;
   const candidats = [];
+  const exclus = [];
 
   const titreDe = (b) => (b.section >= 0 && blocs[b.section] ? blocs[b.section].texte : '');
 
-  const ajouter = (b, v, extraitBrut, note, entetes) => {
+  const ajouter = (b, v, extraitBrut, note, entetes, phraseExcl) => {
     if (!note || note.score < seuil) return;
+    // Hors sujet (rémunération, marché, carnet de commandes, trimestriel) : jamais transmis au juge.
+    const raisonExcl = raisonExclusion(phraseExcl, titreDe(b));
+    if (raisonExcl) {
+      exclus.push({ raison: raisonExcl, metrique: note.metrique, extrait: tronquer(extraitBrut), bloc: b.idx });
+      return;
+    }
     const avant = [];
     const apres = [];
     for (let i = b.idx - 1; i >= 0 && avant.length < 1; i--) if (blocs[i].type !== 'titre') avant.unshift(blocs[i].texte);
@@ -419,8 +493,14 @@ export function extraire(texte, opts = {}) {
       for (const v of vals) {
         const ph = phrases.find(([d, f]) => v.debut >= d && v.debut < f) || [0, b.texte.length];
         const phrase = b.texte.slice(ph[0], ph[1]);
+        const idxPh = phrases.indexOf(ph);
+        const voisines = [];
+        for (let k = 1; k < phrases.length; k++) {
+          for (const j of [idxPh + k, idxPh - k]) if (j >= 0 && j < phrases.length) voisines.push(b.texte.slice(phrases[j][0], phrases[j][1]));
+        }
         const note = noter({
           phrase,
+          voisines,
           v,
           posVal: v.debut - ph[0],
           finVal: v.fin - ph[0],
@@ -429,7 +509,7 @@ export function extraire(texte, opts = {}) {
           enTableau: false,
           entetesTexte: '',
         });
-        ajouter(b, v, phrase, note, []);
+        ajouter(b, v, phrase, note, [], phrase);
       }
     } else {
       const entete = entetesTab.get(b.tableau);
@@ -454,7 +534,7 @@ export function extraire(texte, opts = {}) {
             entetesTexte: enteteCells.join(' '),
           });
           const extrait = (enteteCells.length ? enteteCells.join(' | ') + ' // ' : '') + b.texte;
-          ajouter(b, v, extrait, note, enteteCells);
+          ajouter(b, v, extrait, note, enteteCells, phrase + ' ' + enteteCells.join(' '));
         }
       }
     }
@@ -468,5 +548,5 @@ export function extraire(texte, opts = {}) {
   }
   const res = [...meilleurs.values()].sort((a, b) => b.score - a.score || a.position.bloc - b.position.bloc);
   res.forEach((c, i) => (c.id = 'c' + (i + 1)));
-  return { blocs, candidats: res };
+  return { blocs, candidats: res, exclus };
 }

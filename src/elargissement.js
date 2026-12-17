@@ -22,6 +22,10 @@ export const RAISONS_REJET = [
   'autre_metrique',
   'autre_perimetre',
   'hypothese_scenario',
+  'remuneration',
+  'marche',
+  'carnet',
+  'trimestriel',
   'autre',
 ];
 

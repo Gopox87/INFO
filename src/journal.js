@@ -26,6 +26,7 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     documents: [],
     candidats: [],
     ecartes: [],
+    exclus: [],
     stats: null,
     notes: [],
     duree_ms: 0,
@@ -60,6 +61,15 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     remplace(idJournal, par) {
       const c = j.candidats.find((x) => x.id === idJournal);
       if (c) c.remplace_par = par;
+    },
+    /** Statut final d'un candidat jugé : « périmé », « incertain non publié »… (journal seulement, pas dans resultats/). */
+    final(idJournal, motif) {
+      const c = j.candidats.find((x) => x.id === idJournal);
+      if (c) c.statut_final = motif;
+    },
+    /** Candidats exclus avant le juge par les règles d'extraction (rémunération, marché, carnet, trimestriel). */
+    exclus(liste) {
+      j.exclus = liste.map((e) => ({ document: e.document, raison: e.raison, metrique: e.metrique, extrait: e.extrait }));
     },
     /** Enregistre un candidat et le résultat de sa résolution. */
     candidat(candidat, resolution, extra = {}) {
@@ -146,6 +156,7 @@ export function versMarkdown(j) {
   L.push('', '## Candidats (' + j.candidats.length + ')', '');
   for (const c of j.candidats) {
     L.push('### ' + c.id + ' — ' + c.metrique + ' — score ' + c.score, '');
+    if (c.statut_final) L.push('> écarté : ' + c.statut_final, '');
     if (c.remplace_par) L.push('> remplacé par une version plus récente (' + c.remplace_par + ')', '');
     L.push('Verdict : **' + verdictCandidat(c) + '** — élargissement jusqu’à l’étape ' + c.etape_max + ' — ' + c.duree_ms + ' ms' + (c.groupe ? ' — jugé en groupe de ' + c.groupe : ''), '');
     L.push('Extrait de l’algorithme :', bloc(c.extrait), '');
@@ -173,6 +184,11 @@ export function versMarkdown(j) {
     L.push('<details>', '<summary>Candidats écartés au pré-tri (' + j.ecartes.length + ')</summary>', '');
     for (const e of j.ecartes)
       L.push('- ' + (e.motif || 'écarté au pré-tri') + ' (rang ' + e.rang + ') — ' + e.metrique + ' ' + fmtValeurs(e.valeurs) + ' — score ' + e.score);
+    L.push('', '</details>', '');
+  }
+  if (j.exclus && j.exclus.length) {
+    L.push('<details>', '<summary>Candidats exclus avant le juge : hors sujet (' + j.exclus.length + ')</summary>', '');
+    for (const e of j.exclus) L.push('- [' + e.raison + '] ' + e.metrique + ' — ' + String(e.extrait || '').replace(/[\r\n`]+/g, ' ').slice(0, 200));
     L.push('', '</details>', '');
   }
   return L.join('\n') + '\n';

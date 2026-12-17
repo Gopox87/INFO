@@ -13,6 +13,10 @@ export const RAISONS = [
   'autre_metrique',
   'autre_perimetre',
   'hypothese_scenario',
+  'remuneration',
+  'marche',
+  'carnet',
+  'trimestriel',
   'autre',
 ];
 export const UNITES = ['Md', 'M', 'k', 'T', '%', 'x', 'aucune'];
@@ -57,7 +61,9 @@ export const SYSTEME =
   "Tâche : dire si chaque candidat proposé est un objectif chiffré de long terme publié par l'entreprise.\n" +
   "Verdicts : valide (le candidat est correct) ; corrige (l'objectif existe mais les valeurs, l'unité, la devise ou l'année " +
   "du candidat sont à corriger : renseigne les champs corrigés) ; rejete (ce n'est pas un objectif ; donne une raison parmi " +
-  "pas_un_objectif, chiffre_historique, autre_metrique, autre_perimetre, hypothese_scenario, autre) ; " +
+  "pas_un_objectif, chiffre_historique, autre_metrique, autre_perimetre, hypothese_scenario, remuneration, marche, carnet, trimestriel, autre ; remuneration pour la rémunération " +
+  "des dirigeants (primes, actions de performance) ; marche pour une taille ou prévision de marché ou d'industrie ; carnet pour un carnet de commandes ; " +
+  "trimestriel pour une prévision trimestrielle) ; " +
   "contexte_insuffisant (le texte ne permet pas de trancher : ce n'est PAS un rejet, raison = aucune).\n" +
   "N'utilise QUE des nombres et années présents dans l'extrait.\n" +
   "Format de réponse : s'il n'y a qu'un seul candidat, un objet JSON de verdict ; s'il y a plusieurs candidats numérotés, " +
