@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "symbole": "ASML",
+  "genere_le": "2026-12-17T07:15:43Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 44,
+      "valeur_max": 44,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 44,
+      "valeur_max": 45,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 56,
+      "valeur_max": 56,
+      "unite": "%",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 43,
+      "valeur_max": 43,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 43,
+      "valeur_max": 45,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 54,
+      "valeur_max": 54,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 54,
+      "valeur_max": 56,
+      "unite": "%",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 36,
+      "valeur_max": 40,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 36,
+      "valeur_max": 40,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 51,
+      "valeur_max": 51,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 51,
+      "valeur_max": 53,
+      "unite": "%",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 34,
+      "valeur_max": 39,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 34,
+      "valeur_max": 39,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-01-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm"
+      },
+      "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026"
+    }
+  ]
+}
