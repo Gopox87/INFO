@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "etabli_le": "2026-12-17",
+  "methode": "Recherche web (communiqués officiels et presse), établie avant l'analyse par le pipeline (test à l'aveugle). Les pages des sites d'entreprises n'ont pas pu être ouvertes directement (hôtes non résolus) : valeurs issues des résumés de recherche, à confronter aux documents des registres. Une URL SEC n'est listée que si elle est apparue dans les résultats ; sinon sources vide = « non vérifié ».",
+  "entreprises": [
+    {
+      "symbole": "GSK", "nom": "GSK",
+      "objectifs": [
+        { "metrique": "chiffre_affaires", "min": 40, "unite": "Md", "devise": "GBP", "annee": 2031, "remarque": "ajusté du risque ; relevé de plus de 38 Md£ ; réaffirmé en février 2026 (résultats 2025) et avec le T2 2026", "confiance": "sur" },
+        { "metrique": "marge_operationnelle", "texte": "stable à en amélioration pendant la perte d'exclusivité du dolutégravir", "periode": "2028-2030", "annee": 2030, "remarque": "qualitatif, vu dans le communiqué T2 2026 ; pas de chiffre trouvé", "confiance": "probable" }
+      ],
+      "annonce": "Relèvement à plus de 40 Md£ avec les résultats 2024, 05.02.2026 ; réaffirmé 04.02.2026 (résultats 2025) puis T2 2026",
+      "registre_attendu": "SEC 6-K (résultats) / 20-F — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance 2026 : CA +3 à 5 %, résultat opérationnel core +7 à 9 % à taux constants", "Marges 2025 constatées : 24,3 % publiée, 29,9 % core", "Économies de coûts de 1,9 Md£ (programme de réduction)"],
+      "remarque": "Date du relèvement : février 2025 (résultats 2024), non 2026. Aucune cible chiffrée de marge 2031 trouvée."
+    },
+    {
+      "symbole": "BP", "nom": "BP",
+      "objectifs": [
+        { "metrique": "croissance_fcf_ajuste_tcac", "valeur": 10, "unite": "%", "periode": "2025-2030", "annee": 2030, "remarque": "environ 10 % par an ; définition modifiée, remplace la cible >20 % à 2027", "confiance": "probable" },
+        { "metrique": "croissance_bpa_ajuste_tcac", "min": 10, "unite": "%", "periode": "2025-2030", "annee": 2030, "remarque": "supérieur à 10 % par an", "confiance": "probable" },
+        { "metrique": "gearing_ajuste", "min": 15, "max": 25, "unite": "%", "horizon": "à travers le cycle", "annee": null, "remarque": "contre 50 % fin 2025 ; remplace la cible de dette nette 14-18 Md$ fin 2027", "confiance": "probable" },
+        { "metrique": "obligations_financieres_totales", "min": 34, "max": 36, "unite": "Md", "devise": "USD", "annee": 2030, "remarque": "fin de la période du plan ; 57,8 Md$ fin 2025 ; année fin de plan supposée 2030", "confiance": "incertain" },
+        { "metrique": "roace", "min": 18, "unite": "%", "annee": 2030, "remarque": "une source dit >18 %, une autre >15 % (définition plus large) : incohérence non résolue", "confiance": "incertain" },
+        { "metrique": "reduction_base_couts", "valeur": 16, "unite": "Md", "devise": "USD", "annee": 2030, "remarque": "environ -30 % depuis 22 Md$ en 2025", "confiance": "probable" },
+        { "metrique": "croissance_dividende_par_action", "min": 4, "unite": "% par an", "horizon": "cadre d'allocation du capital", "annee": null, "remarque": "au moins 4 % d'augmentation annuelle attendue", "confiance": "probable" }
+      ],
+      "annonce": "Mise à jour stratégie et perspectives, 15.12.2026 (remplace le reset du 26.02.2025)",
+      "registre_attendu": "SEC 6-K (BP dépose un 20-F) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Capex de maintien d'environ 12 Md$ par an", "Taux de remplacement des réserves 90-100 % : non financier", "Anciens objectifs 2027 (FCF >20 % TCAC, dette nette 14-18 Md$) : remplacés"],
+      "remarque": "Source principale : communiqué BP du 15.12.2026, vu uniquement via résumé de recherche ; chiffres à confirmer."
+    },
+    {
+      "symbole": "HSBC", "nom": "HSBC",
+      "objectifs": [
+        { "metrique": "rote_hors_elements_notables", "min": 17, "unite": "%", "periode": "2026-2028", "annee": 2028, "remarque": "au moins 17 % chaque année ; relevé de « mi-teens » pour 2024-2027", "confiance": "sur" },
+        { "metrique": "croissance_charges_exploitation", "valeur": 1, "unite": "%", "periode": "2026-2028", "annee": 2028, "remarque": "environ 1 % vs 2025 (base cible) ; sens exact (annuel ou cumulé) à confirmer", "confiance": "probable" },
+        { "metrique": "croissance_revenus", "valeur": 5, "unite": "%", "annee": 2028, "remarque": "croissance annuelle montant à 5 % en 2028", "confiance": "probable" },
+        { "metrique": "ratio_cet1", "min": 14, "max": 14.5, "unite": "%", "horizon": "gestion courante", "annee": null, "confiance": "probable" },
+        { "metrique": "taux_distribution", "valeur": 50, "unite": "%", "horizon": "maintenu", "annee": null, "remarque": "du BPA hors éléments notables significatifs", "confiance": "probable" }
+      ],
+      "annonce": "Résultats annuels 2025, 25.02.2026",
+      "registre_attendu": "SEC 6-K / 20-F (HSBC dépose en SEC) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Charge de restructuration de 600 M$ jusqu'en 2028 : élément notable", "RoTE 2025 : 17,2 % hors éléments notables, 13,3 % publié", "RoTE annualisé S1 2026 : 18,2 %"],
+      "remarque": "Détail du coût et du revenu à valider sur le communiqué."
+    },
+    {
+      "symbole": "PHG", "nom": "Philips",
+      "objectifs": [
+        { "metrique": "croissance_ca_comparable_tcac", "texte": "mid-single digit", "periode": "2026-2028", "annee": 2028, "remarque": "hors effets de change et de périmètre", "confiance": "sur" },
+        { "metrique": "marge_ebita_ajustee", "texte": "mid-teens", "unite": "%", "annee": 2028, "confiance": "sur" },
+        { "metrique": "free_cash_flow_cumule", "min": 4.5, "max": 5.0, "unite": "Md", "devise": "EUR", "periode": "2026-2028", "annee": 2028, "confiance": "probable" },
+        { "metrique": "economies_productivite", "valeur": 1.5, "unite": "Md", "devise": "EUR", "periode": "2026-2028", "annee": 2028, "remarque": "montant cumulé ou annuel à confirmer", "confiance": "probable" }
+      ],
+      "annonce": "Capital Markets Day, 10.02.2026 (avec résultats T4 2025)",
+      "registre_attendu": "SEC 6-K (support de résultats T4 2025 / CMD) — non vérifié",
+      "sources": ["https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm"],
+      "hors_perimetre": ["Guidance 2026 : croissance comparable 3,0-4,5 %, marge EBITA ajustée 12,5-13,0 %", "Réalisé 2025 : +2 %, marge 12,3 %"],
+      "remarque": "Le dépôt 6-K (résultats T4 2025) est apparu dans les résultats ; son contenu sur les cibles 2028 n'a pas été relu."
+    },
+    {
+      "symbole": "NOK", "nom": "Nokia",
+      "objectifs": [
+        { "metrique": "resultat_operationnel_comparable_groupe", "min": 2.7, "max": 3.2, "unite": "Md", "devise": "EUR", "annee": 2028, "remarque": "contre 2,0 Md€ sur les douze derniers mois ; cible financière long terme du groupe", "confiance": "probable" },
+        { "metrique": "croissance_ca_tcac_network_infrastructure", "min": 6, "max": 8, "unite": "%", "periode": "2025-2028", "annee": 2028, "remarque": "10-12 % pour Optical + IP ; KPI stratégiques du segment, présentés comme hors perspective financière du groupe", "confiance": "probable" },
+        { "metrique": "marge_operationnelle_network_infrastructure", "min": 13, "max": 17, "unite": "%", "annee": 2028, "remarque": "KPI du segment ; 10 % sur la période de base", "confiance": "probable" }
+      ],
+      "annonce": "Capital Markets Day, 19.11.2025",
+      "registre_attendu": "SEC 6-K (Nokia dépose en SEC) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Nouvelle structure en segments à partir du 01.01.2026", "Chiffres de base pro forma Infinera (7,8 Md€ de CA, marge brute 43 %)"],
+      "remarque": "Autres KPI par segment (Mobile, Cloud) éventuels non recherchés."
+    },
+    {
+      "symbole": "KO", "nom": "Coca-Cola",
+      "objectifs": [
+        { "metrique": "croissance_ca_organique", "min": 4, "max": 6, "unite": "% par an", "horizon": "long terme (modèle de croissance)", "annee": null, "confiance": "probable" },
+        { "metrique": "croissance_resultat_operationnel_comparable_devises_constantes", "min": 6, "max": 8, "unite": "% par an", "horizon": "long terme", "annee": null, "confiance": "probable" },
+        { "metrique": "croissance_bpa_comparable_devises_constantes", "min": 7, "max": 9, "unite": "% par an", "horizon": "long terme", "annee": null, "confiance": "probable" },
+        { "metrique": "conversion_fcf_ajuste", "min": 90, "max": 95, "unite": "%", "horizon": "long terme", "annee": null, "confiance": "incertain" }
+      ],
+      "annonce": "Modèle long terme (« North Star ») rappelé dans la présentation investisseurs T2 2026 ; date de fixation initiale non vérifiée",
+      "registre_attendu": "SEC 10-K / 8-K (présentation) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance 2026 : CA organique 4-5 % (février) puis au moins 5 % selon un résumé, BPA comparable +11 %, FCF 13 Md$ : sources divergentes", "Croissance moyenne observée de 7 % depuis 2017"],
+      "remarque": "Chiffres de l'algorithme issus d'un résumé Quartr ; la page officielle n'a pas montré les valeurs."
+    },
+    {
+      "symbole": "PEP", "nom": "PepsiCo",
+      "objectifs": [
+        { "metrique": "expansion_marge_operationnelle_core", "min": 100, "unite": "pb", "periode": "trois prochains exercices (2026-2028)", "annee": 2028, "remarque": "au moins 100 pb cumulés", "confiance": "probable" },
+        { "metrique": "conversion_fcf", "min": 90, "unite": "%", "annee": 2027, "remarque": "au moins 80 % en 2026, au moins 90 % en 2027", "confiance": "probable" }
+      ],
+      "annonce": "Priorités pour la valeur actionnariale et perspectives 2026 préliminaires, décembre 2025 (soutenues par Elliott)",
+      "registre_attendu": "SEC 8-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance 2026 : CA organique +2 à 4 %, BPA core +5 à 7 % (7 à 9 % hors impôt minimum mondial)", "Révision possible à la baisse de la guidance (source peu fiable)"],
+      "remarque": "Pas d'algorithme pluriannuel de croissance chiffré retrouvé ; ne pas confondre guidance 2026 et objectif long terme."
+    },
+    {
+      "symbole": "CAT", "nom": "Caterpillar",
+      "objectifs": [
+        { "metrique": "croissance_ventes_tcac", "min": 5, "max": 7, "unite": "%", "periode": "2024-2030", "annee": 2030, "confiance": "sur" },
+        { "metrique": "marge_operationnelle_ajustee", "min": 15, "max": 25, "unite": "%", "annee": 2030, "remarque": "associée à des ventes de 60 à 100 Md$ (15 % à 60 Md$, 25 % à 100 Md$) ; relevé de la fourchette de CA de 42-72 Md$ ; ME&T FCF relevé mais chiffre non retrouvé", "confiance": "probable" },
+        { "metrique": "chiffre_affaires_2030", "min": 60, "max": 100, "unite": "Md", "devise": "USD", "annee": 2030, "remarque": "fourchette de scénario pour la cible de marge, selon une source ; la presse a parfois confondu marge et CA", "confiance": "incertain" }
+      ],
+      "annonce": "Investor Day, 04.11.2025",
+      "registre_attendu": "SEC 8-K (présentation) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Marge opérationnelle ajustée constatée : 18 % T1 2026, 20,6 % T3 2026", "Ancienne fourchette de FCF ME&T 5-10 Md$ par an : remplacée par une plage relevée non retrouvée", "OPACC en dollars absolus : mesure de pilotage"],
+      "remarque": "Fourchette de FCF ME&T 2030 non trouvée ; ne pas l'inventer."
+    },
+    {
+      "symbole": "INTC", "nom": "Intel",
+      "objectifs": [
+        { "metrique": "marge_brute_non_gaap_intel_products", "valeur": 60, "unite": "%", "annee": 2030, "remarque": "cadre financier de 2024 (Intel Products) ; reprise éventuelle en 2026 non vérifiée", "confiance": "incertain" },
+        { "metrique": "marge_operationnelle_non_gaap_intel_products", "valeur": 40, "unite": "%", "annee": 2030, "confiance": "incertain" },
+        { "metrique": "marge_operationnelle_foundry", "valeur": 0, "unite": "%", "annee": 2027, "remarque": "point mort (breakeven) de Foundry ; 30 % de marge opérationnelle visée en 2030 dans le cadre 2024", "confiance": "incertain" }
+      ],
+      "annonce": "Cadre financier Foundry, 2024 (sous la direction précédente) ; cibles 2026 non retrouvées",
+      "registre_attendu": "SEC 8-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Marge brute T3 2026 : 44,1 % non-GAAP ; guidance T4 : 38 %", "« Rule of 45 » (croissance + marge opérationnelle) : cadre de gestion", "Trajectoire de marge brute (milieu des 40 %, puis haut des 40 %, puis plus de 50 %) : propos de conférence", "Charges d'exploitation à 20-25 % du CA : propos de conférence, date incertaine"],
+      "remarque": "Les cibles 2030 datent de 2024 et peuvent être périmées ; aucun objectif officiel à jour trouvé. Cas test de faux positifs."
+    },
+    {
+      "symbole": "NKE", "nom": "Nike",
+      "objectifs": [
+        { "metrique": "marge_operationnelle", "min": 12, "max": 14, "unite": "%", "annee": 2031, "remarque": "fin de l'exercice fiscal 2031", "confiance": "sur" },
+        { "metrique": "bpa_ajuste", "min": 3.0, "max": 3.5, "unite": "USD", "devise": "USD", "annee": 2031, "confiance": "sur" },
+        { "metrique": "croissance_ca_incrementale", "valeur": 5, "unite": "Md", "devise": "USD", "annee": 2031, "remarque": "environ ; base : exercice 2027 ; Performance Sports ~4 Md$, Sportswear ~1 Md$", "confiance": "sur" },
+        { "metrique": "economies_programme_pace", "valeur": 2.5, "unite": "Md", "devise": "USD", "annee": 2031, "remarque": "run-rate annualisé", "confiance": "sur" },
+        { "metrique": "dividendes_cumules", "valeur": 12, "unite": "Md", "devise": "USD", "periode": "exercices 2027-2031", "annee": 2031, "confiance": "probable" }
+      ],
+      "annonce": "Investor Day, 17.11.2026 (« Full Stride Ahead », cadre financier 2031)",
+      "registre_attendu": "SEC 8-K, exhibit 99.1",
+      "sources": ["https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000207/q2fy27exhibit991investorday.htm"],
+      "hors_perimetre": ["Guidance exercice 2027 : CA en baisse à un chiffre élevé, marge opérationnelle ajustée ~6 %, BPA ajusté 1,15-1,35 $", "Retour à la croissance du marché en exercice 2029 : qualitatif", "Exercice 2026 : CA 46,4 Md$, marge 9,0 %"],
+      "remarque": "Aucune cible numérique de marge brute 2031 trouvée. Dépôt SEC vu dans les résultats de recherche."
+    }
+  ]
+}
