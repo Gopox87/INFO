@@ -1,0 +1,887 @@
+# Journal WMT
+
+Démarré le 2026-12-17T21:21:31.646Z — durée 38283 ms
+
+Documents lus : 130 sur 130 — candidats trouvés : 0 — envoyés au juge : 0
+
+## Documents trouvés (tous examinés) (130)
+
+- 8-K — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/wmt-20261119.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/wmt-20261113.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/wmt-20260820.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-06-05 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmt-20260604.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-05-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/wmt-20260521.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000067/wmt-20260327.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-03-13 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000057/wmt-20260310.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2026-03-13 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/wmt-20260219.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000028/wmt-20260115.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-01-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000024/wmt-20251113.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-01-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000023/wmt-20260115.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-01-08 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000008/wmt-20260108.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000238/wmt-20251224.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/wmt-20251119.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-10-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000168/wmt-20251022.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-09-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000153/wmt-20250922.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-09-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000151/wmt-20250919.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000143/wmt-20250905.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/wmt-20250821.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000092/wmt-20250605.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/wmt-20250515.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-04-09 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000036/wmt-20250409.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000027/wmt-20250317.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000025/wmt-20250317.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/wmt-20250220.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-11-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000173/wmt-20241122.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/wmt-20241119.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-10-18 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000166/wmt-20241018.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-09-06 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000146/wmt-20240906.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000132/wmt-20240815.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/wmt-20240815.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-06-07 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000103/wmt-20240605.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-05-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/wmt-20240516.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000064/wmt-20240328.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2024-03-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000039/wmt-20240228.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000033/wmt-20240223.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/wmt-20240220.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000004/wmt-20240130.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000165/pressrelease11162026.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex12.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex410.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex411.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex412.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex413.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex414.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex415.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-23 — https://www.sec.gov/Archives/edgar/data/104169/000119312526429539/d184548dex416.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningspresentationfy27.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningsreleasefy27q2.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-06-05 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmtexhibit3106052026.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-06-05 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmtexhibit32060526.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/earningspresentationfy27.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000095/earningsreleasefy27q1.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex410.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex43.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex44.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex45.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex46.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex47.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/104169/000119312526194086/d131601dex48.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000067/0000104169-26-000067.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-13 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000057/0000104169-26-000057.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningspresentationfy26.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000028/0000104169-26-000028.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000024/0000104169-26-000024.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000023/pressrelease-11526.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000023/pressrelease-11626.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-08 — https://www.sec.gov/Archives/edgar/data/104169/000010416926000008/pressrelease1826.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000238/0000104169-25-000238.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/earningspresentationfy26.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/earningsreleasefy26q3.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000177/pressrelease-transfertonas.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-14 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/pressrelease111425.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-10-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000168/0000104169-25-000168.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000153/0000104169-25-000153.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000151/0000104169-25-000151.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000143/0000104169-25-000143.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/earningspresentationfy26.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000120/earningsreleasefy26q2.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000092/0000104169-25-000092.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/earningspresentationfy26.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000069/earningsreleasefy26q1.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex43.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex44.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex45.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex46.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex47.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex48.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-28 — https://www.sec.gov/Archives/edgar/data/104169/000119312525098253/d926281dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-09 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000036/pressrelease4925.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000027/0000104169-25-000027.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000025/0000104169-25-000025.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/earningspresentationfy25.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416925000010/earningsreleasefy25q4.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-22 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000173/0000104169-24-000173.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningspresentationfy25.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000170/earningsreleasefy25q3.htm — PRIORITAIRE — 0 candidat(s)
+- EX-99 — 2024-10-18 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000166/ex991-10182024.htm — PRIORITAIRE — 0 candidat(s)
+- EX-99 — 2024-10-18 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000166/ex992-10182024.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-06 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000146/0000104169-24-000146.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000132/pressrelease.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/earningspresentationfy25.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000131/earningsreleasefy25q2.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-07 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000103/0000104169-24-000103.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/earningspresentationfy25.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-16 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000088/earningsreleasefy25q1.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000064/0000104169-24-000064.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000039/0000104169-24-000039.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000033/formxex31xcertificateofame.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/earningspresentationfy24.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-20 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000019/earningsreleasefy24q4.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/104169/000010416924000004/pressrelease1302024.htm — PRIORITAIRE — 0 candidat(s)
+
+## Candidats (0)
+
+<details>
+<summary>Candidats exclus avant le juge : hors sujet (740)</summary>
+
+- [remuneration] croissance — Vesting conditions during the performance period are based on achieving pre-established financial goals for metrics related to growth and returns and generally range from 0% to 150% of the original aw
+- [horizon court] capex — For the fiscal year ending January 31, 2027 ("fiscal 2027"), we project capital expenditures will be approximately $25 billion to $27 billion, with a focus on technology, supply chain and customer-fac
+- [remuneration] croissance — Vesting conditions during the performance period are based on achieving pre-established financial goals for metrics related to growth and returns and generally range from 0% to 150% of the original aw
+- [horizon court] capex — For the fiscal year ending January 31, 2026 ("fiscal 2026"), we project capital expenditures will be approximately $21 billion to $25 billion, with a focus on technology, supply chain and customer-fac
+- [trimestriel] chiffre_affaires — For fiscal 2023, net sales benefited from positive comparable sales across all of our international markets, offset by the impacts of a decrease of $5.0 billion related to the divestiture of our opera
+- [trimestriel] chiffre_affaires — For fiscal 2023, net sales benefited from positive comparable sales across all of our international markets, offset by the impacts of a decrease of $5.0 billion related to the divestiture of our opera
+- [trimestriel] chiffre_affaires — Upon completing the sales of the Company's operations in the U.K. in February 2021 and Japan in March 2021, the Company recorded incremental non-recurring impairment charges of $0.4 billion in the fir
+- [horizon court] capex — For the fiscal year ending January 31, 2025 ("fiscal 2025"), we project capital expenditures will be approximately $20 billion to $24 billion, with a focus on technology, supply chain, and customer-fa
+- [trimestriel] marge — • Partially offset by lower margins in fuel in Sam's Club U.S. Y/Y Change +2 bps +13 bps +6 bps +96 bps +28 bps Gross profit rate 24.2% 24.0% 24.3% 25.4% 24.5% Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $6.7 $8.7 $7.5 $9.4 $7.8 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Y/Y Change (cc)1 +8.0% +10.5% +5.1% +17.4% +5.5% Y/Y Change (0.2%) +1
+- [trimestriel] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.03 on equity and
+- [trimestriel] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.03 on equity and
+- [trimestriel] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.03 on equity and
+- [trimestriel] fcf — NM = not meaningful PY $22.9 $36.4 $5.4 $18.4 $27.5 Y/Y Change +19.8% +14.1% (12.4%) +7.4% +7.2% Operating cash flow Free cash flow1 Cash flow $8.8 $14.9 $(1.9) $5.5 $6.8 Q3 FY26 YTD Q4 FY26 YTD Q1 FY
+- [trimestriel] fcf — NM = not meaningful PY $22.9 $36.4 $5.4 $18.4 $27.5 Y/Y Change +19.8% +14.1% (12.4%) +7.4% +7.2% Operating cash flow Free cash flow1 Cash flow $8.8 $14.9 $(1.9) $5.5 $6.8 Q3 FY26 YTD Q4 FY26 YTD Q1 FY
+- [trimestriel] croissance — 11th consecutive quarter of eCommerce growth above 20%
+- [trimestriel] croissance — the consolidated results of Mexico and Central America Walmex1,2 Net sales (cc): $13.3 billion, +3.6% 3.3% 2.8% 2.7% 1.9% 2.2% Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 17 Comparable sales growth Sales 
+- [trimestriel] croissance — ◦ Expect bundled offering to weigh on operating income growth until anniversary in Q3 FY28 21 Inventory +10.7%
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Q3 FY27 Net cash provided by operating activities $ 27,452 $ 41,565 $ 4,738 $ 19,710 $ 29,436 Payments for property and 
+- [trimestriel] chiffre_affaires — 38 Three Months Ended Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Revised Comp sales (ex. fuel) Unchanged Unchanged Unchanged Unchanged Transactions 3.4% 5.0% 5.1% 5.8% Average ticket 0.4% (1.0)% (1.2)% (1.4)%
+- [trimestriel] chiffre_affaires — 38 Three Months Ended Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Revised Comp sales (ex. fuel) Unchanged Unchanged Unchanged Unchanged Transactions 3.4% 5.0% 5.1% 5.8% Average ticket 0.4% (1.0)% (1.2)% (1.4)%
+- [trimestriel] chiffre_affaires — 38 Three Months Ended Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Revised Comp sales (ex. fuel) Unchanged Unchanged Unchanged Unchanged Transactions 3.4% 5.0% 5.1% 5.8% Average ticket 0.4% (1.0)% (1.2)% (1.4)%
+- [trimestriel] chiffre_affaires — 38 Three Months Ended Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Revised Comp sales (ex. fuel) Unchanged Unchanged Unchanged Unchanged Transactions 3.4% 5.0% 5.1% 5.8% Average ticket 0.4% (1.0)% (1.2)% (1.4)%
+- [trimestriel] chiffre_affaires — 38 Three Months Ended Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Revised Comp sales (ex. fuel) Unchanged Unchanged Unchanged Unchanged Transactions 3.4% 5.0% 5.1% 5.8% Average ticket 0.4% (1.0)% (1.2)% (1.4)%
+- [horizon court] chiffre_affaires — Fiscal year 2027 The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income1: $31.0 billion, and adjusted EPS1: $2.64.
+- [horizon court] ebit — Fiscal year 2027 The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income1: $31.0 billion, and adjusted EPS1: $2.64.
+- [horizon court] bpa — Fiscal year 2027 The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income1: $31.0 billion, and adjusted EPS1: $2.64.
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 8.20.2026 As of 11.19.26 Net sales (cc) Increase 3.5% to 4.5% Increase 4.0% to 5.0% Increase 4.9% to 5.2% Adj. operating income (cc) Increase 6.0% to 
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [horizon court] bpa — Adjusted EPS1 of $0.65, up 4.8% EPS PY $0.58 $0.66 $0.61 $0.68 $0.62 Y/Y Change +6.9% +12.1% +8.2% +19.1% +4.8%
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q3 FY27 | Q3 FY26 | Change // Net sales | $125.0 | $120.7 | $4.3 | 3.6%
+- [trimestriel] chiffre_affaires — Walmart International | Q3 FY27 | Q3 FY26 | Change // Net sales | $35.9 | $33.5 | $2.3 | 7.0%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q3 FY27 | Q3 FY26 | Change // Net sales | $25.9 | $23.6 | $2.4 | 10.0%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q3 FY27 | Q3 FY26 | Change // Net sales (ex. fuel) | $22.3 | $21.1 | $1.1 | 5.2%
+- [horizon court] chiffre_affaires — Net sales for FY27 are expected to grow 4.9% to 5.2% and adjusted operating income to grow 8.0% to 8.6%, all in constant currency (“cc”) 1 .
+- [horizon court] ebit — Net sales for FY27 are expected to grow 4.9% to 5.2% and adjusted operating income to grow 8.0% to 8.6%, all in constant currency (“cc”) 1 .
+- [horizon court] bpa — Adjusted EPS 1 is expected to be $2.84 to $2.89 for FY27.
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [trimestriel] chiffre_affaires — Third quarter The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income1: $7.3 billion, and adjusted EPS1: $0.62.
+- [trimestriel] ebit — Third quarter The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income1: $7.3 billion, and adjusted EPS1: $0.62.
+- [trimestriel] bpa — Third quarter The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income1: $7.3 billion, and adjusted EPS1: $0.62.
+- [trimestriel] chiffre_affaires — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] ebit — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] bpa — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] chiffre_affaires — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] ebit — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] bpa — Consolidated metric Q3 FY27 Net sales (cc) Increase 3.0% to 3.75% Operating income (cc) Increase 2.0% to 4.0% Adjusted EPS $0.62 to $0.64 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.3 $6.7 $8.7 $7.5 $9.4 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Y/Y Change (cc)1 +0.4% +8.0% +10.5% +5.1% +17.4% Y/Y Change (8.2%) (0
+- [trimestriel] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.12 on equity an
+- [trimestriel] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.12 on equity an
+- [trimestriel] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1% • Adjusted EPS1 excludes the effects, net of tax, from a net loss of $0.12 on equity an
+- [trimestriel] fcf — NM = not meaningful PY $16.4 $22.9 $36.4 $5.4 $18.4 Y/Y Change +12.2% +19.8% +14.1% (12.4%) +7.4% Operating cash flow Free cash flow1 Cash flow $6.9 $8.8 $14.9 $(1.9) $5.5 Q2 FY26 YTD Q3 FY26 YTD Q4 F
+- [trimestriel] fcf — NM = not meaningful PY $16.4 $22.9 $36.4 $5.4 $18.4 Y/Y Change +12.2% +19.8% +14.1% (12.4%) +7.4% Operating cash flow Free cash flow1 Cash flow $6.9 $8.8 $14.9 $(1.9) $5.5 Q2 FY26 YTD Q3 FY26 YTD Q4 F
+- [trimestriel] croissance — the consolidated results of Mexico and Central America Walmex1,2 Net sales (cc): $12.9 billion, +3.2% 4.4% 3.3% 2.8% 2.7% 1.9% Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 17 Comparable sales growth Sales 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Q2 FY27 Net cash provided by operating activities $ 18,352 $ 27,452 $ 41,565 $ 4,738 $ 19,710 Payments for property and 
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.19.2026 As of 5.21.2026 As of 8.20.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Increase 4.0% to 5.0% Adj. operating income (cc) Increase 6.0% to 8.0% Unchan
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 5.21.2026 As of 8.20.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Increase 4.0% to 5.0% Adj. operating income (cc) Increase 6.0% to 8.0% Unchan
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 5.21.2026 As of 8.20.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Increase 4.0% to 5.0% Adj. operating income (cc) Increase 6.0% to 8.0% Unchan
+- [horizon court] ebit — Consolidated metric Original from 2.19.2026 As of 5.21.2026 As of 8.20.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Increase 4.0% to 5.0% Adj. operating income (cc) Increase 6.0% to 8.0% Unchan
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $186.4 billion, up +5.1% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $186.4 billion, up +5.1% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +40 bps to 21.4%
+- [horizon court] ebit — • Adjusted operating income (cc)1 up +17.4% relative to +5.0% growth in net sales (cc)1
+- [horizon court] croissance — • Adjusted operating income (cc)1 up +17.4% relative to +5.0% growth in net sales (cc)1
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.81, up 19.1% EPS PY $0.67 $0.58 $0.66 $0.61 $0.68 Y/Y Change +1.5% +6.9% +12.1% +8.2% +19.1%
+- [trimestriel] chiffre_affaires — For Q3, net sales are expected to grow 3.0% to 3.75% and adjusted operating income to grow 2.0% to 4.0%.
+- [trimestriel] ebit — For Q3, net sales are expected to grow 3.0% to 3.75% and adjusted operating income to grow 2.0% to 4.0%.
+- [trimestriel] bpa — Adjusted EPS 1 is expected to be $0.62 to $0.64 for Q3 and $2.80 to $2.87 for FY27.
+- [trimestriel] bpa — Adjusted EPS 1 is expected to be $0.62 to $0.64 for Q3 and $2.80 to $2.87 for FY27.
+- [trimestriel] chiffre_affaires — The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income 1 : $7.3 billion, and adjusted EPS 1 : $0.62.
+- [trimestriel] ebit — The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income 1 : $7.3 billion, and adjusted EPS 1 : $0.62.
+- [trimestriel] bpa — The Company’s third quarter fiscal 2027 guidance is based on the following Q3 FY26 figures: Net sales: $177.8 billion, adjusted operating income 1 : $7.3 billion, and adjusted EPS 1 : $0.62.
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q2 FY27 | Q2 FY26 | Change // Net sales | $125.2 | $120.9 | $4.3 | 3.5%
+- [trimestriel] chiffre_affaires — Walmart International | Q2 FY27 | Q2 FY26 | Change // Net sales | $35.2 | $31.2 | $4.0 | 12.8%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q2 FY27 | Q2 FY26 | Change // Net sales | $25.7 | $23.6 | $2.1 | 8.8%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q2 FY27 | Q2 FY26 | Change // Net sales (ex. fuel) | $22.1 | $21.2 | $1.0 | 4.5%
+- [trimestriel] chiffre_affaires — Consolidated metric | Q3 FY27 // Net sales (cc) | Increase 3.0% to 3.75%
+- [trimestriel] ebit — Consolidated metric | Q3 FY27 // Operating income (cc) | Increase 2.0% to 4.0%
+- [trimestriel] bpa — Consolidated metric | Q3 FY27 // Adjusted EPS | $0.62 to $0.64
+- [horizon court] chiffre_affaires — Net sales for FY27 are expected to grow 4.0% to 5.0% and adjusted operating income to grow 7.0% to 8.5%, all in constant currency (“cc”) 1 .
+- [horizon court] ebit — Net sales for FY27 are expected to grow 4.0% to 5.0% and adjusted operating income to grow 7.0% to 8.5%, all in constant currency (“cc”) 1 .
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [trimestriel] chiffre_affaires — Second quarter The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income1: $7.9 billion, and adjusted EPS1: $0.6
+- [trimestriel] ebit — Second quarter The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income1: $7.9 billion, and adjusted EPS1: $0.6
+- [trimestriel] bpa — Second quarter The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income1: $7.9 billion, and adjusted EPS1: $0.6
+- [trimestriel] chiffre_affaires — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] ebit — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] bpa — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] chiffre_affaires — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] ebit — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] bpa — Consolidated metric Q2 FY27 Net sales (cc) Increase 4.0% to 5.0% Operating income (cc) Increase 7.0% to 10.0% Adjusted EPS $0.72 to $0.74 Fiscal year 2027 The Company’s fiscal year guidance is based o
+- [trimestriel] chiffre_affaires — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] ebit — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] ebit — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] bpa — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] bpa — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] capex — Consolidated metric Original from 2.19.2026 As of 5.21.2026 Net sales (cc) Increase 3.5% to 4.5% Unchanged Adj. operating income (cc) Increase 6.0% to 8.0% Unchanged Interest, net Increase approximate
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] ebit — Operating income Operating income Adjusted operating income (cc)1 $7.1 $7.3 $6.7 $8.7 $7.5 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Y/Y Change (cc)1 +3.0% +0.4% +8.0% +10.5% +5.1% Y/Y Change +4.3% (8.2
+- [trimestriel] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2% • Adjusted EPS1 excludes the effects, net of tax, of a net gain of $0.02 on equity and ot
+- [trimestriel] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2% • Adjusted EPS1 excludes the effects, net of tax, of a net gain of $0.02 on equity and ot
+- [trimestriel] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2% • Adjusted EPS1 excludes the effects, net of tax, of a net gain of $0.02 on equity and ot
+- [trimestriel] fcf — NM = not meaningful PY $4.2 $16.4 $22.9 $36.4 $5.4 Y/Y Change +27.3% +12.2% +19.8% +14.1% (12.4%) Operating cash flow Free cash flow1 Cash flow $0.4 $6.9 $8.8 $14.9 $(1.9) Q1 FY26 YTD Q2 FY26 YTD Q3 F
+- [trimestriel] fcf — NM = not meaningful PY $4.2 $16.4 $22.9 $36.4 $5.4 Y/Y Change +27.3% +12.2% +19.8% +14.1% (12.4%) Operating cash flow Free cash flow1 Cash flow $0.4 $6.9 $8.8 $14.9 $(1.9) Q1 FY26 YTD Q2 FY26 YTD Q3 F
+- [trimestriel] fcf — NM = not meaningful PY $4.2 $16.4 $22.9 $36.4 $5.4 Y/Y Change +27.3% +12.2% +19.8% +14.1% (12.4%) Operating cash flow Free cash flow1 Cash flow $0.4 $6.9 $8.8 $14.9 $(1.9) Q1 FY26 YTD Q2 FY26 YTD Q3 F
+- [trimestriel] croissance — the consolidated results of Mexico and Central America Walmex1,2 Net sales (cc): $12.2 billion, +4.1% 1.5% 4.4% 3.3% 2.8% 2.7% Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 16 Comparable sales growth Sales 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 Q1 FY27 Net cash provided by operating activities $ 5,411 $ 18,352 $ 27,452 $ 41,565 $ 4,738 Payments for property and e
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $175.4 billion, up +5.9% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $175.4 billion, up +5.9% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +23 bps to 21.1%
+- [horizon court] ebit — • Adjusted operating income (cc)1 up +5.1% relative to +5.7% growth in net sales (cc)1
+- [horizon court] croissance — • Adjusted operating income (cc)1 up +5.1% relative to +5.7% growth in net sales (cc)1
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] bpa — Adjusted EPS1 of $0.66, up 8.2% EPS PY $0.60 $0.67 $0.58 $0.66 $0.61 Y/Y Change +1.7% +1.5% +6.9% +12.1% +8.2%
+- [horizon court] chiffre_affaires — Net sales (cc)1 $32.8 billion, +10.1% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Net sales (cc)1 $32.8 billion, +10.1% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — 14 Walmart International net sales • Currency rate fluctuations positively affected sales by $2.3 billion
+- [horizon court] croissance — Net sales growth +3.0% +6.1% +5.1% +4.5% +4.1% eCommerce net sales growth +19% +21% +21% +14% +15% 1 Results are presented on a constant currency basis.
+- [horizon court] croissance — Net sales growth +3.0% +6.1% +5.1% +4.5% +4.1% eCommerce net sales growth +19% +21% +21% +14% +15% 1 Results are presented on a constant currency basis.
+- [trimestriel] chiffre_affaires — Looking ahead, the Company issues guidance for the second quarter with net sales expected to grow 4% to 5% and adjusted operating income to grow 7% to 10%, both in constant currency (“cc”) 1 .
+- [trimestriel] ebit — Looking ahead, the Company issues guidance for the second quarter with net sales expected to grow 4% to 5% and adjusted operating income to grow 7% to 10%, both in constant currency (“cc”) 1 .
+- [trimestriel] chiffre_affaires — The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income 1 : $7.9 billion, and adjusted EPS 1 : $0.68.
+- [trimestriel] ebit — The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income 1 : $7.9 billion, and adjusted EPS 1 : $0.68.
+- [trimestriel] bpa — The Company’s second quarter fiscal 2027 guidance is based on the following Q2 FY26 figures: Net sales: $175.8 billion, adjusted operating income 1 : $7.9 billion, and adjusted EPS 1 : $0.68.
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q1 FY27 | Q1 FY26 | Change // Net sales | $117.2 | $112.2 | $5.0 | 4.5%
+- [trimestriel] chiffre_affaires — Walmart International | Q1 FY27 | Q1 FY26 | Change // Net sales | $35.1 | $29.8 | $5.4 | 18.0%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q1 FY27 | Q1 FY26 | Change // Net sales | $23.4 | $22.1 | $1.3 | 6.1%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q1 FY27 | Q1 FY26 | Change // Net sales (ex. fuel) | $20.5 | $19.7 | $0.8 | 3.9%
+- [trimestriel] chiffre_affaires — Consolidated metric | Q2 FY27 // Net sales (cc) | Increase 4.0% to 5.0%
+- [trimestriel] ebit — Consolidated metric | Q2 FY27 // Operating income (cc) | Increase 7.0% to 10.0%
+- [trimestriel] bpa — Consolidated metric | Q2 FY27 // Adjusted EPS | $0.72 to $0.74
+- [horizon court] bpa — Adjusted EPS 1 is expected to be $0.72 to $0.74.
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 1 : $31.0 billion, and adjusted EPS 1 : $2.64.
+- [horizon court] ebit — Operating income up 5.0%, negatively affected by 250 bps from higher fuel costs in distribution and fulfillment.
+- [trimestriel] chiffre_affaires — First quarter The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS1: $0.61.
+- [trimestriel] ebit — First quarter The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS1: $0.61.
+- [trimestriel] bpa — First quarter The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS1: $0.61.
+- [trimestriel] chiffre_affaires — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] ebit — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] bpa — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] chiffre_affaires — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] ebit — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] bpa — Consolidated metric Q1 FY27 Net sales (cc) Increase 3.5% to 4.5% Operating income (cc) Increase 4.0% to 6.0% Adjusted EPS $0.63 to $0.65 Fiscal year 2027 The Company’s fiscal year guidance is based on
+- [trimestriel] chiffre_affaires — Consolidated metric FY27 Net sales (cc) Increase 3.5% to 4.5% Adj. operating income (cc) Increase 6.0% to 8.0% Interest, net Increase approximately $200M to $300M Effective tax rate Approximately 23.5
+- [trimestriel] ebit — Consolidated metric FY27 Net sales (cc) Increase 3.5% to 4.5% Adj. operating income (cc) Increase 6.0% to 8.0% Interest, net Increase approximately $200M to $300M Effective tax rate Approximately 23.5
+- [trimestriel] ebit — Consolidated metric FY27 Net sales (cc) Increase 3.5% to 4.5% Adj. operating income (cc) Increase 6.0% to 8.0% Interest, net Increase approximately $200M to $300M Effective tax rate Approximately 23.5
+- [trimestriel] chiffre_affaires — ~125 in Q4 In FY26, opened 12 new stores and completed ~675 store remodels Offering store-fulfilled fast delivery to 95% of U.S. households in less than 3 hours Supply chain transformation continues: 
+- [trimestriel] chiffre_affaires — ~125 in Q4 In FY26, opened 12 new stores and completed ~675 store remodels Offering store-fulfilled fast delivery to 95% of U.S. households in less than 3 hours Supply chain transformation continues: 
+- [trimestriel] chiffre_affaires — ~125 in Q4 In FY26, opened 12 new stores and completed ~675 store remodels Offering store-fulfilled fast delivery to 95% of U.S. households in less than 3 hours Supply chain transformation continues: 
+- [trimestriel] chiffre_affaires — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] chiffre_affaires — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] chiffre_affaires — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] ebit — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] ebit — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] ebit — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] ebit — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] ebit — • Partially offset by format mix changes Opened 128 new stores during Q4 eCommerce comprising 28% of net sales, up ~230 bps Delivered ~40% of eCommerce units same day, 70% of which delivered in under 
+- [trimestriel] chiffre_affaires — Walmart International 15 Gross profit $7.8 billion, +12.3% Gross profit rate 21.8%, +14 bps • Sales growing faster than inventory Inventory +10.2%; +2.1% (cc)4 Open d 128 new st r uring Q4 eCommerce3 
+- [trimestriel] chiffre_affaires — Walmart International 15 Gross profit $7.8 billion, +12.3% Gross profit rate 21.8%, +14 bps • Sales growing faster than inventory Inventory +10.2%; +2.1% (cc)4 Open d 128 new st r uring Q4 eCommerce3 
+- [trimestriel] chiffre_affaires — Walmart International 15 Gross profit $7.8 billion, +12.3% Gross profit rate 21.8%, +14 bps • Sales growing faster than inventory Inventory +10.2%; +2.1% (cc)4 Open d 128 new st r uring Q4 eCommerce3 
+- [trimestriel] chiffre_affaires — Walmart International 15 Gross profit $7.8 billion, +12.3% Gross profit rate 21.8%, +14 bps • Sales growing faster than inventory Inventory +10.2%; +2.1% (cc)4 Open d 128 new st r uring Q4 eCommerce3 
+- [trimestriel] croissance — the consolidated results of Mexico and Central America Walmex1,2 Net sales (cc): $14.2 billion, +4.5% 4.1% 1.5% 4.4% 3.3% 2.8% Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 16 Comparable sales growth Sales 
+- [trimestriel] croissance — Canada1 Net sales (cc): $6.3 billion, +5.0% 5.8% 0.9% 4.0% 5.0% 4.4% Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Q4 FY26 17 Comparable sales growth Sales • Strong eCommerce sales growth of 31%, led by store-fulfi
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Membership & other income growth of 1.1%, reflecting:
+- [horizon court] croissance — Membership & other income growth of 1.1%, reflecting: • Global membership fee revenue growth of 15.1%
+- [horizon court] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, -19 bps to 20.3%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.74, up 12.1% EPS PY $0.60 $0.60 $0.67 $0.58 $0.66 Y/Y Change +10.0% +1.7% +1.5% +6.9% +12.1%
+- [horizon court] chiffre_affaires — Net sales $129.2 billion, +4.6%; eCommerce +27% • eCommerce sales mix of 23% (record high); includes ~50% growth in store-fulfilled delivery; and 41% growth in Walmart Connect
+- [ajustement / composante] croissance — Net sales $129.2 billion, +4.6%; eCommerce +27% • eCommerce sales mix of 23% (record high); includes ~50% growth in store-fulfilled delivery; and 41% growth in Walmart Connect
+- [horizon court] croissance — Net sales $129.2 billion, +4.6%; eCommerce +27% • eCommerce sales mix of 23% (record high); includes ~50% growth in store-fulfilled delivery; and 41% growth in Walmart Connect
+- [horizon court] chiffre_affaires — Net sales $129.2 billion, +4.6%; eCommerce +27% • Marketplace sales up ~20%; seller utilization of Walmart Fulfillment Services of 52% (record high)
+- [horizon court] chiffre_affaires — Net sales $129.2 billion, +4.6%; eCommerce +27% • Marketplace sales up ~20%; seller utilization of Walmart Fulfillment Services of 52% (record high)
+- [horizon court] chiffre_affaires — Net sales (cc)1 $34.6 billion, +7.5% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Net sales (cc)1 $34.6 billion, +7.5% Amounts in billions, except as noted.
+- [trimestriel] chiffre_affaires — The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS 1 : $0.61.
+- [trimestriel] ebit — The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS 1 : $0.61.
+- [trimestriel] bpa — The Company’s first quarter fiscal 2027 guidance is based on the following Q1 FY26 figures: Net sales: $164.0 billion, operating income: $7.1 billion, and adjusted EPS 1 : $0.61.
+- [trimestriel] chiffre_affaires — Consolidated metric | Q1 FY27 // Net sales (cc) | Increase 3.5% to 4.5%
+- [trimestriel] ebit — Consolidated metric | Q1 FY27 // Operating income (cc) | Increase 4.0% to 6.0%
+- [trimestriel] bpa — Consolidated metric | Q1 FY27 // Adjusted EPS | $0.63 to $0.65
+- [horizon court] bpa — Adjusted EPS 1 is expected to be $2.75 to $2.85.
+- [horizon court] chiffre_affaires — Consolidated metric | FY27 // Net sales (cc) | Increase 3.5% to 4.5%
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 2 : $31.0 billion, and adjusted EPS 2 : $2.64.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 2 : $31.0 billion, and adjusted EPS 2 : $2.64.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY26 figures: Net sales: $706.4 billion, adjusted operating income 2 : $31.0 billion, and adjusted EPS 2 : $2.64.
+- [horizon court] ebit — 5% to 4.5% and adjusted operating income to grow 6.0% to 8.0%, both in constant currency (“cc”) 1 .
+- [horizon court] ebit — 5% to 4.5% and adjusted operating income to grow 6.0% to 8.0%, both in constant currency (“cc”) 1 .
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [trimestriel] chiffre_affaires — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Increase 4
+- [remuneration] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9% • Adjusted EPS excludes the effects, net of tax, of the following: $0.20 from gain on eq
+- [remuneration] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9% • Adjusted EPS excludes the effects, net of tax, of the following: $0.20 from gain on eq
+- [remuneration] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9% • Adjusted EPS excludes the effects, net of tax, of the following: $0.20 from gain on eq
+- [trimestriel] fcf — NM = not meaningful PY $19.0 $35.7 $4.2 $16.4 $22.9 Y/Y Change +20.5% +2.0% +27.3% +12.2% +19.8% Operating cash flow Free cash flow1 Cash flow $6.2 $12.7 $0.4 $6.9 $8.8 Q3 FY25 YTD Q4 FY25 YTD Q1 FY26
+- [trimestriel] fcf — NM = not meaningful PY $19.0 $35.7 $4.2 $16.4 $22.9 Y/Y Change +20.5% +2.0% +27.3% +12.2% +19.8% Operating cash flow Free cash flow1 Cash flow $6.2 $12.7 $0.4 $6.9 $8.8 Q3 FY25 YTD Q4 FY25 YTD Q1 FY26
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Q3 FY26 Net cash provided by operating activities $ 22,918 $ 36,443 $ 5,411 $ 18,352 $ 27,452 Payments for property and 
+- [horizon court] chiffre_affaires — Fiscal year 2026 The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income1: $29.5 billion, and adjusted EPS1: $2.51.
+- [horizon court] ebit — Fiscal year 2026 The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income1: $29.5 billion, and adjusted EPS1: $2.51.
+- [horizon court] bpa — Fiscal year 2026 The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income1: $29.5 billion, and adjusted EPS1: $2.51.
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0%
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Increase 3.75% to 4.
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Increase 3.75% to 4.
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 8.21.2025 As of 11.20.25 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Increase 3.75% to 4.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $179.7 billion, up +6.0% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $179.7 billion, up +6.0% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, -4 bps to 21.1%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [horizon court] bpa — Adjusted EPS1 of $0.62, up 6.9% EPS PY $0.51 $0.60 $0.60 $0.67 $0.58 Y/Y Change +13.7% +10.0% +1.7% +1.5% +6.9%
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q3 FY26 | Q3 FY25 | Change // Net sales | $120.7 | $114.9 | $5.8 | 5.1%
+- [trimestriel] chiffre_affaires — Walmart International | Q3 FY26 | Q3 FY25 | Change // Net sales | $33.5 | $30.3 | $3.3 | 10.8%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q3 FY26 | Q3 FY25 | Change // Net sales | $23.6 | $22.9 | $0.7 | 3.1%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q3 FY26 | Q3 FY25 | Change // Net sales (ex. fuel) | $21.1 | $20.3 | $0.9 | 4.4%
+- [horizon court] chiffre_affaires — For fiscal year 2026, the Company raises outlook for growth in net sales to 4.8% to 5.1% and adjusted operating income to 4.8% to 5.5%, both in constant currency (“cc”) 1 .
+- [horizon court] ebit — For fiscal year 2026, the Company raises outlook for growth in net sales to 4.8% to 5.1% and adjusted operating income to 4.8% to 5.5%, both in constant currency (“cc”) 1 .
+- [horizon court] bpa — Adjusted EPS 1 is expected to be $2.58 to $2.63, including a currency headwind of $0.01 to $0.02.
+- [horizon court] bpa — Adjusted EPS 1 is expected to be $2.58 to $2.63, including a currency headwind of $0.01 to $0.02.
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales 2 up 4.5%, with strength across categories.
+- [trimestriel] chiffre_affaires — Third quarter The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS1: $0.58.
+- [trimestriel] ebit — Third quarter The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS1: $0.58.
+- [trimestriel] bpa — Third quarter The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS1: $0.58.
+- [trimestriel] chiffre_affaires — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75%
+- [trimestriel] ebit — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75% • Including approximately 20 bps tailwind from acquisition of VIZIO Operating income (cc) Increase 3.0% to 6.0%
+- [trimestriel] bpa — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75% • Including approximately 140 bps headwind from acquisition of VIZIO Adjusted EPS $0.58 to $0.60 Fiscal year 2026 The Company’s fisca
+- [trimestriel] chiffre_affaires — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75% • Including approximately 140 bps headwind from acquisition of VIZIO Adjusted EPS $0.58 to $0.60 Fiscal year 2026 The Company’s fisca
+- [trimestriel] ebit — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75% • Including approximately 140 bps headwind from acquisition of VIZIO Adjusted EPS $0.58 to $0.60 Fiscal year 2026 The Company’s fisca
+- [trimestriel] bpa — Consolidated metric Q3 FY26 Net sales (cc) Increase 3.75% to 4.75% • Including approximately 140 bps headwind from acquisition of VIZIO Adjusted EPS $0.58 to $0.60 Fiscal year 2026 The Company’s fisca
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Unchanged
+- [trimestriel] bpa — $0.05 of charges for certain legal matters; and $0.01 of business restructuring charges Y/Y Change (42.3%) +850.0% (4.4%) (11.1%) +57.1% EPS $0.67 $0.58 $0.66 $0.61 $0.68 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY
+- [trimestriel] bpa — $0.05 of charges for certain legal matters; and $0.01 of business restructuring charges Y/Y Change (42.3%) +850.0% (4.4%) (11.1%) +57.1% EPS $0.67 $0.58 $0.66 $0.61 $0.68 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY
+- [trimestriel] bpa — $0.05 of charges for certain legal matters; and $0.01 of business restructuring charges Y/Y Change (42.3%) +850.0% (4.4%) (11.1%) +57.1% EPS $0.67 $0.58 $0.66 $0.61 $0.68 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY
+- [trimestriel] fcf — NM = not meaningful PY $18.2 $19.0 $35.7 $4.2 $16.4 Y/Y Change (10.1%) +20.5% +2.0% +27.3% +12.2% Operating cash flow Free cash flow1 Cash flow $5.9 $6.2 $12.7 $0.4 $6.9 Q2 FY25 YTD Q3 FY25 YTD Q4 FY2
+- [trimestriel] fcf — NM = not meaningful PY $18.2 $19.0 $35.7 $4.2 $16.4 Y/Y Change (10.1%) +20.5% +2.0% +27.3% +12.2% Operating cash flow Free cash flow1 Cash flow $5.9 $6.2 $12.7 $0.4 $6.9 Q2 FY25 YTD Q3 FY25 YTD Q4 FY2
+- [trimestriel] croissance — Canada1 Net sales (cc): $6.1 billion, +4.1% 3.4% 3.1% 5.8% 0.9% 4.0% Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 17 Comparable sales growth Sales • Strong eCommerce sales growth of 24%, led by store-fulfi
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Q2 FY26 Net cash provided by operating activities $ 16,357 $ 22,918 $ 36,443 $ 5,411 $ 18,352 Payments for property and 
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0%
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Unchanged Increase 
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 5.15.2025 As of 8.21.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Unchanged Increase 
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $178.9 billion, up +5.6% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $178.9 billion, up +5.6% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +35 bps to 21.0%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5%
+- [horizon court] bpa — Adjusted EPS1 of $0.68, up 1.5% EPS PY $0.61 $0.51 $0.60 $0.60 $0.67 Y/Y Change +9.8% +13.7% +10.0% +1.7% +1.5% • Adjusted EPS excludes the effects, net of tax, of the following: $0.26 from net gains 
+- [horizon court] chiffre_affaires — Dollar changes may not recalculate due to rounding. • Currency rate fluctuations negatively affected sales by $1.5 billion
+- [horizon court] croissance — Net sales growth +6.4% +5.9% +5.6% +3.0% +6.1% eCommerce net sales growth +19% +19% +20% +19% +21% 1 Results are presented on a constant currency basis.
+- [horizon court] croissance — Net sales growth +6.4% +5.9% +5.6% +3.0% +6.1% eCommerce net sales growth +19% +19% +20% +19% +21% 1 Results are presented on a constant currency basis.
+- [trimestriel] chiffre_affaires — Looking ahead, the Company issues guidance for the third quarter with net sales expected to increase 3.75% to 4.75% and operating income to increase 3.0% to 6.0%, both in constant currency (“cc”).
+- [trimestriel] ebit — Looking ahead, the Company issues guidance for the third quarter with net sales expected to increase 3.75% to 4.75% and operating income to increase 3.0% to 6.0%, both in constant currency (“cc”).
+- [trimestriel] chiffre_affaires — The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS 1 : $0.58.
+- [trimestriel] ebit — The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS 1 : $0.58.
+- [trimestriel] bpa — The Company’s third quarter fiscal 2026 guidance is based on the following Q3 FY25 figures: Net sales: $168.0 billion, operating income: $6.7 billion, and adjusted EPS 1 : $0.58.
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q2 FY26 | Q2 FY25 | Change // Net sales | $120.9 | $115.3 | $5.6 | 4.8%
+- [trimestriel] chiffre_affaires — Walmart International | Q2 FY26 | Q2 FY25 | Change // Net sales | $31.2 | $29.6 | $1.6 | 5.5%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q2 FY26 | Q2 FY25 | Change // Net sales | $23.6 | $22.9 | $0.8 | 3.4%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q2 FY26 | Q2 FY25 | Change // Net sales (ex. fuel) | $21.2 | $20.0 | $1.2 | 6.0%
+- [trimestriel] chiffre_affaires — Consolidated metric | Q3 FY26 // Net sales (cc) | Increase 3.75% to 4.75%
+- [horizon court] croissance — 1 The Company raises outlook for net sales growth to 3.75% to 4.75% and adjusted EPS 1 to $2.52 to $2.62 for fiscal year 2026.
+- [horizon court] bpa — 1 The Company raises outlook for net sales growth to 3.75% to 4.75% and adjusted EPS 1 to $2.52 to $2.62 for fiscal year 2026.
+- [horizon court] bpa — 1 The Company raises outlook for net sales growth to 3.75% to 4.75% and adjusted EPS 1 to $2.52 to $2.62 for fiscal year 2026.
+- [horizon court] ebit — Adjusted operating income 1 guidance remains unchanged from at 3.5% to 5.5%.
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales 2 up 4.6% with strong growth in grocery and health & wellness.
+- [trimestriel] chiffre_affaires — Second quarter The Company’s second quarter fiscal 2026 guidance is based on Q2 FY25 net sales of $167.8 billion.
+- [trimestriel] chiffre_affaires — Consolidated metric Q2 FY26 Net sales (cc) Increase 3.5% to 4.5%
+- [trimestriel] chiffre_affaires — Consolidated metric Q2 FY26 Net sales (cc) Increase 3.5% to 4.5% • Including approximately 20 bps tailwind from acquisition of VIZIO Fiscal year 2026 The Company’s fiscal year guidance is based on the
+- [trimestriel] ebit — Consolidated metric Q2 FY26 Net sales (cc) Increase 3.5% to 4.5% • Including approximately 20 bps tailwind from acquisition of VIZIO Fiscal year 2026 The Company’s fiscal year guidance is based on the
+- [trimestriel] bpa — Consolidated metric Q2 FY26 Net sales (cc) Increase 3.5% to 4.5% • Including approximately 20 bps tailwind from acquisition of VIZIO Fiscal year 2026 The Company’s fiscal year guidance is based on the
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Interest, net Increase ap
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Interest, net Increase ap
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Interest, net Increase ap
+- [trimestriel] bpa — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Interest, net Increase ap
+- [trimestriel] capex — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 80 bps headwind from acquisition of VIZIO Unchanged Interest, net Increase ap
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7% • Adjusted EPS excludes the effect, net of tax, of a net loss of $0
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7% • Adjusted EPS excludes the effect, net of tax, of a net loss of $0
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7% • Adjusted EPS excludes the effect, net of tax, of a net loss of $0
+- [trimestriel] fcf — NM = not meaningful PY $4.6 $18.2 $19.0 $35.7 $4.2 Y/Y Change (8.3%) (10.1%) +20.5% +2.0% +27.3% Operating cash flow Free cash flow1 Cash flow $(0.4) $5.9 $6.2 $12.7 $0.4 Q1 FY25 YTD Q2 FY25 YTD Q3 FY
+- [trimestriel] fcf — NM = not meaningful PY $4.6 $18.2 $19.0 $35.7 $4.2 Y/Y Change (8.3%) (10.1%) +20.5% +2.0% +27.3% Operating cash flow Free cash flow1 Cash flow $(0.4) $5.9 $6.2 $12.7 $0.4 Q1 FY25 YTD Q2 FY25 YTD Q3 FY
+- [trimestriel] fcf — NM = not meaningful PY $4.6 $18.2 $19.0 $35.7 $4.2 Y/Y Change (8.3%) (10.1%) +20.5% +2.0% +27.3% Operating cash flow Free cash flow1 Cash flow $(0.4) $5.9 $6.2 $12.7 $0.4 Q1 FY25 YTD Q2 FY25 YTD Q3 FY
+- [marche] croissance — Dollar changes may not recalculate due to rounding. • Membership income growth of 22%, led by Sam's Club China
+- [trimestriel] croissance — Canada1 Net sales (cc): $5.4 billion, +1.1% 3.8% 3.4% 3.1% 5.8% 0.9% Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 17 Comparable sales growth Sales • Strong eCommerce sales growth of 23%, led by store-fulfi
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Q1 FY26 Net cash provided by operating activities $ 4,249 $ 16,357 $ 22,918 $ 36,443 $ 5,411 Payments for property and e
+- [horizon court] chiffre_affaires — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0%
+- [horizon court] ebit — Consolidated metric Original from 2.20.2025 As of 5.15.2025 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 20 bps tailwind from acquisition of VIZIO Unchanged Adj. operating income (cc
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $168.0 billion, up +4.0% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $168.0 billion, up +4.0% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +22 bps to 20.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS1 of $0.61, up 1.7% EPS PY $0.49 $0.61 $0.51 $0.60 $0.60 Y/Y Change +22.4% +9.8% +13.7% +10.0% +1.7%
+- [horizon court] chiffre_affaires — Dollar changes may not recalculate due to rounding. • Currency rate fluctuations negatively affected sales by $2.4 billion
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +10.8% +6.4% +5.9% +5.6% +3.0% eCommerce net sales growth +24% +19% +19% +20% +19% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +10.8% +6.4% +5.9% +5.6% +3.0% eCommerce net sales growth +24% +19% +19% +20% +19% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +10.8% +6.4% +5.9% +5.6% +3.0% eCommerce net sales growth +24% +19% +19% +20% +19% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +10.8% +6.4% +5.9% +5.6% +3.0% eCommerce net sales growth +24% +19% +19% +20% +19% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +10.8% +6.4% +5.9% +5.6% +3.0% eCommerce net sales growth +24% +19% +19% +20% +19% 
+- [trimestriel] chiffre_affaires — Looking ahead, the Company issues guidance for the second quarter with net sales expected to increase 3.5% to 4.5% in constant currency (“cc”).
+- [trimestriel] chiffre_affaires — The Company’s second quarter fiscal 2026 guidance is based on Q2 FY25 net sales of $167.8 billion.
+- [trimestriel] chiffre_affaires — Walmart U.S. | Q1 FY26 | Q1 FY25 | Change // Net sales | $112.2 | $108.7 | $3.5 | 3.2%
+- [trimestriel] chiffre_affaires — Walmart International | Q1 FY26 | Q1 FY25 | Change // Net sales | $29.8 | $29.8 | $(0.1) | (0.3%)
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q1 FY26 | Q1 FY25 | Change // Net sales | $22.1 | $21.4 | $0.6 | 2.9%
+- [trimestriel] chiffre_affaires — Sam’s Club U.S. | Q1 FY26 | Q1 FY25 | Change // Net sales (ex. fuel) | $19.7 | $18.7 | $1.0 | 5.5%
+- [trimestriel] chiffre_affaires — Consolidated metric | Q2 FY26 // Net sales (cc) | Increase 3.5% to 4.5%
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 1 : $29.5 billion, and adjusted EPS 1 : $2.51.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales 2 up 4.5% with strong growth in health & wellness and grocery.
+- [trimestriel] croissance — The company expects Q1 sales growth to continue to be in line with its 3-4% outlook and annual sales and operating income growth guidance remains unchanged.
+- [trimestriel] chiffre_affaires — First quarter The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income1: $7.1 billion, and adjusted EPS1: $0.60.
+- [trimestriel] ebit — First quarter The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income1: $7.1 billion, and adjusted EPS1: $0.60.
+- [trimestriel] bpa — First quarter The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income1: $7.1 billion, and adjusted EPS1: $0.60.
+- [trimestriel] chiffre_affaires — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0%
+- [trimestriel] ebit — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 15 bps tailwind from acquisition of VIZIO Adj. operating income (cc) Increase 0.5% to 2.0%
+- [trimestriel] bpa — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 70 bps headwind from acquisition of VIZIO Adjusted EPS $0.57 to $0.58, including approximately $0.02 headwind
+- [trimestriel] bpa — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 70 bps headwind from acquisition of VIZIO Adjusted EPS $0.57 to $0.58, including approximately $0.02 headwind
+- [trimestriel] chiffre_affaires — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 70 bps headwind from acquisition of VIZIO Adjusted EPS $0.57 to $0.58, including approximately $0.02 headwind
+- [trimestriel] ebit — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 70 bps headwind from acquisition of VIZIO Adjusted EPS $0.57 to $0.58, including approximately $0.02 headwind
+- [trimestriel] bpa — Consolidated metric Q1 FY26 Net sales (cc) Increase 3.0% to 4.0% • Including approximately 70 bps headwind from acquisition of VIZIO Adjusted EPS $0.57 to $0.58, including approximately $0.02 headwind
+- [trimestriel] chiffre_affaires — Consolidated metric FY26 Net sales (cc) Increase 3.0% to 4.0% Including approximately 20 bps headwind from lapping leap year Including approximately 20 bps tailwind from acquisition of VIZIO Adj. oper
+- [trimestriel] ebit — Consolidated metric FY26 Net sales (cc) Increase 3.0% to 4.0% Including approximately 20 bps headwind from lapping leap year Including approximately 20 bps tailwind from acquisition of VIZIO Adj. oper
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] distributions — Dollar amounts may not recalculate due to rounding. • Company announced a 13% increase in its annual dividend for FY26 to $0.94 per share Returns to shareholders $3.0 $2.7 $2.7 $2.6 $3.1 Returns to sh
+- [trimestriel] croissance — China1 Net sales (cc): $5.1 billion, +27.7% 6.6% 12.5% 13.8% 15.0% 23.1% Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Q4 FY25 Sales • Continued strength in Sam’s Club and eCommerce, with eCommerce sales growth of 
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $182.6 billion, up +5.3% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $182.6 billion, up +5.3% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +52 bps to 20.5%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.66, up 10.0% EPS PY $0.57 $0.49 $0.61 $0.51 $0.60 Y/Y Change +5.3% +22.4% +9.8% +13.7% +10.0%
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [horizon court] croissance — Sales • Planned investments in associate wages and strategic priorities Operating income $ Decrease Net sales growth +7.7% +10.8% +6.4% +5.9% +5.6% eCommerce net sales growth +21% +24% +19% +19% +20% 
+- [trimestriel] chiffre_affaires — The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income 1 : $7.1 billion, and adjusted EPS 1 : $0.60.
+- [trimestriel] ebit — The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income 1 : $7.1 billion, and adjusted EPS 1 : $0.60.
+- [trimestriel] bpa — The Company’s first quarter fiscal 2026 guidance is based on the following Q1 FY25 figures: Net Sales: $159.9 billion, adjusted operating income 1 : $7.1 billion, and adjusted EPS 1 : $0.60.
+- [trimestriel] chiffre_affaires — Consolidated metric | Q1 FY26 // Net sales (cc) | Increase 3.0% to 4.0%
+- [horizon court] chiffre_affaires — Looking ahead, the Company issues guidance for FY26 with net sales expected to grow 3% to 4% and adjusted operating income in constant currency (“cc”) 1 to grow 3.5% to 5.5%, including a headwind of 1
+- [horizon court] ebit — Looking ahead, the Company issues guidance for FY26 with net sales expected to grow 3% to 4% and adjusted operating income in constant currency (“cc”) 1 to grow 3.5% to 5.5%, including a headwind of 1
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 2 : $29.5 billion, and adjusted EPS 2 : $2.51.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 2 : $29.5 billion, and adjusted EPS 2 : $2.51.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY25 figures: Net sales: $674.5 billion, adjusted operating income 2 : $29.5 billion, and adjusted EPS 2 : $2.51.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales up 4.6% 2 with positive growth in general merchandise.
+- [trimestriel] chiffre_affaires — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] chiffre_affaires — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] ebit — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] bpa — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] bpa — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] bpa — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] bpa — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] capex — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] chiffre_affaires — 20, 2024 Net sales (cc) Increase 4.8% to 5.1% Increase 3.75% to 4.75% Increase 3.0% to 4.0% Adj. operating income (cc) Increase 8.5% to 9.25% Increase 6.5% to 8.0% Increase 4.0% to 6.0% Interest, net 
+- [trimestriel] chiffre_affaires — • Partially offset by timing shift of Flipkart's The Big Billion Days (BBD) sales event Y/Y Change +32bps +39bps +42bps +43bps +21bps Gross profit rate 24.0% 23.3% 24.1% 24.4% 24.2% Q3 FY24 Q4 FY24 Q1
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7% • Adjusted EPS2 of $0.58 excludes the effects, net of tax, of $0.01
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7% • Adjusted EPS2 of $0.58 excludes the effects, net of tax, of $0.01
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7% • Adjusted EPS2 of $0.58 excludes the effects, net of tax, of $0.01
+- [trimestriel] fcf — NM = not meaningful PY $15.7 $28.8 $4.6 $18.2 $19.0 Y/Y Change +21.1% +23.9% -8.3% -10.1% +20.5% Operating cash flow Free cash flow1 Cash flow $4.3 $15.1 $(0.4) $5.9 $6.2 Q3 FY24 YTD Q4 FY24 YTD Q1 FY
+- [trimestriel] fcf — NM = not meaningful PY $15.7 $28.8 $4.6 $18.2 $19.0 Y/Y Change +21.1% +23.9% -8.3% -10.1% +20.5% Operating cash flow Free cash flow1 Cash flow $4.3 $15.1 $(0.4) $5.9 $6.2 Q3 FY24 YTD Q4 FY24 YTD Q1 FY
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Q3 FY25 Net cash provided by operating activities $ 19,014 $ 35,726 $ 4,249 $ 16,357 $ 22,918 Payments for property and 
+- [horizon court] chiffre_affaires — Fiscal Year 2025 The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, and adjusted EPS1: $2.22.
+- [horizon court] ebit — Fiscal Year 2025 The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, and adjusted EPS1: $2.22.
+- [horizon court] bpa — Fiscal Year 2025 The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, and adjusted EPS1: $2.22.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $170.8 billion, up +6.2% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $170.8 billion, up +6.2% Amounts in billions, except as noted.
+- [financement] chiffre_affaires — Operating expenses as a percentage of net sales, +19bps to 21.2%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.58, up 13.7% EPS PY $0.50 $0.57 $0.49 $0.61 $0.51 Y/Y Change +2.0% +5.3% +22.4% +9.8% +13.7%
+- [horizon court] chiffre_affaires — Net sales (cc)1 $31.5 billion, +12.4% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Net sales (cc)1 $31.5 billion, +12.4% Amounts in billions, except as noted.
+- [horizon court] croissance — Sales • Primarily due to planned investments in associate wages and strategic priorities Operating income $ Increase Net sales growth +9.4% +7.7% +10.8% +6.4% +5.9% eCommerce net sales growth +16% +21
+- [horizon court] chiffre_affaires — Looking ahead, the Company raises its guidance for FY25 with net sales expected to grow 4.8% to 5.1% and adjusted operating income to grow 8.5% to 9.25% in constant currency (“cc”) 1 .
+- [horizon court] ebit — Looking ahead, the Company raises its guidance for FY25 with net sales expected to grow 4.8% to 5.1% and adjusted operating income to grow 8.5% to 9.25% in constant currency (“cc”) 1 .
+- [horizon court] chiffre_affaires — Consolidated Metric | FY 2025 as of Nov. 19, 2024 | FY 2025 as of Aug. 15, 2024 | FY 2025 as of Feb. 20, 2024 // Net sales (cc) | Increase 4.8% to 5.1% | Increase 3.75% to 4.75% | Increase 3.0% to 4.0
+- [horizon court] chiffre_affaires — Consolidated Metric | FY 2025 as of Nov. 19, 2024 | FY 2025 as of Aug. 15, 2024 | FY 2025 as of Feb. 20, 2024 // Net sales (cc) | Increase 4.8% to 5.1% | Increase 3.75% to 4.75% | Increase 3.0% to 4.0
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales up 5.3% 2 with positive growth in general merchandise.
+- [trimestriel] chiffre_affaires — Third Quarter The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS1: $0.51.
+- [trimestriel] ebit — Third Quarter The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS1: $0.51.
+- [trimestriel] bpa — Third Quarter The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS1: $0.51.
+- [trimestriel] chiffre_affaires — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] ebit — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] bpa — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] chiffre_affaires — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] ebit — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] bpa — Metric Q3 Consolidated net sales (cc) Increase 3.25% to 4.25% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.51 to $0.52 Fiscal Year 2025 The Company’s fiscal year guidance i
+- [trimestriel] chiffre_affaires — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] ebit — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] ebit — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] ebit — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] ebit — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] ebit — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] bpa — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] bpa — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] capex — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] chiffre_affaires — Metric FY 2025 (updated) FY 2025 (original) Consolidated net sales (cc) Increase 3.75% to 4.75% Increase 3.0% to 4.0% Consolidated adj. operating income (cc) Increase 6.5% to 8.0% Increase 4.0% to 6.0
+- [trimestriel] marge — • Reflects improvement from continuing to manage US pricing aligned to competitive price gaps, as well as better eCommerce margins and favorable business mix in both Walmart US and International Y/Y C
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8% • Adjusted EPS2 of $0.67 excludes the effects, net of tax, of $0.11 f
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8% • Adjusted EPS2 of $0.67 excludes the effects, net of tax, of $0.11 f
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8% • Adjusted EPS2 of $0.67 excludes the effects, net of tax, of $0.11 f
+- [trimestriel] fcf — NM = not meaningful PY $9.2 $15.7 $28.8 $4.6 $18.2 Y/Y Change +97.0% +21.1% +23.9% -8.3% -10.1% Operating cash flow Free cash flow1 Cash flow $9.0 $4.3 $15.1 $(0.4) $5.9 Q2 FY24 YTD Q3 FY24 YTD Q4 FY2
+- [trimestriel] fcf — NM = not meaningful PY $9.2 $15.7 $28.8 $4.6 $18.2 Y/Y Change +97.0% +21.1% +23.9% -8.3% -10.1% Operating cash flow Free cash flow1 Cash flow $9.0 $4.3 $15.1 $(0.4) $5.9 Q2 FY24 YTD Q3 FY24 YTD Q4 FY2
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Q2 FY25 Net cash provided by operating activities $ 18,201 $ 19,014 $ 35,726 $ 4,249 $ 16,357 Payments for property and 
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $169.7 billion, up +5.0% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $169.7 billion, up +5.0% Amounts in billions, except as noted.
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +5.7% +5.2% +5.7% +6.0% +4.8% Y/Y Change (cc)1 +5.4% +4.3% +4.9% +5.8% +5.0% 1See additiona
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +41bps to 20.6%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.67, up 9.8% EPS PY $0.59 $0.50 $0.57 $0.49 $0.61 Y/Y Change +3.4% +2.0% +5.3% +22.4% +9.8%
+- [trimestriel] chiffre_affaires — For Q3, net sales are expected to grow 3.25% to 4.25% and operating income to grow 3.0% to 4.5% in constant currency (“cc”) 1 .
+- [trimestriel] ebit — For Q3, net sales are expected to grow 3.25% to 4.25% and operating income to grow 3.0% to 4.5% in constant currency (“cc”) 1 .
+- [trimestriel] chiffre_affaires — The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS 1 : $0.51.
+- [trimestriel] ebit — The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS 1 : $0.51.
+- [trimestriel] bpa — The Company’s fiscal third quarter guidance is based on the following FY24 Q3 figures: Net Sales: $159.4 billion, operating income: $6.2 billion, and adjusted EPS 1 : $0.51.
+- [horizon court] chiffre_affaires — For FY25, net sales are expected to grow 3.75% to 4.75% and adjusted operating income to grow 6.5% to 8.0% cc.
+- [horizon court] ebit — For FY25, net sales are expected to grow 3.75% to 4.75% and adjusted operating income to grow 6.5% to 8.0% cc.
+- [horizon court] chiffre_affaires — Metric | FY 2025 (updated) | FY 2025 (original) // Consolidated net sales (cc) | Increase 3.75% to 4.75% | Increase 3.0% to 4.0%
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales up 4.2% 2 .
+- [trimestriel] chiffre_affaires — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] ebit — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] bpa — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] ebit — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] ebit — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] ebit — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] bpa — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] capex — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] chiffre_affaires — Metric Q2 Consolidated net sales (cc) Increase 3.5% to 4.5% Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $0.62 to $0.65 Metric FY 2025 (updated) FY 2025 (original) Consolidate
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4% • Adjusted EPS2 of $0.60 excludes the effects, net of tax, of $0.05
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4% • Adjusted EPS2 of $0.60 excludes the effects, net of tax, of $0.05
+- [trimestriel] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4% • Adjusted EPS2 of $0.60 excludes the effects, net of tax, of $0.05
+- [trimestriel] fcf — NM = not meaningful PY $(3.8) $9.2 $15.7 $28.8 $4.6 Y/Y Change NM +97.0% +21.1% +23.9% -8.3% Operating cash flow Free cash flow1 Cash flow $0.2 $9.0 $4.3 $15.1 $(0.4) Q1 FY24 YTD Q2 FY24 YTD Q3 FY24 Y
+- [trimestriel] fcf — NM = not meaningful PY $(3.8) $9.2 $15.7 $28.8 $4.6 Y/Y Change NM +97.0% +21.1% +23.9% -8.3% Operating cash flow Free cash flow1 Cash flow $0.2 $9.0 $4.3 $15.1 $(0.4) Q1 FY24 YTD Q2 FY24 YTD Q3 FY24 Y
+- [trimestriel] fcf — NM = not meaningful PY $(3.8) $9.2 $15.7 $28.8 $4.6 Y/Y Change NM +97.0% +21.1% +23.9% -8.3% Operating cash flow Free cash flow1 Cash flow $0.2 $9.0 $4.3 $15.1 $(0.4) Q1 FY24 YTD Q2 FY24 YTD Q3 FY24 Y
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] capex — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [trimestriel] fcf — Year to Date Period Ended (Dollars in millions) Q1 FY24 Q2 FY24 Q3 FY24 Q4 FY24 Q1 FY25 Net cash provided by operating activities $ 4,633 $ 18,201 $ 19,014 $ 35,726 $ 4,249 Payments for property and e
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $2.22.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $2.22.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $2.22.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $161.1 billion, up +5.8% Amounts in billions, except as noted.
+- [horizon court] chiffre_affaires — Total revenues (cc)1 $161.1 billion, up +5.8% Amounts in billions, except as noted.
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globallyY/Y Change +7.6% +5.7% +5.2% +5.7% +6.0% Y/Y Change (cc)1 +7.7% +5.4% +4.3% +4.9% +5.8% 1See additional
+- [financement] chiffre_affaires — Adjusted operating expenses as a percentage of net sales1, +24bps to 20.6%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4%
+- [horizon court] bpa — NM = not meaningful Adjusted EPS2 of $0.60, up 22.4% EPS PY $0.43 $0.59 $0.50 $0.57 $0.49 Y/Y Change +14.0% +3.4% +2.0% +5.3% +22.4%
+- [trimestriel] chiffre_affaires — Looking ahead, the Company issues guidance for the second quarter and expects net sales to increase 3.5% to 4.5% and operating income to grow 3.0% to 4.5%, in constant currency (“cc”) 1 .
+- [trimestriel] ebit — Looking ahead, the Company issues guidance for the second quarter and expects net sales to increase 3.5% to 4.5% and operating income to grow 3.0% to 4.5%, in constant currency (“cc”) 1 .
+- [horizon court] croissance — The Company now expects to be at the high-end or slightly above its previous guidance (cc) for net sales growth of 3.0% to 4.0% and operating income growth of 4.0% to 6.0% for FY25.
+- [horizon court] croissance — The Company now expects to be at the high-end or slightly above its previous guidance (cc) for net sales growth of 3.0% to 4.0% and operating income growth of 4.0% to 6.0% for FY25.
+- [horizon court] chiffre_affaires — Metric | FY 2025 (updated) | FY 2025 (original) // Consolidated net sales (cc) | High-end or slightly above original guidance | Increase 3.0% to 4.0%
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $2.22.
+- [horizon court] chiffre_affaires — Walmart U.S. comp sales up 3.8% 2 .
+- [trimestriel] chiffre_affaires — Metric Q1 Consolidated net sales (cc) Increase 4.0% to 5.0%, leap year estimated to benefit approximately 100bps Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $1.48 to $1.56 pr
+- [trimestriel] ebit — Metric Q1 Consolidated net sales (cc) Increase 4.0% to 5.0%, leap year estimated to benefit approximately 100bps Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $1.48 to $1.56 pr
+- [trimestriel] bpa — Metric Q1 Consolidated net sales (cc) Increase 4.0% to 5.0%, leap year estimated to benefit approximately 100bps Consolidated operating income (cc) Increase 3.0% to 4.5% Adjusted EPS $1.48 to $1.56 pr
+- [horizon court] capex — $2.23 to $2.37 post-split Capital expenditures Approximately 3.0% to 3.5% of net sales 1 See additional information at the end of this presentation regarding non-GAAP financial measures cc = constant 
+- [horizon court] capex — $2.23 to $2.37 post-split Capital expenditures Approximately 3.0% to 3.5% of net sales 1 See additional information at the end of this presentation regarding non-GAAP financial measures cc = constant 
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $6.65.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $6.65.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income1: $27.1 billion, adjusted EPS1 $6.65.
+- [financement] chiffre_affaires — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [financement] chiffre_affaires — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [financement] ebit — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [financement] ebit — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [financement] bpa — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [financement] bpa — $0.49 to $0.52 post-split Metric Fiscal Year 2025 Consolidated net sales (cc) Increase 3.0% to 4.0% Consolidated operating income (cc) Increase 4.0% to 6.0% Interest, net Increase approximately $100M 
+- [horizon court] chiffre_affaires — Dollar changes may not recalculate due to rounding. • eCommerce net sales globally up 23%, reaching $30 billion and 18% of net sales, led by pickup and delivery
+- [horizon court] chiffre_affaires — Dollar changes may not recalculate due to rounding. • eCommerce net sales globally up 23%, reaching $30 billion and 18% of net sales, led by pickup and delivery
+- [horizon court] chiffre_affaires — Dollar changes may not recalculate due to rounding. • eCommerce net sales globally up 23%, reaching $30 billion and 18% of net sales, led by pickup and delivery
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] croissance — Dollar changes may not recalculate due to rounding. • Strong growth in membership income globally Y/Y Change +7.3% +7.6% +5.7% +5.2% +5.7% Y/Y Change (cc)1 +7.9% +7.7% +5.4% +4.3% +4.9% 1See additiona
+- [horizon court] chiffre_affaires — The Company’s omnichannel model continues to resonate with customers helping to deliver strong growth, including comp sales of 4.0% 3 for Walmart U.S. Looking ahead, the company issues guidance for FY
+- [horizon court] chiffre_affaires — The Company’s omnichannel model continues to resonate with customers helping to deliver strong growth, including comp sales of 4.0% 3 for Walmart U.S. Looking ahead, the company issues guidance for FY
+- [horizon court] ebit — The Company’s omnichannel model continues to resonate with customers helping to deliver strong growth, including comp sales of 4.0% 3 for Walmart U.S. Looking ahead, the company issues guidance for FY
+- [horizon court] chiffre_affaires — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $6.65.
+- [horizon court] ebit — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $6.65.
+- [horizon court] bpa — The Company’s fiscal year guidance is based on the following FY24 figures: Net sales: $642.6 billion, adjusted operating income 1 : $27.1 billion, and adjusted EPS 1 : $6.65.
+- [horizon court] capex — The increase in free cash flow is due to the increase in operating cash flows described above, partially offset by an increase of $3.7 billion in capital expenditures to support our investment strateg
+
+</details>
+

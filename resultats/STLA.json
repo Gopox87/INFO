@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "symbole": "STLA",
+  "genere_le": "2026-12-17T21:30:27Z",
+  "objectifs": [
+    {
+      "metrique": "marge",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm"
+      },
+      "extrait": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;"
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": 7,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-05-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm"
+      },
+      "extrait": "• AOI margin of 7% by 2030, with significant improvements in the near term;"
+    },
+    {
+      "metrique": "fcf",
+      "valeur_min": 6,
+      "valeur_max": 6,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-05-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm"
+      },
+      "extrait": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 6,
+      "valeur_max": 6,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm"
+      },
+      "extrait": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives."
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 1.9,
+      "valeur_max": 2.2,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2026-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm"
+      },
+      "extrait": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2"
+    }
+  ]
+}

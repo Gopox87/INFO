@@ -1,0 +1,248 @@
+# Journal MDT
+
+Démarré le 2026-12-17T21:21:12.963Z — durée 19210 ms
+
+Documents lus : 72 sur 72 — candidats trouvés : 0 — envoyés au juge : 0
+
+## Documents trouvés (tous examinés) (72)
+
+- 8-K — 2026-11-24 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/mdt-20261124.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-10-19 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026066291/mdt-20261015.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026062505/mdt-20260917.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026059697/mdt-20260901.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2026-06-18 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/mdt-20260424.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026040034/mdt-20260603.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026035959/mdt-20260518.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-04-27 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026027272/mdt-20260424.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1613103/000161310326000005/mdt-20260324.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026008300/mdt-20260217.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-11-18 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025052771/mdt-20251118.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-11-03 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025048375/mdt-20251101.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025045695/mdt-20251016.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-09-16 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525205061/d34781d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000141/mdt-20250818.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000094/mdt-20250618.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2025-06-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000091/mdt-20250425.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000078/mdt-20250521.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000034/mdt-20250312.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-02-18 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000019/mdt-20250218.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000005/mdt-20250117.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000162/mdt-20241119.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000151/mdt-20241017.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-08-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000140/mdt-20240820.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-08-16 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000133/mdt-20240621.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000076/mdt-20240621.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2024-06-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000072/mdt-20240426.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000064/mdt-20240601.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-05-23 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000058/mdt-20240523.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-02-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000006/mdt-20240213.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-24 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/exhibit991-fy27q2earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-10-19 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026066291/exhibit991-statementdatedo.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026062505/0001628280-26-062505.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026059697/exhibit991-fy27q1earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026040034/exhibit991-fy26q4earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026035959/0001628280-26-035959.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-27 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026027272/exhibit991-statementdateda.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1613103/000161310326000005/0001613103-26-000005.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/1613103/000162828026008300/exhibit991-fy26q3earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-18 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025052771/exhibit991-fy26q2earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-03 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025048375/0001628280-25-048375.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/1613103/000162828025045695/amendedandrestatedmemorand.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148dex53.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525221819/d73148dex54.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-16 — https://www.sec.gov/Archives/edgar/data/1613103/000119312525205061/d34781dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000141/exhibit991-fy26q1earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000141/exhibit992-pressrelease819.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000094/exhibit991-pressreleasedat.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000078/exhibit991-fy25q4earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000078/exhibit992-diabetesseparat.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000034/0001613103-25-000034.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-02-18 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000019/exhibit991-fy25q3earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310325000005/exhibit991-pressreleasedat.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000162/exhibit991-fy25q2earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000151/0001613103-24-000151.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000140/exhibit991-fy25q1earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-16 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000133/0001613103-24-000133.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000076/exhibit991-pressreleasedat.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000064/0001613103-24-000064.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex53.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1613103/000119312524152334/d811133dex54.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-23 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000058/exhibit991-fy24q4earningsr.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-20 — https://www.sec.gov/Archives/edgar/data/1613103/000161310324000006/exhibit991-fy24q3earningsr.htm — PRIORITAIRE — 0 candidat(s)
+
+## Candidats (0)
+
+<details>
+<summary>Candidats exclus avant le juge : hors sujet (159)</summary>
+
+- [horizon court] chiffre_affaires — The Company anticipates total consideration to be comprised of approximately $550 million up-front, subject to customary closing adjustments, and certain revenue and regulatory-based contingent consid
+- [horizon court] chiffre_affaires — The Company anticipates total consideration to be comprised of approximately $550 million up-front, subject to customary closing adjustments, and certain revenue and regulatory-based contingent consid
+- [horizon court] chiffre_affaires — At April 24, 2026, the estimated revenue expected to be recognized in future periods related to unsatisfied performance obligations for executed contracts with an original duration of one year or more
+- [horizon court] chiffre_affaires — Following potential U.S. regulatory approval and commercial launch of each product covered by the Blackstone agreements, Blackstone will be eligible to receive a combination of fixed regulatory and co
+- [trimestriel] bpa — As a result of the foregoing factors related to MiniMed that are expected to have an impact in the fourth quarter of fiscal year 2026, on March 24, 2026, Medtronic announced that it now expects non-GA
+- [trimestriel] bpa — As a result of the foregoing factors related to MiniMed that are expected to have an impact in the fourth quarter of fiscal year 2026, on March 24, 2026, Medtronic announced that it now expects non-GA
+- [trimestriel] bpa — The Company’s guidance for fiscal year 2027 of high single-digit EPS growth remains unchanged, and is based upon the prior guidance from the Q3 earnings call, prior to the MiniMed-related updates anno
+- [horizon court] chiffre_affaires — Under the research and development agreement between MiniMed and Blackstone, in exchange for funding the development of the MiniMed Flex, during the first two years following regulatory approval in th
+- [trimestriel] reduction_couts — In addition, in the fourth quarter of fiscal year 2023, the Company incurred $0.3 billion of restructuring charges primarily related to employee termination benefits to support cost reduction initiati
+- [horizon court] chiffre_affaires — At April 25, 2025, the estimated revenue expected to be recognized in future periods related to unsatisfied performance obligations for executed contracts with an original duration of one year or more
+- [horizon court] chiffre_affaires — The Company recognized $30 million of non-cash contingent consideration liabilities in connection with these business combinations during fiscal year 2024, which are comprised of revenue and product d
+- [financement] marge — Borrowings under the Fiscal 2023 Loan Agreement bear interest at the TIBOR Rate (as defined in the Fiscal 2023 Loan Agreement) plus a margin of 0.40% per annum.
+- [trimestriel] reduction_couts — In addition, in the fourth quarter of fiscal year 2023, the Company incurred $0.3 billion of restructuring charges primarily related to employee termination benefits to support cost reduction initiati
+- [trimestriel] reduction_couts — In addition, in the fourth quarter of fiscal year 2023, the Company incurred $0.3 billion of restructuring charges primarily related to employee termination benefits to support cost reduction initiati
+- [horizon court] chiffre_affaires — At April 26, 2024, the estimated revenue expected to be recognized in future periods related to unsatisfied performance obligations for executed contracts with an original duration of one year or more
+- [financement] marge — Borrowings under the Fiscal 2023 Loan Agreement bear interest at the TIBOR Rate (as defined in the Fiscal 2023 Loan Agreement) plus a margin of 0.40% per annum.
+- [horizon court] croissance — • Reiterated FY27 organic revenue growth guidance of 7.25% to 7.75% and diluted non-GAAP EPS guidance of $5.94 to $6.00, despite MiniMed separation
+- [horizon court] bpa — • Reiterated FY27 organic revenue growth guidance of 7.25% to 7.75% and diluted non-GAAP EPS guidance of $5.94 to $6.00, despite MiniMed separation
+- [horizon court] croissance — While it is difficult to calculate the impact of the extra week, the Company estimates the extra week benefited organic growth by approximately $570 million.
+- [horizon court] chiffre_affaires — The three months ended October 24, 2025 excludes $797 million of revenue adjustments, including $792 million of inorganic revenue for the transition activity noted in (4) and $5 million of inorganic r
+- [ajustement / composante] chiffre_affaires — The three months ended October 24, 2025 excludes $797 million of revenue adjustments, including $792 million of inorganic revenue for the transition activity noted in (4) and $5 million of inorganic r
+- [horizon court] chiffre_affaires — The three months ended October 24, 2025 excludes $797 million of revenue adjustments, including $792 million of inorganic revenue for the transition activity noted in (4) and $5 million of inorganic r
+- [horizon court] chiffre_affaires — The six months ended October 24, 2025 excludes $886 million of revenue adjustments, including $825 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [ajustement / composante] chiffre_affaires — The six months ended October 24, 2025 excludes $886 million of revenue adjustments, including $825 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [horizon court] chiffre_affaires — The six months ended October 24, 2025 excludes $886 million of revenue adjustments, including $825 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [horizon court] chiffre_affaires — The six months ended October 24, 2025 excludes $886 million of revenue adjustments, including $825 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [horizon court] chiffre_affaires — The three months ended October 24, 2025 excludes $252 million of revenue adjustments for inorganic revenue for the transition activity noted in (5).
+- [horizon court] chiffre_affaires — The six months ended October 24, 2025 excludes $271 million of revenue adjustments for inorganic revenue for the transition activity noted in (5).
+- [horizon court] chiffre_affaires — The three months ended October 24, 2025 excludes $545 million of revenue adjustments, including $540 million of inorganic revenue for the transition activity noted in (4) and $5 million of inorganic r
+- [ajustement / composante] chiffre_affaires — The three months ended October 24, 2025 excludes $545 million of revenue adjustments, including $540 million of inorganic revenue for the transition activity noted in (4) and $5 million of inorganic r
+- [horizon court] chiffre_affaires — The six months ended October 24, 2025 excludes $615 million of revenue adjustments, including $554 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [ajustement / composante] chiffre_affaires — The six months ended October 24, 2025 excludes $615 million of revenue adjustments, including $554 million of inorganic revenue for the transition activity noted in (4), $39 million reduction in the I
+- [horizon court] bpa — • GAAP diluted EPS of $2.20; non-GAAP diluted EPS of $1.34, ahead of guidance midpoint by 1 cent
+- [horizon court] bpa — • GAAP diluted EPS of $2.20; non-GAAP diluted EPS of $1.34, ahead of guidance midpoint by 1 cent
+- [trimestriel] croissance — The company estimates the impact of the extra week benefited Q1 organic growth by approximately $570 million.
+- [trimestriel] croissance — While it is difficult to calculate the impact of the extra week, the Company estimates the extra week benefited first quarter organic growth by approximately $570 million.
+- [horizon court] croissance — • Raising FY27 organic revenue growth guidance 50 basis points to 7.25% to 7.75%, and FY27 diluted non-GAAP EPS guidance to the new range of $5.94 to $6.00
+- [horizon court] bpa — • Raising FY27 organic revenue growth guidance 50 basis points to 7.25% to 7.75%, and FY27 diluted non-GAAP EPS guidance to the new range of $5.94 to $6.00
+- [horizon court] croissance — The company raised its FY27 organic revenue growth guidance to 7.25% to 7.75%, an increase from the prior guidance of 6.75% to 7.25%.
+- [horizon court] bpa — The company also raised its FY27 diluted non-GAAP EPS guidance to the new range of $5.94 to $6.00 versus the prior $5.90 to $6.00.
+- [horizon court] chiffre_affaires — The three months ended July 25, 2025 excludes $89 million of revenue adjustments, including $33 million of inorganic revenue for the transition activity noted in (5), $39 million reduction in the Ital
+- [ajustement / composante] chiffre_affaires — The three months ended July 25, 2025 excludes $89 million of revenue adjustments, including $33 million of inorganic revenue for the transition activity noted in (5), $39 million reduction in the Ital
+- [horizon court] chiffre_affaires — The three months ended July 25, 2025 excludes $89 million of revenue adjustments, including $33 million of inorganic revenue for the transition activity noted in (5), $39 million reduction in the Ital
+- [horizon court] chiffre_affaires — The three months ended July 25, 2025 excludes $89 million of revenue adjustments, including $33 million of inorganic revenue for the transition activity noted in (5), $39 million reduction in the Ital
+- [horizon court] chiffre_affaires — The three months ended July 25, 2025 excludes $20 million of revenue adjustments, including $20 million of inorganic revenue for the transition activity noted in (6).
+- [horizon court] chiffre_affaires — The three months ended July 25, 2025 excludes $70 million of revenue adjustments, including $14 million of inorganic revenue related to the transition activity noted in (5), $39 million reduction in t
+- [ajustement / composante] chiffre_affaires — The three months ended July 25, 2025 excludes $70 million of revenue adjustments, including $14 million of inorganic revenue related to the transition activity noted in (5), $39 million reduction in t
+- [horizon court] bpa — • GAAP diluted EPS of $1.14; non-GAAP diluted EPS of $1.45, ahead of guidance
+- [horizon court] bpa — • GAAP diluted EPS of $1.14; non-GAAP diluted EPS of $1.45, ahead of guidance
+- [horizon court] croissance — The company is guiding to FY27 organic revenue growth of 6.75% to 7.25%.
+- [horizon court] bpa — The company is guiding to FY27 diluted non-GAAP EPS in the range of $5.90 to $6.00, representing FY27 diluted non-GAAP EPS growth in the range of 6.7% to 8.5%.
+- [horizon court] croissance_bpa — The company is guiding to FY27 diluted non-GAAP EPS in the range of $5.90 to $6.00, representing FY27 diluted non-GAAP EPS growth in the range of 6.7% to 8.5%.
+- [horizon court] chiffre_affaires — The three months ended April 25, 2025 excludes $48 million of revenue adjustments related to $31 million of inorganic revenue for the transition activity noted in (2) and $17 million of inorganic reve
+- [horizon court] chiffre_affaires — The three months ended April 25, 2025 excludes $48 million of revenue adjustments related to $31 million of inorganic revenue for the transition activity noted in (2) and $17 million of inorganic reve
+- [horizon court] chiffre_affaires — The three months ended April 25, 2025 excludes $48 million of revenue adjustments related to $31 million of inorganic revenue for the transition activity noted in (2) and $17 million of inorganic reve
+- [horizon court] chiffre_affaires — The twelve months ended April 25, 2025 excludes $96 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $137 million of inorgan
+- [horizon court] chiffre_affaires — The twelve months ended April 25, 2025 excludes $96 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $137 million of inorgan
+- [horizon court] chiffre_affaires — The twelve months ended April 25, 2025 excludes $96 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $137 million of inorgan
+- [horizon court] chiffre_affaires — The three months ended April 25, 2025 excludes $31 million of revenue adjustments related to $14 million of inorganic revenue for the transition activity noted in (2) and $17 million of inorganic reve
+- [horizon court] chiffre_affaires — The twelve months ended April 25, 2025 excludes $28 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $70 million of inorgani
+- [horizon court] chiffre_affaires — The twelve months ended April 25, 2025 excludes $28 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $70 million of inorgani
+- [horizon court] bpa — • GAAP diluted EPS of $0.96; non-GAAP diluted EPS of $1.55, ahead of guidance
+- [horizon court] bpa — • GAAP diluted EPS of $0.96; non-GAAP diluted EPS of $1.55, ahead of guidance
+- [trimestriel] bpa — As a result of the foregoing factors related to MiniMed that are expected to have an impact in the fourth quarter of fiscal year 2026, on March 24, 2026, Medtronic announced that it now expects non-GA
+- [trimestriel] bpa — As a result of the foregoing factors related to MiniMed that are expected to have an impact in the fourth quarter of fiscal year 2026, on March 24, 2026, Medtronic announced that it now expects non-GA
+- [trimestriel] bpa — The Company’s guidance for fiscal year 2027 of high single-digit EPS growth remains unchanged, and is based upon the prior guidance from the Q3 earnings call, prior to the MiniMed-related updates anno
+- [horizon court] chiffre_affaires — Under the research and development agreement between MiniMed and Blackstone, in exchange for funding the development of the MiniMed Flex, during the first two years following regulatory approval in th
+- [trimestriel] bpa — • GAAP diluted EPS of $0.89; non-GAAP diluted EPS of $1.36, three cents ahead of Q3 guidance mid-point
+- [trimestriel] bpa — • GAAP diluted EPS of $0.89; non-GAAP diluted EPS of $1.36, three cents ahead of Q3 guidance mid-point
+- [trimestriel] croissance — “Q3 marks another strong quarter, delivering 6% organic revenue growth, ahead of guidance, demonstrating the strength of our portfolio,” said Geoff Martha, Medtronic chairman and chief executive offic
+- [horizon court] croissance — The company reiterates its FY26 organic revenue growth of approximately 5.5% and diluted non-GAAP EPS guidance of $5.62 to $5.66.
+- [horizon court] bpa — The company reiterates its FY26 organic revenue growth of approximately 5.5% and diluted non-GAAP EPS guidance of $5.62 to $5.66.
+- [horizon court] croissance_bpa — Excluding the potential impact from tariffs, this guidance represents FY26 diluted non-GAAP EPS growth of approximately 4.5%.
+- [horizon court] chiffre_affaires — The three months ended January 24, 2025 excludes $47 million of revenue adjustments, including $32 million of inorganic revenue related to the transition activity noted in (2) and $15 million of inorg
+- [ajustement / composante] chiffre_affaires — The three months ended January 24, 2025 excludes $47 million of revenue adjustments, including $32 million of inorganic revenue related to the transition activity noted in (2) and $15 million of inorg
+- [horizon court] chiffre_affaires — The three months ended January 24, 2025 excludes $47 million of revenue adjustments, including $32 million of inorganic revenue related to the transition activity noted in (2) and $15 million of inorg
+- [horizon court] chiffre_affaires — The nine months ended January 24, 2025 excludes $48 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $106 million of inorgan
+- [ajustement / composante] chiffre_affaires — The nine months ended January 24, 2025 excludes $48 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $106 million of inorgan
+- [horizon court] chiffre_affaires — The nine months ended January 24, 2025 excludes $48 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $106 million of inorgan
+- [horizon court] chiffre_affaires — The nine months ended January 24, 2025 excludes $48 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $106 million of inorgan
+- [ajustement / composante] chiffre_affaires — The three months ended January 24, 2025 excludes $32 million of revenue adjustments, including $17 million of inorganic revenue related to the transition activity noted in (2) and $15 million of inorg
+- [horizon court] chiffre_affaires — The nine months ended January 24, 2025 excludes $3 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $55 million of inorganic
+- [horizon court] chiffre_affaires — The nine months ended January 24, 2025 excludes $3 million of revenue adjustments, including $90 million of incremental Italian payback accruals further described in note (2), $55 million of inorganic
+- [horizon court] croissance — • Raising FY26 guidance: 5.5% organic revenue growth, $5.62-$5.66 adjusted EPS
+- [horizon court] bpa — • Raising FY26 guidance: 5.5% organic revenue growth, $5.62-$5.66 adjusted EPS
+- [horizon court] croissance — The company raised its FY26 organic revenue growth guidance to approximately 5.5%, an increase from the prior guidance of approximately 5.0%.
+- [horizon court] croissance_bpa — Excluding the potential impact from tariffs, this guidance represents FY26 diluted non-GAAP EPS growth of approximately 4.5%.
+- [horizon court] bpa — The company raised its FY26 diluted non-GAAP EPS guidance to the new range of $5.62 to $5.66 versus the prior $5.60 to $5.66.
+- [horizon court] croissance — Cardiac Ablation Solutions growth of 71% on strength of pulsed field ablation (PFA) portfolio;
+- [horizon court] chiffre_affaires — The three months ended October 25, 2024 excludes $53 million of revenue adjustments, including $37 million of inorganic revenue related to the transition activity noted in (2) and $16 million of inorg
+- [ajustement / composante] chiffre_affaires — The three months ended October 25, 2024 excludes $53 million of revenue adjustments, including $37 million of inorganic revenue related to the transition activity noted in (2) and $16 million of inorg
+- [horizon court] chiffre_affaires — The three months ended October 25, 2024 excludes $53 million of revenue adjustments, including $37 million of inorganic revenue related to the transition activity noted in (2) and $16 million of inorg
+- [horizon court] chiffre_affaires — The six months ended October 25, 2024 excludes $1 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $75 million of inorganic 
+- [horizon court] chiffre_affaires — The six months ended October 25, 2024 excludes $1 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $75 million of inorganic 
+- [horizon court] chiffre_affaires — The six months ended October 25, 2024 excludes $1 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $75 million of inorganic 
+- [horizon court] chiffre_affaires — The three months ended October 25, 2024 excludes $35 million of revenue adjustments, including $19 million of inorganic revenue related to the transition activity noted in (2) and $16 million of inorg
+- [ajustement / composante] chiffre_affaires — The three months ended October 25, 2024 excludes $35 million of revenue adjustments, including $19 million of inorganic revenue related to the transition activity noted in (2) and $16 million of inorg
+- [horizon court] chiffre_affaires — The six months ended October 25, 2024 excludes $35 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2), $38 million of inorganic
+- [horizon court] croissance — The company continues to expect FY26 organic revenue growth of approximately 5%.
+- [horizon court] croissance_bpa — Excluding the potential impact from tariffs, Medtronic now expects underlying FY26 diluted non-GAAP EPS growth to be approximately 4.5% versus the prior guidance of approximately 4%.
+- [horizon court] croissance_bpa — Excluding the potential impact from tariffs, Medtronic now expects underlying FY26 diluted non-GAAP EPS growth to be approximately 4.5% versus the prior guidance of approximately 4%.
+- [horizon court] bpa — $185 million versus the prior range of approximately $200 million to $350 million, Medtronic is raising its FY26 diluted non-GAAP EPS guidance to the new range of $5.60 to $5.66 versus the prior range
+- [horizon court] bpa — $185 million versus the prior range of approximately $200 million to $350 million, Medtronic is raising its FY26 diluted non-GAAP EPS guidance to the new range of $5.60 to $5.66 versus the prior range
+- [horizon court] bpa — $185 million versus the prior range of approximately $200 million to $350 million, Medtronic is raising its FY26 diluted non-GAAP EPS guidance to the new range of $5.60 to $5.66 versus the prior range
+- [horizon court] bpa — $185 million versus the prior range of approximately $200 million to $350 million, Medtronic is raising its FY26 diluted non-GAAP EPS guidance to the new range of $5.60 to $5.66 versus the prior range
+- [horizon court] chiffre_affaires — The three months ended July 26, 2024 excludes $52 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2) and $38 million of inorgan
+- [horizon court] chiffre_affaires — The three months ended July 26, 2024 excludes $52 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2) and $38 million of inorgan
+- [horizon court] chiffre_affaires — The three months ended July 26, 2024 excludes $52 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2) and $38 million of inorgan
+- [horizon court] chiffre_affaires — The three months ended July 26, 2024 excludes $70 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2) and $19 million of inorgan
+- [horizon court] chiffre_affaires — The three months ended July 26, 2024 excludes $70 million of revenue adjustments related to $90 million of incremental Italian payback accruals further described in note (2) and $19 million of inorgan
+- [horizon court] croissance_bpa — Excluding the potential impacts from increased tariffs, Medtronic expects FY26 diluted non-GAAP EPS growth to be approximately 4%.
+- [horizon court] croissance — The company is guiding to FY26 organic revenue growth of approximately 5%.
+- [horizon court] bpa — Including a potential impact from tariffs as detailed in the company’s earnings presentation, Medtronic is guiding FY26 diluted non-GAAP EPS in the range of $5.50 to $5.60.
+- [horizon court] chiffre_affaires — The three months ended April 26, 2024 excludes $57 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The twelve months ended April 26, 2024 excludes $221 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The three months ended April 26, 2024 excludes $31 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The twelve months ended April 26, 2024 excludes $131 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] croissance — Combined, these are expected to drive durable, mid-single digit or higher organic revenue growth and accelerate earnings leverage.
+- [horizon court] croissance — The company continues to expect FY25 organic revenue growth in the range of 4.75% to 5%.
+- [horizon court] bpa — The company continues to expect FY25 diluted non-GAAP EPS in the range of $5.44 to $5.50.
+- [horizon court] croissance_bpa — The company’s guidance represents FY25 diluted non-GAAP EPS growth in the range of 4.6% to 5.8%.
+- [horizon court] chiffre_affaires — The three months ended January 26, 2024 excludes $53 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The nine months ended January 26, 2024 excludes $164 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The three months ended January 26, 2024 excludes $34 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The nine months ended January 26, 2024 excludes $99 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] croissance_bpa — The company’s guidance represents FY25 diluted non-GAAP EPS growth in the range of 4.6% to 5.8%.
+- [horizon court] croissance — The company raised its FY25 organic revenue growth guidance to 4.75% to 5% versus the prior range of 4.5% to 5%.
+- [horizon court] croissance — The company raised its FY25 organic revenue growth guidance to 4.75% to 5% versus the prior range of 4.5% to 5%.
+- [horizon court] bpa — The company raised its FY25 diluted non-GAAP EPS guidance to the new range of $5.44 to $5.50 versus the prior $5.42 to $5.50.
+- [horizon court] bpa — The company raised its FY25 diluted non-GAAP EPS guidance to the new range of $5.44 to $5.50 versus the prior $5.42 to $5.50.
+- [horizon court] croissance — Including Other revenue and the impact of foreign currency exchange, if recent foreign currency exchange rates hold, FY25 revenue growth on an adjusted basis would be in the range of 3.4% to 3.9%.
+- [horizon court] chiffre_affaires — The three months ended October 27, 2023 excludes $61 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The six months ended October 27, 2023 excludes $111 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The three months ended October 27, 2023 excludes $37 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The six months ended October 27, 2023 excludes $66 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] bpa — “And now, as the impact from foreign currency abates, we expect to report high-single digit adjusted EPS growth in the back half of our fiscal year, in line with our long-term commitment to deliver du
+- [horizon court] croissance — “And now, as the impact from foreign currency abates, we expect to report high-single digit adjusted EPS growth in the back half of our fiscal year, in line with our long-term commitment to deliver du
+- [horizon court] croissance_bpa — The company’s guidance represents FY25 diluted non-GAAP EPS growth in the range of 4 to 6%.
+- [horizon court] croissance — The company raised its FY25 organic revenue growth guidance to 4.5% to 5% versus the prior range of 4% to 5%.
+- [horizon court] croissance — The company raised its FY25 organic revenue growth guidance to 4.5% to 5% versus the prior range of 4% to 5%.
+- [horizon court] bpa — The company raised its FY25 diluted non-GAAP EPS guidance to the new range of $5.42 to $5.50 versus the prior $5.40 to $5.50.
+- [horizon court] bpa — The company raised its FY25 diluted non-GAAP EPS guidance to the new range of $5.42 to $5.50 versus the prior $5.40 to $5.50.
+- [horizon court] croissance — impact of foreign currency exchange, if recent foreign currency exchange rates hold, FY25 revenue growth on an adjusted basis would be in the range of 3.4% to 4.3%.
+- [horizon court] chiffre_affaires — The three months ended July 28, 2023 excludes $50 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] chiffre_affaires — The three months ended July 28, 2023 excludes $28 million of inorganic revenue related to the transition activity noted in (2).
+- [horizon court] fcf — The company remains committed to returning a minimum of 50% of its free cash flow to shareholders, primarily through dividends, and to a lesser extent, share repurchases.
+- [horizon court] croissance — The company is guiding to FY25 organic revenue growth in the range of 4% to 5%.
+- [horizon court] bpa — The company is guiding to FY25 diluted non-GAAP EPS in the range of $5.40 to $5.50, including an estimated 5% unfavorable impact from foreign currency exchange based on recent rates.
+- [horizon court] bpa — The company is guiding to FY25 diluted non-GAAP EPS in the range of $5.40 to $5.50, including an estimated 5% unfavorable impact from foreign currency exchange based on recent rates.
+- [horizon court] croissance_bpa — This would represent FY25 diluted non-GAAP EPS growth in the range of 4 to 6%.
+- [échu] cagr — Including today's increase, Medtronic's dividend per share has grown by 30% over the past 5 years, 130% over the past 10 years, and has grown at a 16% compounded annual growth rate over the past 47 ye
+- [échu] cagr — Including today's increase, Medtronic's dividend per share has grown by 30% over the past 5 years, 130% over the past 10 years, and has grown at a 16% compounded annual growth rate over the past 47 ye
+- [échu] cagr — Including today's increase, Medtronic's dividend per share has grown by 30% over the past 5 years, 130% over the past 10 years, and has grown at a 16% compounded annual growth rate over the past 47 ye
+- [horizon court] chiffre_affaires — The fiscal year organic revenue calculation reclassifies the first nine months of ventilator product line revenue of $110 million from the Other line to the Acute Care and Monitoring division of the M
+- [horizon court] chiffre_affaires — The fiscal year organic revenue calculation reclassifies the first nine months of ventilator product line revenue of $42 million from the Other line to the Acute Care and Monitoring division of the Me
+- [trimestriel] bpa — The company increased its FY24 diluted non-GAAP EPS guidance from the prior range of $5.13 to $5.19 to the new range of $5.19 to $5.21, a 4 cent increase at the midpoint that is reflective of the comp
+- [trimestriel] bpa — The company increased its FY24 diluted non-GAAP EPS guidance from the prior range of $5.13 to $5.19 to the new range of $5.19 to $5.21, a 4 cent increase at the midpoint that is reflective of the comp
+- [horizon court] croissance — The company increased its FY24 organic revenue growth guidance from the prior 4.75% to the new range of 4.75% to 5%.
+- [horizon court] croissance — The company increased its FY24 organic revenue growth guidance from the prior 4.75% to the new range of 4.75% to 5%.
+
+</details>
+

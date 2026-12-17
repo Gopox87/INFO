@@ -1,0 +1,5221 @@
+{
+  "symbole": "STLA",
+  "demarre_le": "2026-12-17T21:21:02.246Z",
+  "documents": [
+    {
+      "type": "6-K",
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000109/a6k12112026_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000107/a6k12102026_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000104/a6k11272026_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000102/a6k11242026_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000099/a6k11092026_stla.htm",
+      "nb_caracteres": 1603,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000096/a6k11042026_stla.htm",
+      "nb_caracteres": 1602,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000094/a6-kcoverpageq32026supplem.htm",
+      "nb_caracteres": 1740,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/a6kcoverpagestellantisnvq3.htm",
+      "nb_caracteres": 1700,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/a6-kcoverpageq32026pressre.htm",
+      "nb_caracteres": 1645,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000085/a6k10152026_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000083/a6k10132026_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756d6k.htm",
+      "nb_caracteres": 2816,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000081/a6k09032026_stla.htm",
+      "nb_caracteres": 1606,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000066/a6-kcoverpageq22026supplem.htm",
+      "nb_caracteres": 1722,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/a6-kstellantisnvh12026inte.htm",
+      "nb_caracteres": 1682,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/a6-kcoverpageh12026pressre.htm",
+      "nb_caracteres": 1633,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000057/a6k07152026_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000055/a6k07132026_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a6k05222026_stla.htm",
+      "nb_caracteres": 1869,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000044/a6-kcoverpageq12026supplem.htm",
+      "nb_caracteres": 1710,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000041/a6-kstellantisnvq12026inte.htm",
+      "nb_caracteres": 1670,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/a6-kcoverpageq12026pressre.htm",
+      "nb_caracteres": 1637,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000034/a6k04172026_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000032/a6k04162026_stla.htm",
+      "nb_caracteres": 1739,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000030/a6k04012026_stla.htm",
+      "nb_caracteres": 1590,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000028/a6k03112026_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a6k03022026_stla.htm",
+      "nb_caracteres": 2453,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000023/a6-kcoverpagefy2025supplem.htm",
+      "nb_caracteres": 1710,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      "nb_caracteres": 1094658,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/a6-kcoverpagefy2025pressre.htm",
+      "nb_caracteres": 1649,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000011/a6k02162026_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a6k02062026_stla.htm",
+      "nb_caracteres": 1902,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000007/a6k01292026_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-01-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000005/a6k01132026_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000089/a6k12012025_stla.htm",
+      "nb_caracteres": 1602,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000087/a6-kcoverpageq32025pressre.htm",
+      "nb_caracteres": 1645,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000081/a6k10142025_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000079/a6k10102025_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000077/a6k10082025_stla.htm",
+      "nb_caracteres": 1893,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000075/a6k09292025_stla.htm",
+      "nb_caracteres": 1609,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-09-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000071/a6k09042025.htm",
+      "nb_caracteres": 1600,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000061/a6-kcoverpageh12025supplem.htm",
+      "nb_caracteres": 1706,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/a6-kstellantisnvh12025semi.htm",
+      "nb_caracteres": 1675,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/a6-kcoverpageh12025pressre.htm",
+      "nb_caracteres": 1637,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000050/a6k07212025_stla.htm",
+      "nb_caracteres": 1733,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000048/a6k07162025_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000046/a6k07022025_stla.htm",
+      "nb_caracteres": 1586,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000044/a6k06232025_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a6k06062025_stla.htm",
+      "nb_caracteres": 2130,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000034/a6k05282025_stla.htm",
+      "nb_caracteres": 1585,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000032/a6k05212025_stla.htm",
+      "nb_caracteres": 1585,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000030/a6-kcoverpageq12025pressre.htm",
+      "nb_caracteres": 1641,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000027/a6k04172025_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000023/a6-k04152025_stla.htm",
+      "nb_caracteres": 1594,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000021/a6k04112025_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000019/a6k03112025_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a6k03052025_stla.htm",
+      "nb_caracteres": 2684,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000015/a6-kcoverpagefy2024supplem.htm",
+      "nb_caracteres": 1714,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2025-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "nb_caracteres": 1071749,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/a6-kcoverpagefy2024pressre.htm",
+      "nb_caracteres": 1653,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000006/a6k02052025_stla.htm",
+      "nb_caracteres": 1602,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000004/a6k02032025_stla.htm",
+      "nb_caracteres": 1602,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000002/a6k01162025_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000159/a6k12232024_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000151/a6k12022024_stla.htm",
+      "nb_caracteres": 1752,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000149/a6k11212024_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000147/a6-kcoverpageq32024pressre.htm",
+      "nb_caracteres": 1661,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000144/a6k10162024_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000140/a6k10112024_stla.htm",
+      "nb_caracteres": 1751,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000134/a6k10032024_stla.htm",
+      "nb_caracteres": 1598,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a6k09302024_stla.htm",
+      "nb_caracteres": 1763,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000130/a6k09232024_stla.htm",
+      "nb_caracteres": 1763,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000128/a6k09132024_stla.htm",
+      "nb_caracteres": 1609,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000126/a6k09062024_stla.htm",
+      "nb_caracteres": 1606,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000123/a6k08302024_stla.htm",
+      "nb_caracteres": 1597,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000121/a6k08232024_stla.htm",
+      "nb_caracteres": 1597,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000119/a6k08162024_stla.htm",
+      "nb_caracteres": 1597,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000117/a6k08092024_stla.htm",
+      "nb_caracteres": 1594,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000112/a6k0801024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000110/a6-kcoverpageh12024supplem.htm",
+      "nb_caracteres": 1706,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000106/a6-kstellantisnvh12024semi.htm",
+      "nb_caracteres": 1675,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000103/a6-kcoverpageh12024pressre.htm",
+      "nb_caracteres": 1637,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000094/a6k07052024_stla.htm",
+      "nb_caracteres": 1586,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000092/a6k06282024_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000089/a6k06212024_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000087/a6k06142024_stla.htm",
+      "nb_caracteres": 1589,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a6k06132024_stla.htm",
+      "nb_caracteres": 1733,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000083/a6k06072024_stla.htm",
+      "nb_caracteres": 1587,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000081/a6k05312024_stla.htm",
+      "nb_caracteres": 1585,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000076/a6k05232024-2_stla.htm",
+      "nb_caracteres": 1587,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000074/a6k05232024_stla.htm",
+      "nb_caracteres": 1585,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000072/a6k05212024-2_stla.htm",
+      "nb_caracteres": 1587,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000070/a6k05152024_stla.htm",
+      "nb_caracteres": 1585,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000068/a6k05012024_stla.htm",
+      "nb_caracteres": 1582,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000066/a6-kcoverpageq12024pressre.htm",
+      "nb_caracteres": 1641,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000064/a6k04262024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000061/a6k04192024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000059/a6k04172024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000057/a6k04162024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000055/a6k04122024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000053/a6k04052024_stla.htm",
+      "nb_caracteres": 1590,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000051/a6k03292024_stla.htm",
+      "nb_caracteres": 1592,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000049/a6k03222024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000045/a6k03152024_stla.htm",
+      "nb_caracteres": 1593,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000033/a6k03082024_stla.htm",
+      "nb_caracteres": 1590,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a6k03052024_stla.htm",
+      "nb_caracteres": 2198,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000028/a6k03012024_stla.htm",
+      "nb_caracteres": 1590,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000026/a6k02282024_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000024/a6-kcoverpagefy2023supplem.htm",
+      "nb_caracteres": 1714,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2024-02-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "nb_caracteres": 1205565,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000015/a6k02152024_stla.htm",
+      "nb_caracteres": 1605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/a6-kcoverpagefy2023pressre.htm",
+      "nb_caracteres": 1653,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000008/a6k01312024_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000006/a6k01182024_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000004/a6k01162024_stla.htm",
+      "nb_caracteres": 1601,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000109/a99112112026_stla.htm",
+      "nb_caracteres": 3817,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000107/a99112102026_stla.htm",
+      "nb_caracteres": 15100,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000104/a99111272026_stla.htm",
+      "nb_caracteres": 1340,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000102/a99111242026_stla.htm",
+      "nb_caracteres": 1549,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000099/a99111092026_stla.htm",
+      "nb_caracteres": 4506,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000096/a99111042026_stla.htm",
+      "nb_caracteres": 4344,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000094/stellantisnv20260930supple.htm",
+      "nb_caracteres": 9109,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "nb_caracteres": 206638,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "nb_caracteres": 49248,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000085/a99110152026_stla.htm",
+      "nb_caracteres": 1531,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000083/a99110132026_stla.htm",
+      "nb_caracteres": 9648,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756dex11.htm",
+      "nb_caracteres": 176856,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756dex41.htm",
+      "nb_caracteres": 293749,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756dex42.htm",
+      "nb_caracteres": 67223,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756dex51.htm",
+      "nb_caracteres": 26265,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000119312526393046/d71756dex52.htm",
+      "nb_caracteres": 4496,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000081/a99109032026_stla.htm",
+      "nb_caracteres": 1518,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000066/stellantisnv20260630supple.htm",
+      "nb_caracteres": 8811,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "nb_caracteres": 208970,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 5
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "nb_caracteres": 46803,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000057/a99107152026_stla.htm",
+      "nb_caracteres": 1524,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000055/a99107132026_stla.htm",
+      "nb_caracteres": 9392,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99105222026_stla.htm",
+      "nb_caracteres": 1725,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "nb_caracteres": 19578,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "nb_caracteres": 9318,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 5
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000044/stellantisnv20260331supple.htm",
+      "nb_caracteres": 7368,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000041/stellantisnv20260331interi.htm",
+      "nb_caracteres": 138468,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "nb_caracteres": 35443,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000034/a99104172026_stla.htm",
+      "nb_caracteres": 1525,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000032/a99104162026_stla.htm",
+      "nb_caracteres": 2225,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000032/a99204162026_stla.htm",
+      "nb_caracteres": 9009,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000030/a99104012026_stla.htm",
+      "nb_caracteres": 1206,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000028/a99103112026_stla.htm",
+      "nb_caracteres": 2095,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a991030302026_stla.htm",
+      "nb_caracteres": 2654,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99203022026_stla.htm",
+      "nb_caracteres": 12603,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99303022026_stla.htm",
+      "nb_caracteres": 24321,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99403022026_stla.htm",
+      "nb_caracteres": 75,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99503022026_stla.htm",
+      "nb_caracteres": 2256,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99603022026_stla.htm",
+      "nb_caracteres": 46126,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99703022026_stla.htm",
+      "nb_caracteres": 2543,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99803022026_stla.htm",
+      "nb_caracteres": 1247,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a99903022026_stla.htm",
+      "nb_caracteres": 54,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000023/stellantisnv20251231supple.htm",
+      "nb_caracteres": 8551,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "nb_caracteres": 48716,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000011/a99102162026_stla.htm",
+      "nb_caracteres": 1671,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a99102062026_stla.htm",
+      "nb_caracteres": 23326,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a99202062026_stla.htm",
+      "nb_caracteres": 9323,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a99302062026_stla.htm",
+      "nb_caracteres": 7033,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000007/a99101292026_stla.htm",
+      "nb_caracteres": 1240,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-01-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000005/a99101132026_stla.htm",
+      "nb_caracteres": 2304,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000089/a99112012025_stla.htm",
+      "nb_caracteres": 1551,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000087/stellantisnvq32025pressrel.htm",
+      "nb_caracteres": 24858,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000081/a99110142025_stla.htm",
+      "nb_caracteres": 10880,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000079/a99110102025_stla.htm",
+      "nb_caracteres": 8475,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000077/a99110082025_stla.htm",
+      "nb_caracteres": 3846,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000077/a99210082025_stla.htm",
+      "nb_caracteres": 2475,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000077/a99310092025_stla.htm",
+      "nb_caracteres": 1711,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000075/a99109292025_stla.htm",
+      "nb_caracteres": 8115,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000071/a99109042025.htm",
+      "nb_caracteres": 1508,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000061/stellantisnv20250630supple.htm",
+      "nb_caracteres": 8328,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm",
+      "nb_caracteres": 186767,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
+      "nb_caracteres": 35706,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000050/a99107212025_stla.htm",
+      "nb_caracteres": 1256,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000050/a99207212025_stla.htm",
+      "nb_caracteres": 13820,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000048/a99107162025_stla.htm",
+      "nb_caracteres": 2982,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000046/a99107022025_stla.htm",
+      "nb_caracteres": 1662,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000044/a99106232025_stla.htm",
+      "nb_caracteres": 4822,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99106062025_stla.htm",
+      "nb_caracteres": 2823,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99206062025_stla.htm",
+      "nb_caracteres": 10458,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99306062025_stla.htm",
+      "nb_caracteres": 6524,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99406062025_stla.htm",
+      "nb_caracteres": 76,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99506062025_stla.htm",
+      "nb_caracteres": 1258,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000042/a99606062025_stla.htm",
+      "nb_caracteres": 53,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000034/a99105282025_stla.htm",
+      "nb_caracteres": 5638,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000032/a99105212025_stla.htm",
+      "nb_caracteres": 1571,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000030/stellantisnvq12025pressrel.htm",
+      "nb_caracteres": 20219,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000027/a99104172025_stla.htm",
+      "nb_caracteres": 1728,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000023/a99104152025_stla.htm",
+      "nb_caracteres": 2429,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000021/a991041120215_stla.htm",
+      "nb_caracteres": 8940,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000019/a99103112025_stla.htm",
+      "nb_caracteres": 1793,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a991003052024_stla.htm",
+      "nb_caracteres": 1249,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99103052025_stla.htm",
+      "nb_caracteres": 3488,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a991103052025_stla.htm",
+      "nb_caracteres": 58,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99203052025_stla.htm",
+      "nb_caracteres": 13314,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99303052025_stla.htm",
+      "nb_caracteres": 31854,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99403052024_stla.htm",
+      "nb_caracteres": 74,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99503052025_stla.htm",
+      "nb_caracteres": 83,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99603052025_stla.htm",
+      "nb_caracteres": 2732,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99703052025_stla.htm",
+      "nb_caracteres": 26057,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a99803052025_stla.htm",
+      "nb_caracteres": 70624,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000015/stellantisnv20241231supple.htm",
+      "nb_caracteres": 7444,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "nb_caracteres": 42609,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000006/a99102052025_stla.htm",
+      "nb_caracteres": 1944,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000004/a99102032025_stla.htm",
+      "nb_caracteres": 3483,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000002/a99101162025_stla.htm",
+      "nb_caracteres": 9616,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-12-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000159/a99112232024_stla.htm",
+      "nb_caracteres": 2554,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000151/a99112022024_stla.htm",
+      "nb_caracteres": 2969,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000151/a99212022024_stla.htm",
+      "nb_caracteres": 3051,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-11-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000149/a99111212024_stla.htm",
+      "nb_caracteres": 1800,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000147/stellantisnvq32024pressrel.htm",
+      "nb_caracteres": 24958,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000144/a99110162024_stla.htm",
+      "nb_caracteres": 8640,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000140/a99110112024_stla.htm",
+      "nb_caracteres": 1939,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000140/a99210112024_stla.htm",
+      "nb_caracteres": 4862,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000134/a99110032024_stla.htm",
+      "nb_caracteres": 7671,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a99109302024_stla.htm",
+      "nb_caracteres": 7675,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a99209302024_stla.htm",
+      "nb_caracteres": 7788,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000130/a99109232024_stla.htm",
+      "nb_caracteres": 1827,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000130/a99209232024_stla.htm",
+      "nb_caracteres": 7671,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000128/a99109132024_stla.htm",
+      "nb_caracteres": 8071,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000126/a99109062024_stla.htm",
+      "nb_caracteres": 7964,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000123/a99108302024_stla.htm",
+      "nb_caracteres": 7746,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000121/a99108232024_stla.htm",
+      "nb_caracteres": 7749,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000119/a99108162024_stla.htm",
+      "nb_caracteres": 7747,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000117/a99108092024_stla.htm",
+      "nb_caracteres": 7938,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000112/a99108012024_stla.htm",
+      "nb_caracteres": 8422,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000110/stellantisnv20240630supple.htm",
+      "nb_caracteres": 7877,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000106/stellantisnv20240630semi-a.htm",
+      "nb_caracteres": 176469,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000103/stellantisnvh12024pressrel.htm",
+      "nb_caracteres": 32395,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000094/a99107052024_stla.htm",
+      "nb_caracteres": 1881,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000092/a99106282024_stla.htm",
+      "nb_caracteres": 7898,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000089/a99106212024_stla.htm",
+      "nb_caracteres": 8451,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000087/a99106142024_stla.htm",
+      "nb_caracteres": 7548,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99106132024_stla.htm",
+      "nb_caracteres": 8180,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99206132024_stla.htm",
+      "nb_caracteres": 12856,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000083/a99106072024_stla.htm",
+      "nb_caracteres": 7495,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000081/a99105312024_stla.htm",
+      "nb_caracteres": 7571,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000076/a99105232024-2_stla.htm",
+      "nb_caracteres": 2064,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000074/a99105232024_stla.htm",
+      "nb_caracteres": 8415,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000072/a99105212024-2_stla.htm",
+      "nb_caracteres": 1793,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000070/a99105152024_stla.htm",
+      "nb_caracteres": 14675,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000068/a99105012024_stla.htm",
+      "nb_caracteres": 7550,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000066/stellantisnvq12024pressrel.htm",
+      "nb_caracteres": 24332,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000064/a99104262024_stla.htm",
+      "nb_caracteres": 8093,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000061/a99104192024_stla.htm",
+      "nb_caracteres": 7512,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000059/a99104172024_stla.htm",
+      "nb_caracteres": 1926,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000057/a99104162024_stla.htm",
+      "nb_caracteres": 2376,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000055/a99104122024_stla.htm",
+      "nb_caracteres": 7415,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000053/a99104052024_stla.htm",
+      "nb_caracteres": 7527,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000051/a99103292024_stla.htm",
+      "nb_caracteres": 7422,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000049/a99103222024_stla.htm",
+      "nb_caracteres": 7421,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000045/a99103152024_stla.htm",
+      "nb_caracteres": 7424,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000033/a99103082024_stla.htm",
+      "nb_caracteres": 6912,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99103052024_stla.htm",
+      "nb_caracteres": 1678,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99203052024_stla.htm",
+      "nb_caracteres": 12414,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99303052024_stla.htm",
+      "nb_caracteres": 20240,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99403052024_stla.htm",
+      "nb_caracteres": 77,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99503052024_stla.htm",
+      "nb_caracteres": 2163,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99603052024_stla.htm",
+      "nb_caracteres": 1333,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000031/a99703052024_stla.htm",
+      "nb_caracteres": 53,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000028/a99103012024_stla.htm",
+      "nb_caracteres": 6887,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000026/a99102282024_stla.htm",
+      "nb_caracteres": 8397,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000024/stellantisnv20231231supple.htm",
+      "nb_caracteres": 8512,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000015/a99102152024_stla.htm",
+      "nb_caracteres": 7794,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "nb_caracteres": 48032,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000008/a99101312024_stla.htm",
+      "nb_caracteres": 2414,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000006/a99101182024_stla.htm",
+      "nb_caracteres": 1928,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000004/a99101162024_stla.htm",
+      "nb_caracteres": 2537,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d134-c2",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "metrique": "croissance",
+      "extrait": "• Target Net revenue growth, from €154 billion in 2025 to €175 billion by 2028 and €190 billion by 2030;",
+      "contexte_regles": "• Target Net revenue growth, from €154 billion in 2025 to €175 billion by 2028 and €190 billion by 2030;",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 175,
+        "valeur_max": 175,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Target Net revenue growth, from €154 billion in 2025 to €175 billion by 2028 and €190 billion by 2030;",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 47733
+    },
+    {
+      "id": "d134-c4",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "metrique": "marge",
+      "extrait": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "contexte_regles": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028
+      },
+      "groupe": 2,
+      "duree_ms": 14569
+    },
+    {
+      "id": "d134-c5",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "metrique": "marge",
+      "extrait": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "contexte_regles": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028
+      },
+      "groupe": 2,
+      "duree_ms": 14568
+    },
+    {
+      "id": "d139-c1",
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "metrique": "croissance",
+      "extrait": "AMSTERDAM, May 21, 2026 – Stellantis today unveils FaSTLAne 2030, its €60 billion, five-year strategic plan to accelerate growth and profit.",
+      "contexte_regles": "AMSTERDAM, May 21, 2026 – Stellantis today unveils FaSTLAne 2030, its €60 billion, five-year strategic plan to accelerate growth and profit.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 60,
+        "valeur_max": 60,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "AMSTERDAM, May 21, 2026 – Stellantis today unveils FaSTLAne 2030, its €60 billion, five-year strategic plan to accelerate growth and profit.",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 19167
+    },
+    {
+      "id": "d269-c1",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+      "contexte_regles": "Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 21,
+        "valeur_max": 21,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "AMSTERDAM, February 15, 2024 - Stellantis N.V. today reported record full year 2023 results. Net revenues grew 6% y-o-y to €189.5 billion, Net profit rose 11% to €18.6 billion, and Industrial free cash flows increased 19% y-o-y to €12.9 billion. Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 19673
+    },
+    {
+      "id": "d269-c2",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+      "contexte_regles": "Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 27,
+        "valeur_max": 27,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "AMSTERDAM, February 15, 2024 - Stellantis N.V. today reported record full year 2023 results. Net revenues grew 6% y-o-y to €189.5 billion, Net profit rose 11% to €18.6 billion, and Industrial free cash flows increased 19% y-o-y to €12.9 billion. Global BEV sales are up 21% y-o-y and LEV sales up are 27% y-o-y, with PHEVs in the U.S. at #1 (3) and #2 for LEVs in the U.S. (3) Results are in line with Dare Forward 2030 objectives and are supported by the following concrete actions:",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 19673
+    },
+    {
+      "id": "d134-c8",
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Full year 2026 capital expenditures and research and development estimated at 6.5 to 7 percent of Net revenues, consistent with FaSTLAne 2030 investment plan for this year",
+      "contexte_regles": "• Full year 2026 capital expenditures and research and development estimated at 6.5 to 7 percent of Net revenues, consistent with FaSTLAne 2030 investment plan for this year",
+      "score": 8,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif dans le titre +1"
+      ],
+      "valeurs": {
+        "valeur_min": 6.5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Full year 2026 capital expenditures and research and development estimated at 6.5 to 7 percent of Net revenues, consistent with FaSTLAne 2030 investment plan for this year",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 18520
+    },
+    {
+      "id": "d140-c3",
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "croissance",
+      "extrait": "• Revenue growth, from €154 billion in 2025 to €190 billion by 2030;",
+      "contexte_regles": "• Revenue growth, from €154 billion in 2025 to €190 billion by 2030;",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 190,
+        "valeur_max": 190,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Revenue growth, from €154 billion in 2025 to €190 billion by 2030;",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 17851
+    },
+    {
+      "id": "d140-c4",
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "marge",
+      "extrait": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
+      "contexte_regles": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 17142
+    },
+    {
+      "id": "d140-c5",
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "fcf",
+      "extrait": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
+      "contexte_regles": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "fcf",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 17044
+    },
+    {
+      "id": "d167-c1",
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000087/stellantisnvq32025pressrel.htm",
+      "metrique": "croissance",
+      "extrait": "We are also taking decisive actions to align Stellantis’ resources, programs and plans to support long-term, profitable growth, including our recently announced $13 billion investment in the U.S.\"",
+      "contexte_regles": "We are also taking decisive actions to align Stellantis’ resources, programs and plans to support long-term, profitable growth, including our recently announced $13 billion investment in the U.S.\"",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 13,
+        "valeur_max": 13,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "\"As we continue to implement important strategic changes in order to provide our customers with greater freedom of choice, we have seen positive sequential progress and solid year-over-year performance in Q3, marked by the return of top-line growth. This is encouraging and we are continuing to build on these gains. We are also taking decisive actions to align Stellantis’ resources, programs and plans to support long-term, profitable growth, including our recently announced $13 billion investment in the U.S.\"",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 21642
+    },
+    {
+      "id": "d134-c11",
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "metrique": "reduction_couts",
+      "extrait": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives.",
+      "contexte_regles": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 19220
+    },
+    {
+      "id": "d239-c2",
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99206132024_stla.htm",
+      "metrique": "marge",
+      "extrait": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point",
+      "contexte_regles": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": null,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "across the cycle"
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": null,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "across the cycle"
+      },
+      "avant": {
+        "valeur_min": null,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null
+      },
+      "groupe": null,
+      "duree_ms": 15196,
+      "remplace_par": "2026-07-30, d134-c4",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-07-30, d134-c4)"
+    },
+    {
+      "id": "d29-c1",
+      "rang": 18,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "percent electric vehicles (“EV”) sales in Europe and 50 percent in the United States by 2030 .",
+      "contexte_regles": "In 2022, Stellantis introduced its Dare Forward strategic plan, establishing long-term electrification targets of 100 percent electric vehicles (“EV”) sales in Europe and 50 percent in the United States by 2030 .",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "percent electric vehicles (“EV”) sales in Europe and 50 percent in the United States by 2030 . Following the",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 17252
+    },
+    {
+      "id": "d29-c3",
+      "rang": 19,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      "metrique": "croissance",
+      "extrait": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1.9,
+        "valeur_max": 2.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2026"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the\n\ntime period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 1.9,
+        "valeur_max": 2.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 31423
+    },
+    {
+      "id": "d176-c1",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm",
+      "metrique": "marge",
+      "extrait": "However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying…",
+      "contexte_regles": "However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying value.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": null,
+        "valeur_max": 2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "rejete",
+      "raison": "non_verifie",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The Maserati operating segment’s recoverable amount was marginally in excess of the carrying amount and no impairment was recorded. However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying value. The normalized terminal period assumptions consider a profit margin of 10 percent. The discount rate used has been determined consistently with the methodology disclosed in the Consolidated Financial Statements at December 31, 2024, reflecting current market conditions and the specific risks associated with the operating segment. The assumptions used are considered reasonable and represent the best estimate of expected conditions in the operating segment.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=-2",
+              "valeur_max=-2"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 25353
+    },
+    {
+      "id": "d59-c4",
+      "rang": 21,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "metrique": "croissance",
+      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
+      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1.9,
+        "valeur_max": 2.1,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 1.9,
+        "valeur_max": 2.1,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 15971,
+      "remplace_par": "2026-02-26, d29-c3",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-02-26, d29-c3)"
+    },
+    {
+      "id": "d110-c3",
+      "rang": 22,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "metrique": "croissance",
+      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+      "contexte_regles": "◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2,
+        "valeur_max": 2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2024"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond\n\nthe time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 2,
+        "valeur_max": 2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 28000,
+      "remplace_par": "2026-02-26, d29-c3",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-02-26, d29-c3)"
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 60,
+        "valeur_max": 60,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 6.5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 8,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "requires that ZEV sales increase to 100 percent of new vehicle sales by the 2035 model year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "increase to 100 percent of new vehicle sales by the 2035 model year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "European LEV sales mix at 15%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• European LEV sales mix < 9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "distributions",
+      "extrait": "Milestones and €4,293,090 of expense relating to the Shareholder Return Incentive."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "ACC II requires that ZEV sales increase to 100 percent of new vehicle sales by the 2035"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "European LEV sales mix at 15%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "In addition, the Company has contingent capital commitments amounting to €82 million, which become payable in June 2027 and June 2028 upon sales targets being achieved for the all-new Peugeot and Jeep-branded vehicles produced by DSAT and DPCA."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In addition, the Company has contingent capital commitments of €82 million, payable upon sales targets being achieved for the all-new Peugeot and Jeep-branded vehicles produced by DSAT and DPCA as disclosed in Note 18, Guarantees granted, commitments and contingent liabilities ."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenue | Mid-single digit percent increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Net revenue | Mid-single digit percent increase // Adjusted operating income margin | Low-single digit percent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000092/stellantisnvq32026interimr.htm",
+      "raison": "échu",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Full year capital expenditures and research and development expenditures estimated to represent approximately 6.5 percent of Net revenues, consistent with 2026 investment plan under FaSTLAne 2030"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "chiffre_affaires",
+      "extrait": "In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "chiffre_affaires",
+      "extrait": "In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "chiffre_affaires",
+      "extrait": "In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "chiffre_affaires",
+      "extrait": "In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Full-year capital expenditures and R&D spending estimated at 6.5% of Net revenues; consistent with the FaSTLAne 2030 investment plan for this year"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenues: Mid-Single Digit % Increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "AOI margin % (2) : Low-Single Digit %"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Industrial free cash flows (3) : Improved Y-o-Y (incl. ∼€1.6B in cash payments related to H2 '25 charges)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "S | Net revenues | 37,611 | 37,206 | +1% | 119,225 | 111,467 | +7% // Net profit/(loss) | (453) | (4,532) | +90% | 217 | (6,788) | n.m."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "S | Net revenues | 37,611 | 37,206 | +1% | 119,225 | 111,467 | +7% // Diluted EPS | (0.18) | (1.57) | +89% | 0.02 | (2.35) | n.m."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "588 | 534 | +54 // Net revenues | 15,586 | 16,087 | (3)% | Net revenues | 14,062 | 13,631 | +3%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "588 | 534 | +54 // AOI margin | 0.4% | (3.0)% | +340 | bps | AOI margin | (2.2)% | 1.2% | (340) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "588 | 534 | +54 // AOI margin | 0.4% | (3.0)% | +340 | bps | AOI margin | (2.2)% | 1.2% | (340) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €539 million, driven by positive net pricing and industrial cost savings, including VCP, partially offset by lower volumes"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "75 | 95 | (20) | Net revenues | 4,120 | 3,989 | +3% // AOI margin | 14.6% | 13.2% | +140 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "75 | 95 | (20) | Net revenues | 4,120 | 3,989 | +3% // AOI margin | 14.6% | 13.2% | +140 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €2 million, primarily due to favorable foreign exchange effects, partially offset by unfavorable mix and negative net pricing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "15 | 16 | (1) // AOI margin | 4.0% | (0.8)% | +480 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €22 million, primarily driven by industrial cost savings, partially offset by negative mix"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €42.7 billion, representing 26% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €42.7 billion, representing 26% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €42.7 billion, representing 26% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "1,987 | 1,825 | +162 // Net revenues | 49,893 | 44,390 | 12% | Net revenues | 44,863 | 44,188 | 2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "1,987 | 1,825 | +162 // Net revenues | 49,893 | 44,390 | 12% | Net revenues | 44,863 | 44,188 | 2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "marche",
+      "metrique": "croissance",
+      "extrait": "• South America: Targeted revenue growth of 10 percent and an AOI margin of 8–10 percent, supported by continued leadership in core markets, new pickup launches, and expansion in the region."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "marche",
+      "metrique": "marge",
+      "extrait": "• South America: Targeted revenue growth of 10 percent and an AOI margin of 8–10 percent, supported by continued leadership in core markets, new pickup launches, and expansion in the region."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "• Target Net revenue growth, from €154 billion in 2025 to €175 billion by 2028 and €190 billion by 2030;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "• Target Net revenue growth, from €154 billion in 2025 to €175 billion by 2028 and €190 billion by 2030;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "métrique non liée",
+      "metrique": "fcf",
+      "extrait": "• Positive Industrial free cashflows expected by 2027, increasing to €3 billion by 2028 and increasing to €6 billion by 2030; and"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "métrique non liée",
+      "metrique": "fcf",
+      "extrait": "• Positive Industrial free cashflows expected by 2027, increasing to €3 billion by 2028 and increasing to €6 billion by 2030; and"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenue | Mid-single digit percent increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Net revenue | Mid-single digit percent increase // Adjusted operating income margin | Low-single digit percent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• Enlarged Europe: Targeted revenue growth of 15 percent and an AOI margin of 3–5 percent, supported by portfolio refocusing, bringing greater differentiation to brands and expanding coverage with new C‑segment launches, competitive BEV offerings with STLA One platform and E-car, and higher capacity utilization."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• Enlarged Europe: Targeted revenue growth of 15 percent and an AOI margin of 3–5 percent, supported by portfolio refocusing, bringing greater differentiation to brands and expanding coverage with new C‑segment launches, competitive BEV offerings with STLA One platform and E-car, and higher capacity utilization."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• Asia Pacific: Targeted revenue growth of 100 percent and an AOI margin of 4–6 percent, leveraging strategic partnerships to enable asset-light growth locally and to export products to support other regions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• Asia Pacific: Targeted revenue growth of 100 percent and an AOI margin of 4–6 percent, leveraging strategic partnerships to enable asset-light growth locally and to export products to support other regions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "resultat_net",
+      "extrait": "Net profit improved to €0.3 billion in Q2 2026, reflecting higher volumes and a gradual improvement in operating performance."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "The region retained its No. 2 position in passenger car and LCV sales and gained leadership in LCVs, with a 24.7% market share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenues: Mid-Single Digit % Increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "AOI margin % (2) : Low-Single Digit %"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Industrial free cash flows (3) : Improved Y-o-Y (incl. ~€2B in cash payments related to H2 '25 charges)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "762 | 723 | +39 // Net revenues | 18,193 | 13,834 | 32% | Net revenues | 16,426 | 16,387 | 0.2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "762 | 723 | +39 // Net revenues | 18,193 | 13,834 | 32% | Net revenues | 16,426 | 16,387 | 0.2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "762 | 723 | +39 // AOI margin | 1.6% | (3.2)% | +480 | bps | AOI margin | (0.6)% | (2.2)% | +160 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €0.7 billion driven by higher volumes, operational performance improvements, and reduction of regulatory expenses, partially offset by raw material inflation and higher recall campaign costs"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "121 | 125 | (4) | Net revenues | 4,338 | 4,092 | 6% // AOI margin | 12.8% | 14.7% | (190) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "121 | 125 | (4) | Net revenues | 4,338 | 4,092 | 6% // AOI margin | 12.8% | 14.7% | (190) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "16 | 16 | — // AOI margin | 5.4% | 3.8% | +160 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "16 | 16 | — // AOI margin | 5.4% | 3.8% | +160 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income improved by €7 million, primarily driven by improved industrial costs, positive net pricing and favorable mix, partially offset by unfavorable foreign exchange effects mainly from the Japanese Yen and the Indian Rupee"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €44.1 billion, representing 27% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €44.1 billion, representing 27% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) closed at €44.1 billion, representing 27% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "1,399 | 1,291 | +108 // Net revenues | 34,307 | 28,303 | 21% | Net revenues | 30,801 | 30,557 | 1%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "1,399 | 1,291 | +108 // Net revenues | 34,307 | 28,303 | 21% | Net revenues | 30,801 | 30,557 | 1%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "232 | 225 | +7 // Net revenues | 4,953 | 4,962 | (0.2)% | Net revenues | 7,961 | 7,771 | 2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "232 | 225 | +7 // AOI margin | 12.3% | 15.5% | (320) | bps | AOI margin | 10.0% | 15.3% | (530) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• In North America , the Company targets 25% revenue growth, and an AOI margin of 8-10% focusing on:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• In North America , the Company targets 25% revenue growth, and an AOI margin of 8-10% focusing on:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• In Enlarged Europe , the Company targets 15% revenue growth and a 3-5% AOI margin through:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• In Enlarged Europe , the Company targets 15% revenue growth and a 3-5% AOI margin through:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• In South America , the Company targets 10% revenue growth and an AOI margin of 8-10% by building on its leadership in Brazil and Argentina, launching a pickup offensive, as well as growing in other countries in the region."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99205222026_stla.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• In Asia Pacific , the Company targets an AOI margin of 4-6%, leveraging strategic partnerships to enable asset-light growth locally and to export products to support other regions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "raison": "marche",
+      "metrique": "croissance",
+      "extrait": "The business has upside growth potential, targeting a contribution of more than €1.5 billion of AOI in 2030, with a mid-term return on equity in line with industry benchmarks."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "• Revenue growth, from €154 billion in 2025 to €190 billion by 2030;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000041/stellantisnv20260331interi.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenue | Mid-single digit percent increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000041/stellantisnv20260331interi.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Net revenue | Mid-single digit percent increase // Adjusted operating income margin | Low-single digit percent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "Middle East & Africa: Sales remained stable despite a declining industry trend, down 4% year-over-year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "trimestriel",
+      "metrique": "chiffre_affaires",
+      "extrait": "Notably, India delivered a 71% sales increase during the quarter, fueled by Citroën’s refreshed line-up."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "Net profit improved to €0.4 billion, primarily reflecting volume growth and stronger operating performance."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net revenues: Mid-Single Digit % Increase"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "AOI margin (2) : Low-Single Digit %"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Industrial free cash flows (3) : Improved Y-o-Y (incl. ~€2B in cash payments related to H2 '25 charges)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €805 million, returning to positive territory at €263 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) improved by €805 million, returning to positive territory at €263 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) ended at €44.1 billion, representing 28% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) ended at €44.1 billion, representing 28% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000039/stellantisnvq12026pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Industrial available liquidity (4) ended at €44.1 billion, representing 28% of trailing 12-month Net revenues and remaining within the Company's targeted 25-30% liquidity range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company expects to see a mid-single-digit percent increase in Net revenues, a low-single-digit AOI margin, and improved Industrial free cash flow generation year over year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company expects to see a mid-single-digit percent increase in Net revenues, a low-single-digit AOI margin, and improved Industrial free cash flow generation year over year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "AOI margin (3) : Low-Single Digit %"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,490 | 2,576 | (86) // AOI margin | (3.1)% | 4.2% | (730) | bps | AOI margin | (1.1)% | 4.1% | (520) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,490 | 2,576 | (86) // AOI margin | (3.1)% | 4.2% | (730) | bps | AOI margin | (1.1)% | 4.1% | (520) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Net revenues down 2%, due to pricing pressures and reduced volumes, partially offset by positive powertrain and trim mix"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) down €3 billion, driven by unfavorable pricing and mix, lower volumes, and higher industrial costs related to warranty and LCV compliance provisions, partially mitigated by improved purchasing and manufacturing performance"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "453 | 423 | +30 | Net revenues | 16,197 | 15,863 | +334 // AOI margin | 14.7% | 18.8% | (410) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "453 | 423 | +30 | Net revenues | 16,197 | 15,863 | +334 // AOI margin | 14.7% | 18.8% | (410) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Net revenues down 4%, primarily due to negative foreign exchange translation effects, mainly from Turkish Lira, partially offset by strong increases in net pricing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income/(loss) down €309 million, driven by Brazilian Real devaluation impact on industrial costs and Argentine Peso devaluation impact on price in Argentina, partially offset by better volume/mix and a benefit from recognition of Brazilian indirect tax credits"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/stellantisnvfy2025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "61 | 61 | — | Net revenues | 726 | 1,040 | (314) // AOI margin | 4.0% | (2.9)% | +690 | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a99102062026_stla.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "▪ $13 billion of investment over the next 4 years to drive growth in the U.S."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a99302062026_stla.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "• More than $5 billion CAD invested in NextStar Energy to date, reinforcing long-term growth, innovation, and commitment to high-quality Canadian jobs at Canada’s first and only commercial-scale battery manufacturing facility."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
+      "raison": "remuneration",
+      "metrique": "ebit",
+      "extrait": "• Adjusted operating income down 100%, due to higher sales incentives, lower volumes and unfavorable mix, partially offset by reduced sales of vehicles with a buyback commitment"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Total industrial available liquidity at June 30, 2025 was €47.2 billion, above targeted ratio to Net Revenues"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company expects to see increased Net revenues, low-single digit AOI (2) profitability, and improved Industrial FCF (3) results in H2 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000030/stellantisnvq12025pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• In the U.S., stabilization of retail share with a >10% y-o-y retail sales increase in the Jeep® Grand Cherokee and Compass, as well as the Ram 1500 and 2500."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "marche",
+      "metrique": "croissance",
+      "extrait": "• 2025 financial guidance of \"Positive\" Net Revenue Growth, \"Mid-Single Digits\" AOI margin and \"Positive\" industrial free cash flows, reflecting both the early stage of the commercial recovery as well as elevated industry uncertainties"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,576 | 2,814 | (238) // AOI margin | 4.2% | 15.4% | (1,120) | bps | AOI margin | 4.1% | 9.8% | (570) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,576 | 2,814 | (238) // AOI margin | 4.2% | 15.4% | (1,120) | bps | AOI margin | 4.1% | 9.8% | (570) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,576 | 2,814 | (238) // AOI margin | 4.2% | 15.4% | (1,120) | bps | AOI margin | 4.1% | 9.8% | (570) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "2,576 | 2,814 | (238) // AOI margin | 4.2% | 15.4% | (1,120) | bps | AOI margin | 4.1% | 9.8% | (570) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Net revenues down 27%,primarily due to lower volumes from discontinued models of Dodge Charger and Challenger, Chrysler 300, and Jeep® Cherokee and Renegade"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "423 | 443 | (20) | Net revenues | 15,863 | 16,058 | (195) // AOI margin | 18.8% | 23.7% | (490) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "423 | 443 | (20) | Net revenues | 15,863 | 16,058 | (195) // AOI margin | 18.8% | 23.7% | (490) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Net revenues down 4%, primarily due to negative FX translation effects, mainly from Turkish Lira, partially offset by strong increases in net pricing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "61 | 102 | (41) | Net revenues | 1,040 | 2,335 | (1,295) // AOI margin | (2.9)% | 14.2% | (1,710) | bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a99209302024_stla.htm",
+      "raison": "valeur de départ / ancien objectif",
+      "metrique": "fcf",
+      "extrait": "• Industrial free cash flow – Expected to range from -€5 billion to -€10 billion, from prior “Positive”."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a99209302024_stla.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "• Industrial free cash flow – Expected to range from -€5 billion to -€10 billion, from prior “Positive”."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000132/a99209302024_stla.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• Adjusted operating income (“AOI”) margin – Expected to be between 5.5 - 7.0% for the FY 2024 period, down from prior “double digit”."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000106/stellantisnv20240630semi-a.htm",
+      "raison": "métrique non liée",
+      "metrique": "marge",
+      "extrait": "Ability to deliver double-digit margins across the period covered by the Dare Forward 2030 Strategic Plan, with less than 50 percent break-even point"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000106/stellantisnv20240630semi-a.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "▪ setting target liquidity levels of 25-30 percent of revenues for the medium-term, shifting focus to capital efficiency and supporting strong shareholder returns"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000103/stellantisnvh12024pressrel.htm",
+      "raison": "échu",
+      "metrique": "croissance",
+      "extrait": "• Stellantis’ electrified dual-clutch transmission (eDCT) tech has been popular in Europe, helping lead to a 53% sales growth year-over-year in EU30 hybrid vehicle sales."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000103/stellantisnvh12024pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "• Industrial free cash flows (3) near zero (-€0.4 billion), impacted by lower AOI (1) , as well as negative working capital development and higher investment spend, both expected to evolve favorably in the second half, supporting positive full-year Industrial free cash flow"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99106132024_stla.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Setting target liquidity levels of 25-30% of revenues for the medium-term, shifting focus to capital efficiency and supporting strong shareholder returns."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99106132024_stla.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• H1 outlook of 10-11% AOI margin, with industrial free cash flows visibly below the prior year period."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99206132024_stla.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Setting target liquidity levels of 25-30% of revenues for the mid-term, shifting focus to capital efficiency and supporting strong shareholder returns."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99206132024_stla.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• H1 outlook of 10-11% AOI margin, with industrial free cash flows visibly below the prior year period."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000066/stellantisnvq12024pressrel.htm",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "In EU30 BEV sales, Pro One also takes the top spot with 33% market share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000066/stellantisnvq12024pressrel.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Global BEV sales were up 8% and North America PHEV sales were up 79% year-over-year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000066/stellantisnvq12024pressrel.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Global BEV sales were up 8% and North America PHEV sales were up 79% year-over-year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "Stellantis delivered continued growth outside Enlarged Europe and North America with the \"third engine\" (5) delivering a 13% increase in Net revenues."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "In China, Stellantis invested €1.4 billion in Leapmotor, a pure play NEV OEM, and now holds approximately 21 % equity, giving Stellantis a leading role in supporting their promising growth in China as well as global expansion opportunities through the new Leapmotor International joint venture managed by Stellantis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "In China, Stellantis invested €1.4 billion in Leapmotor, a pure play NEV OEM, and now holds approximately 21 % equity, giving Stellantis a leading role in supporting their promising growth in China as well as global expansion opportunities through the new Leapmotor International joint venture managed by Stellantis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Embracing a circular consumption model, the Company opened its first Circular Economy Hub in Italy, creating a center of excellence aimed at industrializing the recovery and sustainable reuse of materials, and the business realized 18% year-over-year sales growth."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "d239-c2",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-07-30, d134-c4",
+      "metrique": "marge",
+      "extrait": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point"
+    },
+    {
+      "id": "d59-c4",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-02-26, d29-c3",
+      "metrique": "croissance",
+      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent ."
+    },
+    {
+      "id": "d110-c3",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-02-26, d29-c3",
+      "metrique": "croissance",
+      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent"
+    }
+  ],
+  "stats": {
+    "documents_lus": 272,
+    "candidats_trouves": 22,
+    "candidats_envoyes": 18,
+    "candidats_exclus": 136
+  },
+  "notes": [
+    "3 objectif(s) remplacé(s) par une version plus récente."
+  ],
+  "interruption": null,
+  "duree_ms": 565412
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "symbole": "MMM",
+  "genere_le": "2026-12-17T21:24:06Z",
+  "objectifs": [
+    {
+      "metrique": "marge_operationnelle",
+      "valeur_min": 25,
+      "valeur_max": 25,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000019/a22625-8xkexhibit.htm"
+      },
+      "extrait": "• Operating margin of ~25% by 2027."
+    }
+  ]
+}

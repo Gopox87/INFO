@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "symbole": "RACE",
+  "genere_le": "2026-12-17T21:25:37Z",
+  "objectifs": [
+    {
+      "metrique": "ebitda",
+      "valeur_min": 3.6,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%."
+    },
+    {
+      "metrique": "marge_ebitda",
+      "valeur_min": 40,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%."
+    },
+    {
+      "metrique": "fcf",
+      "valeur_min": 8,
+      "valeur_max": 8,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes."
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 4.7,
+      "valeur_max": 4.7,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes."
+    },
+    {
+      "metrique": "ebit",
+      "valeur_min": 2.75,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%, driven by the strong product mix, including limited-edition models, the enriched product range as well as personalizations."
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": 30,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%, driven by the strong product mix, including limited-edition models, the enriched product range as well as personalizations."
+    }
+  ]
+}

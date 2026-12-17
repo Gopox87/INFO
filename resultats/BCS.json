@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "symbole": "BCS",
+  "genere_le": "2026-12-17T21:28:16Z",
+  "objectifs": [
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 2,
+      "valeur_max": 2,
+      "unite": "Md",
+      "devise": "GBP",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426009079/a9532z.htm"
+      },
+      "extrait": "Cost target includes total gross efficiency savings of greater than £2bn in 2026-2028"
+    },
+    {
+      "metrique": "roe",
+      "valeur_min": 14.8,
+      "valeur_max": 14.8,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/a0595o.htm"
+      },
+      "extrait": "Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets"
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 15,
+      "valeur_max": 15,
+      "unite": "M",
+      "devise": "GBP",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426001080/a3262s.htm"
+      },
+      "extrait": "Our aim is to secure sustainably higher returns through to 2028 and beyond, delivering Group RoTE of greater than 14% in 2028 and greater than £15bn of capital distributions to shareholders between 2026 and 2028.\""
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426009079/a9532z.htm"
+      },
+      "extrait": "Income: greater than 5% compound annual growth rate (CAGR) 2025-2028"
+    }
+  ]
+}
