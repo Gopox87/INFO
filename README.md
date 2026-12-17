@@ -15,6 +15,7 @@ des documents officiels des registres (SEC EDGAR, ESEF via filings.xbrl.org), av
 | Fichier | Rôle |
 |---|---|
 | `src/registres.js` | Récupération SEC (submissions, 8-K/6-K/10-K/20-F, exhibits ex-99) et ESEF ; HTML/PDF -> texte (PDF via `unpdf`). `fetch` injectable, délai >= 150 ms entre requêtes SEC, liens retenus uniquement `https://www.sec.gov/` ou `https://filings.xbrl.org/`. |
+| `src/pipeline.js` (pré-tri) | Tous les documents sont lus et passés à l'extracteur sans IA ; seuls les 40 meilleurs candidats de l'entreprise (long terme, document Investor Day/strategy, score, date) vont au juge ; puis cohérence métrique/unité et dédoublonnage par date (version la plus récente). |
 | `src/extracteur.js` | Extracteur B : blocs (titres, paragraphes, lignes de tableau), candidats, scores, zone de contexte. **Compatible Node 18 sans ICU.** |
 | `src/nombres.js` | Normaliseur de nombres (`€44–60bn`, `1.234,56`, `mid-30s`, `>35%`…). **Compatible Node 18 sans ICU.** |
 | `src/elargissement.js` | Élargissement progressif du contexte (4 étapes max, borné par la section), puis « chercher ailleurs » (5 zones max), sinon « incertain ». |

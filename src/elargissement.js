@@ -11,7 +11,7 @@
 // Règle anti-boucle : « contexte_insuffisant » ne compte JAMAIS comme un rejet.
 // Un rejet exige une raison de la liste fermée RAISONS_REJET.
 
-import { verifierSortie } from './verification.js';
+import { verifierSortie, verifierCoherence } from './verification.js';
 
 export const MAX_ETAPES = 4;
 export const MAX_AILLEURS = 5;
@@ -181,6 +181,15 @@ async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '')
     const verif = verifierSortie(produits, texte);
     trace.verification = verif;
     if (!verif.ok) return { type: 'rejete', raison: 'non_verifie', trace };
+    // Cohérence métrique / unité / devise : une violation est un rejet « autre_metrique » (jamais un élargissement).
+    const coh = verifierCoherence(finales);
+    finales.devise = coh.devise;
+    if (!coh.ok) {
+      trace.verdict = 'rejete';
+      trace.raison = coh.raison;
+      trace.note = 'incohérence métrique/unité : ' + coh.motif;
+      return { type: 'rejete', raison: coh.raison, trace };
+    }
     // Année absente du texte envoyé (ex. année du titre de section non encore incluse) :
     // ce n'est pas une invention de valeur, c'est un contexte insuffisant -> on élargit.
     if (sortie.annee != null) {

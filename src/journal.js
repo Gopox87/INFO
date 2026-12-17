@@ -25,6 +25,8 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     demarre_le: new Date(debut).toISOString(),
     documents: [],
     candidats: [],
+    ecartes: [],
+    stats: null,
     notes: [],
     duree_ms: 0,
   };
@@ -34,13 +36,37 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
       j.notes.push(masquerAdresses(msg));
     },
     documents(liste) {
-      for (const d of liste) j.documents.push({ type: d.type, date: d.date, url: d.url, nb_caracteres: d.texte ? d.texte.length : 0, erreur: d.erreur ? masquerAdresses(d.erreur) : null });
+      for (const d of liste)
+        j.documents.push({
+          type: d.type,
+          date: d.date,
+          url: d.url,
+          nb_caracteres: d.texte ? d.texte.length : d.nb_caracteres || 0,
+          erreur: d.erreur ? masquerAdresses(d.erreur) : null,
+          prioritaire: !!d.prioritaire,
+          tronque: !!d.tronque,
+          nb_candidats: d.nb_candidats || 0,
+        });
+    },
+    /** Candidats non envoyés au juge (pré-tri) : une ligne courte chacun, section repliée dans le .md. */
+    ecartes(liste) {
+      for (const e of liste) j.ecartes.push({ rang: e.rang, document: e.document, metrique: e.metrique, valeurs: e.valeurs, score: e.score, motif: e.motif || null });
+    },
+    /** Compteurs globaux : documents lus, candidats trouvés / envoyés au juge. */
+    stats(o) {
+      j.stats = { ...(j.stats || {}), ...o };
+    },
+    /** Marque un candidat comme remplacé par une version plus récente (dédoublonnage final). */
+    remplace(idJournal, par) {
+      const c = j.candidats.find((x) => x.id === idJournal);
+      if (c) c.remplace_par = par;
     },
     /** Enregistre un candidat et le résultat de sa résolution. */
     candidat(candidat, resolution, extra = {}) {
       const t0 = extra.duree_ms ?? 0;
       j.candidats.push({
-        id: candidat.id,
+        id: extra.id || candidat.id,
+        rang: extra.rang ?? null,
         document: extra.document || null,
         metrique: candidat.metrique,
         extrait: candidat.extrait,
@@ -106,11 +132,20 @@ export function versMarkdown(j) {
     for (const n of j.notes) L.push('- ' + n);
     L.push('');
   }
-  L.push('## Documents trouvés (' + j.documents.length + ')', '');
-  for (const d of j.documents) L.push('- ' + d.type + ' — ' + d.date + ' — ' + d.url + (d.erreur ? ' — ERREUR : ' + d.erreur : ''));
+  if (j.stats) {
+    L.push('Documents lus : ' + j.stats.documents_lus + ' sur ' + j.documents.length + ' — candidats trouvés : ' + j.stats.candidats_trouves + ' — envoyés au juge : ' + j.stats.candidats_envoyes, '');
+  }
+  L.push('## Documents trouvés (tous examinés) (' + j.documents.length + ')', '');
+  for (const d of j.documents)
+    L.push(
+      '- ' + d.type + ' — ' + d.date + ' — ' + d.url +
+        (d.prioritaire ? ' — PRIORITAIRE' : '') + ' — ' + d.nb_candidats + ' candidat(s)' +
+        (d.tronque ? ' — TRONQUÉ (60 premiers Mo seulement)' : '') + (d.erreur ? ' — ERREUR : ' + d.erreur : '')
+    );
   L.push('', '## Candidats (' + j.candidats.length + ')', '');
   for (const c of j.candidats) {
     L.push('### ' + c.id + ' — ' + c.metrique + ' — score ' + c.score, '');
+    if (c.remplace_par) L.push('> remplacé par une version plus récente (' + c.remplace_par + ')', '');
     L.push('Verdict : **' + verdictCandidat(c) + '** — élargissement jusqu’à l’étape ' + c.etape_max + ' — ' + c.duree_ms + ' ms', '');
     L.push('Extrait de l’algorithme :', bloc(c.extrait), '');
     L.push('Valeurs candidates : ' + fmtValeurs(c.valeurs), '');
@@ -133,6 +168,12 @@ export function versMarkdown(j) {
       L.push('');
     }
   }
+  if (j.ecartes && j.ecartes.length) {
+    L.push('<details>', '<summary>Candidats écartés au pré-tri (' + j.ecartes.length + ')</summary>', '');
+    for (const e of j.ecartes)
+      L.push('- ' + (e.motif || 'écarté au pré-tri') + ' (rang ' + e.rang + ') — ' + e.metrique + ' ' + fmtValeurs(e.valeurs) + ' — score ' + e.score);
+    L.push('', '</details>', '');
+  }
   return L.join('\n') + '\n';
 }
 
@@ -144,7 +185,11 @@ export function calculerStatistiques(journaux) {
   const insuffisants = cands.filter((c) => c.etapes.some((e) => e.verdict === 'contexte_insuffisant') || c.ailleurs.some((a) => a.verdict === 'contexte_insuffisant')).length;
   const rejetes = compte('rejete');
   const totalEtapes = cands.reduce((s, c) => s + c.etape_max, 0);
+  const somme = (cle, repli) => journaux.reduce((t, j) => t + (j.stats && j.stats[cle] !== undefined ? j.stats[cle] : repli(j)), 0);
   return {
+    documents_lus: somme('documents_lus', (j) => j.documents.filter((d) => d.nb_caracteres > 0).length),
+    candidats_trouves: somme('candidats_trouves', (j) => j.candidats.length),
+    candidats_envoyes: somme('candidats_envoyes', (j) => j.candidats.length),
     entreprises: journaux.length,
     candidats: n,
     valides: compte('valide'),
@@ -165,6 +210,8 @@ export function ecrireResume(dossier, journaux) {
     '# Résumé des extractions',
     '',
     '- Entreprises traitées : ' + s.entreprises,
+    '- Documents lus : ' + s.documents_lus,
+    '- Candidats trouvés : ' + s.candidats_trouves + ' — envoyés au juge : ' + s.candidats_envoyes,
     '- Candidats examinés : ' + s.candidats,
     '- Validés : ' + s.valides,
     '- Corrigés : ' + s.corriges,

@@ -28,3 +28,35 @@ export function verifierSortie(sortie, contexteTexte) {
   }
   return { ok: manquants.length === 0, raison: manquants.length ? 'non_verifie' : null, manquants };
 }
+
+// ------------------------------------------------- cohérence métrique / unité
+
+const METRIQUES_POURCENTAGE = ['marge_brute', 'marge_ebitda', 'marge_operationnelle', 'marge_nette', 'marge', 'croissance', 'cagr', 'roic'];
+const METRIQUES_MONTANT = ['chiffre_affaires', 'ebitda', 'ebit', 'resultat_net', 'fcf'];
+const ECHELLES = ['Md', 'M', 'k', 'T'];
+
+/**
+ * Contrôle programmatique (après le juge) de la cohérence métrique / unité / devise :
+ * - marge, croissance, TCAC, ROIC : en % ;
+ * - chiffre d'affaires, EBITDA, EBIT, résultat net, FCF : montant (Md/M/k/T) avec devise ;
+ * - BPA : devise par action (pas d'échelle, pas de %) ;
+ * - un pourcentage ne porte jamais de devise (elle est retirée, ce n'est pas une violation).
+ * @returns {{ok:boolean, devise:string|null, motif:string|null, raison:string|null}}
+ *   `devise` = devise à conserver ; `raison` = 'autre_metrique' en cas de violation.
+ */
+export function verifierCoherence({ metrique, unite, devise = null }) {
+  const u = unite || 'aucune';
+  let dev = devise || null;
+  const viol = (motif) => ({ ok: false, devise: dev, motif, raison: 'autre_metrique' });
+  if (u === '%') dev = null;
+  if (METRIQUES_POURCENTAGE.includes(metrique) && u !== '%') return viol(metrique + ' doit être en % (unité reçue : ' + u + ')');
+  if (METRIQUES_MONTANT.includes(metrique)) {
+    if (!ECHELLES.includes(u)) return viol(metrique + ' doit être un montant en Md/M (unité reçue : ' + u + ')');
+    if (!dev) return viol(metrique + ' doit avoir une devise');
+  }
+  if (metrique === 'bpa') {
+    if (u !== 'aucune') return viol('bpa doit être une devise par action (unité reçue : ' + u + ')');
+    if (!dev) return viol('bpa doit avoir une devise');
+  }
+  return { ok: true, devise: dev, motif: null, raison: null };
+}

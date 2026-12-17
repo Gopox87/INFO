@@ -230,11 +230,21 @@ function trouverMotsCles(texte) {
   return trouves;
 }
 
-function metriquePlusProche(motsCles, debutVal, finVal) {
+// Un mot-clé qui SUIT la valeur compte moins (+15) ; s'il est séparé de la valeur par une virgule,
+// « with », « and »… c'est une autre proposition (« …between €44bn and €45bn, with a gross margin… »),
+// il compte encore moins (+30) : la métrique qui précède l'emporte.
+const RE_SEPARATEUR = /[,;:]|(?<![A-Za-z])(?:with|and|while|whereas|but|et|und|avec|mit)(?![A-Za-z])/i;
+
+function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
   let meilleur = null;
   let dmin = Infinity;
   for (const k of motsCles) {
-    const dist = k.fin <= debutVal ? debutVal - k.fin : k.debut - finVal + 15;
+    let dist;
+    if (k.fin <= debutVal) dist = debutVal - k.fin;
+    else {
+      dist = k.debut - finVal + 15;
+      if (RE_SEPARATEUR.test(phrase.slice(finVal, k.debut))) dist += 30;
+    }
     if (dist < dmin) {
       dmin = dist;
       meilleur = k;
@@ -265,7 +275,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   const detail = [];
   let score = 0;
   const mots = trouverMotsCles(phrase);
-  const kw = metriquePlusProche(mots, posVal, finVal);
+  const kw = metriquePlusProche(mots, posVal, finVal, phrase);
   let metrique = kw ? kw.metrique : null;
   if (kw) {
     score += 3;

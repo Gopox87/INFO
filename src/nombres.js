@@ -32,7 +32,13 @@ const VALEUR_SRC =
 
 const RE_VALEUR_G = new RegExp(VALEUR_SRC, 'gi');
 const RE_VALEUR_Y = new RegExp(VALEUR_SRC, 'yi');
-const RE_CONNECTEUR = /\s*(?:-|–|—|‑|‒|à|a|to|bis|and|et|und|y|until|jusqu['’]à)\s*/yi;
+// Connecteurs de fourchette. Les mots sont entourés de bornes (sinon « a » avalerait « and »).
+// Les conjonctions (and, et, und, y) n'introduisent une fourchette que précédées de « between / entre / zwischen ».
+const RE_CONNECTEUR = new RegExp(
+  "\\s*(?:(?<sym>-|–|—|‑|‒)|(?<mot>à|a|to|bis|until|jusqu['’]à)(?![" + L + "])|(?<conj>and|et|und|y)(?![" + L + "]))\\s*",
+  'yi'
+);
+const RE_ENTRE = new RegExp("(?<![" + L + "])(?:between|entre|zwischen)\\s*(?:(?:approx(?:imately|\\.)?|about|around|circa|ca\\.|environ|rund)\\s*)?$", 'i');
 const RE_NUM_G = new RegExp(NUM, 'g');
 
 // Facteurs et unités affichées.
@@ -214,7 +220,9 @@ export function extraireValeurs(texte) {
     if (!v1) continue;
     let v2 = null;
     RE_CONNECTEUR.lastIndex = v1.fin;
-    const c = RE_CONNECTEUR.exec(texte);
+    let c = RE_CONNECTEUR.exec(texte);
+    // « 44 and 45 » : fourchette seulement après « between X and Y » (sinon deux valeurs distinctes)
+    if (c && c.groups.conj && !RE_ENTRE.test(texte.slice(Math.max(0, v1.debut - 30), v1.debut))) c = null;
     if (c) {
       RE_VALEUR_Y.lastIndex = v1.fin + c[0].length;
       const m2 = RE_VALEUR_Y.exec(texte);

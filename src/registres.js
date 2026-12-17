@@ -7,7 +7,9 @@ const RE_API_SEC = /^https:\/\/data\.sec\.gov\/submissions\/CIK\d{10}\.json$/;
 const RE_API_ESEF = /^https:\/\/filings\.xbrl\.org\/api\/filings\?[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]*$/;
 
 export const DELAI_SEC_MS = 150;
-export const TAILLE_MAX_DOC = 15 * 1024 * 1024;
+export const TAILLE_MAX_DOC = 60 * 1024 * 1024;
+/** Fenêtre de recherche SEC : nombre d'années d'historique lues. */
+export const FENETRE_ANS = 3;
 export const UA_DEFAUT = 'BourseLive-INFO/1.0 (recherche publique)';
 export const FORMES_SEC = ['8-K', '6-K', '10-K', '20-F'];
 
@@ -37,6 +39,7 @@ export function creerClient({
   delaiMs = DELAI_SEC_MS,
   dormir = (ms) => new Promise((r) => setTimeout(r, ms)),
   maintenant = () => Date.now(),
+  tailleMax = TAILLE_MAX_DOC,
 } = {}) {
   let derniereSEC = null;
   async function attendreSEC() {
@@ -46,7 +49,8 @@ export function creerClient({
     }
     derniereSEC = maintenant();
   }
-  async function requete(url, binaire = false) {
+  // mode : 'texte' | 'binaire' | 'texte_borne' (HTML : au-delà de la limite, on garde les premiers octets et on le signale).
+  async function requete(url, mode = 'texte') {
     let courant = url;
     for (let saut = 0; saut <= 3; saut++) {
       if (!urlPermise(courant)) throw new Error('URL non autorisée : ' + String(courant).slice(0, 80));
@@ -64,26 +68,67 @@ export function creerClient({
       }
       if (!rep.ok) throw new Error('HTTP ' + rep.status + ' pour ' + courant);
       const tl = rep.headers && rep.headers.get ? Number(rep.headers.get('content-length') || 0) : 0;
-      if (tl > TAILLE_MAX_DOC) throw new Error('document trop volumineux');
-      if (binaire) {
+      if (mode === 'binaire') {
+        if (tl > tailleMax) throw new Error('document trop volumineux');
         const buf = new Uint8Array(await rep.arrayBuffer());
-        if (buf.length > TAILLE_MAX_DOC) throw new Error('document trop volumineux');
+        if (buf.length > tailleMax) throw new Error('document trop volumineux');
         return buf;
       }
+      if (mode === 'texte_borne') return lireTexteBorne(rep, tailleMax);
+      if (tl > tailleMax) throw new Error('document trop volumineux');
       const t = await rep.text();
-      if (t.length > TAILLE_MAX_DOC) throw new Error('document trop volumineux');
+      if (t.length > tailleMax) throw new Error('document trop volumineux');
       return t;
     }
     throw new Error('trop de redirections');
   }
   return {
     userAgent,
-    texte: (url) => requete(url, false),
-    binaire: (url) => requete(url, true),
+    texte: (url) => requete(url, 'texte'),
+    binaire: (url) => requete(url, 'binaire'),
+    /** Texte borné : {texte, tronque}. Au-delà de la limite, seuls les premiers octets sont lus. */
+    texteBorne: (url) => requete(url, 'texte_borne'),
     async json(url) {
-      return JSON.parse(await requete(url, false));
+      return JSON.parse(await requete(url, 'texte'));
     },
   };
+}
+
+/** Lit au plus `max` octets de la réponse (flux si disponible), décodés en UTF-8. */
+async function lireTexteBorne(rep, max) {
+  if (rep.body && typeof rep.body.getReader === 'function') {
+    const lecteur = rep.body.getReader();
+    const morceaux = [];
+    let n = 0;
+    let tronque = false;
+    for (;;) {
+      const { done, value } = await lecteur.read();
+      if (done) break;
+      const reste = max - n;
+      if (value.length > reste) {
+        morceaux.push(value.subarray(0, reste));
+        n += reste;
+        tronque = true;
+        try {
+          await lecteur.cancel();
+        } catch (e) {
+          /* flux déjà fermé */
+        }
+        break;
+      }
+      morceaux.push(value);
+      n += value.length;
+    }
+    const tout = new Uint8Array(n);
+    let o = 0;
+    for (const m of morceaux) {
+      tout.set(m, o);
+      o += m.length;
+    }
+    return { texte: new TextDecoder('utf-8').decode(tout), tronque };
+  }
+  const t = await rep.text();
+  return t.length > max ? { texte: t.slice(0, max), tronque: true } : { texte: t, tronque: false };
 }
 
 // ---------------------------------------------------------------- conversion
@@ -138,9 +183,15 @@ export async function pdfVersTexte(octets, { importer = () => import('unpdf') } 
   return String(text);
 }
 
-async function versTexte(client, url, opts) {
-  if (/\.pdf(?:$|\?)/i.test(url)) return pdfVersTexte(await client.binaire(url), opts);
-  return htmlVersTexte(await client.texte(url));
+/** Lit un document : {texte, tronque}. Les PDF trop gros sont refusés ; les HTML trop gros sont tronqués (premiers Mo). */
+export async function lireDocument(client, doc, opts = {}) {
+  const url = doc.url;
+  if (/\.pdf(?:$|\?)/i.test(url)) return { texte: await pdfVersTexte(await client.binaire(url), opts), tronque: false };
+  if (typeof client.texteBorne === 'function') {
+    const r = await client.texteBorne(url);
+    return { texte: htmlVersTexte(r.texte), tronque: r.tronque };
+  }
+  return { texte: htmlVersTexte(await client.texte(url)), tronque: false };
 }
 
 // ----------------------------------------------------------------------- SEC
@@ -151,9 +202,26 @@ export function cikSur10(cik) {
   return s.padStart(10, '0');
 }
 
-/** Liste les dépôts récents (8-K, 6-K, 10-K, 20-F) et leurs exhibits ex-99. */
-export async function listerDocumentsSEC(client, cik, { formes = FORMES_SEC, depuis = null, max = 8, exhibits = true } = {}) {
+function jourReference(reference) {
+  if (reference instanceof Date) return reference.toISOString().slice(0, 10);
+  if (typeof reference === 'string' && /^\d{4}-\d{2}-\d{2}/.test(reference)) return reference.slice(0, 10);
+  if (typeof reference === 'number') return new Date(reference).toISOString().slice(0, 10);
+  return new Date().toISOString().slice(0, 10);
+}
+
+/** Date plancher « AAAA-MM-JJ » = référence moins `ans` années (comparaison de chaînes ISO). */
+export function dateDepuis(reference, ans = FENETRE_ANS) {
+  const r = jourReference(reference);
+  return String(Number(r.slice(0, 4)) - ans).padStart(4, '0') + r.slice(4);
+}
+
+/**
+ * Liste les dépôts (8-K, 6-K, 10-K, 20-F) des `ans` dernières années (date de référence injectable)
+ * et leurs exhibits ex-99. Le JSON « submissions » (filings.recent) couvre environ 1000 dépôts.
+ */
+export async function listerDocumentsSEC(client, cik, { formes = FORMES_SEC, depuis = null, ans = FENETRE_ANS, reference = null, max = Infinity, exhibits = true } = {}) {
   const c10 = cikSur10(cik);
+  const plancher = depuis || dateDepuis(reference, ans);
   const sous = await client.json('https://data.sec.gov/submissions/CIK' + c10 + '.json');
   const r = sous && sous.filings && sous.filings.recent;
   if (!r || !Array.isArray(r.form)) return [];
@@ -162,7 +230,7 @@ export async function listerDocumentsSEC(client, cik, { formes = FORMES_SEC, dep
     const forme = r.form[i];
     if (!formes.includes(forme)) continue;
     const date = r.filingDate[i];
-    if (depuis && date < depuis) continue;
+    if (!date || date < plancher) continue;
     const acc = String(r.accessionNumber[i]);
     if (!/^\d{10}-\d{2}-\d{6}$/.test(acc)) continue;
     const prim = String(r.primaryDocument[i] || '');
@@ -214,20 +282,28 @@ export async function listerDocumentsESEF(client, { lei = null, nom = null, max 
   return docs;
 }
 
-/**
- * Récupère documents + texte pour une entreprise de config/entreprises.json.
- * Chaque document : {type, date, url, texte | erreur}
- */
-export async function recupererDocuments(client, entreprise, opts = {}) {
+/** Liste (sans lire le texte) les documents d'une entreprise : SEC (fenêtre `ans`) puis ESEF. */
+export async function listerDocuments(client, entreprise, opts = {}) {
   const docs = [];
   if (entreprise.cik) docs.push(...(await listerDocumentsSEC(client, entreprise.cik, opts.sec || {})));
   if (entreprise.lei || (!entreprise.cik && entreprise.nom && opts.esefParNom))
     docs.push(...(await listerDocumentsESEF(client, { lei: entreprise.lei, nom: entreprise.nom, ...(opts.esef || {}) })));
+  return docs;
+}
+
+/**
+ * Récupère documents + texte pour une entreprise de config/entreprises.json.
+ * Chaque document : {type, date, url, texte | erreur, tronque?}
+ */
+export async function recupererDocuments(client, entreprise, opts = {}) {
+  const docs = await listerDocuments(client, entreprise, opts);
   const sortie = [];
   for (const d of docs) {
     const o = { type: d.type, date: d.date, url: d.url };
     try {
-      o.texte = await versTexte(client, d.url, opts);
+      const r = await lireDocument(client, d, opts);
+      o.texte = r.texte;
+      if (r.tronque) o.tronque = true;
     } catch (e) {
       o.erreur = String(e && e.message).slice(0, 200);
     }

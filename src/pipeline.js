@@ -1,14 +1,22 @@
 // Orchestration : documents -> candidats (extracteur B) -> juge IA -> vérification -> résultats + journaux.
 
 import { readFileSync } from 'node:fs';
-import { recupererDocuments } from './registres.js';
+import { listerDocuments, lireDocument, FENETRE_ANS } from './registres.js';
 import { extraire } from './extracteur.js';
 import { resoudre, SEUIL_INCERTAIN } from './elargissement.js';
+import { verifierCoherence } from './verification.js';
 import { creerJournal, ecrireResume } from './journal.js';
 import { construireResultats, ecrireResultats } from './resultats.js';
 
 export const RE_SYMBOLES = /^[A-Z0-9.,-]{1,200}$/;
-export const MAX_CANDIDATS_PAR_DOC = 12;
+/** Candidats gardés par document avant le classement global (le plafond global s'applique ensuite). */
+export const MAX_CANDIDATS_PAR_DOC = 20;
+/** Plafond global de candidats soumis au juge par entreprise (~35 s chacun sur GitHub : 40 ≈ 25 min). */
+export const PLAFOND_JUGE = 40;
+
+// Documents « stratégiques » : nom de fichier ou début du texte.
+const RE_PRIORITE_DOC = /investor[\s_-]*day|capital[\s_-]*markets?[\s_-]*day|analyst[\s_-]*day|strateg(?:y|ic)|(?<![\d.,])20[3]\d(?!\d)|mid[\s_-]?term|medium[\s_-]?term/i;
+const DEBUT_TEXTE_PRIORITE = 2500;
 
 export function lireEntreprises(chemin) {
   return JSON.parse(readFileSync(chemin, 'utf8')).entreprises;
@@ -23,11 +31,98 @@ function typeSource(t) {
   return ['8-K', '6-K', '10-K', '20-F', 'EX-99', 'ESEF'].includes(t) ? t : 'autre';
 }
 
+/** Document « prioritaire » : investor day, capital markets day, analyst day, strategy, 2030/2031, mid/medium-term. */
+export function documentPrioritaire(url, texte = '') {
+  const nom = String(url || '').split('?')[0].split('/').pop() || '';
+  return RE_PRIORITE_DOC.test(nom) || RE_PRIORITE_DOC.test(String(texte).slice(0, DEBUT_TEXTE_PRIORITE));
+}
+
+function anneeDe(date) {
+  return date && /^\d{4}/.test(date) ? Number(date.slice(0, 4)) : null;
+}
+
+/** Objectif de long terme : année cible >= année du document + 2, ou horizon pluriannuel (« 3-5 years », « mid-term »). */
+export function estLongTerme(cand, date) {
+  const a = anneeDe(date);
+  if (cand.annee_cible) return a !== null ? cand.annee_cible >= a + 2 : cand.annee_cible >= 2028;
+  return !!cand.horizon;
+}
+
+/**
+ * Pré-tri sans IA : classe les candidats de toute l'entreprise.
+ * Ordre : (a) long terme, (b) document prioritaire, (c) score de l'extracteur, (d) date la plus récente.
+ * Les doublons exacts (même métrique, valeurs, unité, année/horizon) ne gardent que le mieux classé.
+ * @param entrees [{doc:{date,url,prioritaire}, docIdx, cand}]
+ * @returns {{retenus:[], ecartes:[]}} retenus = plafond premiers ; chaque entrée reçoit .rang (1 = meilleur)
+ */
+export function preTrier(entrees, plafond = PLAFOND_JUGE) {
+  const cle = (e) => [e.cand.metrique, e.cand.valeur_min, e.cand.valeur_max, e.cand.unite, e.cand.annee_cible, e.cand.horizon].join('|');
+  const lt = (e) => (estLongTerme(e.cand, e.doc.date) ? 0 : 1);
+  const tri = [...entrees].sort(
+    (x, y) =>
+      lt(x) - lt(y) ||
+      (y.doc.prioritaire ? 1 : 0) - (x.doc.prioritaire ? 1 : 0) ||
+      y.cand.score - x.cand.score ||
+      (x.doc.date < y.doc.date ? 1 : x.doc.date > y.doc.date ? -1 : 0) ||
+      x.docIdx - y.docIdx ||
+      x.cand.position.bloc - y.cand.position.bloc
+  );
+  const vus = new Set();
+  const retenus = [];
+  const ecartes = [];
+  let rang = 0;
+  for (const e of tri) {
+    const k = cle(e);
+    rang++;
+    e.rang = rang;
+    if (vus.has(k)) {
+      e.motif = 'doublon d’un candidat mieux classé';
+      ecartes.push(e);
+      continue;
+    }
+    vus.add(k);
+    if (retenus.length < plafond) retenus.push(e);
+    else {
+      e.motif = 'écarté au pré-tri';
+      ecartes.push(e);
+    }
+  }
+  return { retenus, ecartes };
+}
+
+/**
+ * Dédoublonnage final : pour une même (métrique, année cible ou horizon), on garde l'objectif du document
+ * le plus récent. Un objectif « confirmé » n'est pas remplacé par un « incertain ».
+ * @returns {{gardes:[], remplaces:[{ancien, nouveau}]}}
+ */
+export function dedoublonnerParDate(objectifs) {
+  const groupes = new Map();
+  for (const o of objectifs) {
+    const k = o.metrique + '|' + (o.annee_cible ? 'a' + o.annee_cible : 'h' + (o.horizon || ''));
+    if (!groupes.has(k)) groupes.set(k, []);
+    groupes.get(k).push(o);
+  }
+  const remplaces = [];
+  const supprimes = new Set();
+  for (const g of groupes.values()) {
+    for (const ancien of g) {
+      const nouveau = g.find((n) => n !== ancien && n.source.date > ancien.source.date && !(ancien.statut === 'confirme' && n.statut !== 'confirme'));
+      if (nouveau) {
+        supprimes.add(ancien);
+        remplaces.push({ ancien, nouveau });
+      }
+    }
+  }
+  return { gardes: objectifs.filter((o) => !supprimes.has(o)), remplaces };
+}
+
 /**
  * Traite une entreprise. Dépendances injectées : client (registres), juge.
+ * Étapes : liste des documents (3 ans) -> lecture + extracteur sur TOUS -> pré-tri global (plafond) -> juge
+ * -> cohérence métrique/unité -> dédoublonnage par date.
  * @returns {{journal, objectifs, ecrit:boolean}}
  */
-export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, documents = null }) {
+export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, ans = FENETRE_ANS, dateReference = null, documents = null }) {
   const journal = creerJournal(entreprise.symbole, { maintenant });
   const objectifs = [];
   if (!documents && !entreprise.cik && !entreprise.lei && !entreprise.nom) {
@@ -37,41 +132,94 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   }
   let docs;
   try {
-    docs = documents || (await recupererDocuments(client, entreprise, { esefParNom: true }));
+    docs = documents || (await listerDocuments(client, entreprise, { esefParNom: true, sec: { ans, reference: dateReference } }));
   } catch (e) {
     journal.note('Échec de récupération des documents : ' + String(e && e.message).slice(0, 200));
     docs = [];
   }
-  journal.documents(docs);
-  const vus = new Set();
-  for (const doc of docs) {
-    if (!doc.texte) continue;
-    const { blocs, candidats } = extraire(doc.texte, { dateDocument: doc.date, typeDocument: doc.type });
-    for (const cand of candidats.slice(0, maxCandidats)) {
-      const t0 = maintenant();
-      const res = await resoudre({ blocs, candidat: cand, candidats, juge, dateDocument: doc.date });
-      journal.candidat(cand, res, { duree_ms: maintenant() - t0, document: doc.url });
-      let obj = null;
-      if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
-      else if (res.decision === 'incertain' && cand.score >= SEUIL_INCERTAIN)
-        obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: cand.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
-      if (!obj) continue;
-      const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
-      if (vus.has(cle)) continue;
-      vus.add(cle);
-      objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait });
+  // 1. Lecture de tous les documents + extracteur (aucune IA).
+  const infos = [];
+  const entrees = [];
+  let nbLus = 0;
+  for (let i = 0; i < docs.length; i++) {
+    const doc = docs[i];
+    const info = { type: doc.type, date: doc.date, url: doc.url, nb_caracteres: 0, erreur: doc.erreur || null, prioritaire: false, tronque: !!doc.tronque, nb_candidats: 0 };
+    infos.push(info);
+    let texte = doc.texte;
+    if (typeof texte !== 'string' && !doc.erreur && client) {
+      try {
+        const r = await lireDocument(client, doc, { esefParNom: true });
+        texte = r.texte;
+        if (r.tronque) info.tronque = true;
+      } catch (e) {
+        info.erreur = String(e && e.message).slice(0, 200);
+      }
     }
+    if (typeof texte !== 'string' || !texte) continue;
+    nbLus++;
+    info.nb_caracteres = texte.length;
+    info.prioritaire = documentPrioritaire(doc.url, texte);
+    let ex;
+    try {
+      ex = extraire(texte, { dateDocument: doc.date, typeDocument: doc.type });
+    } catch (e) {
+      info.erreur = 'extraction impossible : ' + String(e && e.message).slice(0, 150);
+      continue;
+    }
+    const propres = ex.candidats.slice(0, maxCandidats);
+    info.nb_candidats = propres.length;
+    for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
   }
+  journal.documents(infos);
+  if (infos.some((d) => d.tronque)) journal.note('Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).');
+  // 2. Pré-tri global : seuls les meilleurs candidats vont au juge.
+  const { retenus, ecartes } = preTrier(entrees, plafond);
+  const idJ = (e) => 'd' + (e.docIdx + 1) + '-' + e.cand.id;
+  journal.stats({ documents_lus: nbLus, candidats_trouves: entrees.length, candidats_envoyes: retenus.length });
+  journal.ecartes(
+    ecartes.map((e) => ({
+      rang: e.rang,
+      document: e.doc.url,
+      metrique: e.cand.metrique,
+      valeurs: { valeur_min: e.cand.valeur_min, valeur_max: e.cand.valeur_max, unite: e.cand.unite, devise: e.cand.devise, annee_cible: e.cand.annee_cible, horizon: e.cand.horizon },
+      score: e.cand.score,
+      motif: e.motif,
+    }))
+  );
+  // 3. Juge, dans l'ordre du classement.
+  const vus = new Set();
+  for (const e of retenus) {
+    const { doc, cand } = e;
+    const t0 = maintenant();
+    const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date });
+    journal.candidat(cand, res, { duree_ms: maintenant() - t0, document: doc.url, id: idJ(e), rang: e.rang });
+    let obj = null;
+    if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
+    else if (res.decision === 'incertain' && cand.score >= SEUIL_INCERTAIN) {
+      const coh = verifierCoherence(cand);
+      if (coh.ok) obj = { metrique: cand.metrique, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: coh.devise, annee_cible: cand.annee_cible, horizon: cand.horizon, statut: 'incertain' };
+    }
+    if (!obj) continue;
+    const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
+    if (vus.has(cle)) continue;
+    vus.add(cle);
+    objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
+  }
+  // 4. Dédoublonnage par date : version la plus récente.
+  const { gardes, remplaces } = dedoublonnerParDate(objectifs);
+  for (const r of remplaces) journal.remplace(r.ancien._idj, r.nouveau.source.date + ', ' + r.nouveau._idj);
+  if (remplaces.length) journal.note(remplaces.length + ' objectif(s) remplacé(s) par une version plus récente.');
+  const finaux = gardes.map(({ _idj, ...o }) => o);
   let ecrit = false;
   if (docs.length) {
-    const res = construireResultats(entreprise.symbole, objectifs, genereLe ? { genereLe } : {});
+    const res = construireResultats(entreprise.symbole, finaux, genereLe ? { genereLe } : {});
     if (dossierResultats) {
       ecrireResultats(dossierResultats, res);
       ecrit = true;
     }
   } else journal.note('Aucun document : resultats non écrits (pas de fichier vide trompeur).');
   if (dossierJournaux) journal.ecrire(dossierJournaux);
-  return { journal, objectifs, ecrit };
+  return { journal, objectifs: finaux, ecrit };
 }
 
 /** Lance le pipeline pour une liste de symboles. */
