@@ -482,7 +482,11 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
 export const FENETRE_MAX = 1500;
 const RAYON_FENETRE = 600;
 /** Valeurs notées au plus par document (filet de sécurité : un tableau de millions de chiffres ne bloque pas l'extraction). */
-export const MAX_VALEURS_NOTEES = 40_000;
+export const MAX_VALEURS_NOTEES = 60_000;
+/** Valeurs notées au plus par bloc : un tableau dense n'épuise pas le budget des paragraphes suivants (où sont les objectifs). */
+export const MAX_VALEURS_PAR_BLOC = 80;
+const RE_DENSE = /[%$€£]|(?<![A-Za-z])(?:bn|billion|million|mn)(?![A-Za-z])/gi;
+const SEUIL_DENSE = 40;
 /** Candidats conservés par document après dédoublonnage et tri / exclusions journalisées. */
 export const MAX_CANDIDATS_EXTRAITS = 500;
 export const MAX_EXCLUS_EXTRAITS = 1000;
@@ -545,6 +549,7 @@ export function extraire(texte, opts = {}) {
   const anneeDoc = anneeDuDocument(opts);
   const seuil = opts.seuil ?? SEUIL_CANDIDAT;
   const maxValeurs = opts.maxValeurs ?? MAX_VALEURS_NOTEES;
+  const maxParBloc = opts.maxParBloc ?? MAX_VALEURS_PAR_BLOC;
   const meilleurs = new Map(); // dédoublonnage incrémental : même métrique + mêmes valeurs + même année/horizon, meilleur score
   const exclus = [];
   const limites = { valeurs_non_notees: 0, exclus_non_listes: 0 };
@@ -597,24 +602,25 @@ export function extraire(texte, opts = {}) {
   const entetesTab = new Map();
   for (const b of blocs) if (b.type === 'ligne_tableau' && b.ligne === 0) entetesTab.set(b.tableau, b);
 
-  for (const b of blocs) {
-    if (b.type === 'titre') continue;
+  const traiterBloc = (b) => {
+    if (b.type === 'titre') return;
     if (nbNotees >= maxValeurs) {
       // Plafond atteint : les valeurs des blocs restants ne sont pas notées (comptées pour le journal).
       limites.valeurs_non_notees += extraireValeurs(b.texte).length;
-      continue;
+      return;
     }
     const titre = titreDe(b);
+    let notesBloc = 0;
     if (b.type === 'paragraphe') {
       const phrases = decouperPhrases(b.texte);
       const vals = extraireValeurs(b.texte);
-      if (!vals.length) continue;
+      if (!vals.length) return;
       const ktBloc = trouverMotsCles(' ' + titre);
       const fenetreurs = new Map();
       const tout = [0, b.texte.length];
       let p = 0;
       for (const v of vals) {
-        if (nbNotees >= maxValeurs) {
+        if (nbNotees >= maxValeurs || notesBloc >= maxParBloc) {
           limites.valeurs_non_notees++;
           continue;
         }
@@ -631,6 +637,7 @@ export function extraire(texte, opts = {}) {
         // Aucun mot-clé de métrique ni dans la fenêtre, ni dans le titre : noter() renverrait null.
         if (!w.mots.length && !ktBloc.length) continue;
         nbNotees++;
+        notesBloc++;
         const voisines = () => {
           const out = [];
           for (let k = 1; k <= MAX_VOISINES && idxPh >= 0; k++)
@@ -669,7 +676,7 @@ export function extraire(texte, opts = {}) {
         if (ktLigne === null) ktLigne = trouverMotsCles(enteteTexte + ' ' + titre);
         const enteteJoint = enteteCells.join(' | ');
         for (const v of vals) {
-          if (nbNotees >= maxValeurs) {
+          if (nbNotees >= maxValeurs || notesBloc >= maxParBloc) {
             limites.valeurs_non_notees++;
             continue;
           }
@@ -677,6 +684,7 @@ export function extraire(texte, opts = {}) {
           const w = fen(posVal, phrase.length - cell.length + v.fin);
           if (!w.mots.length && !ktLigne.length) continue;
           nbNotees++;
+          notesBloc++;
           const note = noter({
             phrase: w.phrase,
             v,
@@ -695,7 +703,19 @@ export function extraire(texte, opts = {}) {
         }
       }
     }
+  };
+  // Ordre de traitement : paragraphes de prose d'abord (là sont les objectifs), puis lignes de tableau, puis blocs « denses »
+  // (des dizaines de valeurs : tableau aplati, annexe chiffrée). Ni un grand tableau ni un bloc dense ne peuvent épuiser le
+  // budget de valeurs notées avant la prose.
+  const tableaux = [];
+  const denses = [];
+  for (const b of blocs) {
+    if (b.type === 'ligne_tableau') tableaux.push(b);
+    else if (b.type === 'paragraphe' && (b.texte.match(RE_DENSE) || []).length > SEUIL_DENSE) denses.push(b);
+    else traiterBloc(b);
   }
+  for (const b of tableaux) traiterBloc(b);
+  for (const b of denses) traiterBloc(b);
   const res = [...meilleurs.values()].sort((a, b) => b.score - a.score || a.position.bloc - b.position.bloc);
   if (res.length > MAX_CANDIDATS_EXTRAITS) res.length = MAX_CANDIDATS_EXTRAITS;
   res.forEach((c, i) => (c.id = 'c' + (i + 1)));

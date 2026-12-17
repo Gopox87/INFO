@@ -269,7 +269,7 @@ export function htmlVersTexte(html) {
     .map((l) => {
       let t = l.trim();
       if (t.includes('|')) {
-        t = t.replace(/(?:\|\s*){2,}/g, '| ').replace(/^\|\s*/, '').trim();
+        t = t.replace(/\|[\s|]*\|\s*/g, '| ').replace(/^\|\s*/, '').trim();
         if (t.endsWith('|')) t = t.slice(0, -1).trimEnd();
       }
       return t;

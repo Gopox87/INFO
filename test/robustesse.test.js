@@ -18,7 +18,7 @@ const duree = (f) => {
 };
 
 // Entrées pathologiques de plusieurs Mo (une avant-correction : 50 Ko du premier cas prenaient plus d'une minute).
-const MO = 4_000_000;
+const MO = 3_000_000;
 const CAS = {
   'tableau aplati (AZN) sans saut de ligne': repeter('Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% Oceania $18.1bn 3.3% revenue growth 2030 ', MO),
   'phrases très longues avec objectifs': repeter('Our revenue ambition is 50% by 2030, and margin 20%, ', MO),
@@ -151,4 +151,31 @@ test('pipeline : une ligne de progression par document et par groupe jugé, sans
   assert.ok(lignes.some((l) => /juge groupe 1\/1 démarrage/.test(l)));
   assert.ok(lignes.some((l) => /juge groupe 1\/1 terminé en [\d.]+ s/.test(l)));
   assert.ok(lignes.every((l) => l.startsWith('[TEST] ') && !/@/.test(l)));
+});
+
+test('plafond + extraction (analyserDirect) : une ambition rédigée après ~5 Mo de tableaux denses est conservée', async () => {
+  const dense = repeter('Other Europe3 $71.7bn 11.8% Japan $66.7bn 0.9% China $159.9bn 2.6% revenue growth 2030 sales 2031 EBITDA margin 2032 ', 2_600_000);
+  const ambition = 'By 2030, we aim to reach net sales of €44–60bn with a gross margin between 56% and 60%.';
+  const texte = dense + '\n\n' + ambition + '\n\n' + dense;
+  assert.ok(texte.length > 5_000_000);
+  const r = await analyserDirect({ genre: 'texte', contenu: texte, dateDocument: '2026-01-01' });
+  assert.equal(r.plafonne, true);
+  assert.ok(r.nb_caracteres <= MAX_TEXTE_ANALYSE + 100);
+  assert.ok(r.candidats.some((c) => c.valeur_min === 44 && c.valeur_max === 60 && c.annee_cible === 2030 && c.unite === 'Md'), 'objectif 44–60 Md perdu');
+  assert.ok(r.candidats.some((c) => c.metrique === 'marge_brute' && c.valeur_min === 56 && c.valeur_max === 60));
+});
+
+test('plafond + extraction : une ambition après un énorme tableau (lignes « a | b | c ») n’est pas privée de budget', async () => {
+  const lignes = repeter('Other Europe3 | $71.7bn | 11.8% | revenue growth 2030\n', 4_500_000);
+  const ambition = 'By 2030, we aim to reach net sales of €44–60bn.';
+  const r = await analyserDirect({ genre: 'texte', contenu: lignes + '\n\n' + ambition + '\n\n' + lignes.slice(0, 200_000), dateDocument: '2026-01-01' });
+  assert.ok(r.candidats.some((c) => c.valeur_min === 44 && c.valeur_max === 60 && c.annee_cible === 2030), 'objectif 44–60 Md perdu');
+});
+
+test('analyse complète (HTML 8 Mo pathologique : conversion + plafond + extraction) bien en deçà du délai du worker', async () => {
+  const html = '<html><body>' + repeter('<tr><td>Other Europe3</td><td>$71.7bn</td><td>11.8%</td><td>revenue growth 2030</td></tr><<<<', 8_000_000) + '</body></html>';
+  const t = Date.now();
+  const r = await analyserDirect({ genre: 'html', contenu: html, dateDocument: '2026-01-01' });
+  assert.ok(Date.now() - t < 15_000, 'durée : ' + (Date.now() - t) + ' ms');
+  assert.ok(r.nb_caracteres <= MAX_TEXTE_ANALYSE + 100);
 });

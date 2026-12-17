@@ -120,11 +120,15 @@ const RE_TOUTE_METRIQUE = re(
 );
 
 // Financement : taux d'intérêt, marges de crédit, dette (« SOFR plus a margin between 0.575% and 1.20% »). Jamais un objectif.
-// Mots entiers uniquement ; « notes » seul est écarté (notes de bas de tableau) : seules les obligations (« senior notes », « notes due »).
-// « basis points » seul est un écart d'objectif légitime (« +200 bps de marge ») : on ne retient que « plus / over / above N bps ».
-const RE_FINANCEMENT = re(
-  "(?<![{L}])(?:interest|loans?|SOFR|LIBOR|EURIBOR|SONIA|credit\\s+(?:facilit(?:y|ies)|agreements?|lines?)|(?:senior|convertible|subordinated|unsecured|secured|promissory|fixed[\\s-]rate|floating[\\s-]rate|term|debt|bond)\\s+notes?|notes\\s+(?:due|payable|offering)|coupons?|per\\s+annum|indentures?|revolving|revolvers?|(?:plus|over|above|spread\\s+of|\\+)\\s*\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)|\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)\\s+(?:over|above|plus))(?![{L}])"
+// Ancres FORTES : excluent à elles seules (mots entiers). « notes » seul n'en est pas une (notes de bas de tableau) : seules
+// les obligations (« senior notes », « notes due »).
+const RE_FIN_FORT = re(
+  "(?<![{L}])(?:loans?|SOFR|LIBOR|EURIBOR|SONIA|credit\\s+(?:facilit(?:y|ies)|agreements?|lines?)|(?:senior|convertible|subordinated|unsecured|secured|promissory|fixed[\\s-]rate|floating[\\s-]rate|term|debt|bond)\\s+notes?|notes\\s+(?:due|payable|offering)|coupons?|indentures?|revolving|revolvers?|(?:plus|over|above|spread\\s+of|\\+)\\s*\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)|\\d+(?:\\.\\d+)?\\s*(?:bps|basis\\s+points?)\\s+(?:over|above|plus))(?![{L}])"
 );
+// Mots FAIBLES : « 4–6 % per annum » est un objectif légitime, « strong customer interest » aussi ; « basis points » seul est un
+// écart d'objectif. Ils n'excluent que s'ils côtoient un indice de taux / dette dans la même phrase.
+const RE_FIN_FAIBLE = re("(?<![{L}])(?:interest|per\\s+annum|bps|basis\\s+points?)(?![{L}])");
+const RE_FIN_TAUX = re("(?<![{L}])(?:rates?|borrow(?:ing|ings|ed|s)?|debts?|bear(?:s|ing)?|lenders?|spreads?|floating|fixed|prime|mortgages?|bonds?)(?![{L}])");
 // « Earnings before interest and taxes » : définition de l'EBIT, pas un financement.
 const RE_DEF_EBIT = re("before\\s+(?:net\\s+)?interest|interest\\s*,?\\s*(?:and\\s+)?tax(?:es)?|interest\\s*,?\\s*(?:and\\s+)?depreciation");
 
@@ -174,10 +178,19 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   const i = ws.length ? positionValeur(texte, ws, o) : -1;
   const anneeDoc = anneeDe(ctx.date);
 
-  // --- 0. financement (intérêts, prêts, SOFR, dette) : jamais un objectif de l'entreprise
+  // --- 0. financement (intérêts, prêts, SOFR, dette) : jamais un objectif de l'entreprise (phrase du chiffre)
   {
-    const f = texte.replace(RE_DEF_EBIT, ' ').match(RE_FINANCEMENT);
-    if (f) return { raison: RAISON_FINANCEMENT, detail: '« ' + f[0].trim() + ' »' };
+    let seg = texte;
+    if (i >= 0) {
+      const [lo, hi] = fenetre(ws, i, 40, false);
+      seg = texte.slice(ws[lo].d, ws[hi].f);
+    }
+    seg = seg.replace(RE_DEF_EBIT, ' ');
+    const fort = seg.match(RE_FIN_FORT);
+    if (fort) return { raison: RAISON_FINANCEMENT, detail: '« ' + fort[0].trim() + ' »' };
+    const faible = seg.match(RE_FIN_FAIBLE);
+    const taux = faible && seg.match(RE_FIN_TAUX);
+    if (taux) return { raison: RAISON_FINANCEMENT, detail: '« ' + faible[0].trim() + ' » avec « ' + taux[0].trim() + ' »' };
   }
 
   // --- 5. chiffre réalisé / passé (clause du chiffre, sinon tout l'extrait)

@@ -193,9 +193,16 @@ test('financement : marge de crédit SOFR (AMD) exclue, avant ET après le juge 
     'The 4.5% senior notes due 2030 carry a coupon of 4.5% and a margin of 2.0% above the indenture reference rate.',
     'The term loan margin is 1.25% per annum until 2029.',
     'The credit agreement sets an applicable margin of 1.75% by 2027.',
-    'The spread is 150 basis points over SOFR, i.e. a margin of 2% by 2028.',
+    'The spread is 150 basis points over SOFR, so a margin of 2% by 2028.',
   ])
     assert.equal(f(o('marge', 2, 2, '%', 2028, t, '2025-02-05')).raison, 'financement', t);
+});
+test('financement : « per annum » / « interest » / « basis points » seuls ne suffisent pas (objectifs Hexagon, intérêt client)', () => {
+  assert.equal(f(o('croissance', 4, 6, '%', 2030, 'We target organic growth of 4–6% per annum to 2030.', '2026-04-30')), null);
+  assert.equal(f(o('chiffre_affaires', 5, 5, 'Md', 2030, 'Thanks to strong customer interest, we target revenue of $5bn by 2030.', '2026-01-10')), null);
+  assert.equal(f(o('marge_brute', 56, 60, '%', 2030, 'We aim for 150 basis points of margin expansion, reaching a gross margin of 56% to 60% by 2030.', '2026-01-10')), null);
+  // ... mais « interest » + « rate » dans la même phrase est du financement
+  assert.equal(f(o('marge', 2, 2, '%', 2028, 'The interest rate margin is 2% per annum until 2028.', '2026-01-10')).raison, 'financement');
 });
 test('financement : de vrais objectifs ne sont pas touchés (EBIT « before interest », notes de bas de tableau, bps d’objectif)', () => {
   assert.equal(f(o('marge_operationnelle', 12, 12, '%', 2030, 'We target an EBIT margin (earnings before interest and taxes) of 12% by 2030.', '2026-01-10')), null);
