@@ -1,15 +1,125 @@
 {
   "_note": "CIK/LEI laissés à null lorsqu'ils ne sont pas connus avec certitude.",
   "entreprises": [
-    { "symbole": "ASML",    "nom": "ASML Holding N.V.",     "cik": "0000937966", "lei": null },
-    { "symbole": "AZN",     "nom": "AstraZeneca PLC",       "cik": "0000901832", "lei": null },
-    { "symbole": "AMD",     "nom": "Advanced Micro Devices, Inc.", "cik": "0000002488", "lei": null },
-    { "symbole": "NVS",     "nom": "Novartis AG",           "cik": "0001114448", "lei": null },
-    { "symbole": "RHM",     "nom": "Rheinmetall AG",        "cik": null, "lei": null },
-    { "symbole": "IDR",     "nom": "Indra Sistemas, S.A.",  "cik": null, "lei": null },
-    { "symbole": "HEXA-B",  "nom": "Hexagon AB",            "cik": null, "lei": null },
-    { "symbole": "DTG",     "nom": "Daimler Truck Holding AG", "cik": null, "lei": null },
-    { "symbole": "MSFT",    "nom": "Microsoft Corporation", "cik": "0000789019", "lei": null },
-    { "symbole": "NESN",    "nom": "Nestlé S.A.",           "cik": null, "lei": null }
+    {
+      "symbole": "ASML",
+      "nom": "ASML Holding N.V.",
+      "cik": "0000937966",
+      "lei": null
+    },
+    {
+      "symbole": "AZN",
+      "nom": "AstraZeneca PLC",
+      "cik": "0000901832",
+      "lei": null
+    },
+    {
+      "symbole": "AMD",
+      "nom": "Advanced Micro Devices, Inc.",
+      "cik": "0000002488",
+      "lei": null
+    },
+    {
+      "symbole": "NVS",
+      "nom": "Novartis AG",
+      "cik": "0001114448",
+      "lei": null
+    },
+    {
+      "symbole": "RHM",
+      "nom": "Rheinmetall AG",
+      "cik": null,
+      "lei": null
+    },
+    {
+      "symbole": "IDR",
+      "nom": "Indra Sistemas, S.A.",
+      "cik": null,
+      "lei": null
+    },
+    {
+      "symbole": "HEXA-B",
+      "nom": "Hexagon AB",
+      "cik": null,
+      "lei": null
+    },
+    {
+      "symbole": "DTG",
+      "nom": "Daimler Truck Holding AG",
+      "cik": null,
+      "lei": null
+    },
+    {
+      "symbole": "MSFT",
+      "nom": "Microsoft Corporation",
+      "cik": "0000789019",
+      "lei": null
+    },
+    {
+      "symbole": "NESN",
+      "nom": "Nestlé S.A.",
+      "cik": null,
+      "lei": null
+    },
+    {
+      "symbole": "AAPL",
+      "nom": "Apple Inc.",
+      "cik": "0000320193",
+      "lei": null
+    },
+    {
+      "symbole": "GOOGL",
+      "nom": "Alphabet Inc.",
+      "cik": "0001652044",
+      "lei": null
+    },
+    {
+      "symbole": "NVO",
+      "nom": "Novo Nordisk A/S",
+      "cik": "0000353278",
+      "lei": null
+    },
+    {
+      "symbole": "SAP",
+      "nom": "SAP SE",
+      "cik": "0001000184",
+      "lei": null
+    },
+    {
+      "symbole": "TSM",
+      "nom": "Taiwan Semiconductor Manufacturing Co. Ltd.",
+      "cik": "0001046179",
+      "lei": null
+    },
+    {
+      "symbole": "UBS",
+      "nom": "UBS Group AG",
+      "cik": "0001610520",
+      "lei": null
+    },
+    {
+      "symbole": "SHEL",
+      "nom": "Shell plc",
+      "cik": "0001306965",
+      "lei": null
+    },
+    {
+      "symbole": "UL",
+      "nom": "Unilever PLC",
+      "cik": "0000217410",
+      "lei": null
+    },
+    {
+      "symbole": "SNY",
+      "nom": "Sanofi",
+      "cik": "0001121404",
+      "lei": null
+    },
+    {
+      "symbole": "MRK",
+      "nom": "Merck & Co., Inc.",
+      "cik": "0000310158",
+      "lei": null
+    }
   ]
 }
