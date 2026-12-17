@@ -1,0 +1,2584 @@
+# Journal HSBC
+
+Démarré le 2026-12-17T20:18:05.195Z — durée 1132599 ms
+
+## Notes
+
+- Texte plafonné (PIECE 2026-08-04 0001089113-26-000025.txt) : 17142747 -> 1063694 caractères (début + passages d’objectifs conservés).
+- Texte plafonné (PIECE 2025-07-30 0001089113-25-000052.txt) : 11595615 -> 1103493 caractères (début + passages d’objectifs conservés).
+- Texte plafonné (PIECE 2024-07-31 0001089113-24-000015.txt) : 15053800 -> 1103724 caractères (début + passages d’objectifs conservés).
+- Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).
+- 2 objectif(s) remplacé(s) par une version plus récente.
+
+Documents lus : 1866 sur 1867 — candidats trouvés : 72 — envoyés au juge : 13
+
+## Documents trouvés (tous examinés) (1867)
+
+- 6-K — 2026-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010630/a8222h.htm — 0 candidat(s)
+- 6-K — 2026-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010580/a6222h.htm — 0 candidat(s)
+- 6-K — 2026-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010560/a4372h.htm — 0 candidat(s)
+- 6-K — 2026-12-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010531/a2337h.htm — 0 candidat(s)
+- 6-K — 2026-12-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010504/a0229h.htm — 0 candidat(s)
+- 6-K — 2026-12-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/a8398g.htm — 0 candidat(s)
+- 6-K — 2026-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010460/a6417g.htm — 0 candidat(s)
+- 6-K — 2026-12-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010430/a4406g.htm — 0 candidat(s)
+- 6-K — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010406/a2616g.htm — 0 candidat(s)
+- 6-K — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010391/a2285g.htm — 0 candidat(s)
+- 6-K — 2026-12-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010371/a0680g.htm — 0 candidat(s)
+- 6-K — 2026-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010335/a8753f.htm — 0 candidat(s)
+- 6-K — 2026-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010303/a6826f.htm — 0 candidat(s)
+- 6-K — 2026-12-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010279/a4890f.htm — 0 candidat(s)
+- 6-K — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010220/a2667f.htm — 0 candidat(s)
+- 6-K — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010206/a2202f.htm — 0 candidat(s)
+- 6-K — 2026-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010161/a0593f.htm — 0 candidat(s)
+- 6-K — 2026-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010148/a8855e.htm — 0 candidat(s)
+- 6-K — 2026-11-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010117/a7114e.htm — 0 candidat(s)
+- 6-K — 2026-11-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010098/a5204e.htm — 0 candidat(s)
+- 6-K — 2026-11-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010056/a3339e.htm — 0 candidat(s)
+- 6-K — 2026-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010032/a1415e.htm — 0 candidat(s)
+- 6-K — 2026-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010019/a0814e.htm — 0 candidat(s)
+- 6-K — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009998/a9577d.htm — 0 candidat(s)
+- 6-K — 2026-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009969/a7649d.htm — 0 candidat(s)
+- 6-K — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009927/a5720d.htm — 0 candidat(s)
+- 6-K — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009914/a5505d.htm — 0 candidat(s)
+- 6-K — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009830/a3860d.htm — 0 candidat(s)
+- 6-K — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/hsbc-6xk1113.htm — 0 candidat(s)
+- 6-K — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009764/a1929d.htm — 0 candidat(s)
+- 6-K — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009760/a1683d.htm — 0 candidat(s)
+- 6-K — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009758/a1669d.htm — 0 candidat(s)
+- 6-K — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009725/a0129d.htm — 0 candidat(s)
+- 6-K — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009684/a8038c.htm — 0 candidat(s)
+- 6-K — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009680/a7814c.htm — 0 candidat(s)
+- 6-K — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009678/a7795c.htm — 0 candidat(s)
+- 6-K — 2026-11-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009651/a6200c.htm — 0 candidat(s)
+- 6-K — 2026-11-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009644/a6012c.htm — 0 candidat(s)
+- 6-K — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009625/a4276c.htm — 0 candidat(s)
+- 6-K — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009606/a3216c.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009595/a2335c.htm — 0 candidat(s)
+- 6-K — 2026-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009573/a1496c.htm — 0 candidat(s)
+- 6-K — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009559/a0500c.htm — 0 candidat(s)
+- 6-K — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009542/a9597b.htm — 0 candidat(s)
+- 6-K — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009540/a9491b.htm — 0 candidat(s)
+- 6-K — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009538/a8718b.htm — 0 candidat(s)
+- 6-K — 2026-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009506/a8612b.htm — 0 candidat(s)
+- 6-K — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/form6-kxnovember2026.htm — 0 candidat(s)
+- 6-K — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009462/a6804b.htm — 0 candidat(s)
+- 6-K — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009457/a6685b.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-11-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009382/a4978b.htm — 0 candidat(s)
+- 6-K — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009299/a2777b.htm — 0 candidat(s)
+- 6-K — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009284/a2584b.htm — 0 candidat(s)
+- 6-K — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009281/a2578b.htm — 0 candidat(s)
+- 6-K — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009276/a2501b.htm — 0 candidat(s)
+- 6-K — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009233/a0756b.htm — 0 candidat(s)
+- 6-K — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009212/a0189b.htm — 0 candidat(s)
+- 6-K — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009183/a8562a.htm — 0 candidat(s)
+- 6-K — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009176/a8299a.htm — 0 candidat(s)
+- 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009164/a6046a.htm — 0 candidat(s)
+- 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm — PRIORITAIRE — 5 candidat(s)
+- 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm — PRIORITAIRE — 3 candidat(s)
+- 6-K — 2026-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008935/a9341y.htm — 0 candidat(s)
+- 6-K — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008885/a5576y.htm — 0 candidat(s)
+- 6-K — 2026-10-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008816/a8664x.htm — 0 candidat(s)
+- 6-K — 2026-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008671/a0418x.htm — 0 candidat(s)
+- 6-K — 2026-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008667/a0431x.htm — 0 candidat(s)
+- 6-K — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008602/a6324w.htm — 0 candidat(s)
+- 6-K — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008600/a6285w.htm — 0 candidat(s)
+- 6-K — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008596/a6261w.htm — 0 candidat(s)
+- 6-K — 2026-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008573/a4252w.htm — 0 candidat(s)
+- 6-K — 2026-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008568/a3533w.htm — 0 candidat(s)
+- 6-K — 2026-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008557/a2306w.htm — 0 candidat(s)
+- 6-K — 2026-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008544/a1669w.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008535/a0520w.htm — 0 candidat(s)
+- 6-K — 2026-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008514/a8599v.htm — 0 candidat(s)
+- 6-K — 2026-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008508/a8471v.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-09-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008487/a6544v.htm — 0 candidat(s)
+- 6-K — 2026-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008449/a4553v.htm — 0 candidat(s)
+- 6-K — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008426/a2778v.htm — 0 candidat(s)
+- 6-K — 2026-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008406/a0926v.htm — 0 candidat(s)
+- 6-K — 2026-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008373/a8965u.htm — 0 candidat(s)
+- 6-K — 2026-09-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008340/a7044u.htm — 0 candidat(s)
+- 6-K — 2026-09-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008329/a6785u.htm — 0 candidat(s)
+- 6-K — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-6xk.htm — 0 candidat(s)
+- 6-K — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008297/a5096u.htm — 0 candidat(s)
+- 6-K — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008283/a4859u.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008266/a4331u.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008262/a3196u.htm — 0 candidat(s)
+- 6-K — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008240/a2346u.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008213/a1223u.htm — 0 candidat(s)
+- 6-K — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008193/a0618u.htm — 0 candidat(s)
+- 6-K — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008182/a9172t.htm — 0 candidat(s)
+- 6-K — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008165/a8571t.htm — 0 candidat(s)
+- 6-K — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008154/a7512t.htm — 0 candidat(s)
+- 6-K — 2026-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008130/a5505t.htm — 0 candidat(s)
+- 6-K — 2026-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008111/a3651t.htm — 0 candidat(s)
+- 6-K — 2026-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008091/a1740t.htm — 0 candidat(s)
+- 6-K — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008053/a9821s.htm — 0 candidat(s)
+- 6-K — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008051/a9372s.htm — 0 candidat(s)
+- 6-K — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008049/a9357s.htm — 0 candidat(s)
+- 6-K — 2026-08-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007976/a7203s.htm — 0 candidat(s)
+- 6-K — 2026-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007949/a6995s.htm — 0 candidat(s)
+- 6-K — 2026-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007932/a6379s.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007918/a5019s.htm — 0 candidat(s)
+- 6-K — 2026-08-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007881/a3169s.htm — 0 candidat(s)
+- 6-K — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007855/a1364s.htm — 0 candidat(s)
+- 6-K — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007848/a1202s.htm — 0 candidat(s)
+- 6-K — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007835/a9552r.htm — 0 candidat(s)
+- 6-K — 2026-08-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007816/a9411r.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007789/a7571r.htm — 0 candidat(s)
+- 6-K — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007774/a5797r.htm — 0 candidat(s)
+- 6-K — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007766/a4950r.htm — 0 candidat(s)
+- 6-K — 2026-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007750/a3915r.htm — 0 candidat(s)
+- 6-K — 2026-08-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007724/a2098r.htm — 0 candidat(s)
+- 6-K — 2026-08-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007697/a0234r.htm — 0 candidat(s)
+- 6-K — 2026-08-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007688/a9940q.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007627/a7967q.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007626/a8305q.htm — 0 candidat(s)
+- 6-K — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526351411/d140766d6k.htm — 0 candidat(s)
+- 6-K — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007574/a6388q.htm — 0 candidat(s)
+- 6-K — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007552/a5855q.htm — 0 candidat(s)
+- 6-K — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007535/a4587q.htm — 0 candidat(s)
+- 6-K — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007513/a4503q.htm — 0 candidat(s)
+- 6-K — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007486/a2684q.htm — 0 candidat(s)
+- 6-K — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007421/a0305q.htm — 0 candidat(s)
+- 6-K — 2026-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007376/a8366p.htm — 0 candidat(s)
+- 6-K — 2026-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007340/a6557p.htm — 0 candidat(s)
+- 6-K — 2026-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007327/a6194p.htm — 0 candidat(s)
+- 6-K — 2026-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007277/a3813p.htm — 0 candidat(s)
+- 6-K — 2026-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007272/a3371p.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007240/a2619p.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm — 1 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007229/a2414p.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007224/a1346p.htm — 0 candidat(s)
+- 6-K — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm — PRIORITAIRE — 3 candidat(s)
+- 6-K — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007073/a7985o.htm — 0 candidat(s)
+- 6-K — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007043/a6500o.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007013/a6235o.htm — 0 candidat(s)
+- 6-K — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007003/a5415o.htm — 0 candidat(s)
+- 6-K — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006846/a6720n.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006809/a5767n.htm — 0 candidat(s)
+- 6-K — 2026-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006595/a8821l.htm — 0 candidat(s)
+- 6-K — 2026-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006479/a8564k.htm — 0 candidat(s)
+- 6-K — 2026-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006343/a4386k.htm — 0 candidat(s)
+- 6-K — 2026-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006338/a4109k.htm — 0 candidat(s)
+- 6-K — 2026-06-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005971/a3468i.htm — 0 candidat(s)
+- 6-K — 2026-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005883/a0107i.htm — 0 candidat(s)
+- 6-K — 2026-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005535/a2492g.htm — 0 candidat(s)
+- 6-K — 2026-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005530/a2485g.htm — 0 candidat(s)
+- 6-K — 2026-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005416/a9354f.htm — 0 candidat(s)
+- 6-K — 2026-05-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005321/a7451f.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005210/a1994f.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005151/a9923e.htm — 0 candidat(s)
+- 6-K — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005062/a7793e.htm — 0 candidat(s)
+- 6-K — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526228336/d467349d6k.htm — 0 candidat(s)
+- 6-K — 2026-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004937/a5513e.htm — 0 candidat(s)
+- 6-K — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526219497/d96024d6k.htm — 0 candidat(s)
+- 6-K — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004710/a0397e.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004696/a0359e.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004590/a6543d.htm — 0 candidat(s)
+- 6-K — 2026-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm — 4 candidat(s)
+- 6-K — 2026-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004445/a4185d.htm — 0 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004387/a2242d.htm — 0 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004376/a0880d.htm — 0 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004374/a0111d.htm — 0 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm — 3 candidat(s)
+- 6-K — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm — 1 candidat(s)
+- 6-K — 2026-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004252/a8575c.htm — 0 candidat(s)
+- 6-K — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004117/a6505c.htm — 0 candidat(s)
+- 6-K — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004115/a6503c.htm — 0 candidat(s)
+- 6-K — 2026-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003830/a6753b.htm — 0 candidat(s)
+- 6-K — 2026-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003792/a4951b.htm — 0 candidat(s)
+- 6-K — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003712/a1654b.htm — 0 candidat(s)
+- 6-K — 2026-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003633/a8412a.htm — 0 candidat(s)
+- 6-K — 2026-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003590/a8093a.htm — 0 candidat(s)
+- 6-K — 2026-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003472/a4083a.htm — 0 candidat(s)
+- 6-K — 2026-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003217/a2740z.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003214/a2738z.htm — 0 candidat(s)
+- 6-K — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002961/a6753y.htm — 0 candidat(s)
+- 6-K — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002958/a6757y.htm — 0 candidat(s)
+- 6-K — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002954/a6859y.htm — 0 candidat(s)
+- 6-K — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002875/a4952y.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002864/a4284y.htm — 0 candidat(s)
+- 6-K — 2026-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002807/a3274y.htm — 0 candidat(s)
+- 6-K — 2026-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002712/a0580y.htm — 0 candidat(s)
+- 6-K — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033d6k.htm — 0 candidat(s)
+- 6-K — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002684/a9560x.htm — 0 candidat(s)
+- 6-K — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002668/a9526x.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002345/a1204x.htm — 0 candidat(s)
+- 6-K — 2026-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002239/a6461w.htm — 0 candidat(s)
+- 6-K — 2026-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002188/a4603w.htm — 0 candidat(s)
+- 6-K — 2026-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002168/a4045w.htm — 0 candidat(s)
+- 6-K — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002130/a2364w.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002124/a2323w.htm — 0 candidat(s)
+- 6-K — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526100063/d120489d6k.htm — 0 candidat(s)
+- 6-K — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002095/a0997w.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001863/a3549v.htm — 0 candidat(s)
+- 6-K — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001721/a9152u.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001653/a7799u.htm — 0 candidat(s)
+- 6-K — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001647/a7593u.htm — 0 candidat(s)
+- 6-K — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001639/a7556u.htm — 0 candidat(s)
+- 6-K — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001637/a7616u.htm — 0 candidat(s)
+- 20-F — 2026-02-26 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm — PRIORITAIRE — 2 candidat(s)
+- 6-K — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001529/a3241u.htm — 0 candidat(s)
+- 6-K — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm — PRIORITAIRE — 2 candidat(s)
+- 6-K — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001131/a6530s.htm — 0 candidat(s)
+- 6-K — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001074/a4012s.htm — 0 candidat(s)
+- 6-K — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000747/a1399r.htm — 0 candidat(s)
+- 6-K — 2026-01-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000583/a3333q.htm — 0 candidat(s)
+- 6-K — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000547/a1526q.htm — 0 candidat(s)
+- 6-K — 2026-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000291/a6834o.htm — 0 candidat(s)
+- 6-K — 2026-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000172/a1914o.htm — 0 candidat(s)
+- 6-K — 2026-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000065/a6906n.htm — 0 candidat(s)
+- 6-K — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014331/a0298n.htm — 0 candidat(s)
+- 6-K — 2025-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014264/a5878m.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014199/a5383m.htm — 0 candidat(s)
+- 6-K — 2025-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014078/a1108m.htm — 0 candidat(s)
+- 6-K — 2025-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014044/a9889l.htm — 0 candidat(s)
+- 6-K — 2025-12-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013937/a5473l.htm — 0 candidat(s)
+- 6-K — 2025-12-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013746/a6819k.htm — 0 candidat(s)
+- 6-K — 2025-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013634/a0430k.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013612/a8566j.htm — 0 candidat(s)
+- 6-K — 2025-12-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013581/a7508j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013508/a4969j.htm — 0 candidat(s)
+- 6-K — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013507/a4965j.htm — 0 candidat(s)
+- 6-K — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013477/a2574j.htm — 0 candidat(s)
+- 6-K — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013475/a2564j.htm — 0 candidat(s)
+- 6-K — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012878/a2649h.htm — 0 candidat(s)
+- 6-K — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012817/a9622g.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525268606/d941429d6k.htm — 0 candidat(s)
+- 6-K — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012654/a5488g.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012650/a5391g.htm — 0 candidat(s)
+- 6-K — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012591/a3046g.htm — 0 candidat(s)
+- 6-K — 2025-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012546/a1415g.htm — 0 candidat(s)
+- 6-K — 2025-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012401/a7283f.htm — 0 candidat(s)
+- 6-K — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012357/a5483f.htm — 0 candidat(s)
+- 6-K — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012349/a4960f.htm — 0 candidat(s)
+- 6-K — 2025-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012315/a3887f.htm — 0 candidat(s)
+- 6-K — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012275/a1555f.htm — 0 candidat(s)
+- 6-K — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012268/a0905f.htm — 0 candidat(s)
+- 6-K — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2025-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012230/a8533e.htm — 0 candidat(s)
+- 6-K — 2025-10-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012193/a8093e.htm — 0 candidat(s)
+- 6-K — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012016/a2662e.htm — 0 candidat(s)
+- 6-K — 2025-10-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011949/a9253d.htm — 0 candidat(s)
+- 6-K — 2025-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011919/a9139d.htm — 0 candidat(s)
+- 6-K — 2025-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011888/a7415d.htm — 0 candidat(s)
+- 6-K — 2025-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011848/a5670d.htm — 0 candidat(s)
+- 6-K — 2025-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011817/a5551d.htm — 0 candidat(s)
+- 6-K — 2025-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011747/a3663d.htm — 0 candidat(s)
+- 6-K — 2025-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011706/a1816d.htm — 0 candidat(s)
+- 6-K — 2025-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011670/a9905c.htm — 0 candidat(s)
+- 6-K — 2025-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011637/a9295c.htm — 0 candidat(s)
+- 6-K — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011607/a8198c.htm — 0 candidat(s)
+- 6-K — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011593/a6464c.htm — 0 candidat(s)
+- 6-K — 2025-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011581/a6294c.htm — 0 candidat(s)
+- 6-K — 2025-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011568/a5754c.htm — 0 candidat(s)
+- 6-K — 2025-10-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011545/a4499c.htm — 0 candidat(s)
+- 6-K — 2025-10-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011485/a2671c.htm — 0 candidat(s)
+- 6-K — 2025-10-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011432/a0773c.htm — 0 candidat(s)
+- 6-K — 2025-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011389/a8978b.htm — 0 candidat(s)
+- 6-K — 2025-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011325/a7163b.htm — 0 candidat(s)
+- 6-K — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011245/a4948b.htm — 0 candidat(s)
+- 6-K — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011235/a4571b.htm — 0 candidat(s)
+- 6-K — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011234/a4573b.htm — 0 candidat(s)
+- 6-K — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011191/a2859b.htm — 0 candidat(s)
+- 6-K — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011188/a2650b.htm — 0 candidat(s)
+- 6-K — 2025-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011148/a0823b.htm — 0 candidat(s)
+- 6-K — 2025-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011136/a9968a.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011101/a8973a.htm — 0 candidat(s)
+- 6-K — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011086/a8023a.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011084/a8020a.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011069/a7054a.htm — 0 candidat(s)
+- 6-K — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011054/a6592a.htm — 0 candidat(s)
+- 6-K — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011043/a6334a.htm — 0 candidat(s)
+- 6-K — 2025-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011014/a5137a.htm — 0 candidat(s)
+- 6-K — 2025-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010992/a3199a.htm — 0 candidat(s)
+- 6-K — 2025-09-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010945/a1319a.htm — 0 candidat(s)
+- 6-K — 2025-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010910/a9532z.htm — 0 candidat(s)
+- 6-K — 2025-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010876/a7710z.htm — 0 candidat(s)
+- 6-K — 2025-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010806/a5897z.htm — 0 candidat(s)
+- 6-K — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010765/a4077z.htm — 0 candidat(s)
+- 6-K — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010756/a3733z.htm — 0 candidat(s)
+- 6-K — 2025-09-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010693/a2174z.htm — 0 candidat(s)
+- 6-K — 2025-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010663/a0363z.htm — 0 candidat(s)
+- 6-K — 2025-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010639/a9695y.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525199996/d65076d6k.htm — 0 candidat(s)
+- 6-K — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010610/a8560y.htm — 0 candidat(s)
+- 6-K — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010596/a8327y.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010546/a6715y.htm — 0 candidat(s)
+- 6-K — 2025-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010520/a6227y.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010482/a4862y.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010473/a4798y.htm — 0 candidat(s)
+- 6-K — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010441/a2853y.htm — 0 candidat(s)
+- 6-K — 2025-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010408/a1058y.htm — 0 candidat(s)
+- 6-K — 2025-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010358/a9161x.htm — 0 candidat(s)
+- 6-K — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010303/a7231x.htm — 0 candidat(s)
+- 6-K — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010289/a5749x.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010279/a5391x.htm — 0 candidat(s)
+- 6-K — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010205/a3253x.htm — 0 candidat(s)
+- 6-K — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010177/a2773x.htm — 0 candidat(s)
+- 6-K — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010176/a2770x.htm — 0 candidat(s)
+- 6-K — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010167/a2329x.htm — 0 candidat(s)
+- 6-K — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010151/a1371x.htm — 0 candidat(s)
+- 6-K — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010137/a1237x.htm — 0 candidat(s)
+- 6-K — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010117/a0479x.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010081/a9356w.htm — 0 candidat(s)
+- 6-K — 2025-08-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010041/a7457w.htm — 0 candidat(s)
+- 6-K — 2025-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009977/a5704w.htm — 0 candidat(s)
+- 6-K — 2025-08-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009959/a5043w.htm — 0 candidat(s)
+- 6-K — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009904/a3361w.htm — 0 candidat(s)
+- 6-K — 2025-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009847/a1532w.htm — 0 candidat(s)
+- 6-K — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009808/a9690v.htm — 0 candidat(s)
+- 6-K — 2025-08-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009766/a7926v.htm — 0 candidat(s)
+- 6-K — 2025-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009702/a6035v.htm — 0 candidat(s)
+- 6-K — 2025-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009687/a5217v.htm — 0 candidat(s)
+- 6-K — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009602/a4186v.htm — 0 candidat(s)
+- 6-K — 2025-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009497/a2435v.htm — 0 candidat(s)
+- 6-K — 2025-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009411/a0606v.htm — 0 candidat(s)
+- 6-K — 2025-08-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009350/a8761u.htm — 0 candidat(s)
+- 6-K — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009274/a6827u.htm — 0 candidat(s)
+- 6-K — 2025-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009206/a4925u.htm — 0 candidat(s)
+- 6-K — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009119/a3047u.htm — 0 candidat(s)
+- 6-K — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009110/a2815u.htm — 0 candidat(s)
+- 6-K — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009098/a2244u.htm — 0 candidat(s)
+- 6-K — 2025-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009034/a1102u.htm — 0 candidat(s)
+- 6-K — 2025-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008926/a9198t.htm — 0 candidat(s)
+- 6-K — 2025-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008855/a7182t.htm — 0 candidat(s)
+- 6-K — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008732/a4762t.htm — 0 candidat(s)
+- 6-K — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008723/a4673t.htm — 0 candidat(s)
+- 6-K — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008696/a3893t.htm — 0 candidat(s)
+- 6-K — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008646/a2544t.htm — 0 candidat(s)
+- 6-K — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008632/a1565t.htm — 0 candidat(s)
+- 6-K — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm — PRIORITAIRE — 2 candidat(s)
+- 6-K — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008597/a0389t.htm — 0 candidat(s)
+- 6-K — 2025-07-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008505/a6822s.htm — 0 candidat(s)
+- 6-K — 2025-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008445/a4994s.htm — 0 candidat(s)
+- 6-K — 2025-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008338/a3023s.htm — 0 candidat(s)
+- 6-K — 2025-07-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008276/a1232s.htm — 0 candidat(s)
+- 6-K — 2025-07-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008241/a9374r.htm — 0 candidat(s)
+- 6-K — 2025-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008206/a7426r.htm — 0 candidat(s)
+- 6-K — 2025-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008191/a6596r.htm — 0 candidat(s)
+- 6-K — 2025-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008178/a5654r.htm — 0 candidat(s)
+- 6-K — 2025-07-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008144/a3785r.htm — 0 candidat(s)
+- 6-K — 2025-07-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008075/a1838r.htm — 0 candidat(s)
+- 6-K — 2025-07-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008024/a0056r.htm — 0 candidat(s)
+- 6-K — 2025-07-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007974/a8126q-1.htm — 0 candidat(s)
+- 6-K — 2025-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007933/a6243q.htm — 0 candidat(s)
+- 6-K — 2025-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007912/a5384q.htm — 0 candidat(s)
+- 6-K — 2025-07-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007888/a4342q.htm — 0 candidat(s)
+- 6-K — 2025-07-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007853/a2464q.htm — 0 candidat(s)
+- 6-K — 2025-07-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007818/a0517q.htm — 0 candidat(s)
+- 6-K — 2025-07-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007797/a8855p.htm — 0 candidat(s)
+- 6-K — 2025-07-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007762/a6884p.htm — 0 candidat(s)
+- 6-K — 2025-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007688/a4961p.htm — 0 candidat(s)
+- 6-K — 2025-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007680/a4685p.htm — 0 candidat(s)
+- 6-K — 2025-07-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007619/a2918p.htm — 0 candidat(s)
+- 6-K — 2025-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007512/a0136p.htm — 0 candidat(s)
+- 6-K — 2025-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007510/a0175p.htm — 0 candidat(s)
+- 6-K — 2025-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007352/a2441o.htm — 0 candidat(s)
+- 6-K — 2025-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007330/a2253o.htm — 0 candidat(s)
+- 6-K — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007292/a0467o.htm — 0 candidat(s)
+- 6-K — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007289/a0221o.htm — 0 candidat(s)
+- 6-K — 2025-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007248/a8487n.htm — 0 candidat(s)
+- 6-K — 2025-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007213/a6490n.htm — 0 candidat(s)
+- 6-K — 2025-06-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007158/a4571n.htm — 0 candidat(s)
+- 6-K — 2025-06-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007092/a2507n.htm — 0 candidat(s)
+- 6-K — 2025-06-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006981/a0581n.htm — 0 candidat(s)
+- 6-K — 2025-06-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006931/a8606m.htm — 0 candidat(s)
+- 6-K — 2025-06-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006873/a6636m.htm — 0 candidat(s)
+- 6-K — 2025-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006830/a4696m.htm — 0 candidat(s)
+- 6-K — 2025-06-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006785/a2712m.htm — 0 candidat(s)
+- 6-K — 2025-06-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006733/a0757m.htm — 0 candidat(s)
+- 6-K — 2025-06-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006723/a0402m.htm — 0 candidat(s)
+- 6-K — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006670/a8820l.htm — 0 candidat(s)
+- 6-K — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006659/a7291l.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006621/a6855l.htm — 0 candidat(s)
+- 6-K — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006616/a6798l.htm — 0 candidat(s)
+- 6-K — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525135438/d22235d6k.htm — 0 candidat(s)
+- 6-K — 2025-06-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006555/a4880l.htm — 0 candidat(s)
+- 6-K — 2025-06-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006499/a2853l.htm — 0 candidat(s)
+- 6-K — 2025-06-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006430/a0934l.htm — 0 candidat(s)
+- 6-K — 2025-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006327/a8751k.htm — 0 candidat(s)
+- 6-K — 2025-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006304/a8435k.htm — 0 candidat(s)
+- 6-K — 2025-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006238/a6774k.htm — 0 candidat(s)
+- 6-K — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006173/a4836k.htm — 0 candidat(s)
+- 6-K — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006168/a4604k.htm — 0 candidat(s)
+- 6-K — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006166/a4378k.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006136/a2899k.htm — 0 candidat(s)
+- 6-K — 2025-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006107/a0859k.htm — 0 candidat(s)
+- 6-K — 2025-05-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006081/a0573k.htm — 0 candidat(s)
+- 6-K — 2025-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006033/a8675j.htm — 0 candidat(s)
+- 6-K — 2025-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006022/a8296j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005986/a6657j.htm — 0 candidat(s)
+- 6-K — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005980/a6459j.htm — 0 candidat(s)
+- 6-K — 2025-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005930/a4716j.htm — 0 candidat(s)
+- 6-K — 2025-05-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005861/a2856j.htm — 0 candidat(s)
+- 6-K — 2025-05-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005858/a2694j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005799/a0894j.htm — 0 candidat(s)
+- 6-K — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005706/a9059i.htm — 0 candidat(s)
+- 6-K — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005697/a8911i.htm — 0 candidat(s)
+- 6-K — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005694/a8369i.htm — 0 candidat(s)
+- 6-K — 2025-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005581/a7128i.htm — 0 candidat(s)
+- 6-K — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525118864/d59603d6k.htm — 0 candidat(s)
+- 6-K — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005507/a5257i.htm — 0 candidat(s)
+- 6-K — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005494/a5092i.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005485/a4960i.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005424/a3315i000.htm — 0 candidat(s)
+- 6-K — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005354/a1534i.htm — 0 candidat(s)
+- 6-K — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005337/a0641i.htm — 0 candidat(s)
+- 6-K — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005335/a0760i.htm — 0 candidat(s)
+- 6-K — 2025-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005271/a9626h.htm — 0 candidat(s)
+- 6-K — 2025-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005204/a7625h.htm — 0 candidat(s)
+- 6-K — 2025-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005119/a5439h.htm — 0 candidat(s)
+- 6-K — 2025-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005110/a4890h.htm — 0 candidat(s)
+- 6-K — 2025-05-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005038/a2943h.htm — 0 candidat(s)
+- 6-K — 2025-05-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/a2384h.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004957/a0949h.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004848/a8867g.htm — 0 candidat(s)
+- 6-K — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004846/a8719g.htm — 0 candidat(s)
+- 6-K — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004785/a6673g.htm — 0 candidat(s)
+- 6-K — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004776/a5293g.htm — 0 candidat(s)
+- 6-K — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/a5303g.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm — PRIORITAIRE — 2 candidat(s)
+- 6-K — 2025-04-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004646/a2844g.htm — 0 candidat(s)
+- 6-K — 2025-04-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004602/a1060g.htm — 0 candidat(s)
+- 6-K — 2025-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004562/a9115f.htm — 0 candidat(s)
+- 6-K — 2025-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004524/a7266f.htm — 0 candidat(s)
+- 6-K — 2025-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004402/a5427f.htm — 0 candidat(s)
+- 6-K — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004333/a3557f.htm — 0 candidat(s)
+- 6-K — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004290/a1742f.htm — 0 candidat(s)
+- 6-K — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004258/a0737f.htm — 0 candidat(s)
+- 6-K — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004256/a0733f.htm — 0 candidat(s)
+- 6-K — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004227/a9799e.htm — 0 candidat(s)
+- 6-K — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004189/a9371e.htm — 0 candidat(s)
+- 6-K — 2025-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004153/a7828e.htm — 0 candidat(s)
+- 6-K — 2025-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004108/a5910e.htm — 0 candidat(s)
+- 6-K — 2025-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004097/a4891e.htm — 0 candidat(s)
+- 6-K — 2025-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004066/a3923e.htm — 0 candidat(s)
+- 6-K — 2025-04-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004005/a2063e.htm — 0 candidat(s)
+- 6-K — 2025-04-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003965/a9968d.htm — 0 candidat(s)
+- 6-K — 2025-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003914/a8036d.htm — 0 candidat(s)
+- 6-K — 2025-04-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003874/a6191d.htm — 0 candidat(s)
+- 6-K — 2025-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003834/a4238d.htm — 0 candidat(s)
+- 6-K — 2025-04-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003784/a2296d.htm — 0 candidat(s)
+- 6-K — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003656/a0066d.htm — 0 candidat(s)
+- 6-K — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003621/a9640c.htm — 0 candidat(s)
+- 6-K — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003620/a9606c.htm — 0 candidat(s)
+- 6-K — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003537/a7808c.htm — 0 candidat(s)
+- 6-K — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003492/a7337c.htm — 0 candidat(s)
+- 6-K — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003490/a7332c.htm — 0 candidat(s)
+- 6-K — 2025-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003421/a5838c.htm — 0 candidat(s)
+- 6-K — 2025-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003350/a3844c.htm — 0 candidat(s)
+- 6-K — 2025-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003300/a1347c.htm — 0 candidat(s)
+- 6-K — 2025-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003269/a0592c.htm — 0 candidat(s)
+- 6-K — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003234/a9496b.htm — 0 candidat(s)
+- 6-K — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003220/a9254b.htm — 0 candidat(s)
+- 6-K — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003195/a8579b.htm — 0 candidat(s)
+- 6-K — 2025-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003149/a7540b.htm — 0 candidat(s)
+- 6-K — 2025-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003126/a6702b.htm — 0 candidat(s)
+- 6-K — 2025-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003082/a5708b.htm — 0 candidat(s)
+- 6-K — 2025-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003030/a3727b.htm — 0 candidat(s)
+- 6-K — 2025-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003004/a2841b.htm — 0 candidat(s)
+- 6-K — 2025-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002936/a1904b.htm — 0 candidat(s)
+- 6-K — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002874/a0080b.htm — 0 candidat(s)
+- 6-K — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002816/a8183a.htm — 0 candidat(s)
+- 6-K — 2025-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002724/a6312a.htm — 0 candidat(s)
+- 6-K — 2025-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002714/a6066a.htm — 0 candidat(s)
+- 6-K — 2025-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002665/a4445a.htm — 0 candidat(s)
+- 6-K — 2025-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002663/a4268a.htm — 0 candidat(s)
+- 6-K — 2025-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002594/a2617a.htm — 0 candidat(s)
+- 6-K — 2025-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002578/a2424a.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002525/a0805a.htm — 0 candidat(s)
+- 6-K — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002457/a8954z.htm — 0 candidat(s)
+- 6-K — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002426/a8796z.htm — 0 candidat(s)
+- 6-K — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002417/a8186z.htm — 0 candidat(s)
+- 6-K — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002360/a7217z.htm — 0 candidat(s)
+- 6-K — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002347/a6540z.htm — 0 candidat(s)
+- 6-K — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002330/a6529z.htm — 0 candidat(s)
+- 6-K — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002313/a5341z.htm — 0 candidat(s)
+- 6-K — 2025-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002279/a3518z.htm — 0 candidat(s)
+- 6-K — 2025-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002270/a3314z.htm — 0 candidat(s)
+- 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195d6k.htm — 0 candidat(s)
+- 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002216/a1661z.htm — 0 candidat(s)
+- 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002207/a1523z.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002145/a9692y.htm — 0 candidat(s)
+- 6-K — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002113/a9356y.htm — 0 candidat(s)
+- 6-K — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002110/a9322y.htm — 0 candidat(s)
+- 6-K — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002018/a7866y.htm — 0 candidat(s)
+- 6-K — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002015/a7700y.htm — 0 candidat(s)
+- 6-K — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525038640/d830768d6k.htm — 0 candidat(s)
+- 6-K — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001943/a6034y.htm — 0 candidat(s)
+- 6-K — 2025-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001896/a4371y.htm — 0 candidat(s)
+- 6-K — 2025-02-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001843/a2694y.htm — 0 candidat(s)
+- 6-K — 2025-02-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001840/a2367y.htm — 0 candidat(s)
+- 6-K — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001776/a0988y.htm — 0 candidat(s)
+- 6-K — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001764/a0873y.htm — 0 candidat(s)
+- 6-K — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001759/a0811y.htm — 0 candidat(s)
+- 20-F — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm — PRIORITAIRE — 0 candidat(s) — TRONQUÉ (60 premiers Mo seulement)
+- 6-K — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001695/a8866x.htm — 0 candidat(s)
+- 6-K — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001669/a6371x.htm — 0 candidat(s)
+- 6-K — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001667/a6193.htm — 0 candidat(s)
+- 6-K — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2025-02-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001630/a5675x.htm — 0 candidat(s)
+- 6-K — 2025-02-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001404/a8967w.htm — 0 candidat(s)
+- 6-K — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001320/a7298w.htm — 0 candidat(s)
+- 6-K — 2025-02-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001270/a5638w.htm — 0 candidat(s)
+- 6-K — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001224/a3990w.htm — 0 candidat(s)
+- 6-K — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001222/a4015w.htm — 0 candidat(s)
+- 6-K — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001217/a3456w.htm — 0 candidat(s)
+- 6-K — 2025-02-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001197/a2385w.htm — 0 candidat(s)
+- 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001169/a0687w.htm — 0 candidat(s)
+- 6-K — 2025-02-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001147/a8947v.htm — 0 candidat(s)
+- 6-K — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001076/a7196v.htm — 0 candidat(s)
+- 6-K — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000972/a5031v.htm — 0 candidat(s)
+- 6-K — 2025-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000928/a2959v.htm — 0 candidat(s)
+- 6-K — 2025-01-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000863/a0047v.htm — 0 candidat(s)
+- 6-K — 2025-01-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000860/a9959u.htm — 0 candidat(s)
+- 6-K — 2025-01-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000786/a8359u.htm — 0 candidat(s)
+- 6-K — 2025-01-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000713/a6746u.htm — 0 candidat(s)
+- 6-K — 2025-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000674/a5107u.htm — 0 candidat(s)
+- 6-K — 2025-01-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000635/a3375u.htm — 0 candidat(s)
+- 6-K — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000592/a1714u.htm — 0 candidat(s)
+- 6-K — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000576/a0049u.htm — 0 candidat(s)
+- 6-K — 2025-01-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000542/a8457t.htm — 0 candidat(s)
+- 6-K — 2025-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000484/a6663t.htm — 0 candidat(s)
+- 6-K — 2025-01-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000444/a4904t.htm — 0 candidat(s)
+- 6-K — 2025-01-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000339/a3204t.htm — 0 candidat(s)
+- 6-K — 2025-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000272/a1429t.htm — 0 candidat(s)
+- 6-K — 2025-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000254/a0977t.htm — 0 candidat(s)
+- 6-K — 2025-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000220/a9778s.htm — 0 candidat(s)
+- 6-K — 2025-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000206/a8109s.htm — 0 candidat(s)
+- 6-K — 2025-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000188/a6445s.htm — 0 candidat(s)
+- 6-K — 2025-01-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000164/a4702s.htm — 0 candidat(s)
+- 6-K — 2025-01-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000143/a4026s.htm — 0 candidat(s)
+- 6-K — 2025-01-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000121/a3022s.htm — 0 candidat(s)
+- 6-K — 2025-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000089/a1399s.htm — 0 candidat(s)
+- 6-K — 2025-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000088/a1028s.htm — 0 candidat(s)
+- 6-K — 2025-01-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000038/a9861r.htm — 0 candidat(s)
+- 6-K — 2024-12-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424016006/a7988r.htm — 0 candidat(s)
+- 6-K — 2024-12-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424016002/a7411r.htm — 0 candidat(s)
+- 6-K — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015964/a6506r.htm — 0 candidat(s)
+- 6-K — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015957/a6439r.htm — 0 candidat(s)
+- 6-K — 2024-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015937/a4935r.htm — 0 candidat(s)
+- 6-K — 2024-12-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015898/a3399r.htm — 0 candidat(s)
+- 6-K — 2024-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015855/a1840r.htm — 0 candidat(s)
+- 6-K — 2024-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015851/a1680r.htm — 0 candidat(s)
+- 6-K — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015817/a0102r.htm — 0 candidat(s)
+- 6-K — 2024-12-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015744/a8301q.htm — 0 candidat(s)
+- 6-K — 2024-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015698/a6565q.htm — 0 candidat(s)
+- 6-K — 2024-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015649/a4698q.htm — 0 candidat(s)
+- 6-K — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015590/a2925q.htm — 0 candidat(s)
+- 6-K — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015587/a2677q.htm — 0 candidat(s)
+- 6-K — 2024-12-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015521/a1122q.htm — 0 candidat(s)
+- 6-K — 2024-12-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015452/a9280p.htm — 0 candidat(s)
+- 6-K — 2024-12-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015409/a7531p.htm — 0 candidat(s)
+- 6-K — 2024-12-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015348/a5728p.htm — 0 candidat(s)
+- 6-K — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015289/a3969p.htm — 0 candidat(s)
+- 6-K — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015282/a3716p.htm — 0 candidat(s)
+- 6-K — 2024-12-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015247/a2222p.htm — 0 candidat(s)
+- 6-K — 2024-12-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015195/a0400p.htm — 0 candidat(s)
+- 6-K — 2024-12-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015158/a8624o.htm — 0 candidat(s)
+- 6-K — 2024-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015132/a6653o.htm — 0 candidat(s)
+- 6-K — 2024-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015088/a4893o.htm — 0 candidat(s)
+- 6-K — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015015/a2356o.htm — 0 candidat(s)
+- 6-K — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015012/a2618o.htm — 0 candidat(s)
+- 6-K — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014980/a0878o.htm — 0 candidat(s)
+- 6-K — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014973/a0729o.htm — 0 candidat(s)
+- 6-K — 2024-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014946/a9169n.htm — 0 candidat(s)
+- 6-K — 2024-11-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014910/a7497n.htm — 0 candidat(s)
+- 6-K — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014866/a5722n.htm — 0 candidat(s)
+- 6-K — 2024-11-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014813/a4032n.htm — 0 candidat(s)
+- 6-K — 2024-11-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014749/a2248n.htm — 0 candidat(s)
+- 6-K — 2024-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014701/a0304n.htm — 0 candidat(s)
+- 6-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787d6k.htm — 0 candidat(s)
+- 6-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014648/a8565m.htm — 0 candidat(s)
+- 6-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014646/a8487m.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014640/a8146m.htm — 0 candidat(s)
+- 6-K — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524260755/d872260d6k.htm — 0 candidat(s)
+- 6-K — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014600/a6889m.htm — 0 candidat(s)
+- 6-K — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014594/a6810m.htm — 0 candidat(s)
+- 6-K — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014589/a6741m.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-11-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014533/a5063m.htm — 0 candidat(s)
+- 6-K — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014392/a3282m.htm — 0 candidat(s)
+- 6-K — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014321/a2679m.htm — 0 candidat(s)
+- 6-K — 2024-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014237/a1518m.htm — 0 candidat(s)
+- 6-K — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014131/a9652l.htm — 0 candidat(s)
+- 6-K — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014063/a8639l.htm — 0 candidat(s)
+- 6-K — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014056/a7795l.htm — 0 candidat(s)
+- 6-K — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014052/a7497l.htm — 0 candidat(s)
+- 6-K — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014001/a6008l.htm — 0 candidat(s)
+- 6-K — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013912/a4297l.htm — 0 candidat(s)
+- 6-K — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013862/a3589l.htm — 0 candidat(s)
+- 6-K — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013860/a3595l.htm — 0 candidat(s)
+- 6-K — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013813/a2361l.htm — 0 candidat(s)
+- 6-K — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013807/a2293l.htm — 0 candidat(s)
+- 6-K — 2024-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013741/a0618l.htm — 0 candidat(s)
+- 6-K — 2024-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013672/a8850k.htm — 0 candidat(s)
+- 6-K — 2024-11-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013629/a6999k.htm — 0 candidat(s)
+- 6-K — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013560/a4924k.htm — 0 candidat(s)
+- 6-K — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013543/a4681k.htm — 0 candidat(s)
+- 6-K — 2024-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013482/a2850k.htm — 0 candidat(s)
+- 6-K — 2024-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013465/a2449k.htm — 0 candidat(s)
+- 6-K — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013429/a1015k.htm — 0 candidat(s)
+- 6-K — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013410/a9754j.htm — 0 candidat(s)
+- 6-K — 2024-10-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013328/a7575j.htm — 0 candidat(s)
+- 6-K — 2024-10-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013296/a5442j.htm — 0 candidat(s)
+- 6-K — 2024-10-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013254/a3718j.htm — 0 candidat(s)
+- 6-K — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013210/a1966j.htm — 0 candidat(s)
+- 6-K — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013179/a0978j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013177/a0975j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013152/a0226j.htm — 0 candidat(s)
+- 6-K — 2024-10-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013099/a8470i.htm — 0 candidat(s)
+- 6-K — 2024-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013072/a6750i.htm — 0 candidat(s)
+- 6-K — 2024-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013047/a5942i.htm — 0 candidat(s)
+- 6-K — 2024-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013030/a4997i.htm — 0 candidat(s)
+- 6-K — 2024-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013024/a4835i.htm — 0 candidat(s)
+- 6-K — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012964/a3116i.htm — 0 candidat(s)
+- 6-K — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012931/a1304i.htm — 0 candidat(s)
+- 6-K — 2024-10-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012902/a9555h.htm — 0 candidat(s)
+- 6-K — 2024-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012859/a7803h.htm — 0 candidat(s)
+- 6-K — 2024-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012825/a7063h.htm — 0 candidat(s)
+- 6-K — 2024-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012807/a6107h.htm — 0 candidat(s)
+- 6-K — 2024-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012782/a4326h.htm — 0 candidat(s)
+- 6-K — 2024-10-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012742/a2492h.htm — 0 candidat(s)
+- 6-K — 2024-10-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012712/a0703h.htm — 0 candidat(s)
+- 6-K — 2024-10-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012686/a8978g.htm — 0 candidat(s)
+- 6-K — 2024-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012640/a7227g.htm — 0 candidat(s)
+- 6-K — 2024-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012624/a7031g.htm — 0 candidat(s)
+- 6-K — 2024-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012591/a5427g.htm — 0 candidat(s)
+- 6-K — 2024-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012578/a5267g.htm — 0 candidat(s)
+- 6-K — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012473/a3325g.htm — 0 candidat(s)
+- 6-K — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012472/a2902g.htm — 0 candidat(s)
+- 6-K — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012471/a2869g.htm — 0 candidat(s)
+- 6-K — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012470/a2305g.htm — 0 candidat(s)
+- 6-K — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012391/a1078g.htm — 0 candidat(s)
+- 6-K — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012367/a0379g.htm — 0 candidat(s)
+- 6-K — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012365/a0361g.htm — 0 candidat(s)
+- 6-K — 2024-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012345/a8872f.htm — 0 candidat(s)
+- 6-K — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012285/a6935f.htm — 0 candidat(s)
+- 6-K — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012272/a6375f.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012260/a6147f.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012235/a5069f.htm — 0 candidat(s)
+- 6-K — 2024-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012169/a3160f.htm — 0 candidat(s)
+- 6-K — 2024-09-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012138/a1281f.htm — 0 candidat(s)
+- 6-K — 2024-09-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012090/hsbcholdingsplc-9475e.htm — 0 candidat(s)
+- 6-K — 2024-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012054/hsbcholdingsplc.htm — 0 candidat(s)
+- 6-K — 2024-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012015/a5844e.htm — 0 candidat(s)
+- 6-K — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011939/a4038e.htm — 0 candidat(s)
+- 6-K — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011922/a3664e.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011921/a3647e.htm — 0 candidat(s)
+- 6-K — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011915/a3274e.htm — 0 candidat(s)
+- 6-K — 2024-09-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011906/a2134e.htm — 0 candidat(s)
+- 6-K — 2024-09-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011833/a0343e.htm — 0 candidat(s)
+- 6-K — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284d6k.htm — 0 candidat(s)
+- 6-K — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011743/a8452d.htm — 0 candidat(s)
+- 6-K — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011723/a8193d.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011683/a6494d.htm — 0 candidat(s)
+- 6-K — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011619/a4936d.htm — 0 candidat(s)
+- 6-K — 2024-09-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011577/a3152d.htm — 0 candidat(s)
+- 6-K — 2024-09-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011540/a1435d.htm — 0 candidat(s)
+- 6-K — 2024-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011476/a9596c.htm — 0 candidat(s)
+- 6-K — 2024-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011432/a7802c.htm — 0 candidat(s)
+- 6-K — 2024-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011398/a6030c.htm — 0 candidat(s)
+- 6-K — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011321/a3997c.htm — 0 candidat(s)
+- 6-K — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011314/a3736c.htm — 0 candidat(s)
+- 6-K — 2024-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011263/a2230c.htm — 0 candidat(s)
+- 6-K — 2024-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011201/a0349c.htm — 0 candidat(s)
+- 6-K — 2024-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011198/a0572c.htm — 0 candidat(s)
+- 6-K — 2024-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011142/a8830b.htm — 0 candidat(s)
+- 6-K — 2024-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011110/a6865b.htm — 0 candidat(s)
+- 6-K — 2024-08-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011065/a6653b.htm — 0 candidat(s)
+- 6-K — 2024-08-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011032/a4951b.htm — 0 candidat(s)
+- 6-K — 2024-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010988/a3274b.htm — 0 candidat(s)
+- 6-K — 2024-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010939/a1607b.htm — 0 candidat(s)
+- 6-K — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010878/hsbcholdingsplc.htm — 0 candidat(s)
+- 6-K — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010856/a9110a.htm — 0 candidat(s)
+- 6-K — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010854/a9103a.htm — 0 candidat(s)
+- 6-K — 2024-08-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010830/a8276a.htm — 0 candidat(s)
+- 6-K — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010725/a6673a.htm — 0 candidat(s)
+- 6-K — 2024-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010595/hsbcholdingsplc6k.htm — 0 candidat(s)
+- 6-K — 2024-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010448/a3254a.htm — 0 candidat(s)
+- 6-K — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010309/a1488a.htm — 0 candidat(s)
+- 6-K — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010241/a9742z.htm — 0 candidat(s)
+- 6-K — 2024-08-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010162/a8066z.htm — 0 candidat(s)
+- 6-K — 2024-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010088/a6197z.htm — 0 candidat(s)
+- 6-K — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010025/a4367z.htm — 0 candidat(s)
+- 6-K — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009980/a3312z.htm — 0 candidat(s)
+- 6-K — 2024-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009930/a2542z.htm — 0 candidat(s)
+- 6-K — 2024-08-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009862/a0652z.htm — 0 candidat(s)
+- 6-K — 2024-08-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009850/a0123z.htm — 0 candidat(s)
+- 6-K — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009798/a8809y.htm — 0 candidat(s)
+- 6-K — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009778/a8523y.htm — 0 candidat(s)
+- 6-K — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009737/a7978y.htm — 0 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009686/a6381y.htm — 0 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009681/a5810y.htm — 0 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/a5457y.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009656/a5439y.htm — 0 candidat(s)
+- 6-K — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009654/a5458y.htm — 0 candidat(s)
+- 6-K — 2024-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009618/a4365y.htm — 0 candidat(s)
+- 6-K — 2024-07-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009461/a0768y.htm — 0 candidat(s)
+- 6-K — 2024-07-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009400/a8977x.htm — 0 candidat(s)
+- 6-K — 2024-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009331/a7001x.htm — 0 candidat(s)
+- 6-K — 2024-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009295/a5256x.htm — 0 candidat(s)
+- 6-K — 2024-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009289/a5225x.htm — 0 candidat(s)
+- 6-K — 2024-07-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009230/a3368x.htm — 0 candidat(s)
+- 6-K — 2024-07-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009148/a1409x.htm — 0 candidat(s)
+- 6-K — 2024-07-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009136/a1189x.htm — 0 candidat(s)
+- 6-K — 2024-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009093/a0000x.htm — 0 candidat(s)
+- 6-K — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009049/a8160w.htm — 0 candidat(s)
+- 6-K — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009027/a7039w.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-07-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008964/a6451w.htm — 0 candidat(s)
+- 6-K — 2024-07-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008927/a4688w.htm — 0 candidat(s)
+- 6-K — 2024-07-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008880/a2922w.htm — 0 candidat(s)
+- 6-K — 2024-07-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008818/a1122w.htm — 0 candidat(s)
+- 6-K — 2024-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008769/a9410v.htm — 0 candidat(s)
+- 6-K — 2024-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008752/a8570v.htm — 0 candidat(s)
+- 6-K — 2024-07-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008737/a7451v.htm — 0 candidat(s)
+- 6-K — 2024-07-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008698/a5723v.htm — 0 candidat(s)
+- 6-K — 2024-07-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008654/a3868v.htm — 0 candidat(s)
+- 6-K — 2024-07-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008637/a2375v.htm — 0 candidat(s)
+- 6-K — 2024-07-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008592/a0474v.htm — 0 candidat(s)
+- 6-K — 2024-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008529/a8601u.htm — 0 candidat(s)
+- 6-K — 2024-07-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008453/a6788u.htm — 0 candidat(s)
+- 6-K — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008348/hsbcholdingsplc-4441u.htm — 0 candidat(s)
+- 6-K — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008340/hsbcholdingsplc.htm — 0 candidat(s)
+- 6-K — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008338/hsbcholdingsplc-3797u.htm — 0 candidat(s)
+- 6-K — 2024-06-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008270/hsbcholdingsplc.htm — 0 candidat(s)
+- 6-K — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008212/a0308u.htm — 0 candidat(s)
+- 6-K — 2024-06-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008154/a8015t.htm — 0 candidat(s)
+- 6-K — 2024-06-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008149/hsbcholdingsplc.htm — 0 candidat(s)
+- 6-K — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008088/a6632t.htm — 0 candidat(s)
+- 6-K — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008082/a6040t.htm — 0 candidat(s)
+- 6-K — 2024-06-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008022/a4682t.htm — 0 candidat(s)
+- 6-K — 2024-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007982/a2890t.htm — 0 candidat(s)
+- 6-K — 2024-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007960/a1162t.htm — 0 candidat(s)
+- 6-K — 2024-06-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007886/a9402s.htm — 0 candidat(s)
+- 6-K — 2024-06-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007823/a7680s.htm — 0 candidat(s)
+- 6-K — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007785/a5769s.htm — 0 candidat(s)
+- 6-K — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007754/a5189s.htm — 0 candidat(s)
+- 6-K — 2024-06-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007704/a3907s.htm — 0 candidat(s)
+- 6-K — 2024-06-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007645/a2101s.htm — 0 candidat(s)
+- 6-K — 2024-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007602/a0324s.htm — 0 candidat(s)
+- 6-K — 2024-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007588/a0000s.htm — 0 candidat(s)
+- 6-K — 2024-06-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007554/a8577r.htm — 0 candidat(s)
+- 6-K — 2024-06-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007500/a6892r.htm — 0 candidat(s)
+- 6-K — 2024-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007430/a4808r.htm — 0 candidat(s)
+- 6-K — 2024-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007387/a2982r.htm — 0 candidat(s)
+- 6-K — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007327/a1094r.htm — 0 candidat(s)
+- 6-K — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007227/a9284q.htm — 0 candidat(s)
+- 6-K — 2024-05-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007137/a7269q.htm — 0 candidat(s)
+- 6-K — 2024-05-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007136/a6539q.htm — 0 candidat(s)
+- 6-K — 2024-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007061/a5346q.htm — 0 candidat(s)
+- 6-K — 2024-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007012/a2749q.htm — 0 candidat(s)
+- 6-K — 2024-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007011/a3429q.htm — 0 candidat(s)
+- 6-K — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006951/a1564q.htm — 0 candidat(s)
+- 6-K — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006928/a9573p-53772783.htm — 0 candidat(s)
+- 6-K — 2024-05-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006895/a9229p.htm — 0 candidat(s)
+- 6-K — 2024-05-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006841/a7323p.htm — 0 candidat(s)
+- 6-K — 2024-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006769/a5289p.htm — 0 candidat(s)
+- 6-K — 2024-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006717/a3513p.htm — 0 candidat(s)
+- 6-K — 2024-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006661/a1691p.htm — 0 candidat(s)
+- 6-K — 2024-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006648/hsbcholdings.htm — 0 candidat(s)
+- 6-K — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524141532/d804330d6k.htm — 0 candidat(s)
+- 6-K — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006596/a9832o.htm — 0 candidat(s)
+- 6-K — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006577/hsbcholdings.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-05-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006493/a8005o.htm — 0 candidat(s)
+- 6-K — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006346/a6147o.htm — 0 candidat(s)
+- 6-K — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006267/a5559o.htm — 0 candidat(s)
+- 6-K — 2024-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006208/a4332o.htm — 0 candidat(s)
+- 6-K — 2024-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006206/a4327o.htm — 0 candidat(s)
+- 6-K — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006044/a2375o.htm — 0 candidat(s)
+- 6-K — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005947/a0526o.htm — 0 candidat(s)
+- 6-K — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005918/a9628n.htm — 0 candidat(s)
+- 6-K — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005914/a9644n.htm — 0 candidat(s)
+- 6-K — 2024-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005852/a8715n.htm — 0 candidat(s)
+- 6-K — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005767/a6834n.htm — 0 candidat(s)
+- 6-K — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005726/a5711n.htm — 0 candidat(s)
+- 6-K — 2024-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005667/a4188n.htm — 0 candidat(s)
+- 6-K — 2024-05-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005510/a2372n.htm — 0 candidat(s)
+- 6-K — 2024-05-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/a1870n.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005391/a8631m.htm — 0 candidat(s)
+- 6-K — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005389/a8835m.htm — 0 candidat(s)
+- 6-K — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005267/a6251m.htm — 0 candidat(s)
+- 6-K — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm — 1 candidat(s)
+- 6-K — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005239/a5011m.htm — 0 candidat(s)
+- 6-K — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005235/a5570m.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm — PRIORITAIRE — 1 candidat(s)
+- 6-K — 2024-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005173/hsbcholdings4492m.htm — 0 candidat(s)
+- 6-K — 2024-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005168/hsbcholdings4487m.htm — 0 candidat(s)
+- 6-K — 2024-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004916/a7608l.htm — 0 candidat(s)
+- 6-K — 2024-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004852/a5799l.htm — 0 candidat(s)
+- 6-K — 2024-04-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004806/hsbcholdings.htm — 0 candidat(s)
+- 6-K — 2024-04-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004760/a2341l.htm — 0 candidat(s)
+- 6-K — 2024-04-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004739/a1588l.htm — 0 candidat(s)
+- 6-K — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004722/a0393l.htm — 0 candidat(s)
+- 6-K — 2024-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004682/a8671k.htm — 0 candidat(s)
+- 6-K — 2024-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004621/a7008k.htm — 0 candidat(s)
+- 6-K — 2024-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004582/a6571k.htm — 0 candidat(s)
+- 6-K — 2024-04-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004566/a5169k.htm — 0 candidat(s)
+- 6-K — 2024-04-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004553/a4999k.htm — 0 candidat(s)
+- 6-K — 2024-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004505/a3493k.htm — 0 candidat(s)
+- 6-K — 2024-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004472/a2665k.htm — 0 candidat(s)
+- 6-K — 2024-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004445/a1032k.htm — 0 candidat(s)
+- 6-K — 2024-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004406/a9286j.htm — 0 candidat(s)
+- 6-K — 2024-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/a8239j.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-04-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004349/a7518j.htm — 0 candidat(s)
+- 6-K — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004302/a5756j.htm — 0 candidat(s)
+- 6-K — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004280/a5029j.htm — 0 candidat(s)
+- 6-K — 2024-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/a4018j.htm — 0 candidat(s)
+- 6-K — 2024-04-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004216/a2289j.htm — 0 candidat(s)
+- 6-K — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004161/a0480j.htm — 0 candidat(s)
+- 6-K — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004074/a8211i.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003837/a8093i.htm — 0 candidat(s)
+- 6-K — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003828/a7821i.htm — 0 candidat(s)
+- 6-K — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003810/a75131i.htm — 0 candidat(s)
+- 6-K — 2024-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003724/a5887i.htm — 0 candidat(s)
+- 6-K — 2024-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003715/a5702i.htm — 0 candidat(s)
+- 6-K — 2024-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003636/a4059i.htm — 0 candidat(s)
+- 6-K — 2024-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003597/a2269i.htm — 0 candidat(s)
+- 6-K — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003548/a0442i.htm — 0 candidat(s)
+- 6-K — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003535/a0165i.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003511/a9689h.htm — 0 candidat(s)
+- 6-K — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003484/a8674h.htm — 0 candidat(s)
+- 6-K — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003445/a7984h.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003431/a6795h.htm — 0 candidat(s)
+- 6-K — 2024-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003411/a5893h.htm — 0 candidat(s)
+- 6-K — 2024-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003355/a4896h.htm — 0 candidat(s)
+- 6-K — 2024-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003337/a4065h.htm — 0 candidat(s)
+- 6-K — 2024-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003292/a3092h.htm — 0 candidat(s)
+- 6-K — 2024-03-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003216/a1295h.htm — 0 candidat(s)
+- 6-K — 2024-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003141/hsbcholdings-9501g.htm — 0 candidat(s)
+- 6-K — 2024-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003136/hsbcholdings-9397g.htm — 0 candidat(s)
+- 6-K — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003089/hsbcholdings-7699g.htm — 0 candidat(s)
+- 6-K — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003063/hsbcholdings-7241g.htm — 0 candidat(s)
+- 6-K — 2024-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002991/a5915g.htm — 0 candidat(s)
+- 6-K — 2024-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002961/hsbcholdingsmaster5279g.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002933/a4149g.htm — 0 candidat(s)
+- 6-K — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002887/a2348g.htm — 0 candidat(s)
+- 6-K — 2024-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002784/a0703g.htm — 0 candidat(s)
+- 6-K — 2024-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002715/a8938f.htm — 0 candidat(s)
+- 6-K — 2024-03-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002630/a7093f.htm — 0 candidat(s)
+- 6-K — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002548/a5356f.htm — 0 candidat(s)
+- 6-K — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862d6k.htm — 0 candidat(s)
+- 6-K — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002538/a5165f.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002492/a3478f.htm — 0 candidat(s)
+- 6-K — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002396/a0516f.htm — 0 candidat(s)
+- 6-K — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002367/a9638e.htm — 0 candidat(s)
+- 6-K — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002361/a9629e.htm — 0 candidat(s)
+- 6-K — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002287/a8564e.htm — 0 candidat(s)
+- 6-K — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002260/a7817e.htm — 0 candidat(s)
+- 6-K — 2024-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002246/a6833e.htm — 0 candidat(s)
+- 6-K — 2024-02-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002191/a5109e.htm — 0 candidat(s)
+- 6-K — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002111/hsbcholdingsmaster-3418e.htm — 0 candidat(s)
+- 6-K — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002104/a3318e.htm — 0 candidat(s)
+- 6-K — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002101/a3295e.htm — 0 candidat(s)
+- 20-F — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm — PRIORITAIRE — 0 candidat(s) — TRONQUÉ (60 premiers Mo seulement)
+- 6-K — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002069/hsbcholdingsmaster-1578e.htm — 0 candidat(s)
+- 6-K — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002047/a1191e.htm — 0 candidat(s)
+- 6-K — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001993/a8596d.htm — 0 candidat(s)
+- 6-K — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/a8462d.htm — PRIORITAIRE — 0 candidat(s)
+- 6-K — 2024-02-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001877/a4925d.htm — 0 candidat(s)
+- 6-K — 2024-02-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001822/a3407d.htm — 0 candidat(s)
+- 6-K — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001739/a1742d.htm — 0 candidat(s)
+- 6-K — 2024-02-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001528/a7068c.htm — 0 candidat(s)
+- 6-K — 2024-02-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001483/hsbcholdings-5440c.htm — 0 candidat(s)
+- 6-K — 2024-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001432/hsbcholdings3868c.htm — 0 candidat(s)
+- 6-K — 2024-02-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001372/hsbcholdings2288c.htm — 0 candidat(s)
+- 6-K — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001287/hsbcholdings0699c.htm — 0 candidat(s)
+- 6-K — 2024-02-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001229/a9182b.htm — 0 candidat(s)
+- 6-K — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001191/a7775b.htm — 0 candidat(s)
+- 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001115/a5924b.htm — 0 candidat(s)
+- 6-K — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001066/a4239b.htm — 0 candidat(s)
+- 6-K — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001060/a3909b.htm — 0 candidat(s)
+- 6-K — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000972/a2734b.htm — 0 candidat(s)
+- 6-K — 2024-01-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000947/a1230b.htm — 0 candidat(s)
+- 6-K — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000920/a9690a.htm — 0 candidat(s)
+- 6-K — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000917/a9629a.htm — 0 candidat(s)
+- 6-K — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000870/a8191a.htm — 0 candidat(s)
+- 6-K — 2024-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000821/a6679a.htm — 0 candidat(s)
+- 6-K — 2024-01-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000787/a5159a.htm — 0 candidat(s)
+- 6-K — 2024-01-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000756/a3598a.htm — 0 candidat(s)
+- 6-K — 2024-01-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000721/a2068a.htm — 0 candidat(s)
+- 6-K — 2024-01-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000671/a0637a.htm — 0 candidat(s)
+- 6-K — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000598/a8989z.htm — 0 candidat(s)
+- 6-K — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000546/a7519z.htm — 0 candidat(s)
+- 6-K — 2024-01-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000486/a5977z.htm — 0 candidat(s)
+- 6-K — 2024-01-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000460/a4551z.htm — 0 candidat(s)
+- 6-K — 2024-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000406/a3059z.htm — 0 candidat(s)
+- 6-K — 2024-01-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000360/a1477z.htm — 0 candidat(s)
+- 6-K — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000316/hsbcholdingsplc0071z.htm — 0 candidat(s)
+- 6-K — 2024-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000244/a8545y.htm — 0 candidat(s)
+- 6-K — 2024-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000241/a8328y.htm — 0 candidat(s)
+- 6-K — 2024-01-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000189/a7130y.htm — 0 candidat(s)
+- 6-K — 2024-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000122/a5787y.htm — 0 candidat(s)
+- 6-K — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000053/a4290y.htm — 0 candidat(s)
+- 6-K — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016088/hsbcholdingsplc2547y.htm — 0 candidat(s)
+- 6-K — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016083/a2163y.htm — 0 candidat(s)
+- 6-K — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016080/hsbcholdingsplc2090y.htm — 0 candidat(s)
+- 6-K — 2023-12-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016041/a1151y.htm — 0 candidat(s)
+- 6-K — 2023-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016002/a9749x.htm — 0 candidat(s)
+- 6-K — 2023-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015993/a9410x.htm — 0 candidat(s)
+- 6-K — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015910/hsbcholdingsplc8293x.htm — 0 candidat(s)
+- 6-K — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015903/a6998x.htm — 0 candidat(s)
+- 6-K — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015866/a6828x.htm — 0 candidat(s)
+- 6-K — 2023-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015813/hsbcholdingsplc5248xedgar.htm — 0 candidat(s)
+- 6-K — 2023-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015798/a4904x.htm — 0 candidat(s)
+- 6-K — 2023-12-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015765/hsbcholdingsplc6k-3656xed.htm — 0 candidat(s)
+- 6-K — 2023-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015692/a2023x.htm — 0 candidat(s)
+- PIECE — 2026-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010630/0001654954-26-010630.txt — 0 candidat(s)
+- PIECE — 2026-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010580/0001654954-26-010580.txt — 0 candidat(s)
+- PIECE — 2026-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/0001654954-26-010570.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2026-12-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010560/0001654954-26-010560.txt — 0 candidat(s)
+- PIECE — 2026-12-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010531/0001654954-26-010531.txt — 0 candidat(s)
+- PIECE — 2026-12-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010504/0001654954-26-010504.txt — 0 candidat(s)
+- PIECE — 2026-12-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/0001654954-26-010483.txt — 0 candidat(s)
+- PIECE — 2026-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010460/0001654954-26-010460.txt — 0 candidat(s)
+- PIECE — 2026-12-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010430/0001654954-26-010430.txt — 0 candidat(s)
+- PIECE — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010406/0001654954-26-010406.txt — 0 candidat(s)
+- PIECE — 2026-12-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010391/0001654954-26-010391.txt — 0 candidat(s)
+- PIECE — 2026-12-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010371/0001654954-26-010371.txt — 0 candidat(s)
+- PIECE — 2026-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010335/0001654954-26-010335.txt — 0 candidat(s)
+- PIECE — 2026-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010303/0001654954-26-010303.txt — 0 candidat(s)
+- PIECE — 2026-12-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010279/0001654954-26-010279.txt — 0 candidat(s)
+- PIECE — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010220/0001654954-26-010220.txt — 0 candidat(s)
+- PIECE — 2026-11-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010206/0001654954-26-010206.txt — 0 candidat(s)
+- PIECE — 2026-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010161/0001654954-26-010161.txt — 0 candidat(s)
+- PIECE — 2026-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010148/0001654954-26-010148.txt — 0 candidat(s)
+- PIECE — 2026-11-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010117/0001654954-26-010117.txt — 0 candidat(s)
+- PIECE — 2026-11-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010098/0001654954-26-010098.txt — 0 candidat(s)
+- PIECE — 2026-11-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010056/0001654954-26-010056.txt — 0 candidat(s)
+- PIECE — 2026-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010032/0001654954-26-010032.txt — 0 candidat(s)
+- PIECE — 2026-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010019/0001654954-26-010019.txt — 0 candidat(s)
+- PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009998/0001654954-26-009998.txt — 0 candidat(s)
+- PIECE — 2026-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009969/0001654954-26-009969.txt — 0 candidat(s)
+- PIECE — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009927/0001654954-26-009927.txt — 0 candidat(s)
+- PIECE — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009914/0001654954-26-009914.txt — 0 candidat(s)
+- PIECE — 2026-11-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009830/0001654954-26-009830.txt — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/exhibit411-6xknov2026.htm — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/exhibit51-6xknov2026.htm — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/exhibit52-6xknov2026.htm — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009764/0001654954-26-009764.txt — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009760/0001654954-26-009760.txt — 0 candidat(s)
+- PIECE — 2026-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009758/0001654954-26-009758.txt — 0 candidat(s)
+- PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009725/0001654954-26-009725.txt — 0 candidat(s)
+- PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009684/0001654954-26-009684.txt — 0 candidat(s)
+- PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009680/0001654954-26-009680.txt — 0 candidat(s)
+- PIECE — 2026-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009678/0001654954-26-009678.txt — 0 candidat(s)
+- PIECE — 2026-11-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009651/0001654954-26-009651.txt — 0 candidat(s)
+- PIECE — 2026-11-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009644/0001654954-26-009644.txt — 0 candidat(s)
+- PIECE — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009625/0001654954-26-009625.txt — 0 candidat(s)
+- PIECE — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009606/0001654954-26-009606.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009595/0001654954-26-009595.txt — 0 candidat(s)
+- PIECE — 2026-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009573/0001654954-26-009573.txt — 0 candidat(s)
+- PIECE — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009559/0001654954-26-009559.txt — 0 candidat(s)
+- PIECE — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009542/0001654954-26-009542.txt — 0 candidat(s)
+- PIECE — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009540/0001654954-26-009540.txt — 0 candidat(s)
+- PIECE — 2026-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009538/0001654954-26-009538.txt — 0 candidat(s)
+- PIECE — 2026-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009506/0001654954-26-009506.txt — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/exhibit41-6xk.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/exhibit51-6xk.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/exhibit52-6xk.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009462/0001654954-26-009462.txt — 0 candidat(s)
+- PIECE — 2026-11-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009457/0001654954-26-009457.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-11-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009382/0001654954-26-009382.txt — 0 candidat(s)
+- PIECE — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009299/0001654954-26-009299.txt — 0 candidat(s)
+- PIECE — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009284/0001654954-26-009284.txt — 0 candidat(s)
+- PIECE — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009281/0001654954-26-009281.txt — 0 candidat(s)
+- PIECE — 2026-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009276/0001654954-26-009276.txt — 0 candidat(s)
+- PIECE — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009233/0001654954-26-009233.txt — 0 candidat(s)
+- PIECE — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009212/0001654954-26-009212.txt — 0 candidat(s)
+- PIECE — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009183/0001654954-26-009183.txt — 0 candidat(s)
+- PIECE — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009176/0001654954-26-009176.txt — 0 candidat(s)
+- PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009164/0001654954-26-009164.txt — 0 candidat(s)
+- PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt — PRIORITAIRE — 5 candidat(s)
+- PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt — PRIORITAIRE — 3 candidat(s)
+- PIECE — 2026-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008935/0001654954-26-008935.txt — 0 candidat(s)
+- PIECE — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008885/0001654954-26-008885.txt — 0 candidat(s)
+- PIECE — 2026-10-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008816/0001654954-26-008816.txt — 0 candidat(s)
+- PIECE — 2026-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008671/0001654954-26-008671.txt — 0 candidat(s)
+- PIECE — 2026-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008667/0001654954-26-008667.txt — 0 candidat(s)
+- PIECE — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008602/0001654954-26-008602.txt — 0 candidat(s)
+- PIECE — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008600/0001654954-26-008600.txt — 0 candidat(s)
+- PIECE — 2026-09-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008596/0001654954-26-008596.txt — 0 candidat(s)
+- PIECE — 2026-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008573/0001654954-26-008573.txt — 0 candidat(s)
+- PIECE — 2026-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008568/0001654954-26-008568.txt — 0 candidat(s)
+- PIECE — 2026-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008557/0001654954-26-008557.txt — 0 candidat(s)
+- PIECE — 2026-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008544/0001654954-26-008544.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008535/0001654954-26-008535.txt — 0 candidat(s)
+- PIECE — 2026-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008514/0001654954-26-008514.txt — 0 candidat(s)
+- PIECE — 2026-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008508/0001654954-26-008508.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008487/0001654954-26-008487.txt — 0 candidat(s)
+- PIECE — 2026-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008449/0001654954-26-008449.txt — 0 candidat(s)
+- PIECE — 2026-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008426/0001654954-26-008426.txt — 0 candidat(s)
+- PIECE — 2026-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008406/0001654954-26-008406.txt — 0 candidat(s)
+- PIECE — 2026-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008373/0001654954-26-008373.txt — 0 candidat(s)
+- PIECE — 2026-09-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008340/0001654954-26-008340.txt — 0 candidat(s)
+- PIECE — 2026-09-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008329/0001654954-26-008329.txt — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-exhibit41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-exhibit51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-exhibit52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008297/0001654954-26-008297.txt — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008283/0001654954-26-008283.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008266/0001654954-26-008266.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008262/0001654954-26-008262.txt — 0 candidat(s)
+- PIECE — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008240/0001654954-26-008240.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008213/0001654954-26-008213.txt — 0 candidat(s)
+- PIECE — 2026-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008193/0001654954-26-008193.txt — 0 candidat(s)
+- PIECE — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008182/0001654954-26-008182.txt — 0 candidat(s)
+- PIECE — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008165/0001654954-26-008165.txt — 0 candidat(s)
+- PIECE — 2026-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008154/0001654954-26-008154.txt — 0 candidat(s)
+- PIECE — 2026-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008130/0001654954-26-008130.txt — 0 candidat(s)
+- PIECE — 2026-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008111/0001654954-26-008111.txt — 0 candidat(s)
+- PIECE — 2026-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008091/0001654954-26-008091.txt — 0 candidat(s)
+- PIECE — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008053/0001654954-26-008053.txt — 0 candidat(s)
+- PIECE — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008051/0001654954-26-008051.txt — 0 candidat(s)
+- PIECE — 2026-09-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008049/0001654954-26-008049.txt — 0 candidat(s)
+- PIECE — 2026-08-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007976/0001654954-26-007976.txt — 0 candidat(s)
+- PIECE — 2026-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007949/0001654954-26-007949.txt — 0 candidat(s)
+- PIECE — 2026-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007932/0001654954-26-007932.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007918/0001654954-26-007918.txt — 0 candidat(s)
+- PIECE — 2026-08-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007881/0001654954-26-007881.txt — 0 candidat(s)
+- PIECE — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007855/0001654954-26-007855.txt — 0 candidat(s)
+- PIECE — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007848/0001654954-26-007848.txt — 0 candidat(s)
+- PIECE — 2026-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007835/0001654954-26-007835.txt — 0 candidat(s)
+- PIECE — 2026-08-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007816/0001654954-26-007816.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007789/0001654954-26-007789.txt — 0 candidat(s)
+- PIECE — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007774/0001654954-26-007774.txt — 0 candidat(s)
+- PIECE — 2026-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007766/0001654954-26-007766.txt — 0 candidat(s)
+- PIECE — 2026-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007750/0001654954-26-007750.txt — 0 candidat(s)
+- PIECE — 2026-08-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007724/0001654954-26-007724.txt — 0 candidat(s)
+- PIECE — 2026-08-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007697/0001654954-26-007697.txt — 0 candidat(s)
+- PIECE — 2026-08-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007688/0001654954-26-007688.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007627/0001654954-26-007627.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007626/0001654954-26-007626.txt — 0 candidat(s)
+- PIECE — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526351411/d140766dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526351411/d140766dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526351411/d140766dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007574/0001654954-26-007574.txt — 0 candidat(s)
+- PIECE — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007552/0001654954-26-007552.txt — 0 candidat(s)
+- PIECE — 2026-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007535/0001654954-26-007535.txt — 0 candidat(s)
+- PIECE — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007513/0001654954-26-007513.txt — 0 candidat(s)
+- PIECE — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007486/0001654954-26-007486.txt — 0 candidat(s)
+- PIECE — 2026-08-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007421/0001654954-26-007421.txt — 0 candidat(s)
+- PIECE — 2026-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007376/0001654954-26-007376.txt — 0 candidat(s)
+- PIECE — 2026-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007340/0001654954-26-007340.txt — 0 candidat(s)
+- PIECE — 2026-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007327/0001654954-26-007327.txt — 0 candidat(s)
+- PIECE — 2026-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007277/0001654954-26-007277.txt — 0 candidat(s)
+- PIECE — 2026-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007272/0001654954-26-007272.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007240/0001654954-26-007240.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt — 1 candidat(s) — TRONQUÉ (60 premiers Mo seulement) — TEXTE PLAFONNÉ (17142747 -> 1063694 caractères)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007229/0001654954-26-007229.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007224/0001654954-26-007224.txt — 0 candidat(s)
+- PIECE — 2026-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt — PRIORITAIRE — 3 candidat(s)
+- PIECE — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007073/0001654954-26-007073.txt — 0 candidat(s)
+- PIECE — 2026-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007043/0001654954-26-007043.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007013/0001654954-26-007013.txt — 0 candidat(s)
+- PIECE — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426007003/0001654954-26-007003.txt — 0 candidat(s)
+- PIECE — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006846/0001654954-26-006846.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006809/0001654954-26-006809.txt — 0 candidat(s)
+- PIECE — 2026-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006595/0001654954-26-006595.txt — 0 candidat(s)
+- PIECE — 2026-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006479/0001654954-26-006479.txt — 0 candidat(s)
+- PIECE — 2026-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006343/0001654954-26-006343.txt — 0 candidat(s)
+- PIECE — 2026-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426006338/0001654954-26-006338.txt — 0 candidat(s)
+- PIECE — 2026-06-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005971/0001654954-26-005971.txt — 0 candidat(s)
+- PIECE — 2026-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005883/0001654954-26-005883.txt — 0 candidat(s)
+- PIECE — 2026-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005535/0001654954-26-005535.txt — 0 candidat(s)
+- PIECE — 2026-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005530/0001654954-26-005530.txt — 0 candidat(s)
+- PIECE — 2026-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005416/0001654954-26-005416.txt — 0 candidat(s)
+- PIECE — 2026-05-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005321/0001654954-26-005321.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005210/0001654954-26-005210.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005151/0001654954-26-005151.txt — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426005062/0001654954-26-005062.txt — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526228336/d467349dex411.htm — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526228336/d467349dex51.htm — 0 candidat(s)
+- PIECE — 2026-05-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526228336/d467349dex52.htm — 0 candidat(s)
+- PIECE — 2026-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004937/0001654954-26-004937.txt — 0 candidat(s)
+- PIECE — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526219497/d96024dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526219497/d96024dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526219497/d96024dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004710/0001654954-26-004710.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004696/0001654954-26-004696.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004590/0001654954-26-004590.txt — 0 candidat(s)
+- PIECE — 2026-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt — 4 candidat(s)
+- PIECE — 2026-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004445/0001654954-26-004445.txt — 0 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004387/0001654954-26-004387.txt — 0 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004376/0001654954-26-004376.txt — 0 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004374/0001654954-26-004374.txt — 0 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt — 3 candidat(s)
+- PIECE — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt — 1 candidat(s)
+- PIECE — 2026-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004252/0001654954-26-004252.txt — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004117/0001654954-26-004117.txt — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004115/0001654954-26-004115.txt — 0 candidat(s)
+- PIECE — 2026-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003830/0001654954-26-003830.txt — 0 candidat(s)
+- PIECE — 2026-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003792/0001654954-26-003792.txt — 0 candidat(s)
+- PIECE — 2026-04-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003712/0001654954-26-003712.txt — 0 candidat(s)
+- PIECE — 2026-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003633/0001654954-26-003633.txt — 0 candidat(s)
+- PIECE — 2026-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003590/0001654954-26-003590.txt — 0 candidat(s)
+- PIECE — 2026-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003472/0001654954-26-003472.txt — 0 candidat(s)
+- PIECE — 2026-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003217/0001654954-26-003217.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426003214/0001654954-26-003214.txt — 0 candidat(s)
+- PIECE — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002961/0001654954-26-002961.txt — 0 candidat(s)
+- PIECE — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002958/0001654954-26-002958.txt — 0 candidat(s)
+- PIECE — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002954/0001654954-26-002954.txt — 0 candidat(s)
+- PIECE — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002875/0001654954-26-002875.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002864/0001654954-26-002864.txt — 0 candidat(s)
+- PIECE — 2026-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002807/0001654954-26-002807.txt — 0 candidat(s)
+- PIECE — 2026-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002712/0001654954-26-002712.txt — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033dex411.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033dex412.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002684/0001654954-26-002684.txt — 0 candidat(s)
+- PIECE — 2026-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002668/0001654954-26-002668.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002345/0001654954-26-002345.txt — 0 candidat(s)
+- PIECE — 2026-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002239/0001654954-26-002239.txt — 0 candidat(s)
+- PIECE — 2026-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002188/0001654954-26-002188.txt — 0 candidat(s)
+- PIECE — 2026-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002168/0001654954-26-002168.txt — 0 candidat(s)
+- PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002130/0001654954-26-002130.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002124/0001654954-26-002124.txt — 0 candidat(s)
+- PIECE — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526100063/d120489dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526100063/d120489dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312526100063/d120489dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426002095/0001654954-26-002095.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001863/0001654954-26-001863.txt — 0 candidat(s)
+- PIECE — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001721/0001654954-26-001721.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001653/0001654954-26-001653.txt — 0 candidat(s)
+- PIECE — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001647/0001654954-26-001647.txt — 0 candidat(s)
+- PIECE — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001639/0001654954-26-001639.txt — 0 candidat(s)
+- PIECE — 2026-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001637/0001654954-26-001637.txt — 0 candidat(s)
+- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001529/0001654954-26-001529.txt — 0 candidat(s)
+- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt — PRIORITAIRE — 2 candidat(s)
+- PIECE — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001131/0001654954-26-001131.txt — 0 candidat(s)
+- PIECE — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001074/0001654954-26-001074.txt — 0 candidat(s)
+- PIECE — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000747/0001654954-26-000747.txt — 0 candidat(s)
+- PIECE — 2026-01-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000583/0001654954-26-000583.txt — 0 candidat(s)
+- PIECE — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000547/0001654954-26-000547.txt — 0 candidat(s)
+- PIECE — 2026-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000291/0001654954-26-000291.txt — 0 candidat(s)
+- PIECE — 2026-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000172/0001654954-26-000172.txt — 0 candidat(s)
+- PIECE — 2026-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000065/0001654954-26-000065.txt — 0 candidat(s)
+- PIECE — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014331/0001654954-25-014331.txt — 0 candidat(s)
+- PIECE — 2025-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014264/0001654954-25-014264.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014199/0001654954-25-014199.txt — 0 candidat(s)
+- PIECE — 2025-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014078/0001654954-25-014078.txt — 0 candidat(s)
+- PIECE — 2025-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425014044/0001654954-25-014044.txt — 0 candidat(s)
+- PIECE — 2025-12-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013937/0001654954-25-013937.txt — 0 candidat(s)
+- PIECE — 2025-12-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013746/0001654954-25-013746.txt — 0 candidat(s)
+- PIECE — 2025-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013634/0001654954-25-013634.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013612/0001654954-25-013612.txt — 0 candidat(s)
+- PIECE — 2025-12-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013581/0001654954-25-013581.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013508/0001654954-25-013508.txt — 0 candidat(s)
+- PIECE — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013507/0001654954-25-013507.txt — 0 candidat(s)
+- PIECE — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013477/0001654954-25-013477.txt — 0 candidat(s)
+- PIECE — 2025-11-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425013475/0001654954-25-013475.txt — 0 candidat(s)
+- PIECE — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012878/0001654954-25-012878.txt — 0 candidat(s)
+- PIECE — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012817/0001654954-25-012817.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525268606/d941429dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525268606/d941429dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525268606/d941429dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012654/0001654954-25-012654.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012650/0001654954-25-012650.txt — 0 candidat(s)
+- PIECE — 2025-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012591/0001654954-25-012591.txt — 0 candidat(s)
+- PIECE — 2025-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012546/0001654954-25-012546.txt — 0 candidat(s)
+- PIECE — 2025-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012401/0001654954-25-012401.txt — 0 candidat(s)
+- PIECE — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012357/0001654954-25-012357.txt — 0 candidat(s)
+- PIECE — 2025-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012349/0001654954-25-012349.txt — 0 candidat(s)
+- PIECE — 2025-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012315/0001654954-25-012315.txt — 0 candidat(s)
+- PIECE — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012275/0001654954-25-012275.txt — 0 candidat(s)
+- PIECE — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012268/0001654954-25-012268.txt — 0 candidat(s)
+- PIECE — 2025-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2025-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012230/0001654954-25-012230.txt — 0 candidat(s)
+- PIECE — 2025-10-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012193/0001654954-25-012193.txt — 0 candidat(s)
+- PIECE — 2025-10-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425012016/0001654954-25-012016.txt — 0 candidat(s)
+- PIECE — 2025-10-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011949/0001654954-25-011949.txt — 0 candidat(s)
+- PIECE — 2025-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011919/0001654954-25-011919.txt — 0 candidat(s)
+- PIECE — 2025-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011888/0001654954-25-011888.txt — 0 candidat(s)
+- PIECE — 2025-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011848/0001654954-25-011848.txt — 0 candidat(s)
+- PIECE — 2025-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011817/0001654954-25-011817.txt — 0 candidat(s)
+- PIECE — 2025-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011747/0001654954-25-011747.txt — 0 candidat(s)
+- PIECE — 2025-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011706/0001654954-25-011706.txt — 0 candidat(s)
+- PIECE — 2025-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011670/0001654954-25-011670.txt — 0 candidat(s)
+- PIECE — 2025-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011637/0001654954-25-011637.txt — 0 candidat(s)
+- PIECE — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011607/0001654954-25-011607.txt — 0 candidat(s)
+- PIECE — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011593/0001654954-25-011593.txt — 0 candidat(s)
+- PIECE — 2025-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011581/0001654954-25-011581.txt — 0 candidat(s)
+- PIECE — 2025-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011568/0001654954-25-011568.txt — 0 candidat(s)
+- PIECE — 2025-10-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011545/0001654954-25-011545.txt — 0 candidat(s)
+- PIECE — 2025-10-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011485/0001654954-25-011485.txt — 0 candidat(s)
+- PIECE — 2025-10-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011432/0001654954-25-011432.txt — 0 candidat(s)
+- PIECE — 2025-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011389/0001654954-25-011389.txt — 0 candidat(s)
+- PIECE — 2025-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011325/0001654954-25-011325.txt — 0 candidat(s)
+- PIECE — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011245/0001654954-25-011245.txt — 0 candidat(s)
+- PIECE — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011235/0001654954-25-011235.txt — 0 candidat(s)
+- PIECE — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011234/0001654954-25-011234.txt — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011191/0001654954-25-011191.txt — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011188/0001654954-25-011188.txt — 0 candidat(s)
+- PIECE — 2025-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011148/0001654954-25-011148.txt — 0 candidat(s)
+- PIECE — 2025-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011136/0001654954-25-011136.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011101/0001654954-25-011101.txt — 0 candidat(s)
+- PIECE — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011086/0001654954-25-011086.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011084/0001654954-25-011084.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011069/0001654954-25-011069.txt — 0 candidat(s)
+- PIECE — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011054/0001654954-25-011054.txt — 0 candidat(s)
+- PIECE — 2025-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011043/0001654954-25-011043.txt — 0 candidat(s)
+- PIECE — 2025-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425011014/0001654954-25-011014.txt — 0 candidat(s)
+- PIECE — 2025-09-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010992/0001654954-25-010992.txt — 0 candidat(s)
+- PIECE — 2025-09-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010945/0001654954-25-010945.txt — 0 candidat(s)
+- PIECE — 2025-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010910/0001654954-25-010910.txt — 0 candidat(s)
+- PIECE — 2025-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010876/0001654954-25-010876.txt — 0 candidat(s)
+- PIECE — 2025-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010806/0001654954-25-010806.txt — 0 candidat(s)
+- PIECE — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010765/0001654954-25-010765.txt — 0 candidat(s)
+- PIECE — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010756/0001654954-25-010756.txt — 0 candidat(s)
+- PIECE — 2025-09-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010693/0001654954-25-010693.txt — 0 candidat(s)
+- PIECE — 2025-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010663/0001654954-25-010663.txt — 0 candidat(s)
+- PIECE — 2025-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010639/0001654954-25-010639.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525199996/d65076dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525199996/d65076dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525199996/d65076dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010610/0001654954-25-010610.txt — 0 candidat(s)
+- PIECE — 2025-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010596/0001654954-25-010596.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010546/0001654954-25-010546.txt — 0 candidat(s)
+- PIECE — 2025-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010520/0001654954-25-010520.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010482/0001654954-25-010482.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010473/0001654954-25-010473.txt — 0 candidat(s)
+- PIECE — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010441/0001654954-25-010441.txt — 0 candidat(s)
+- PIECE — 2025-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010408/0001654954-25-010408.txt — 0 candidat(s)
+- PIECE — 2025-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010358/0001654954-25-010358.txt — 0 candidat(s)
+- PIECE — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010303/0001654954-25-010303.txt — 0 candidat(s)
+- PIECE — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010289/0001654954-25-010289.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010279/0001654954-25-010279.txt — 0 candidat(s)
+- PIECE — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010205/0001654954-25-010205.txt — 0 candidat(s)
+- PIECE — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010177/0001654954-25-010177.txt — 0 candidat(s)
+- PIECE — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010176/0001654954-25-010176.txt — 0 candidat(s)
+- PIECE — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010167/0001654954-25-010167.txt — 0 candidat(s)
+- PIECE — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010151/0001654954-25-010151.txt — 0 candidat(s)
+- PIECE — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010137/0001654954-25-010137.txt — 0 candidat(s)
+- PIECE — 2025-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010117/0001654954-25-010117.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010081/0001654954-25-010081.txt — 0 candidat(s)
+- PIECE — 2025-08-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425010041/0001654954-25-010041.txt — 0 candidat(s)
+- PIECE — 2025-08-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009977/0001654954-25-009977.txt — 0 candidat(s)
+- PIECE — 2025-08-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009959/0001654954-25-009959.txt — 0 candidat(s)
+- PIECE — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009904/0001654954-25-009904.txt — 0 candidat(s)
+- PIECE — 2025-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009847/0001654954-25-009847.txt — 0 candidat(s)
+- PIECE — 2025-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009808/0001654954-25-009808.txt — 0 candidat(s)
+- PIECE — 2025-08-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009766/0001654954-25-009766.txt — 0 candidat(s)
+- PIECE — 2025-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009702/0001654954-25-009702.txt — 0 candidat(s)
+- PIECE — 2025-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009687/0001654954-25-009687.txt — 0 candidat(s)
+- PIECE — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009602/0001654954-25-009602.txt — 0 candidat(s)
+- PIECE — 2025-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009497/0001654954-25-009497.txt — 0 candidat(s)
+- PIECE — 2025-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009411/0001654954-25-009411.txt — 0 candidat(s)
+- PIECE — 2025-08-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009350/0001654954-25-009350.txt — 0 candidat(s)
+- PIECE — 2025-08-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009274/0001654954-25-009274.txt — 0 candidat(s)
+- PIECE — 2025-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009206/0001654954-25-009206.txt — 0 candidat(s)
+- PIECE — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009119/0001654954-25-009119.txt — 0 candidat(s)
+- PIECE — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009110/0001654954-25-009110.txt — 0 candidat(s)
+- PIECE — 2025-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009098/0001654954-25-009098.txt — 0 candidat(s)
+- PIECE — 2025-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425009034/0001654954-25-009034.txt — 0 candidat(s)
+- PIECE — 2025-08-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008926/0001654954-25-008926.txt — 0 candidat(s)
+- PIECE — 2025-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008855/0001654954-25-008855.txt — 0 candidat(s)
+- PIECE — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008732/0001654954-25-008732.txt — 0 candidat(s)
+- PIECE — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008723/0001654954-25-008723.txt — 0 candidat(s)
+- PIECE — 2025-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008696/0001654954-25-008696.txt — 0 candidat(s)
+- PIECE — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008646/0001654954-25-008646.txt — 0 candidat(s)
+- PIECE — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt — PRIORITAIRE — 1 candidat(s) — TRONQUÉ (60 premiers Mo seulement) — TEXTE PLAFONNÉ (11595615 -> 1103493 caractères)
+- PIECE — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008632/0001654954-25-008632.txt — 0 candidat(s)
+- PIECE — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt — PRIORITAIRE — 2 candidat(s)
+- PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008597/0001654954-25-008597.txt — 0 candidat(s)
+- PIECE — 2025-07-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008505/0001654954-25-008505.txt — 0 candidat(s)
+- PIECE — 2025-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008445/0001654954-25-008445.txt — 0 candidat(s)
+- PIECE — 2025-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008338/0001654954-25-008338.txt — 0 candidat(s)
+- PIECE — 2025-07-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008276/0001654954-25-008276.txt — 0 candidat(s)
+- PIECE — 2025-07-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008241/0001654954-25-008241.txt — 0 candidat(s)
+- PIECE — 2025-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008206/0001654954-25-008206.txt — 0 candidat(s)
+- PIECE — 2025-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008191/0001654954-25-008191.txt — 0 candidat(s)
+- PIECE — 2025-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008178/0001654954-25-008178.txt — 0 candidat(s)
+- PIECE — 2025-07-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008144/0001654954-25-008144.txt — 0 candidat(s)
+- PIECE — 2025-07-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008075/0001654954-25-008075.txt — 0 candidat(s)
+- PIECE — 2025-07-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425008024/0001654954-25-008024.txt — 0 candidat(s)
+- PIECE — 2025-07-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007974/0001654954-25-007974.txt — 0 candidat(s)
+- PIECE — 2025-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007933/0001654954-25-007933.txt — 0 candidat(s)
+- PIECE — 2025-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007912/0001654954-25-007912.txt — 0 candidat(s)
+- PIECE — 2025-07-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007888/0001654954-25-007888.txt — 0 candidat(s)
+- PIECE — 2025-07-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007853/0001654954-25-007853.txt — 0 candidat(s)
+- PIECE — 2025-07-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007818/0001654954-25-007818.txt — 0 candidat(s)
+- PIECE — 2025-07-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007797/0001654954-25-007797.txt — 0 candidat(s)
+- PIECE — 2025-07-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007762/0001654954-25-007762.txt — 0 candidat(s)
+- PIECE — 2025-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007688/0001654954-25-007688.txt — 0 candidat(s)
+- PIECE — 2025-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007680/0001654954-25-007680.txt — 0 candidat(s)
+- PIECE — 2025-07-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007619/0001654954-25-007619.txt — 0 candidat(s)
+- PIECE — 2025-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007512/0001654954-25-007512.txt — 0 candidat(s)
+- PIECE — 2025-06-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007510/0001654954-25-007510.txt — 0 candidat(s)
+- PIECE — 2025-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007352/0001654954-25-007352.txt — 0 candidat(s)
+- PIECE — 2025-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007330/0001654954-25-007330.txt — 0 candidat(s)
+- PIECE — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007292/0001654954-25-007292.txt — 0 candidat(s)
+- PIECE — 2025-06-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007289/0001654954-25-007289.txt — 0 candidat(s)
+- PIECE — 2025-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007248/0001654954-25-007248.txt — 0 candidat(s)
+- PIECE — 2025-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007213/0001654954-25-007213.txt — 0 candidat(s)
+- PIECE — 2025-06-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007158/0001654954-25-007158.txt — 0 candidat(s)
+- PIECE — 2025-06-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425007092/0001654954-25-007092.txt — 0 candidat(s)
+- PIECE — 2025-06-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006981/0001654954-25-006981.txt — 0 candidat(s)
+- PIECE — 2025-06-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006931/0001654954-25-006931.txt — 0 candidat(s)
+- PIECE — 2025-06-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006873/0001654954-25-006873.txt — 0 candidat(s)
+- PIECE — 2025-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006830/0001654954-25-006830.txt — 0 candidat(s)
+- PIECE — 2025-06-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006785/0001654954-25-006785.txt — 0 candidat(s)
+- PIECE — 2025-06-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006733/0001654954-25-006733.txt — 0 candidat(s)
+- PIECE — 2025-06-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006723/0001654954-25-006723.txt — 0 candidat(s)
+- PIECE — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006670/0001654954-25-006670.txt — 0 candidat(s)
+- PIECE — 2025-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006659/0001654954-25-006659.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006621/0001654954-25-006621.txt — 0 candidat(s)
+- PIECE — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006616/0001654954-25-006616.txt — 0 candidat(s)
+- PIECE — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525135438/d22235dex411.htm — 0 candidat(s)
+- PIECE — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525135438/d22235dex51.htm — 0 candidat(s)
+- PIECE — 2025-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525135438/d22235dex52.htm — 0 candidat(s)
+- PIECE — 2025-06-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006555/0001654954-25-006555.txt — 0 candidat(s)
+- PIECE — 2025-06-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006499/0001654954-25-006499.txt — 0 candidat(s)
+- PIECE — 2025-06-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006430/0001654954-25-006430.txt — 0 candidat(s)
+- PIECE — 2025-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006327/0001654954-25-006327.txt — 0 candidat(s)
+- PIECE — 2025-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006304/0001654954-25-006304.txt — 0 candidat(s)
+- PIECE — 2025-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006238/0001654954-25-006238.txt — 0 candidat(s)
+- PIECE — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006173/0001654954-25-006173.txt — 0 candidat(s)
+- PIECE — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006168/0001654954-25-006168.txt — 0 candidat(s)
+- PIECE — 2025-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006166/0001654954-25-006166.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006136/0001654954-25-006136.txt — 0 candidat(s)
+- PIECE — 2025-05-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006107/0001654954-25-006107.txt — 0 candidat(s)
+- PIECE — 2025-05-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006081/0001654954-25-006081.txt — 0 candidat(s)
+- PIECE — 2025-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006033/0001654954-25-006033.txt — 0 candidat(s)
+- PIECE — 2025-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425006022/0001654954-25-006022.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005986/0001654954-25-005986.txt — 0 candidat(s)
+- PIECE — 2025-05-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005980/0001654954-25-005980.txt — 0 candidat(s)
+- PIECE — 2025-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005930/0001654954-25-005930.txt — 0 candidat(s)
+- PIECE — 2025-05-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005861/0001654954-25-005861.txt — 0 candidat(s)
+- PIECE — 2025-05-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005858/0001654954-25-005858.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005799/0001654954-25-005799.txt — 0 candidat(s)
+- PIECE — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005706/0001654954-25-005706.txt — 0 candidat(s)
+- PIECE — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005697/0001654954-25-005697.txt — 0 candidat(s)
+- PIECE — 2025-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005694/0001654954-25-005694.txt — 0 candidat(s)
+- PIECE — 2025-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005581/0001654954-25-005581.txt — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525118864/d59603dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525118864/d59603dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525118864/d59603dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005507/0001654954-25-005507.txt — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005494/0001654954-25-005494.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005485/0001654954-25-005485.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005424/0001654954-25-005424.txt — 0 candidat(s)
+- PIECE — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005354/0001654954-25-005354.txt — 0 candidat(s)
+- PIECE — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005337/0001654954-25-005337.txt — 0 candidat(s)
+- PIECE — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005335/0001654954-25-005335.txt — 0 candidat(s)
+- PIECE — 2025-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005271/0001654954-25-005271.txt — 0 candidat(s)
+- PIECE — 2025-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005204/0001654954-25-005204.txt — 0 candidat(s)
+- PIECE — 2025-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005119/0001654954-25-005119.txt — 0 candidat(s)
+- PIECE — 2025-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005110/0001654954-25-005110.txt — 0 candidat(s)
+- PIECE — 2025-05-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005038/0001654954-25-005038.txt — 0 candidat(s)
+- PIECE — 2025-05-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/0001654954-25-005028.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004957/0001654954-25-004957.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004848/0001654954-25-004848.txt — 0 candidat(s)
+- PIECE — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004846/0001654954-25-004846.txt — 0 candidat(s)
+- PIECE — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004785/0001654954-25-004785.txt — 0 candidat(s)
+- PIECE — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004776/0001654954-25-004776.txt — 0 candidat(s)
+- PIECE — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/0001654954-25-004763.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2025-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt — PRIORITAIRE — 2 candidat(s)
+- PIECE — 2025-04-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004646/0001654954-25-004646.txt — 0 candidat(s)
+- PIECE — 2025-04-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004602/0001654954-25-004602.txt — 0 candidat(s)
+- PIECE — 2025-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004562/0001654954-25-004562.txt — 0 candidat(s)
+- PIECE — 2025-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004524/0001654954-25-004524.txt — 0 candidat(s)
+- PIECE — 2025-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004402/0001654954-25-004402.txt — 0 candidat(s)
+- PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004333/0001654954-25-004333.txt — 0 candidat(s)
+- PIECE — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004290/0001654954-25-004290.txt — 0 candidat(s)
+- PIECE — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004258/0001654954-25-004258.txt — 0 candidat(s)
+- PIECE — 2025-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004256/0001654954-25-004256.txt — 0 candidat(s)
+- PIECE — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004227/0001654954-25-004227.txt — 0 candidat(s)
+- PIECE — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004189/0001654954-25-004189.txt — 0 candidat(s)
+- PIECE — 2025-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004153/0001654954-25-004153.txt — 0 candidat(s)
+- PIECE — 2025-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004108/0001654954-25-004108.txt — 0 candidat(s)
+- PIECE — 2025-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004097/0001654954-25-004097.txt — 0 candidat(s)
+- PIECE — 2025-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004066/0001654954-25-004066.txt — 0 candidat(s)
+- PIECE — 2025-04-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425004005/0001654954-25-004005.txt — 0 candidat(s)
+- PIECE — 2025-04-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003965/0001654954-25-003965.txt — 0 candidat(s)
+- PIECE — 2025-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003914/0001654954-25-003914.txt — 0 candidat(s)
+- PIECE — 2025-04-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003874/0001654954-25-003874.txt — 0 candidat(s)
+- PIECE — 2025-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003834/0001654954-25-003834.txt — 0 candidat(s)
+- PIECE — 2025-04-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003784/0001654954-25-003784.txt — 0 candidat(s)
+- PIECE — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003656/0001654954-25-003656.txt — 0 candidat(s)
+- PIECE — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003621/0001654954-25-003621.txt — 0 candidat(s)
+- PIECE — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003620/0001654954-25-003620.txt — 0 candidat(s)
+- PIECE — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003537/0001654954-25-003537.txt — 0 candidat(s)
+- PIECE — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003492/0001654954-25-003492.txt — 0 candidat(s)
+- PIECE — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003490/0001654954-25-003490.txt — 0 candidat(s)
+- PIECE — 2025-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003421/0001654954-25-003421.txt — 0 candidat(s)
+- PIECE — 2025-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003350/0001654954-25-003350.txt — 0 candidat(s)
+- PIECE — 2025-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003300/0001654954-25-003300.txt — 0 candidat(s)
+- PIECE — 2025-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003269/0001654954-25-003269.txt — 0 candidat(s)
+- PIECE — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003234/0001654954-25-003234.txt — 0 candidat(s)
+- PIECE — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003220/0001654954-25-003220.txt — 0 candidat(s)
+- PIECE — 2025-03-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003195/0001654954-25-003195.txt — 0 candidat(s)
+- PIECE — 2025-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003149/0001654954-25-003149.txt — 0 candidat(s)
+- PIECE — 2025-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003126/0001654954-25-003126.txt — 0 candidat(s)
+- PIECE — 2025-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003082/0001654954-25-003082.txt — 0 candidat(s)
+- PIECE — 2025-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003030/0001654954-25-003030.txt — 0 candidat(s)
+- PIECE — 2025-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425003004/0001654954-25-003004.txt — 0 candidat(s)
+- PIECE — 2025-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002936/0001654954-25-002936.txt — 0 candidat(s)
+- PIECE — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002874/0001654954-25-002874.txt — 0 candidat(s)
+- PIECE — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002816/0001654954-25-002816.txt — 0 candidat(s)
+- PIECE — 2025-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002724/0001654954-25-002724.txt — 0 candidat(s)
+- PIECE — 2025-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002714/0001654954-25-002714.txt — 0 candidat(s)
+- PIECE — 2025-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002665/0001654954-25-002665.txt — 0 candidat(s)
+- PIECE — 2025-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002663/0001654954-25-002663.txt — 0 candidat(s)
+- PIECE — 2025-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002594/0001654954-25-002594.txt — 0 candidat(s)
+- PIECE — 2025-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002578/0001654954-25-002578.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002525/0001654954-25-002525.txt — 0 candidat(s)
+- PIECE — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002457/0001654954-25-002457.txt — 0 candidat(s)
+- PIECE — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002426/0001654954-25-002426.txt — 0 candidat(s)
+- PIECE — 2025-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002417/0001654954-25-002417.txt — 0 candidat(s)
+- PIECE — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002360/0001654954-25-002360.txt — 0 candidat(s)
+- PIECE — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002347/0001654954-25-002347.txt — 0 candidat(s)
+- PIECE — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002330/0001654954-25-002330.txt — 0 candidat(s)
+- PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002313/0001654954-25-002313.txt — 0 candidat(s)
+- PIECE — 2025-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002279/0001654954-25-002279.txt — 0 candidat(s)
+- PIECE — 2025-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002270/0001654954-25-002270.txt — 0 candidat(s)
+- PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex51.htm — 0 candidat(s) — ERREUR : HTTP 504 pour https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex51.htm
+- PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002216/0001654954-25-002216.txt — 0 candidat(s)
+- PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002207/0001654954-25-002207.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002145/0001654954-25-002145.txt — 0 candidat(s)
+- PIECE — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002113/0001654954-25-002113.txt — 0 candidat(s)
+- PIECE — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002110/0001654954-25-002110.txt — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002018/0001654954-25-002018.txt — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425002015/0001654954-25-002015.txt — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525038640/d830768dex411.htm — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525038640/d830768dex51.htm — 0 candidat(s)
+- PIECE — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000119312525038640/d830768dex52.htm — 0 candidat(s)
+- PIECE — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001943/0001654954-25-001943.txt — 0 candidat(s)
+- PIECE — 2025-02-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001896/0001654954-25-001896.txt — 0 candidat(s)
+- PIECE — 2025-02-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001843/0001654954-25-001843.txt — 0 candidat(s)
+- PIECE — 2025-02-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001840/0001654954-25-001840.txt — 0 candidat(s)
+- PIECE — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001776/0001654954-25-001776.txt — 0 candidat(s)
+- PIECE — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001764/0001654954-25-001764.txt — 0 candidat(s)
+- PIECE — 2025-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001759/0001654954-25-001759.txt — 0 candidat(s)
+- PIECE — 2025-02-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001695/0001654954-25-001695.txt — 0 candidat(s)
+- PIECE — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001669/0001654954-25-001669.txt — 0 candidat(s)
+- PIECE — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001667/0001654954-25-001667.txt — 0 candidat(s)
+- PIECE — 2025-02-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/0001654954-25-001665.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2025-02-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001630/0001654954-25-001630.txt — 0 candidat(s)
+- PIECE — 2025-02-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001404/0001654954-25-001404.txt — 0 candidat(s)
+- PIECE — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001320/0001654954-25-001320.txt — 0 candidat(s)
+- PIECE — 2025-02-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001270/0001654954-25-001270.txt — 0 candidat(s)
+- PIECE — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001224/0001654954-25-001224.txt — 0 candidat(s)
+- PIECE — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001222/0001654954-25-001222.txt — 0 candidat(s)
+- PIECE — 2025-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001217/0001654954-25-001217.txt — 0 candidat(s)
+- PIECE — 2025-02-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001197/0001654954-25-001197.txt — 0 candidat(s)
+- PIECE — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001169/0001654954-25-001169.txt — 0 candidat(s)
+- PIECE — 2025-02-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001147/0001654954-25-001147.txt — 0 candidat(s)
+- PIECE — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425001076/0001654954-25-001076.txt — 0 candidat(s)
+- PIECE — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000972/0001654954-25-000972.txt — 0 candidat(s)
+- PIECE — 2025-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000928/0001654954-25-000928.txt — 0 candidat(s)
+- PIECE — 2025-01-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000863/0001654954-25-000863.txt — 0 candidat(s)
+- PIECE — 2025-01-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000860/0001654954-25-000860.txt — 0 candidat(s)
+- PIECE — 2025-01-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000786/0001654954-25-000786.txt — 0 candidat(s)
+- PIECE — 2025-01-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000713/0001654954-25-000713.txt — 0 candidat(s)
+- PIECE — 2025-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000674/0001654954-25-000674.txt — 0 candidat(s)
+- PIECE — 2025-01-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000635/0001654954-25-000635.txt — 0 candidat(s)
+- PIECE — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000592/0001654954-25-000592.txt — 0 candidat(s)
+- PIECE — 2025-01-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000576/0001654954-25-000576.txt — 0 candidat(s)
+- PIECE — 2025-01-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000542/0001654954-25-000542.txt — 0 candidat(s)
+- PIECE — 2025-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000484/0001654954-25-000484.txt — 0 candidat(s)
+- PIECE — 2025-01-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000444/0001654954-25-000444.txt — 0 candidat(s)
+- PIECE — 2025-01-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000339/0001654954-25-000339.txt — 0 candidat(s)
+- PIECE — 2025-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000272/0001654954-25-000272.txt — 0 candidat(s)
+- PIECE — 2025-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000254/0001654954-25-000254.txt — 0 candidat(s)
+- PIECE — 2025-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000220/0001654954-25-000220.txt — 0 candidat(s)
+- PIECE — 2025-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000206/0001654954-25-000206.txt — 0 candidat(s)
+- PIECE — 2025-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000188/0001654954-25-000188.txt — 0 candidat(s)
+- PIECE — 2025-01-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000164/0001654954-25-000164.txt — 0 candidat(s)
+- PIECE — 2025-01-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000143/0001654954-25-000143.txt — 0 candidat(s)
+- PIECE — 2025-01-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000121/0001654954-25-000121.txt — 0 candidat(s)
+- PIECE — 2025-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000089/0001654954-25-000089.txt — 0 candidat(s)
+- PIECE — 2025-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000088/0001654954-25-000088.txt — 0 candidat(s)
+- PIECE — 2025-01-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495425000038/0001654954-25-000038.txt — 0 candidat(s)
+- PIECE — 2024-12-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424016006/0001654954-24-016006.txt — 0 candidat(s)
+- PIECE — 2024-12-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424016002/0001654954-24-016002.txt — 0 candidat(s)
+- PIECE — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015964/0001654954-24-015964.txt — 0 candidat(s)
+- PIECE — 2024-12-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015957/0001654954-24-015957.txt — 0 candidat(s)
+- PIECE — 2024-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015937/0001654954-24-015937.txt — 0 candidat(s)
+- PIECE — 2024-12-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015898/0001654954-24-015898.txt — 0 candidat(s)
+- PIECE — 2024-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015855/0001654954-24-015855.txt — 0 candidat(s)
+- PIECE — 2024-12-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015851/0001654954-24-015851.txt — 0 candidat(s)
+- PIECE — 2024-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015817/0001654954-24-015817.txt — 0 candidat(s)
+- PIECE — 2024-12-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015744/0001654954-24-015744.txt — 0 candidat(s)
+- PIECE — 2024-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015698/0001654954-24-015698.txt — 0 candidat(s)
+- PIECE — 2024-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015649/0001654954-24-015649.txt — 0 candidat(s)
+- PIECE — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015590/0001654954-24-015590.txt — 0 candidat(s)
+- PIECE — 2024-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015587/0001654954-24-015587.txt — 0 candidat(s)
+- PIECE — 2024-12-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015521/0001654954-24-015521.txt — 0 candidat(s)
+- PIECE — 2024-12-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015452/0001654954-24-015452.txt — 0 candidat(s)
+- PIECE — 2024-12-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015409/0001654954-24-015409.txt — 0 candidat(s)
+- PIECE — 2024-12-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015348/0001654954-24-015348.txt — 0 candidat(s)
+- PIECE — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015289/0001654954-24-015289.txt — 0 candidat(s)
+- PIECE — 2024-12-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015282/0001654954-24-015282.txt — 0 candidat(s)
+- PIECE — 2024-12-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015247/0001654954-24-015247.txt — 0 candidat(s)
+- PIECE — 2024-12-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015195/0001654954-24-015195.txt — 0 candidat(s)
+- PIECE — 2024-12-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015158/0001654954-24-015158.txt — 0 candidat(s)
+- PIECE — 2024-12-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015132/0001654954-24-015132.txt — 0 candidat(s)
+- PIECE — 2024-12-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015088/0001654954-24-015088.txt — 0 candidat(s)
+- PIECE — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015015/0001654954-24-015015.txt — 0 candidat(s)
+- PIECE — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424015012/0001654954-24-015012.txt — 0 candidat(s)
+- PIECE — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014980/0001654954-24-014980.txt — 0 candidat(s)
+- PIECE — 2024-11-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014973/0001654954-24-014973.txt — 0 candidat(s)
+- PIECE — 2024-11-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014946/0001654954-24-014946.txt — 0 candidat(s)
+- PIECE — 2024-11-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014910/0001654954-24-014910.txt — 0 candidat(s)
+- PIECE — 2024-11-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014866/0001654954-24-014866.txt — 0 candidat(s)
+- PIECE — 2024-11-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014813/0001654954-24-014813.txt — 0 candidat(s)
+- PIECE — 2024-11-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014749/0001654954-24-014749.txt — 0 candidat(s)
+- PIECE — 2024-11-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014701/0001654954-24-014701.txt — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014648/0001654954-24-014648.txt — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014646/0001654954-24-014646.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014640/0001654954-24-014640.txt — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524260755/d872260dex41.htm — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524260755/d872260dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524260755/d872260dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524260755/d872260dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014600/0001654954-24-014600.txt — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014594/0001654954-24-014594.txt — 0 candidat(s)
+- PIECE — 2024-11-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014589/0001654954-24-014589.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-11-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014533/0001654954-24-014533.txt — 0 candidat(s)
+- PIECE — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014392/0001654954-24-014392.txt — 0 candidat(s)
+- PIECE — 2024-11-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014321/0001654954-24-014321.txt — 0 candidat(s)
+- PIECE — 2024-11-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014237/0001654954-24-014237.txt — 0 candidat(s)
+- PIECE — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014131/0001654954-24-014131.txt — 0 candidat(s)
+- PIECE — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014063/0001654954-24-014063.txt — 0 candidat(s)
+- PIECE — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014056/0001654954-24-014056.txt — 0 candidat(s)
+- PIECE — 2024-11-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014052/0001654954-24-014052.txt — 0 candidat(s)
+- PIECE — 2024-11-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424014001/0001654954-24-014001.txt — 0 candidat(s)
+- PIECE — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013912/0001654954-24-013912.txt — 0 candidat(s)
+- PIECE — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013862/0001654954-24-013862.txt — 0 candidat(s)
+- PIECE — 2024-11-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013860/0001654954-24-013860.txt — 0 candidat(s)
+- PIECE — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013813/0001654954-24-013813.txt — 0 candidat(s)
+- PIECE — 2024-11-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013807/0001654954-24-013807.txt — 0 candidat(s)
+- PIECE — 2024-11-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013741/0001654954-24-013741.txt — 0 candidat(s)
+- PIECE — 2024-11-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013672/0001654954-24-013672.txt — 0 candidat(s)
+- PIECE — 2024-11-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013629/0001654954-24-013629.txt — 0 candidat(s)
+- PIECE — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013560/0001654954-24-013560.txt — 0 candidat(s)
+- PIECE — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013543/0001654954-24-013543.txt — 0 candidat(s)
+- PIECE — 2024-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013482/0001654954-24-013482.txt — 0 candidat(s)
+- PIECE — 2024-10-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013465/0001654954-24-013465.txt — 0 candidat(s)
+- PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013429/0001654954-24-013429.txt — 0 candidat(s)
+- PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2024-10-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013410/0001654954-24-013410.txt — 0 candidat(s)
+- PIECE — 2024-10-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013328/0001654954-24-013328.txt — 0 candidat(s)
+- PIECE — 2024-10-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013296/0001654954-24-013296.txt — 0 candidat(s)
+- PIECE — 2024-10-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013254/0001654954-24-013254.txt — 0 candidat(s)
+- PIECE — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013210/0001654954-24-013210.txt — 0 candidat(s)
+- PIECE — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013179/0001654954-24-013179.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-10-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013177/0001654954-24-013177.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-10-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013152/0001654954-24-013152.txt — 0 candidat(s)
+- PIECE — 2024-10-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013099/0001654954-24-013099.txt — 0 candidat(s)
+- PIECE — 2024-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013072/0001654954-24-013072.txt — 0 candidat(s)
+- PIECE — 2024-10-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013047/0001654954-24-013047.txt — 0 candidat(s)
+- PIECE — 2024-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013030/0001654954-24-013030.txt — 0 candidat(s)
+- PIECE — 2024-10-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424013024/0001654954-24-013024.txt — 0 candidat(s)
+- PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012964/0001654954-24-012964.txt — 0 candidat(s)
+- PIECE — 2024-10-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012931/0001654954-24-012931.txt — 0 candidat(s)
+- PIECE — 2024-10-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012902/0001654954-24-012902.txt — 0 candidat(s)
+- PIECE — 2024-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012859/0001654954-24-012859.txt — 0 candidat(s)
+- PIECE — 2024-10-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012825/0001654954-24-012825.txt — 0 candidat(s)
+- PIECE — 2024-10-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012807/0001654954-24-012807.txt — 0 candidat(s)
+- PIECE — 2024-10-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012782/0001654954-24-012782.txt — 0 candidat(s)
+- PIECE — 2024-10-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012742/0001654954-24-012742.txt — 0 candidat(s)
+- PIECE — 2024-10-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012712/0001654954-24-012712.txt — 0 candidat(s)
+- PIECE — 2024-10-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012686/0001654954-24-012686.txt — 0 candidat(s)
+- PIECE — 2024-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012640/0001654954-24-012640.txt — 0 candidat(s)
+- PIECE — 2024-10-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012624/0001654954-24-012624.txt — 0 candidat(s)
+- PIECE — 2024-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012591/0001654954-24-012591.txt — 0 candidat(s)
+- PIECE — 2024-10-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012578/0001654954-24-012578.txt — 0 candidat(s)
+- PIECE — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012473/0001654954-24-012473.txt — 0 candidat(s)
+- PIECE — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012472/0001654954-24-012472.txt — 0 candidat(s)
+- PIECE — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012471/0001654954-24-012471.txt — 0 candidat(s)
+- PIECE — 2024-09-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012470/0001654954-24-012470.txt — 0 candidat(s)
+- PIECE — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012391/0001654954-24-012391.txt — 0 candidat(s)
+- PIECE — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012367/0001654954-24-012367.txt — 0 candidat(s)
+- PIECE — 2024-09-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012365/0001654954-24-012365.txt — 0 candidat(s)
+- PIECE — 2024-09-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012345/0001654954-24-012345.txt — 0 candidat(s)
+- PIECE — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012285/0001654954-24-012285.txt — 0 candidat(s)
+- PIECE — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012272/0001654954-24-012272.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012260/0001654954-24-012260.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012235/0001654954-24-012235.txt — 0 candidat(s)
+- PIECE — 2024-09-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012169/0001654954-24-012169.txt — 0 candidat(s)
+- PIECE — 2024-09-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012138/0001654954-24-012138.txt — 0 candidat(s)
+- PIECE — 2024-09-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012090/0001654954-24-012090.txt — 0 candidat(s)
+- PIECE — 2024-09-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012054/0001654954-24-012054.txt — 0 candidat(s)
+- PIECE — 2024-09-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424012015/0001654954-24-012015.txt — 0 candidat(s)
+- PIECE — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011939/0001654954-24-011939.txt — 0 candidat(s)
+- PIECE — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011922/0001654954-24-011922.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011921/0001654954-24-011921.txt — 0 candidat(s)
+- PIECE — 2024-09-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011915/0001654954-24-011915.txt — 0 candidat(s)
+- PIECE — 2024-09-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011906/0001654954-24-011906.txt — 0 candidat(s)
+- PIECE — 2024-09-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011833/0001654954-24-011833.txt — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284dex410.htm — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284dex411.htm — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284dex412.htm — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011743/0001654954-24-011743.txt — 0 candidat(s)
+- PIECE — 2024-09-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011723/0001654954-24-011723.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-09-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011683/0001654954-24-011683.txt — 0 candidat(s)
+- PIECE — 2024-09-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011619/0001654954-24-011619.txt — 0 candidat(s)
+- PIECE — 2024-09-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011577/0001654954-24-011577.txt — 0 candidat(s)
+- PIECE — 2024-09-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011540/0001654954-24-011540.txt — 0 candidat(s)
+- PIECE — 2024-09-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011476/0001654954-24-011476.txt — 0 candidat(s)
+- PIECE — 2024-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011432/0001654954-24-011432.txt — 0 candidat(s)
+- PIECE — 2024-09-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011398/0001654954-24-011398.txt — 0 candidat(s)
+- PIECE — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011321/0001654954-24-011321.txt — 0 candidat(s)
+- PIECE — 2024-08-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011314/0001654954-24-011314.txt — 0 candidat(s)
+- PIECE — 2024-08-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011263/0001654954-24-011263.txt — 0 candidat(s)
+- PIECE — 2024-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011201/0001654954-24-011201.txt — 0 candidat(s)
+- PIECE — 2024-08-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011198/0001654954-24-011198.txt — 0 candidat(s)
+- PIECE — 2024-08-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011110/0001654954-24-011110.txt — 0 candidat(s)
+- PIECE — 2024-08-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011065/0001654954-24-011065.txt — 0 candidat(s)
+- PIECE — 2024-08-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424011032/0001654954-24-011032.txt — 0 candidat(s)
+- PIECE — 2024-08-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010988/0001654954-24-010988.txt — 0 candidat(s)
+- PIECE — 2024-08-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010939/0001654954-24-010939.txt — 0 candidat(s)
+- PIECE — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010878/0001654954-24-010878.txt — 0 candidat(s)
+- PIECE — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010856/0001654954-24-010856.txt — 0 candidat(s)
+- PIECE — 2024-08-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010854/0001654954-24-010854.txt — 0 candidat(s)
+- PIECE — 2024-08-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010830/0001654954-24-010830.txt — 0 candidat(s)
+- PIECE — 2024-08-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010725/0001654954-24-010725.txt — 0 candidat(s)
+- PIECE — 2024-08-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010595/0001654954-24-010595.txt — 0 candidat(s)
+- PIECE — 2024-08-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010448/0001654954-24-010448.txt — 0 candidat(s)
+- PIECE — 2024-08-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010309/0001654954-24-010309.txt — 0 candidat(s)
+- PIECE — 2024-08-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010241/0001654954-24-010241.txt — 0 candidat(s)
+- PIECE — 2024-08-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010162/0001654954-24-010162.txt — 0 candidat(s)
+- PIECE — 2024-08-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010088/0001654954-24-010088.txt — 0 candidat(s)
+- PIECE — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424010025/0001654954-24-010025.txt — 0 candidat(s)
+- PIECE — 2024-08-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009980/0001654954-24-009980.txt — 0 candidat(s)
+- PIECE — 2024-08-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009930/0001654954-24-009930.txt — 0 candidat(s)
+- PIECE — 2024-08-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009862/0001654954-24-009862.txt — 0 candidat(s)
+- PIECE — 2024-08-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009850/0001654954-24-009850.txt — 0 candidat(s)
+- PIECE — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009798/0001654954-24-009798.txt — 0 candidat(s)
+- PIECE — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009778/0001654954-24-009778.txt — 0 candidat(s)
+- PIECE — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009737/0001654954-24-009737.txt — 0 candidat(s)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009686/0001654954-24-009686.txt — 0 candidat(s)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009681/0001654954-24-009681.txt — 0 candidat(s)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt — PRIORITAIRE — 0 candidat(s) — TRONQUÉ (60 premiers Mo seulement) — TEXTE PLAFONNÉ (15053800 -> 1103724 caractères)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/0001654954-24-009663.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009656/0001654954-24-009656.txt — 0 candidat(s)
+- PIECE — 2024-07-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009654/0001654954-24-009654.txt — 0 candidat(s)
+- PIECE — 2024-07-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009618/0001654954-24-009618.txt — 0 candidat(s)
+- PIECE — 2024-07-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009461/0001654954-24-009461.txt — 0 candidat(s)
+- PIECE — 2024-07-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009400/0001654954-24-009400.txt — 0 candidat(s)
+- PIECE — 2024-07-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009331/0001654954-24-009331.txt — 0 candidat(s)
+- PIECE — 2024-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009295/0001654954-24-009295.txt — 0 candidat(s)
+- PIECE — 2024-07-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009289/0001654954-24-009289.txt — 0 candidat(s)
+- PIECE — 2024-07-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009230/0001654954-24-009230.txt — 0 candidat(s)
+- PIECE — 2024-07-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009148/0001654954-24-009148.txt — 0 candidat(s)
+- PIECE — 2024-07-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009136/0001654954-24-009136.txt — 0 candidat(s)
+- PIECE — 2024-07-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009093/0001654954-24-009093.txt — 0 candidat(s)
+- PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009049/0001654954-24-009049.txt — 0 candidat(s)
+- PIECE — 2024-07-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424009027/0001654954-24-009027.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-07-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008964/0001654954-24-008964.txt — 0 candidat(s)
+- PIECE — 2024-07-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008927/0001654954-24-008927.txt — 0 candidat(s)
+- PIECE — 2024-07-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008880/0001654954-24-008880.txt — 0 candidat(s)
+- PIECE — 2024-07-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008818/0001654954-24-008818.txt — 0 candidat(s)
+- PIECE — 2024-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008769/0001654954-24-008769.txt — 0 candidat(s)
+- PIECE — 2024-07-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008752/0001654954-24-008752.txt — 0 candidat(s)
+- PIECE — 2024-07-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008737/0001654954-24-008737.txt — 0 candidat(s)
+- PIECE — 2024-07-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008698/0001654954-24-008698.txt — 0 candidat(s)
+- PIECE — 2024-07-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008637/0001654954-24-008637.txt — 0 candidat(s)
+- PIECE — 2024-07-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008592/0001654954-24-008592.txt — 0 candidat(s)
+- PIECE — 2024-07-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008529/0001654954-24-008529.txt — 0 candidat(s)
+- PIECE — 2024-07-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008453/0001654954-24-008453.txt — 0 candidat(s)
+- PIECE — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008348/0001654954-24-008348.txt — 0 candidat(s)
+- PIECE — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008340/0001654954-24-008340.txt — 0 candidat(s)
+- PIECE — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008338/0001654954-24-008338.txt — 0 candidat(s)
+- PIECE — 2024-06-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008270/0001654954-24-008270.txt — 0 candidat(s)
+- PIECE — 2024-06-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008212/0001654954-24-008212.txt — 0 candidat(s)
+- PIECE — 2024-06-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008154/0001654954-24-008154.txt — 0 candidat(s)
+- PIECE — 2024-06-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008149/0001654954-24-008149.txt — 0 candidat(s)
+- PIECE — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008088/0001654954-24-008088.txt — 0 candidat(s)
+- PIECE — 2024-06-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008082/0001654954-24-008082.txt — 0 candidat(s)
+- PIECE — 2024-06-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424008022/0001654954-24-008022.txt — 0 candidat(s)
+- PIECE — 2024-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007982/0001654954-24-007982.txt — 0 candidat(s)
+- PIECE — 2024-06-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007960/0001654954-24-007960.txt — 0 candidat(s)
+- PIECE — 2024-06-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007886/0001654954-24-007886.txt — 0 candidat(s)
+- PIECE — 2024-06-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007823/0001654954-24-007823.txt — 0 candidat(s)
+- PIECE — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007785/0001654954-24-007785.txt — 0 candidat(s)
+- PIECE — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007754/0001654954-24-007754.txt — 0 candidat(s)
+- PIECE — 2024-06-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007704/0001654954-24-007704.txt — 0 candidat(s)
+- PIECE — 2024-06-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007645/0001654954-24-007645.txt — 0 candidat(s)
+- PIECE — 2024-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007602/0001654954-24-007602.txt — 0 candidat(s)
+- PIECE — 2024-06-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007588/0001654954-24-007588.txt — 0 candidat(s)
+- PIECE — 2024-06-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007554/0001654954-24-007554.txt — 0 candidat(s)
+- PIECE — 2024-06-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007500/0001654954-24-007500.txt — 0 candidat(s)
+- PIECE — 2024-06-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007430/0001654954-24-007430.txt — 0 candidat(s)
+- PIECE — 2024-06-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007387/0001654954-24-007387.txt — 0 candidat(s)
+- PIECE — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007327/0001654954-24-007327.txt — 0 candidat(s)
+- PIECE — 2024-06-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007227/0001654954-24-007227.txt — 0 candidat(s)
+- PIECE — 2024-05-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007137/0001654954-24-007137.txt — 0 candidat(s)
+- PIECE — 2024-05-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007136/0001654954-24-007136.txt — 0 candidat(s)
+- PIECE — 2024-05-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007061/0001654954-24-007061.txt — 0 candidat(s)
+- PIECE — 2024-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007012/0001654954-24-007012.txt — 0 candidat(s)
+- PIECE — 2024-05-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424007011/0001654954-24-007011.txt — 0 candidat(s)
+- PIECE — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006951/0001654954-24-006951.txt — 0 candidat(s)
+- PIECE — 2024-05-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006928/0001654954-24-006928.txt — 0 candidat(s)
+- PIECE — 2024-05-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006895/0001654954-24-006895.txt — 0 candidat(s)
+- PIECE — 2024-05-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006841/0001654954-24-006841.txt — 0 candidat(s)
+- PIECE — 2024-05-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006769/0001654954-24-006769.txt — 0 candidat(s)
+- PIECE — 2024-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006661/0001654954-24-006661.txt — 0 candidat(s)
+- PIECE — 2024-05-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006648/0001654954-24-006648.txt — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524141532/d804330dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524141532/d804330dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524141532/d804330dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006596/0001654954-24-006596.txt — 0 candidat(s)
+- PIECE — 2024-05-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006577/0001654954-24-006577.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006493/0001654954-24-006493.txt — 0 candidat(s)
+- PIECE — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006346/0001654954-24-006346.txt — 0 candidat(s)
+- PIECE — 2024-05-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006267/0001654954-24-006267.txt — 0 candidat(s)
+- PIECE — 2024-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006208/0001654954-24-006208.txt — 0 candidat(s)
+- PIECE — 2024-05-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006206/0001654954-24-006206.txt — 0 candidat(s)
+- PIECE — 2024-05-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424006044/0001654954-24-006044.txt — 0 candidat(s)
+- PIECE — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005947/0001654954-24-005947.txt — 0 candidat(s)
+- PIECE — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005918/0001654954-24-005918.txt — 0 candidat(s)
+- PIECE — 2024-05-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005914/0001654954-24-005914.txt — 0 candidat(s)
+- PIECE — 2024-05-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005852/0001654954-24-005852.txt — 0 candidat(s)
+- PIECE — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005767/0001654954-24-005767.txt — 0 candidat(s)
+- PIECE — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005726/0001654954-24-005726.txt — 0 candidat(s)
+- PIECE — 2024-05-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005667/0001654954-24-005667.txt — 0 candidat(s)
+- PIECE — 2024-05-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005510/0001654954-24-005510.txt — 0 candidat(s)
+- PIECE — 2024-05-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/0001654954-24-005496.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005391/0001654954-24-005391.txt — 0 candidat(s)
+- PIECE — 2024-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005389/0001654954-24-005389.txt — 0 candidat(s)
+- PIECE — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005267/0001654954-24-005267.txt — 0 candidat(s)
+- PIECE — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt — 1 candidat(s)
+- PIECE — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005239/0001654954-24-005239.txt — 0 candidat(s)
+- PIECE — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005235/0001654954-24-005235.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2024-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005173/0001654954-24-005173.txt — 0 candidat(s)
+- PIECE — 2024-04-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424005168/0001654954-24-005168.txt — 0 candidat(s)
+- PIECE — 2024-04-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004916/0001654954-24-004916.txt — 0 candidat(s)
+- PIECE — 2024-04-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004852/0001654954-24-004852.txt — 0 candidat(s)
+- PIECE — 2024-04-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004806/0001654954-24-004806.txt — 0 candidat(s)
+- PIECE — 2024-04-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004760/0001654954-24-004760.txt — 0 candidat(s)
+- PIECE — 2024-04-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004739/0001654954-24-004739.txt — 0 candidat(s)
+- PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004722/0001654954-24-004722.txt — 0 candidat(s)
+- PIECE — 2024-04-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004682/0001654954-24-004682.txt — 0 candidat(s)
+- PIECE — 2024-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004621/0001654954-24-004621.txt — 0 candidat(s)
+- PIECE — 2024-04-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004582/0001654954-24-004582.txt — 0 candidat(s)
+- PIECE — 2024-04-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004566/0001654954-24-004566.txt — 0 candidat(s)
+- PIECE — 2024-04-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004553/0001654954-24-004553.txt — 0 candidat(s)
+- PIECE — 2024-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004505/0001654954-24-004505.txt — 0 candidat(s)
+- PIECE — 2024-04-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004472/0001654954-24-004472.txt — 0 candidat(s)
+- PIECE — 2024-04-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004445/0001654954-24-004445.txt — 0 candidat(s)
+- PIECE — 2024-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004406/0001654954-24-004406.txt — 0 candidat(s)
+- PIECE — 2024-04-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/0001654954-24-004380.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-04-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004349/0001654954-24-004349.txt — 0 candidat(s)
+- PIECE — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004302/0001654954-24-004302.txt — 0 candidat(s)
+- PIECE — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004280/0001654954-24-004280.txt — 0 candidat(s)
+- PIECE — 2024-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt — 0 candidat(s)
+- PIECE — 2024-04-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004216/0001654954-24-004216.txt — 0 candidat(s)
+- PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004161/0001654954-24-004161.txt — 0 candidat(s)
+- PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004074/0001654954-24-004074.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003837/0001654954-24-003837.txt — 0 candidat(s)
+- PIECE — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003828/0001654954-24-003828.txt — 0 candidat(s)
+- PIECE — 2024-03-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003810/0001654954-24-003810.txt — 0 candidat(s)
+- PIECE — 2024-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003724/0001654954-24-003724.txt — 0 candidat(s)
+- PIECE — 2024-03-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003715/0001654954-24-003715.txt — 0 candidat(s)
+- PIECE — 2024-03-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003636/0001654954-24-003636.txt — 0 candidat(s)
+- PIECE — 2024-03-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003597/0001654954-24-003597.txt — 0 candidat(s)
+- PIECE — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003548/0001654954-24-003548.txt — 0 candidat(s)
+- PIECE — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003535/0001654954-24-003535.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003511/0001654954-24-003511.txt — 0 candidat(s)
+- PIECE — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003484/0001654954-24-003484.txt — 0 candidat(s)
+- PIECE — 2024-03-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003445/0001654954-24-003445.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003431/0001654954-24-003431.txt — 0 candidat(s)
+- PIECE — 2024-03-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003411/0001654954-24-003411.txt — 0 candidat(s)
+- PIECE — 2024-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003355/0001654954-24-003355.txt — 0 candidat(s)
+- PIECE — 2024-03-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003337/0001654954-24-003337.txt — 0 candidat(s)
+- PIECE — 2024-03-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003292/0001654954-24-003292.txt — 0 candidat(s)
+- PIECE — 2024-03-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003216/0001654954-24-003216.txt — 0 candidat(s)
+- PIECE — 2024-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003141/0001654954-24-003141.txt — 0 candidat(s)
+- PIECE — 2024-03-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003136/0001654954-24-003136.txt — 0 candidat(s)
+- PIECE — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003089/0001654954-24-003089.txt — 0 candidat(s)
+- PIECE — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424003063/0001654954-24-003063.txt — 0 candidat(s)
+- PIECE — 2024-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002991/0001654954-24-002991.txt — 0 candidat(s)
+- PIECE — 2024-03-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002961/0001654954-24-002961.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002933/0001654954-24-002933.txt — 0 candidat(s)
+- PIECE — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002887/0001654954-24-002887.txt — 0 candidat(s)
+- PIECE — 2024-03-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002784/0001654954-24-002784.txt — 0 candidat(s)
+- PIECE — 2024-03-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002715/0001654954-24-002715.txt — 0 candidat(s)
+- PIECE — 2024-03-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002630/0001654954-24-002630.txt — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002548/0001654954-24-002548.txt — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862dex41.htm — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862dex52.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002538/0001654954-24-002538.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002492/0001654954-24-002492.txt — 0 candidat(s)
+- PIECE — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002396/0001654954-24-002396.txt — 0 candidat(s)
+- PIECE — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002367/0001654954-24-002367.txt — 0 candidat(s)
+- PIECE — 2024-02-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002361/0001654954-24-002361.txt — 0 candidat(s)
+- PIECE — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002287/0001654954-24-002287.txt — 0 candidat(s)
+- PIECE — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002260/0001654954-24-002260.txt — 0 candidat(s)
+- PIECE — 2024-02-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002246/0001654954-24-002246.txt — 0 candidat(s)
+- PIECE — 2024-02-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002191/0001654954-24-002191.txt — 0 candidat(s)
+- PIECE — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002111/0001654954-24-002111.txt — 0 candidat(s)
+- PIECE — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002104/0001654954-24-002104.txt — 0 candidat(s)
+- PIECE — 2024-02-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002101/0001654954-24-002101.txt — 0 candidat(s)
+- PIECE — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002069/0001654954-24-002069.txt — 0 candidat(s)
+- PIECE — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424002047/0001654954-24-002047.txt — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001993/0001654954-24-001993.txt — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/0001654954-24-001991.txt — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001877/0001654954-24-001877.txt — 0 candidat(s)
+- PIECE — 2024-02-15 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001822/0001654954-24-001822.txt — 0 candidat(s)
+- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001739/0001654954-24-001739.txt — 0 candidat(s)
+- PIECE — 2024-02-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001528/0001654954-24-001528.txt — 0 candidat(s)
+- PIECE — 2024-02-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001483/0001654954-24-001483.txt — 0 candidat(s)
+- PIECE — 2024-02-07 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001432/0001654954-24-001432.txt — 0 candidat(s)
+- PIECE — 2024-02-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001372/0001654954-24-001372.txt — 0 candidat(s)
+- PIECE — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001287/0001654954-24-001287.txt — 0 candidat(s)
+- PIECE — 2024-02-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001229/0001654954-24-001229.txt — 0 candidat(s)
+- PIECE — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001191/0001654954-24-001191.txt — 0 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001115/0001654954-24-001115.txt — 0 candidat(s)
+- PIECE — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001066/0001654954-24-001066.txt — 0 candidat(s)
+- PIECE — 2024-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424001060/0001654954-24-001060.txt — 0 candidat(s)
+- PIECE — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000972/0001654954-24-000972.txt — 0 candidat(s)
+- PIECE — 2024-01-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000947/0001654954-24-000947.txt — 0 candidat(s)
+- PIECE — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000920/0001654954-24-000920.txt — 0 candidat(s)
+- PIECE — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000917/0001654954-24-000917.txt — 0 candidat(s)
+- PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000870/0001654954-24-000870.txt — 0 candidat(s)
+- PIECE — 2024-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000821/0001654954-24-000821.txt — 0 candidat(s)
+- PIECE — 2024-01-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000787/0001654954-24-000787.txt — 0 candidat(s)
+- PIECE — 2024-01-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000756/0001654954-24-000756.txt — 0 candidat(s)
+- PIECE — 2024-01-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000721/0001654954-24-000721.txt — 0 candidat(s)
+- PIECE — 2024-01-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000671/0001654954-24-000671.txt — 0 candidat(s)
+- PIECE — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000598/0001654954-24-000598.txt — 0 candidat(s)
+- PIECE — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000546/0001654954-24-000546.txt — 0 candidat(s)
+- PIECE — 2024-01-12 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000486/0001654954-24-000486.txt — 0 candidat(s)
+- PIECE — 2024-01-11 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000460/0001654954-24-000460.txt — 0 candidat(s)
+- PIECE — 2024-01-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000406/0001654954-24-000406.txt — 0 candidat(s)
+- PIECE — 2024-01-09 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000360/0001654954-24-000360.txt — 0 candidat(s)
+- PIECE — 2024-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000316/0001654954-24-000316.txt — 0 candidat(s)
+- PIECE — 2024-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000244/0001654954-24-000244.txt — 0 candidat(s)
+- PIECE — 2024-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000241/0001654954-24-000241.txt — 0 candidat(s)
+- PIECE — 2024-01-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000189/0001654954-24-000189.txt — 0 candidat(s)
+- PIECE — 2024-01-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000122/0001654954-24-000122.txt — 0 candidat(s)
+- PIECE — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424000053/0001654954-24-000053.txt — 0 candidat(s)
+- PIECE — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016088/0001654954-23-016088.txt — 0 candidat(s)
+- PIECE — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016083/0001654954-23-016083.txt — 0 candidat(s)
+- PIECE — 2023-12-29 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016080/0001654954-23-016080.txt — 0 candidat(s)
+- PIECE — 2023-12-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016041/0001654954-23-016041.txt — 0 candidat(s)
+- PIECE — 2023-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423016002/0001654954-23-016002.txt — 0 candidat(s)
+- PIECE — 2023-12-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015993/0001654954-23-015993.txt — 0 candidat(s)
+- PIECE — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015910/0001654954-23-015910.txt — 0 candidat(s)
+- PIECE — 2023-12-22 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015903/0001654954-23-015903.txt — 0 candidat(s)
+- PIECE — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015866/0001654954-23-015866.txt — 0 candidat(s)
+- PIECE — 2023-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015813/0001654954-23-015813.txt — 0 candidat(s)
+- PIECE — 2023-12-20 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015798/0001654954-23-015798.txt — 0 candidat(s)
+- PIECE — 2023-12-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015765/0001654954-23-015765.txt — 0 candidat(s)
+- PIECE — 2023-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015692/0001654954-23-015692.txt — 0 candidat(s)
+
+## Candidats (13)
+
+### d62-c1 — chiffre_affaires — score 9
+
+> écarté : exclu : scénario (autre borne présentée comme objectif : d62-c2)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 36730 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
+```
+
+Valeurs candidates : 0.5 Md USD — 2028
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+On 26 January 2026, we completed our privatisation of Hang Seng Bank, following shareholder and Court approval. Hang Seng Bank is now a wholly-owned subsidiary of the HSBC Group and Hang Seng Bank shares have been withdrawn from the Hong Kong Stock Exchange. Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028. We expect to incur associated restructuring costs of $0.6bn, of which one-off income statement impacts would be reported as material notable items. We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
+```
+
+### d62-c2 — chiffre_affaires — score 9
+
+Verdict : **corrigé : 0.4 Md USD — 2028 → 0.4 Md USD — 2028** — élargissement jusqu’à l’étape 0 — 36729 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
+```
+
+Valeurs candidates : 0.4 Md USD — 2028
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+On 26 January 2026, we completed our privatisation of Hang Seng Bank, following shareholder and Court approval. Hang Seng Bank is now a wholly-owned subsidiary of the HSBC Group and Hang Seng Bank shares have been withdrawn from the Hong Kong Stock Exchange. Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028. We expect to incur associated restructuring costs of $0.6bn, of which one-off income statement impacts would be reported as material notable items. We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
+```
+
+### d207-c1 — roe — score 9
+
+Verdict : **corrigé : 17 % — 2028 → 17 % — 2028** — élargissement jusqu’à l’étape 0 — 24724 ms
+
+Extrait de l’algorithme :
+```
+That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028.
+```
+
+Valeurs candidates : 17 % — 2028
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+"2025 was a year of decisive action and swift execution, which is reflected in our strong performance. Each of our four businesses performed well and we have strong momentum across the bank. That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028. We are also targeting year-on-year revenue growth over the same period on the same basis, rising to 5% in 2028. We are becoming a simple, more agile, focused bank, one that moves with the speed our customers need to navigate the modern world. We are delivering growth, investing for growth and we are executing our strategy with discipline and precision. That gives us confidence in our ability to continue delivering for our shareholders."
+```
+
+### d62-c3 — croissance — score 8.5
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17492 ms
+
+Extrait de l’algorithme :
+```
+We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.
+```
+
+Valeurs candidates : 5 % — 2028
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.
+```
+
+### d205-c2 — chiffre_affaires — score 7
+
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 15928 ms
+
+Extrait de l’algorithme :
+```
+revenue from 2026 to 2028, rising to 5%
+```
+
+Valeurs candidates : 5 % — 2028
+
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
+
+Contexte envoyé :
+```
+revenue from 2026 to 2028, rising to 5%
+```
+
+### d244-c2 — croissance — score 7
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15799 ms
+
+Extrait de l’algorithme :
+```
+- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.
+```
+
+Valeurs candidates : 4 à 6 % — long term
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.
+```
+
+### d428-c2 — distributions — score 7
+
+> écarté : exclu : remplacé par une version plus récente (2026-10-27, d62-c5)
+
+> remplacé par une version plus récente (2026-10-27, d62-c5)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16516 ms
+
+Extrait de l’algorithme :
+```
+– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target
+```
+
+Valeurs candidates : 14 à 14.5 % — medium-term
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target
+```
+
+### d338-c2 — chiffre_affaires — score 6.5
+
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19849 ms
+
+Extrait de l’algorithme :
+```
+Our Group-wide wealth businesses grew revenue by 22%, on a constant currency basis, in line with our medium-term guidance of growing fee and other income at double-digit rates.
+```
+
+Valeurs candidates : 22 % — medium-term
+
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
+
+Contexte envoyé :
+```
+IWPB performed strongly. Our Group-wide wealth businesses grew revenue by 22%, on a constant currency basis, in line with our medium-term guidance of growing fee and other income at double-digit rates. In total, we attracted net new invested assets of $44bn with $27bn booked in Asia.
+```
+
+### d336-c7 — croissance — score 5
+
+> écarté : exclu : remplacé par une version plus récente (2025-10-28, d244-c2)
+
+> remplacé par une version plus récente (2025-10-28, d244-c2)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15310 ms
+
+Extrait de l’algorithme :
+```
+to achieve long-term profit growth of 3.00 % .
+```
+
+Valeurs candidates : 3 % — long-term
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+to achieve long-term profit growth of 3.00 % .
+```
+
+### d163-c3 — distributions — score 9
+
+> écarté : exclu : doublon (identique à d62-c5 (2026-10-27))
+
+Verdict : **corrigé : 50 % — 2028 → 50 % — 2028** — élargissement jusqu’à l’étape 0 — 17653 ms
+
+Extrait de l’algorithme :
+```
+Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%.
+```
+
+Valeurs candidates : 50 % — 2028
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%.
+```
+
+### d62-c4 — roe — score 6
+
+Verdict : **corrigé : 17 % — 2026 → 17 % — 2026** — élargissement jusqu’à l’étape 0 — 17998 ms
+
+Extrait de l’algorithme :
+```
+We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.
+```
+
+Valeurs candidates : 17 % — 2026
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.
+```
+
+### d62-c5 — distributions — score 6
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18061 ms
+
+Extrait de l’algorithme :
+```
+We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.
+```
+
+Valeurs candidates : 50 % — 2026
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028. Our target basis payout ratio is calculated as a percentage of earnings per share, excluding material notable items and related impacts.
+```
+
+### d3-c1 — bpa — score 5.5
+
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 23341 ms
+
+Extrait de l’algorithme :
+```
+HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.
+```
+
+Valeurs candidates : 50 % — 2026
+
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)
+
+Contexte envoyé :
+```
+HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings. For 2027 and 2028, being the remainder of the period for which targets have been set, HSBC intends to adjust the dividend calculation to maintain consistency with the basis used when the target was originally set. Accordingly, HSBC intends that the dividends per share for 2027 and 2028 will not be impacted by this accounting change.
+```
+
+<details>
+<summary>Candidats écartés au pré-tri (59)</summary>
+
+- doublon d’un candidat mieux classé (rang 3) — chiffre_affaires 0.5 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 4) — chiffre_affaires 0.4 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 6) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 8) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 9) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 10) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 11) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 12) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 15) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 16) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 17) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 18) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 19) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 21) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 22) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 23) — distributions 14 à 14.5 % — medium-term — score 7
+- doublon d’un candidat mieux classé (rang 24) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 25) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 26) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 27) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 28) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 29) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 30) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 31) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 33) — chiffre_affaires 22 % — medium-term — score 6.5
+- doublon d’un candidat mieux classé (rang 35) — croissance 3 % — long-term — score 5
+- doublon d’un candidat mieux classé (rang 36) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 37) — croissance 5 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 39) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 40) — croissance 5 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 41) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 42) — chiffre_affaires 0.5 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 43) — chiffre_affaires 0.4 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 44) — chiffre_affaires 0.5 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 45) — chiffre_affaires 0.4 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 46) — chiffre_affaires 0.4 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 47) — chiffre_affaires 0.4 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 48) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 49) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 52) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 53) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 54) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 55) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 56) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 57) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 58) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 59) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 60) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 61) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 62) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 63) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 64) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 66) — bpa 50 % — 2026 — score 5.5
+- doublon d’un candidat mieux classé (rang 67) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 68) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 69) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 70) — distributions 50 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 71) — roe 17 % — 2026 — score 6
+- doublon d’un candidat mieux classé (rang 72) — roe 17 % — 2026 — score 6
+
+</details>
+
+<details>
+<summary>Candidats exclus avant le juge : hors sujet (381)</summary>
+
+- [horizon court] croissance — The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [réalisé/passé] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [horizon court] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [horizon court] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [financement] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] croissance — – The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [horizon court] reduction_couts — annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs.
+- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2025: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to
+- [année absente du texte] distributions — We have established a dividend payout ratio target basis of 50% for
+- [marché] croissance — – Long-term profit growth rate: 3.00 % (31 December 2025: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in the
+- [métrique non liée] distributions — around $0.4bn by the end of 2028 across
+- [année absente du texte] reduction_couts — deliver annualised cost savings of $1.7bn,
+- [année absente du texte] reduction_couts — around $2.0bn of annualised savings
+- [année absente du texte] reduction_couts — an additional $0.3bn of cost savings from
+- [année absente du texte] roe — Our 18.2 % annualised RoTE
+- [année absente du texte] croissance — We are targeting revenue growth rising to 5%
+- [année absente du texte] bpa — 50% of basic earnings per share, excluding
+- [année absente du texte] croissance — $0.2bn or 11% primarily driven by growth in
+- [année absente du texte] croissance — $0.2bn or 11% primarily driven by growth in
+- [année absente du texte] croissance — 8% , driven by balance growth across GPS,
+- [année absente du texte] chiffre_affaires — 37% , primarily due to higher sales of mutual
+- [année absente du texte] croissance — RWAs of $39.0bn, mainly due to lending growth in CIB, partly offset by
+- [métrique non liée] distributions — banking NII guidance of around $46bn for
+- [métrique non liée] distributions — target range of 14% to 14.5%.
+- [métrique non liée] distributions — Bank, we expect to realise $0.5bn in pre-
+- [marché] distributions — expected $1.8bn of restructuring costs.
+- [horizon court] croissance — - The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] roe — – We retain all of the Group financial targets we announced at our full year 2025 annual results in February 2026, including a RoTE of 17% or
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (2024: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to achieve long-
+- [marché] croissance — – Long-term profit growth rate: 3.00 % (2024: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in mainland China and
+- [métrique non liée] distributions — around $0.4bn by the end of 2028 across
+- [année absente du texte] reduction_couts — cost savings of approximately $1.2bn,
+- [horizon court] croissance — 3% , in line with our cost growth target.
+- [métrique non liée] distributions — – We expect banking NII of at least $45bn,
+- [métrique non liée] distributions — target range of 14%–14.5%.
+- [métrique non liée] distributions — Bank, we expect to realise $0.5bn in pre-tax
+- [horizon court] roe — ambition and targeting 17% RoTE or better in
+- [horizon court] distributions — dividend payout ratio target basis of 50% in
+- [année absente du texte] croissance — 2024, supported by strong growth of 15% in
+- [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 7.5 % to 8.0 % (2024: 7.5 % to 9.5 % ) in the short to medium term, which is similar
+- [valeur de départ / ancien objectif] croissance — – Loans and advances to customers growth rate: ranges from 7.5 % to 8.0 % (2024: 7.5 % to 9.5 % ) in the short to medium term, which is similar
+- [métrique non liée] croissance — – Operating income growth rate: ranges from 0.5 % to 7.4 % (2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar to BoCom’s
+- [réalisé/passé] croissance — – Operating income growth rate: ranges from 0.5 % to 7.4 % (2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar to BoCom’s
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 34.8 % to 40.0 % (2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [réalisé/passé] ratio_cout_revenu — – Cost-income ratio: ranges from 34.8 % to 40.0 % (2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [métrique non liée] croissance — We are also targeting year-on-year revenue growth over the same period on the same basis, rising to 5% in 2028.
+- [horizon court] croissance — We maintained tight cost discipline, managing target basis cost growth to around 3%, thereby achieving our target.
+- [horizon court] reduction_couts — Taken together, the completed and announced exits will generate $0.7bn in annualised cost savings and exits in active execution, including activities under strategic review, are expected to generate a
+- [horizon court] reduction_couts — Taken together, the completed and announced exits will generate $0.7bn in annualised cost savings and exits in active execution, including activities under strategic review, are expected to generate a
+- [horizon court] distributions — We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts.
+- [horizon court] croissance — – Target basis operating expense growth in 2025 compared with 2024 remains at approximately 3%, including the impact of
+- [horizon court] croissance — – While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year
+- [horizon court] croissance — – While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year
+- [marché] croissance — - While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.
+- [horizon court] distributions — We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts.
+- [horizon court] croissance — - Target basis operating expense growth in 2025 compared with 2024 remains at approximately 3%, including the impact of simplification-related saves associated with our announced reorganisation.
+- [horizon court] croissance — The increase primarily reflected new business CSM growth and included a reduction of $1.0bn from the reclassification of our life insurance businesses in France and the UK to held for sale.
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] distributions — HSBC continues to target a dividend payout ratio for 2025 of 50% of earnings per ordinary share excluding material notable items and related impacts.
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2024: 3.25 % ) for periods after 2028, which is the rate that assets are expected to grow
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for
+- [marché] croissance — – Long-term profit growth rate: 3.00 % (31 December 2024: 3.00 % ) for periods after 2028, which does not exceed forecast GDP growth in
+- [horizon court] roe — RoTE (annualised) 4 %
+- [horizon court] chiffre_affaires — $89m), comprising a decrease in revenue, including loss on net monetary
+- [horizon court] marge — contractual service margin (‘CSM’) of $0.1bn.
+- [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,
+- [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,
+- [métrique non liée] croissance — – Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar
+- [réalisé/passé] croissance — – Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [réalisé/passé] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [année absente du texte] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
+- [métrique non liée] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] croissance — Our growth in target basis operating expenses in 2025 compared with 2024 remains approximately 3%.
+- [horizon court] chiffre_affaires — 3 Amounts in 'Revenue' and 'Dilution loss of interest in BoCom associate' include a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom.
+- [horizon court] distributions — Our dividend payout ratio target for 2025 remains 50%, excluding material notable items and related impacts.
+- [trimestriel] resultat_net — In December 2024, we entered into non-qualifying economic hedges, hedging interest rate risk on the portfolio and recognised a $0.1bn mark-to-market gain in 1Q25 in 'net income from financial instrume
+- [financement] roe — - We continue to target a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, and we continue to expect banking NII of around $42
+- [horizon court] reduction_couts — Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitm
+- [horizon court] reduction_couts — Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitm
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] croissance — - Our targeted growth in operating expenses in 2025 compared with 2024 remains approximately 3%, on a target basis.
+- [horizon court] reduction_couts — approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected
+- [horizon court] reduction_couts — approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected
+- [horizon court] croissance — – Our targeted growth in operating expenses in 2025 compared with 2024 remains approximately 3%, on a target basis .
+- [réalisé/passé] croissance — – Long-term asset growth rate: 3.25 % (2023: 3.00 % ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (2023: 3.00 % ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term
+- [horizon court] croissance — expect mid-single digit percentage growth
+- [marché] croissance — annual target of ‘around 5%’ GDP growth.
+- [horizon court] distributions — payout ratio target basis of 50% for 2025,
+- [horizon court] reduction_couts — aims to generate approximately $ 0.3b n of cost reductions in 2025.
+- [horizon court] croissance — 5% , in line with our cost growth target.
+- [réalisé/passé] chiffre_affaires — revenue of $1,929m in 2024.
+- [année absente du texte] roe — average tangible equity (‘RoTE’) of 14.6%.
+- [réalisé/passé] chiffre_affaires — sales in 2024 exceeded 20%, however this is
+- [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 7.5 % to 9.5 % (2023: 9.0 % to 10.0 % ) in the short to medium term, which is
+- [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 7.5 % to 9.5 % (2023: 9.0 % to 10.0 % ) in the short to medium term, which is
+- [métrique non liée] croissance — – Operating income growth rate: ranges from 0.1 % to 9.9 % (2023: - 0.4 % to 9.7 % ) in the short to medium term, which is similar to BoCom’s
+- [métrique non liée] croissance — – Operating income growth rate: ranges from 0.1 % to 9.9 % (2023: - 0.4 % to 9.7 % ) in the short to medium term, which is similar to BoCom’s
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 34.6 % to 39.8 % (2023: 35.5 % to 39.8 % ) in the short to medium term.
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 34.6 % to 39.8 % (2023: 35.5 % to 39.8 % ) in the short to medium term.
+- [trimestriel] croissance — In China, the package of fiscal and monetary measures announced in the final quarter of 2024 was welcome and helped it reach its annual target of 'around 5%' GDP growth.
+- [horizon court] reduction_couts — - Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commi
+- [horizon court] reduction_couts — - Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commi
+- [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
+- [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
+- [horizon court] croissance — We are targeting growth in target basis operating expenses of approximately 3% in 2025 compared with 2024.
+- [trimestriel] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] croissance — – Our banking NII guidance of around $43bn for 2024 remains unchanged and we continue to target cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+- [horizon court] croissance — – Our banking NII guidance of around $43bn for 2024 remains unchanged and we continue to target cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+- [réalisé/passé] croissance — – Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow
+- [horizon court] distributions — payout ratio target basis of 50% for 2024,
+- [horizon court] croissance — target of approximately 5% cost growth
+- [réalisé/passé] croissance — to achieve long-term profit growth of 3.00 % .
+- [métrique non liée] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is
+- [métrique non liée] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.5 % to 39.8 % (31 December 2023: 35.5 % to 39.8 % ) in the short to medium term.
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] chiffre_affaires — Our investment in Wealth is delivering higher, more diversified revenue and we continue to grow our core international and scale businesses, all of which helped us to provide $13.7bn of distributions 
+- [financement] croissance — - We are reiterating our cost growth guidance of approximately 5% for 2024 compared with 2023, on a target basis, and now expect ECL charges as a percentage of average gross loans in 2024 to be within
+- [horizon court] distributions — Our dividend payout ratio target for 2024 remains 50%, excluding material notable items and related impacts.
+- [horizon court] croissance — And we are on track to meet all of our 2024 guidance, including a mid-teens return on tangible equity excluding notable items, and our commitment to limit cost growth to around 5% on a target basis.
+- [financement] roe — We continue to target a return on average tangible equity (‘RoTE‘), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income (‘banking NII‘) of at least $41bn
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] croissance — While target basis operating expenses rose by 7%, we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis.
+- [horizon court] croissance — While target basis operating expenses rose by 7%, we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis.
+- [financement] roe — We continue to target a return on average tangible equity ('RoTE'), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income ('banking NII') of at least $41bn
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] croissance — While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis .
+- [horizon court] croissance — While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis .
+- [réalisé/passé] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] distributions — The HSBC Group's dividend payout ratio target remains at 50% for 2024, excluding material notable items and related impacts.
+- [remuneration] roe — RoTE with CET1 capital ratio underpin 2 ( 37.5 % )
+- [remuneration] distributions — reflecting a higher dividend and $7bn of capital return to shareholders
+- [remuneration] roe — RoTE (with CET1 capital ratio underpin) 2 (25.0%)
+- [métrique non liée] croissance — – Long-term asset growth rate: 3 % (2022: 3 % ) for periods after 2027, which is the rate that assets are expected to grow to achieve long-term
+- [réalisé/passé] chiffre_affaires — Corporate Centre had negative revenue of $199m in 2023.
+- [horizon court] croissance — in Australia (up $1.4bn) driven by mortgage growth.
+- [horizon court] distributions — This performance together with our 50% payout ratio commitment for
+- [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 9.0 % to 10.0 % (2022: 7.1 % to 11.0 % ) in the short to medium term, reflecting
+- [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 9.0 % to 10.0 % (2022: 7.1 % to 11.0 % ) in the short to medium term, reflecting
+- [métrique non liée] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.7 % (2022: 1.9 % to 7.7 % ) in the short to medium term, which is lower than BoCom’s
+- [réalisé/passé] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.7 % (2022: 1.9 % to 7.7 % ) in the short to medium term, which is lower than BoCom’s
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.5 % to 39.8 % (2022: 35.5 % to 36.3 % ) in the short to medium term.
+- [valeur de départ / ancien objectif] ratio_cout_revenu — – Cost-income ratio: ranges from 35.5 % to 39.8 % (2022: 35.5 % to 36.3 % ) in the short to medium term.
+- [trimestriel] distributions — For the financial year 2023, the Group reverted to paying quarterly dividends, and achieved a dividend payout ratio of 50% of reported earnings per ordinary share ('EPS'), in line with our published t
+- [financement] croissance — - While our outlook for loan growth remains cautious for the first half of 2024, we continue to expect year-on-year customer lending percentage growth in the mid-single digits over the medium to long 
+- [horizon court] distributions — - Our dividend payout ratio target remains at 50% for 2024 , excluding material notable items and related impacts.
+- [horizon court] croissance — We are targeting cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [trimestriel] marge — (ii) from (and including) November 3, 2031 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity
+- [trimestriel] marge — (ii) from (and including) November 3, 2036 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity
+- [financement] marge — (ii) From (and including) November 3, 2031 to (but excluding) the 2032 Fixed/Floating Rate Notes Maturity Date (the “ 2032 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
+- [financement] marge — (ii) From (and including) November 3, 2036 to (but excluding) the 2037 Fixed/Floating Rate Notes Maturity Date (the “ 2037 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
+- [horizon court] croissance — The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [réalisé/passé] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [horizon court] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [horizon court] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
+- [financement] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our portfolios of home and personal loans, and credit card balances in Australia ($25.7bn, 31 December 2025: Nil), our business in Malta ($4.5bn, 31 December 2025: N
+- [horizon court] croissance — – The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [horizon court] reduction_couts — annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs.
+- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
+- [trimestriel] marge — (ii) from (and including) September 11, 2034 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturi
+- [financement] marge — (b) From (and including) September 11, 2034 to (but excluding) the Maturity Date (the “Floating Rate Period”), the interest rate on the Notes will be equal to Compounded Daily SONIA plus 1.440% per an
+- [trimestriel] marge — (ii) from (and including) August 14, 2031 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity 
+- [trimestriel] marge — (ii) from (and including) August 14, 2036 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity 
+- [financement] marge — (ii) From (and including) August 14, 2031 to (but excluding) the 2032 Fixed/Floating Rate Notes Maturity Date (the “ 2032 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 20
+- [financement] marge — (ii) From (and including) August 14, 2036 to (but excluding) the 2037 Fixed/Floating Rate Notes Maturity Date (the “ 2037 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 20
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2025: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to
+- [année absente du texte] distributions — We have established a dividend payout ratio target basis of 50% for
+- [marché] croissance — – Long-term profit growth rate: 3.00 % (31 December 2025: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in the
+- [métrique non liée] distributions — around $0.4bn by the end of 2028 across
+- [année absente du texte] reduction_couts — deliver annualised cost savings of $1.7bn,
+- [année absente du texte] reduction_couts — around $2.0bn of annualised savings
+- [année absente du texte] reduction_couts — an additional $0.3bn of cost savings from
+- [année absente du texte] roe — Our 18.2 % annualised RoTE
+- [année absente du texte] croissance — We are targeting revenue growth rising to 5%
+- [année absente du texte] bpa — 50% of basic earnings per share, excluding
+- [année absente du texte] croissance — $0.2bn or 11% primarily driven by growth in
+- [année absente du texte] croissance — $0.2bn or 11% primarily driven by growth in
+- [année absente du texte] croissance — 8% , driven by balance growth across GPS,
+- [année absente du texte] chiffre_affaires — 37% , primarily due to higher sales of mutual
+- [année absente du texte] croissance — RWAs of $39.0bn, mainly due to lending growth in CIB, partly offset by
+- [métrique non liée] distributions — banking NII guidance of around $46bn for
+- [métrique non liée] distributions — target range of 14% to 14.5%.
+- [métrique non liée] distributions — Bank, we expect to realise $0.5bn in pre-
+- [marché] distributions — expected $1.8bn of restructuring costs.
+- [horizon court] croissance — - The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [trimestriel] marge — (ii) from (and including) May 12, 2029 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [trimestriel] marge — (ii) from (and including) May 12, 2033 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [financement] marge — (ii) From (and including) May 12, 2029 to (but excluding) the 2030 Fixed/Floating Rate Notes Maturity Date (the “ 2030 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2030 
+- [financement] marge — (ii) From (and including) May 12, 2033 to (but excluding) the 2034 Fixed/Floating Rate Notes Maturity Date (the “ 2034 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2034 
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
+- [horizon court] roe — – We retain all of the Group financial targets we announced at our full year 2025 annual results in February 2026, including a RoTE of 17% or
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [trimestriel] marge — (ii) from (and including) March 10, 2029 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity D
+- [trimestriel] marge — (ii) from (and including) March 10, 2031 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity D
+- [trimestriel] marge — (ii) from (and including) March 10, 2036 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity D
+- [financement] marge — (ii) From (and including) March 10, 2029 to (but excluding) the 2030 Fixed/Floating Rate Notes Maturity Date (the “ 2030 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 203
+- [financement] marge — (ii) From (and including) March 10, 2031 to (but excluding) the 2032 Fixed/Floating Rate Notes Maturity Date (the “ 2032 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 203
+- [financement] marge — (ii) From (and including) March 10, 2036 to (but excluding) the 2037 Fixed/Floating Rate Notes Maturity Date (the “ 2037 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 203
+- [métrique non liée] croissance — We are also targeting year-on-year revenue growth over the same period on the same basis, rising to 5% in 2028.
+- [horizon court] croissance — We maintained tight cost discipline, managing target basis cost growth to around 3%, thereby achieving our target.
+- [horizon court] reduction_couts — Taken together, the completed and announced exits will generate $0.7bn in annualised cost savings and exits in active execution, including activities under strategic review, are expected to generate a
+- [horizon court] reduction_couts — Taken together, the completed and announced exits will generate $0.7bn in annualised cost savings and exits in active execution, including activities under strategic review, are expected to generate a
+- [trimestriel] marge — (ii) from (and including) November 6, 2030 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity
+- [trimestriel] marge — (ii) from (and including) November 6, 2035 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity
+- [trimestriel] marge — The Issuer, for value received, hereby promises to pay CEDE & CO., or registered assigns on November 6, 2031 (the “ Maturity Date ”) or on such earlier date as this Global Security may be redeemed, th
+- [financement] marge — (ii) From (and including) November 6, 2030 to (but excluding) the 2031 Fixed/Floating Rate Notes Maturity Date (the “ 2031 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
+- [financement] marge — (ii) From (and including) November 6, 2035 to (but excluding) the 2036 Fixed/Floating Rate Notes Maturity Date (the “ 2036 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
+- [horizon court] distributions — We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts.
+- [horizon court] croissance — – Target basis operating expense growth in 2025 compared with 2024 remains at approximately 3%, including the impact of
+- [horizon court] croissance — – While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year
+- [horizon court] croissance — – While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year
+- [marché] croissance — - While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.
+- [horizon court] distributions — We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts.
+- [horizon court] croissance — - Target basis operating expense growth in 2025 compared with 2024 remains at approximately 3%, including the impact of simplification-related saves associated with our announced reorganisation.
+- [horizon court] croissance — The increase primarily reflected new business CSM growth and included a reduction of $1.0bn from the reclassification of our life insurance businesses in France and the UK to held for sale.
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [réalisé/passé] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
+- [horizon court] distributions — HSBC continues to target a dividend payout ratio for 2025 of 50% of earnings per ordinary share excluding material notable items and related impacts.
+- [trimestriel] marge — (ii) from (and including) September 10, 2035 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturi
+- [financement] marge — (b) From (and including) September 10, 2035 to (but excluding) the Maturity Date (the “Floating Rate Period”), the interest rate on the Notes will be equal to the Benchmark plus 1.960% per annum (the 
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2024: 3.25 % ) for periods after 2028, which is the rate that assets are expected to grow
+- [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for
+- [marché] croissance — – Long-term profit growth rate: 3.00 % (31 December 2024: 3.00 % ) for periods after 2028, which does not exceed forecast GDP growth in
+- [horizon court] roe — RoTE (annualised) 4 %
+- [horizon court] chiffre_affaires — $89m), comprising a decrease in revenue, including loss on net monetary
+- [horizon court] marge — contractual service margin (‘CSM’) of $0.1bn.
+- [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,
+- [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,
+- [métrique non liée] croissance — – Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar
+- [réalisé/passé] croissance — – Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [réalisé/passé] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term.
+- [année absente du texte] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
+- [métrique non liée] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] croissance — Our growth in target basis operating expenses in 2025 compared with 2024 remains approximately 3%.
+- [horizon court] chiffre_affaires — 3 Amounts in 'Revenue' and 'Dilution loss of interest in BoCom associate' include a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom.
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [trimestriel] marge — (ii) from (and including) May 13, 2030 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [trimestriel] marge — (ii) from (and including) May 13, 2035 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [financement] marge — (ii) From (and including) May 13, 2030 to (but excluding) the 2031 Fixed/Floating Rate Notes Maturity Date (the  2031 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2031 
+- [financement] marge — (ii) From (and including) May 13, 2035 to (but excluding) the 2036 Fixed/Floating Rate Notes Maturity Date (the  2036 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2036 
+- [horizon court] distributions — Our dividend payout ratio target for 2025 remains 50%, excluding material notable items and related impacts.
+- [trimestriel] resultat_net — In December 2024, we entered into non-qualifying economic hedges, hedging interest rate risk on the portfolio and recognised a $0.1bn mark-to-market gain in 1Q25 in 'net income from financial instrume
+- [financement] roe — - We continue to target a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, and we continue to expect banking NII of around $42
+- [horizon court] reduction_couts — Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitm
+- [horizon court] reduction_couts — Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitm
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
+- [horizon court] croissance — - Our targeted growth in operating expenses in 2025 compared with 2024 remains approximately 3%, on a target basis.
+- [horizon court] reduction_couts — approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected
+- [horizon court] reduction_couts — approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected
+- [horizon court] croissance — – Our targeted growth in operating expenses in 2025 compared with 2024 remains approximately 3%, on a target basis .
+- [trimestriel] marge — (ii) from (and including) March 3, 2028 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Da
+- [trimestriel] marge — (ii) from (and including) March 3, 2030 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Da
+- [trimestriel] marge — (ii) from (and including) March 3, 2035 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Da
+- [financement] marge — (ii) From (and including) March 3, 2028 to (but excluding) the 2029 Fixed/Floating Rate Notes Maturity Date (the  2029 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2029
+- [financement] marge — (ii) From (and including) March 3, 2030 to (but excluding) the 2031 Fixed/Floating Rate Notes Maturity Date (the  2031 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2031
+- [financement] marge — (ii) From (and including) March 3, 2035 to (but excluding) the 2036 Fixed/Floating Rate Notes Maturity Date (the  2036 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2036
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [trimestriel] croissance — In China, the package of fiscal and monetary measures announced in the final quarter of 2024 was welcome and helped it reach its annual target of 'around 5%' GDP growth.
+- [horizon court] reduction_couts — - Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commi
+- [horizon court] reduction_couts — - Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commi
+- [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
+- [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
+- [horizon court] croissance — We are targeting growth in target basis operating expenses of approximately 3% in 2025 compared with 2024.
+- [trimestriel] marge — (ii) from (and including) November 19, 2027 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturit
+- [trimestriel] marge — (ii) from (and including) November 19, 2029 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturit
+- [trimestriel] marge — The Issuer, for value received, hereby promises to pay CEDE & CO., or registered assigns on November 19, 2028 (the  Maturity Date ) or on such earlier date as this Global Security may be redeemed, t
+- [trimestriel] marge — The Issuer, for value received, hereby promises to pay CEDE & CO., or registered assigns on November 19, 2030 (the  Maturity Date ) or on such earlier date as this Global Security may be redeemed, t
+- [financement] marge — (ii) From (and including) November 19, 2027 to (but excluding) the 2028 Fixed/Floating Rate Notes Maturity Date (the  2028 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 
+- [financement] marge — (ii) From (and including) November 19, 2029 to (but excluding) the 2030 Fixed/Floating Rate Notes Maturity Date (the  2030 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 
+- [trimestriel] marge — (ii) from (and including) November 18, 2034 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturit
+- [financement] marge — (b) From (and including) November 18, 2034 to (but excluding) the Maturity Date (the Floating Rate Period), the interest rate on the Notes will be equal to the Benchmark plus 1.90% per annum (the M
+- [trimestriel] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] croissance — – Our banking NII guidance of around $43bn for 2024 remains unchanged and we continue to target cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+- [horizon court] croissance — – Our banking NII guidance of around $43bn for 2024 remains unchanged and we continue to target cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
+- [réalisé/passé] croissance — – Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow
+- [métrique non liée] croissance — – Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow
+- [horizon court] distributions — payout ratio target basis of 50% for 2024,
+- [horizon court] croissance — target of approximately 5% cost growth
+- [réalisé/passé] croissance — to achieve long-term profit growth of 3.00 % .
+- [métrique non liée] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is
+- [métrique non liée] croissance — – Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is
+- [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.5 % to 39.8 % (31 December 2023: 35.5 % to 39.8 % ) in the short to medium term.
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
+- [horizon court] chiffre_affaires — Our investment in Wealth is delivering higher, more diversified revenue and we continue to grow our core international and scale businesses, all of which helped us to provide $13.7bn of distributions 
+- [financement] croissance — - We are reiterating our cost growth guidance of approximately 5% for 2024 compared with 2023, on a target basis, and now expect ECL charges as a percentage of average gross loans in 2024 to be within
+- [trimestriel] marge — (ii) from (and including) May 17, 2027 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [trimestriel] marge — (ii) from (and including) May 17, 2031 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Dat
+- [financement] marge — (ii) From (and including) May 17, 2027 to (but excluding) the 2028 Fixed/Floating Rate Notes Maturity Date (the  2028 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2028 
+- [financement] marge — (ii) From (and including) May 17, 2031 to (but excluding) the 2032 Fixed/Floating Rate Notes Maturity Date (the  2032 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2032 
+- [horizon court] distributions — Our dividend payout ratio target for 2024 remains 50%, excluding material notable items and related impacts.
+- [horizon court] croissance — And we are on track to meet all of our 2024 guidance, including a mid-teens return on tangible equity excluding notable items, and our commitment to limit cost growth to around 5% on a target basis.
+- [financement] roe — We continue to target a return on average tangible equity (‘RoTE‘), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income (‘banking NII‘) of at least $41bn
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] croissance — While target basis operating expenses rose by 7%, we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis.
+- [horizon court] croissance — While target basis operating expenses rose by 7%, we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis.
+- [financement] roe — We continue to target a return on average tangible equity ('RoTE'), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income ('banking NII') of at least $41bn
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] distributions — - We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target of 50% for 2024, excluding material notable items and related impa
+- [horizon court] croissance — While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis .
+- [horizon court] croissance — While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis .
+- [réalisé/passé] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] chiffre_affaires — In 2023, it generated US$774m revenues 1 , recognised US$107m in expected credit loss charges, and incurred US$428m of operating costs, resulting in US$239m profit before tax.
+- [horizon court] distributions — The HSBC Group's dividend payout ratio target remains at 50% for 2024, excluding material notable items and related impacts.
+- [trimestriel] marge — (ii) from (and including) March 4, 2029 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Da
+- [trimestriel] marge — (ii) from (and including) March 4, 2034 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity Da
+- [financement] marge — (ii) From (and including) March 4, 2029 to (but excluding) the 2030 Fixed/Floating Rate Notes Maturity Date (the  2030 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2030
+- [financement] marge — (ii) From (and including) March 4, 2034 to (but excluding) the 2035 Fixed/Floating Rate Notes Maturity Date (the  2035 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 2035
+- [trimestriel] distributions — For the financial year 2023, the Group reverted to paying quarterly dividends, and achieved a dividend payout ratio of 50% of reported earnings per ordinary share ('EPS'), in line with our published t
+- [financement] croissance — - While our outlook for loan growth remains cautious for the first half of 2024, we continue to expect year-on-year customer lending percentage growth in the mid-single digits over the medium to long 
+- [horizon court] distributions — - Our dividend payout ratio target remains at 50% for 2024 , excluding material notable items and related impacts.
+- [horizon court] croissance — We are targeting cost growth of approximately 5% for 2024 compared with 2023, on a target basis.
+
+</details>
+

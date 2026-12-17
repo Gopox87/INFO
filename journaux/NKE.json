@@ -1,0 +1,1653 @@
+{
+  "symbole": "NKE",
+  "demarre_le": "2026-12-17T20:18:33.445Z",
+  "documents": [
+    {
+      "type": "8-K",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000212/nke-20260915.htm",
+      "nb_caracteres": 3279,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/nke-20261113.htm",
+      "nb_caracteres": 3208,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/nke-20261117.htm",
+      "nb_caracteres": 3360,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/nke-20261104.htm",
+      "nb_caracteres": 7596,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm",
+      "nb_caracteres": 7078,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "8-K",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000170/nke-20260915.htm",
+      "nb_caracteres": 5651,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000143/nke-20260908.htm",
+      "nb_caracteres": 5905,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000112/nke-20260804.htm",
+      "nb_caracteres": 4023,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2026-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "nb_caracteres": 379371,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000076/nke-20260630.htm",
+      "nb_caracteres": 2837,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000070/nke-20260616.htm",
+      "nb_caracteres": 16927,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000068/nke-20260615.htm",
+      "nb_caracteres": 4273,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000026/nke-20260331.htm",
+      "nb_caracteres": 2836,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000020/nke-20260306.htm",
+      "nb_caracteres": 7662,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000017/nke-20260227.htm",
+      "nb_caracteres": 3333,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000138/nke-20251218.htm",
+      "nb_caracteres": 2845,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000115/nke-20251201.htm",
+      "nb_caracteres": 10579,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000091/nke-20250930.htm",
+      "nb_caracteres": 2846,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000060/nke-20250909.htm",
+      "nb_caracteres": 5465,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000053/nke-20250728.htm",
+      "nb_caracteres": 3290,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2025-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "nb_caracteres": 376971,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000034/nke-20250626.htm",
+      "nb_caracteres": 2837,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000030/nke-20250624.htm",
+      "nb_caracteres": 3391,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000026/nke-20250613.htm",
+      "nb_caracteres": 3237,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000020/nke-20250505.htm",
+      "nb_caracteres": 5402,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000011/nke-20250320.htm",
+      "nb_caracteres": 2836,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000008/nke-20250307.htm",
+      "nb_caracteres": 12698,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000069/nke-20241219.htm",
+      "nb_caracteres": 2845,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000062/nke-20241001.htm",
+      "nb_caracteres": 2837,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-09-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000058/nke-20240918.htm",
+      "nb_caracteres": 5001,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-09-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000053/nke-20240919.htm",
+      "nb_caracteres": 11704,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000050/nke-20240910.htm",
+      "nb_caracteres": 5059,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2024-07-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+      "nb_caracteres": 382197,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-06-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000028/nke-20240627.htm",
+      "nb_caracteres": 2837,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000024/nke-20240601.htm",
+      "nb_caracteres": 3318,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000013/nke-20240321.htm",
+      "nb_caracteres": 2841,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000009/nke-20240308.htm",
+      "nb_caracteres": 7391,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2023-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/nke-20231221.htm",
+      "nb_caracteres": 5907,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000212/0000320187-26-000212.txt",
+      "nb_caracteres": 44733,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/0000320187-26-000211.txt",
+      "nb_caracteres": 44147,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "nb_caracteres": 14846,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 6
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/0000320187-26-000197.txt",
+      "nb_caracteres": 49207,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "nb_caracteres": 19553,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000170/a091626pressrelease.htm",
+      "nb_caracteres": 2892,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000143/nikeemployeestockpurchasep.htm",
+      "nb_caracteres": 27290,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000112/0000320187-26-000112.txt",
+      "nb_caracteres": 44888,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000076/q4fy26exhibit991er.htm",
+      "nb_caracteres": 19840,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000070/nike-2026nikeincexecutives.htm",
+      "nb_caracteres": 54021,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000070/nike-mftransitionletter_fi.htm",
+      "nb_caracteres": 7311,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000070/pressrelease062326.htm",
+      "nb_caracteres": 4476,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000068/june2026bodannouncement.htm",
+      "nb_caracteres": 2614,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000026/q3fy26exhibit991er.htm",
+      "nb_caracteres": 15739,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000020/a364-daycreditagreementxni.htm",
+      "nb_caracteres": 270402,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000017/0000320187-26-000017.txt",
+      "nb_caracteres": 43652,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000138/q2fy26exhibit991er.htm",
+      "nb_caracteres": 15598,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-12-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000115/sltannouncement.htm",
+      "nb_caracteres": 5286,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000091/q1fy26exhibit991er.htm",
+      "nb_caracteres": 14233,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000060/nikeincstockincentiveplan.htm",
+      "nb_caracteres": 113036,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000053/0000320187-25-000053.txt",
+      "nb_caracteres": 44379,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000034/q4fy25exhibit991er.htm",
+      "nb_caracteres": 22715,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000030/bodpressrelease.htm",
+      "nb_caracteres": 2239,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000026/0000320187-25-000026.txt",
+      "nb_caracteres": 44411,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000020/q4fy258-kannouncement.htm",
+      "nb_caracteres": 6580,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000011/q3fy25exhibit991er.htm",
+      "nb_caracteres": 17415,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000008/nike-364xdaycreditagreemen.htm",
+      "nb_caracteres": 273178,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000008/nikefiveyearcreditagreemen.htm",
+      "nb_caracteres": 293692,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-12-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000069/q2fy25exhibit991er.htm",
+      "nb_caracteres": 15853,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000062/q1fy25exhibit991er.htm",
+      "nb_caracteres": 14181,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000058/exhibit31-sixthamendedandr.htm",
+      "nb_caracteres": 105848,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000053/exhibit991-pressreleasesep.htm",
+      "nb_caracteres": 4037,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000050/0000320187-24-000050.txt",
+      "nb_caracteres": 51104,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000028/q4fy24exhibit991er.htm",
+      "nb_caracteres": 24146,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000024/0000320187-24-000024.txt",
+      "nb_caracteres": 48047,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000013/q3fy24exhibit991er.htm",
+      "nb_caracteres": 16962,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000009/nike-364xdaycreditagreemen.htm",
+      "nb_caracteres": 271860,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2023-12-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/q2fy24exhibit991er.htm",
+      "nb_caracteres": 17489,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d41-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "croissance",
+      "extrait": "Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.",
+      "contexte_regles": "Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 90,
+        "valeur_max": null,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Within this portfolio, NIKE, Inc. will focus on the Performance Sports and Sportswear opportunities with the greatest potential for long-term growth. This includes five priority Performance Sports — Running, Training, Global Football, Basketball and Outdoor — and Sportswear, which encompasses Nike Sportswear, Jordan and Converse. Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 90,
+        "valeur_max": null,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 45417
+    },
+    {
+      "id": "d41-c2",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "reduction_couts",
+      "extrait": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
+      "contexte_regles": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030. NIKE expects to incur approximately $1.3 billion in pre-tax charges associated with implementing Pace, which includes $0.3 billion recognized in fiscal 2026 and $0.3 billion expected in fiscal 2027 for severance-related costs.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031
+      },
+      "groupe": null,
+      "duree_ms": 23536
+    },
+    {
+      "id": "d41-c3",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "bpa",
+      "extrait": "Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.",
+      "contexte_regles": "Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 3,
+        "valeur_max": 3.5,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031. Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 3,
+        "valeur_max": 3.5,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 22514
+    },
+    {
+      "id": "d41-c4",
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031.",
+      "contexte_regles": "Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 12,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031. Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 12,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 22513
+    },
+    {
+      "id": "d41-c13",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+      "contexte_regles": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "chiffre_affaires",
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 16652
+    },
+    {
+      "id": "d41-c14",
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+      "contexte_regles": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3"
+      ],
+      "valeurs": {
+        "valeur_min": 12,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 12,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 12,
+        "valeur_max": 14,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027
+      },
+      "groupe": 2,
+      "duree_ms": 16652
+    },
+    {
+      "id": "d43-c2",
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "metrique": "reduction_couts",
+      "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026.",
+      "contexte_regles": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1,
+        "valeur_max": 1,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026. NIKE expects approximately $0.3 billion to be recognized in fiscal 2027.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 1,
+        "valeur_max": 1,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031
+      },
+      "groupe": null,
+      "duree_ms": 22649,
+      "statut_final": "exclu : remplacé par une version plus récente (2026-11-17, d41-c2)",
+      "remplace_par": "2026-11-17, d41-c2"
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "As of May 31, 2026, approximately $ 149 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be reclassified to Net income during the next 12 months concurrent with the underlying hedged transactions also being recorded in Net income."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "(50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "(50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "(50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "(50) | (107) | (161) // EBIT margin | 8.3% | 8.2% | 12.7%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "(50) | (107) | (161) // EBIT margin | 8.3% | 8.2% | 12.7%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "(50) | (107) | (161) // EBIT margin | 8.3% | 8.2% | 12.7%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "ROIC | 18.7% | 20.2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "ROIC | 18.7% | 20.2%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000070/nke-20260616.htm",
+      "raison": "remuneration",
+      "metrique": "marge_operationnelle",
+      "extrait": "The amount of the Performance Cash Award that will actually vest will range from 100% to 200% of the target value based on achievement of Adjusted Operating Margin Growth targets (the growth rate of fiscal 2027 EBIT Margin measured in basis points above fiscal 2026 EBIT Margin, each as set forth in the audited consolidated financial statements of the Company)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "As of May 31, 2025, we had approximately $260 million in estimated future income tax obligations payable within 12 months related to expected resolution with the Internal Revenue Service of certain U.S. federal income tax matters for fiscal years 2017 through 2019 related to transfer pricing adjustments, research and development credits and other items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "As of May 31, 2025, approximately $ 24 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be reclassified to Net income during the next 12 months concurrent with the underlying hedged transactions also being recorded in Net income."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "RETURN ON INVESTED CAPITAL | 20.2% | 34.9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "RETURN ON INVESTED CAPITAL | 20.2% | 34.9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000008/nke-20250307.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "The applicable margin for Term SOFR loans will range from 0.3575% to 0.690% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed money."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000008/nke-20250307.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "The applicable margin for Term SOFR loans will range from 0.345% to 0.680% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed money."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "As of May 31, 2024, approximately $ 231 million of deferred net gains (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be reclassified to Net income during the next 12 months concurrent with the underlying hedged transactions also being recorded in Net income."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "RETURN ON INVESTED CAPITAL | 34.9% | 31.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000044/nke-20240531.htm",
+      "raison": "horizon court",
+      "metrique": "roic",
+      "extrait": "RETURN ON INVESTED CAPITAL | 34.9% | 31.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000009/nke-20240308.htm",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "The applicable margin for Term SOFR loans will range from 0.3575% to 0.690% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed money."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/nke-20231221.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The Company is identifying opportunities to deliver up to $2 billion in cumulative cost savings over the next three years, which includes simplifying product assortment, increasing automation and use of technology, streamlining the organization, and leveraging scale to drive greater efficiency."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of approximately 6% and adjusted EPS of $1.15 to $1.35, which excludes approximately $0.15 per share of restructuring expenses related to Pace*** for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of approximately 6% and adjusted EPS of $1.15 to $1.35, which excludes approximately $0.15 per share of restructuring expenses related to Pace*** for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of approximately 6% and adjusted EPS of $1.15 to $1.35, which excludes approximately $0.15 per share of restructuring expenses related to Pace*** for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of approximately 6% and adjusted EPS of $1.15 to $1.35, which excludes approximately $0.15 per share of restructuring expenses related to Pace*** for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "métrique non liée",
+      "metrique": "distributions",
+      "extrait": "Including fiscal 2027, the Company plans to return approximately $12 billion of cumulative capital to shareholders through dividends through the end of fiscal 2031, reinforcing its commitment to delivering shareholder returns while investing to restore sustainable growth."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "métrique non liée",
+      "metrique": "reduction_couts",
+      "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Revenues are expected to decline high-single digits in fiscal 2027 ."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "• Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "• Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "• Gross margin expanded 60 basis points to 42.8 percent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000011/q3fy25exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "THREE MONTHS ENDED | NINE MONTHS ENDED // DILUTED EARNINGS PER SHARE (GAAP): | $0.77 | $2.74"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000011/q3fy25exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "THREE MONTHS ENDED | NINE MONTHS ENDED // DILUTED EARNINGS PER SHARE (GAAP): | $0.77 | $2.74"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018724000013/q3fy24exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Excluding these charges, Diluted earnings per share would have been $0.98*"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/q2fy24exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The Company is identifying opportunities to deliver up to $2 billion in cumulative cost savings over the next three years."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "d43-c2",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-11-17, d41-c2",
+      "metrique": "reduction_couts",
+      "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026."
+    }
+  ],
+  "stats": {
+    "documents_lus": 76,
+    "candidats_trouves": 9,
+    "candidats_envoyes": 7,
+    "candidats_exclus": 38
+  },
+  "notes": [
+    "1 objectif(s) remplacé(s) par une version plus récente."
+  ],
+  "interruption": null,
+  "duree_ms": 190263
+}

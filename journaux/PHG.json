@@ -1,0 +1,2514 @@
+{
+  "symbole": "PHG",
+  "demarre_le": "2026-12-17T20:18:24.833Z",
+  "documents": [
+    {
+      "type": "6-K",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/a2026q3-philipsquarterlyen.htm",
+      "nb_caracteres": 50627,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/a2026q2-philipsquarterlyen.htm",
+      "nb_caracteres": 84573,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026039686/a202606026kphilipsannounce.htm",
+      "nb_caracteres": 5223,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026032599/a20260508_6kxagmpressrelea.htm",
+      "nb_caracteres": 6062,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/a2026q1-philipsquarterlyen.htm",
+      "nb_caracteres": 45050,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026021906/a20260330_6kxphilipsconven.htm",
+      "nb_caracteres": 5591,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026021903/a202603306-ksvbappointments.htm",
+      "nb_caracteres": 8084,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
+      "nb_caracteres": 796872,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/a6kar202520260219.htm",
+      "nb_caracteres": 1977,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006661/a20260210_6kxphilipspressr.htm",
+      "nb_caracteres": 5513,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "nb_caracteres": 68944,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/a2025q3-philipsquarterlyen.htm",
+      "nb_caracteres": 48605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/a20250729q2-philipsquarter.htm",
+      "nb_caracteres": 84347,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000025/a20250605pressreleasedivid.htm",
+      "nb_caracteres": 5262,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000023/a20250604pressreleaseltish.htm",
+      "nb_caracteres": 4863,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000021/a202505166kpressreleaseemtn.htm",
+      "nb_caracteres": 9664,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000019/a20250509agmpressrelease.htm",
+      "nb_caracteres": 7018,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/a6kfiling2025q1-philipsqua.htm",
+      "nb_caracteres": 44078,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000014/a6-kagm2025pressrelease.htm",
+      "nb_caracteres": 5364,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a6kar202420250221.htm",
+      "nb_caracteres": 1983,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2025-02-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "nb_caracteres": 869817,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/a2024q4-philipsquarterlyen.htm",
+      "nb_caracteres": 70907,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/a2024q4-philipsquarterlyen.htm",
+      "nb_caracteres": 68439,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000002/a202502196kfilingprappoint.htm",
+      "nb_caracteres": 8171,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
+      "nb_caracteres": 38519,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000017/phg-20240902.htm",
+      "nb_caracteres": 3678,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000016/phg-20240830.htm",
+      "nb_caracteres": 3596,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000015/phg-20240823.htm",
+      "nb_caracteres": 3715,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000014/phg-20240805.htm",
+      "nb_caracteres": 4848,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/phg-20240630.htm",
+      "nb_caracteres": 90170,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-06-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000012/phg-20240619.htm",
+      "nb_caracteres": 4225,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000011/phg-20240524.htm",
+      "nb_caracteres": 8945,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000010/phg-20240515.htm",
+      "nb_caracteres": 4139,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000009/phg-20240508.htm",
+      "nb_caracteres": 7114,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/phg-20240331.htm",
+      "nb_caracteres": 37034,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000007/phg-20240322.htm",
+      "nb_caracteres": 5265,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000006/phg-20240228.htm",
+      "nb_caracteres": 8063,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/phg-20240220.htm",
+      "nb_caracteres": 2059,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000004/phg-20240220.htm",
+      "nb_caracteres": 6742,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "nb_caracteres": 990740,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "nb_caracteres": 78151,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2023-12-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321623000020/phg-20231219.htm",
+      "nb_caracteres": 4311,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
+      "nb_caracteres": 607748,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "nb_caracteres": 1472355,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026039686/0001628280-26-039686.txt",
+      "nb_caracteres": 40144,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026032599/0001628280-26-032599.txt",
+      "nb_caracteres": 13478,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
+      "nb_caracteres": 602170,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026021906/0001628280-26-021906.txt",
+      "nb_caracteres": 13007,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-03-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026021903/0001628280-26-021903.txt",
+      "nb_caracteres": 15510,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/a20260219pressrelease_an.htm",
+      "nb_caracteres": 2921,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "nb_caracteres": 1280014,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006661/0001628280-26-006661.txt",
+      "nb_caracteres": 12939,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "nb_caracteres": 626064,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 2
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "nb_caracteres": 605672,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "nb_caracteres": 1472075,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000025/0000313216-25-000025.txt",
+      "nb_caracteres": 40133,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000023/0000313216-25-000023.txt",
+      "nb_caracteres": 39730,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000021/0000313216-25-000021.txt",
+      "nb_caracteres": 44530,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000019/0000313216-25-000019.txt",
+      "nb_caracteres": 41884,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "nb_caracteres": 601148,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000014/0000313216-25-000014.txt",
+      "nb_caracteres": 17644,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "nb_caracteres": 1326888,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/philipspressrelease_annu.htm",
+      "nb_caracteres": 2872,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "nb_caracteres": 627988,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/0000313216-25-000004.txt",
+      "nb_caracteres": 73090,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000002/0000313216-25-000002.txt",
+      "nb_caracteres": 13605,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
+      "nb_caracteres": 110526,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000017/0000313216-24-000017.txt",
+      "nb_caracteres": 125911,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000016/0000313216-24-000016.txt",
+      "nb_caracteres": 125829,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000015/0000313216-24-000015.txt",
+      "nb_caracteres": 125948,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000014/0000313216-24-000014.txt",
+      "nb_caracteres": 127081,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
+      "nb_caracteres": 287675,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-06-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000012/0000313216-24-000012.txt",
+      "nb_caracteres": 126458,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000011/0000313216-24-000011.txt",
+      "nb_caracteres": 131177,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000010/0000313216-24-000010.txt",
+      "nb_caracteres": 126371,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000009/0000313216-24-000009.txt",
+      "nb_caracteres": 129346,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
+      "nb_caracteres": 109040,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-03-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000007/0000313216-24-000007.txt",
+      "nb_caracteres": 127497,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000006/0000313216-24-000006.txt",
+      "nb_caracteres": 130295,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "nb_caracteres": 1300912,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsprar2023.pdf",
+      "nb_caracteres": 2820,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000004/0000313216-24-000004.txt",
+      "nb_caracteres": 128974,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "nb_caracteres": 150157,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2023-12-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321623000020/0000313216-23-000020.txt",
+      "nb_caracteres": 126544,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d51-c2",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "metrique": "reduction_couts",
+      "extrait": "Free cash flow: EUR 1.3-1.5 billion Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs.",
+      "contexte_regles": "Free cash flow: EUR Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Factors impacting performance The factors below are believed to have had a significant impact on Philips’ performance during the year. Macro-economic landscape Global economic growth slowed down slightly in 2025, with global real GDP rising by 3.2% compared to 3.3% in 2024. North America led with robust growth, while China faced challenges from subdued consumer sentiment. Europe and other growth markets performed steadily. Innovation Philips’ growth was driven by new product launches and Personal Health acceleration. We prioritized patient- and people-driven innovation at scale, leveraging AI to enhance product offerings. Investments in technology facilitated ongoing productivity improvements to reduce operating costs. Operating model In 2025, Philips completed our three-year plan, having created a simplified operating model to increase agility and structurally lower the cost base by giving end-to-end accountability to the Business Units. Workforce-related restructuring charges were EUR 124 million in 2025 and EUR 106 million in 2024 and were focused on optimization of enterprise Functions and on reduction of non-core activities. Supply chain resilience Philips has taken action to boost supply chain resilience, including sourcing products in the market in which they are being sold and improving component and material availability. These efforts enhanced agility and minimized the impact of tariffs and trade disruptions. In August 2025, Philips announced the investment of USD 150 million to expand US manufacturing and R&D. Geopolitical environment The Russia-Ukraine war and Middle East tensions continued to place strain on supply chains and fuel inflation. Philips’ operations in Russia and Ukraine are minimal, focused on essential healthcare deliveries. In Israel, activities center on manufacturing and R&D in Diagnosis & Treatment and Connected Care. Outlook For 2026, Philips expects: • Comparable sales growth: 3%-4.5% • Adjusted EBITA margin: 12.5%-13.0% • Free cash flow: EUR 1.3-1.5 billion Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • Comparable sales growth at mid-single-digits CAGR • Adjusted EBITA margin at mid-teens in 2028 • Free cash flow of EUR 4.5-5.0 billion cumulatively over the period • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs. They exclude ongoing Respironics-related proceedings, including the investigation by the US Department of Justice. On January 15, 2026, Philips completed the acquisition of SpectraWAVE, Inc., a US-based innovator in Enhanced Vascular Imaging (EVI) of coronary arteries, angiography-based physiology assessments, and the use of AI in medical imaging. The acquisition forms part of Philips’ Diagnosis & Treatment segment and complements its intravascular imaging and physiology portfolio. * Non-IFRS financial measure. For the definition and reconciliation of the most directly comparable IFRS measure, refer to Reconciliation of non-IFRS information. ______ 2025 at a glance Our management Strategy Financial performance Environmental, Social and Governance Supervisory Board Group financial statements Company financial statements Sustainability statement Further information 28",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "reduction_couts",
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028
+      },
+      "groupe": null,
+      "duree_ms": 79710
+    },
+    {
+      "id": "d51-c9",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…",
+      "contexte_regles": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy efficiency (ESRS E1) We will design all new product introductions in line with our EcoDesign requirements by 2025, with ‘EcoHeroes’ accounting for 25% of hardware revenues.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Tracking our ESG program In the table below, we provide a condensed overview of our metrics and targets linked to our 2020-2025 ESG commitments, with reference to the topical ESRS. These topics are discussed in greater detail in the corresponding notes to the sustainability statement, where we also provide further context to the metrics and targets that we use. We track the effectiveness of our policies and actions through quarterly performance reviews with our Businesses, Functions and Regions and with the Board of Management. For more information refer to ESG governance. Our metrics are aligned, where necessary, to the relevant ESRS definitions. If any underlying measurement methodology has been changed or updated, this is addressed in the relevant note. Legend Value chain p&cent;q Upstream p&cent;q Own operations p&cent;q Downstream 2025 target achieved Environmental We act responsibly towards our planet in line with UN SDGs 12 and 13. Climate change I XI Climate change (ESRS E1) We will maintain carbon neutrality and use 75% renewable energy in our operations by 2025. We have set ambitious targets to reduce CO₂ emissions in our entire value chain in line with a 1.5 &deg;C global warming scenario (based on Science Based Targets). Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy efficiency (ESRS E1) We will design all new product introductions in line with our EcoDesign requirements by 2025, with ‘EcoHeroes’ accounting for 25% of hardware revenues. EcoDesigned NPIs p&cent;q % N/A 100% 100% 100% II Circular Economy (ESRS E5) We will generate 25% of our revenue from products, services and solutions contributing to circularity, and offer responsible take-back on all professional medical equipment by 2025. EcoHero revenues p&cent;q % hardware revenues N/A 21.9% 27.6% 25% Circular revenues p&cent;q % total revenues 14.6% 24.4% 27.9% 25% Closing the Loop p&cent;q Systems or pieces of equipment Achieved for large medical equipment Extend to small medical equipment Extend to small medical equipment II Waste management (ESRS E5) We will embed circular practices at our sites and put zero waste to landfill by 2025. Circular Materials Management p&cent;q % 90% 94% 95% 95% Zero waste to Landfill as a percentage of total regular waste &sup2; p&cent;q % 2.6% 0.0% 0.0% less than 0.5% Note/Section Material topics Commitment Metric Value chain Unit 2020 Baseline 2024 2025 2025 Target &sup1; ______ 2025 at a glance Our management Strategy Financial performance Environmental, Social and Governance Supervisory Board Group financial statements Company financial statements Sustainability statement Further information 169",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 62079
+    },
+    {
+      "id": "d11-c1",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "metrique": "croissance",
+      "extrait": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "contexte_regles": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 15296
+    },
+    {
+      "id": "d80-c2",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "metrique": "croissance",
+      "extrait": "Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period.",
+      "contexte_regles": "Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "As a result of impact assessments of our value chain, we have identified the material topics, determined their relative impact in the value chain (supply chain, our own operations, and use-phase of our products) and reported for each topic on the relevant parts of the value chain. More details are provided in the relevant sections in the ESG statements. Philips has not used the option to omit a specific piece of information corresponding to intellectual property, know-how or the results of innovation. Philips also did not use the exemption from disclosure of subsidiaries provided for in articles 19a (3) and 29a (3) of Directive 2013/34/EU. The consolidated selected financial information in this ESG statements section has been derived from the Group financial statements, which are based on IFRS. Lives improved by the Philips Foundation have been consolidated. Comparability and completeness12.1.6 We used expert opinions, estimates, and proxies for some parts of the Key Performance Indicator calculations. There is therefore an inherent uncertainty in our calculations, e.g. Lives Improved, Environmental Profit & Loss account, Scope 3 carbon emissions, and Social Impact calculations. The figures reported are Philips’ best estimate. As our insight increases, or higher-quality sources become available, we may enhance the methodology in the future. We have excluded data from the former Domestic Appliances business from the ESG information wherever possible. In a limited number of cases, for example for road logistics emissions, we have used proxies for previous years. If Domestic Appliances information was not available for past years, and could therefore not be excluded, we have indicated this in the respective section. The EEI and GBP results have not been restated. In 2020, Philips made changes to the EP&L use-case scenario, the energy mix of the use- phase of its products, and added the full Sleep & Respiratory Care portfolio to the EP&L scope. For more information, refer to Environmental performance, starting on page 46 and our methodology document. In 2019, Philips re-aligned its Lives Improved target with the UN 2030 Sustainable Development Agenda following the completion of its portfolio transformation. Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period. In order to report on our corporate Scope 2 emissions, Philips follows the Scope 2 Greenhouse Gas Reporting Guidance. This guidance requires that companies operating in liberalized electricity markets, where renewable energy certificates (also referred to as “contractual instruments” and “energy attribute certificates) such as Guarantees of Origin (GO), RECs, etc. are available, shall report two Scope 2 totals based on the following methods: the location-based method and the market-based method. In short, the location- Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 235 based method total can only be reduced by decreasing the activity data (or electricity consumption) since the grid average emission factor is largely outside of corporate control and more controlled by governments and utilities.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 54096
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/a2026q2-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/a2025q3-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• Adjusted EBITA margin: 11.3%-11.8%, now expected toward the upper end of the range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/a6kfiling2025q1-philipsqua.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Group sales EUR 4.1 billion, reflecting a 2% decline in comparable sales growth mainly due to China; slightly ahead of company outlook due to Personal Health growth and royalty phasing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/a6kfiling2025q1-philipsqua.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Group sales EUR 4.1 billion, reflecting a 2% decline in comparable sales growth mainly due to China; slightly ahead of company outlook due to Personal Health growth and royalty phasing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/a6kfiling2025q1-philipsqua.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• Philips’ outlook for comparable sales growth remains unchanged at 1%-3%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "raison": "remuneration",
+      "metrique": "resultat_net",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR (0.26) based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long-Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impro…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips currently intends to propose a 2025 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a period of 3 years and based on certain criteria, including a 20% weighting for Sustainability Objectives, which would be defined under that plan as: Lives Improved, Carbon Footprint, Circular Revenu…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Oxford Economics expects world real GDP growth of 3.3% in 2025 excluding any impact of tariffs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Across these strategic areas for circularity, we have set ambitious targets to help us deliver on our commitments to generate 25% of our revenue from products, services and solutions contributing to circularity; design all new product introductions in line with our EcoDesign requirements; embed circular practices at our sites and put zero waste to landfill; and offer responsible take-back on all…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/a2024q4-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/a2024q4-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/a2024q4-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/a2024q4-philipsquarterlyen.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "• Increased productivity savings target for 2023-2025 from EUR 2 billion to EUR 2.5 billion, EUR 800 million in 2025"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable sales growth outside of China remains within the 3-5% range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Outlook for full-year 2024 revised to reflect deteriorated demand in China: comparable sales growth within an updated range 0.5%-1.5%, Adjusted EBITA margin at around 11.5%, the upper end of current range; free cashflow at around EUR 0.9 billion, at lower end of current range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/phg-20240630.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/phg-20240630.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/phg-20240630.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000009/phg-20240508.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips generated 2023 sales of EUR 18.2 billion and employs approximately 69,100 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/phg-20240331.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/phg-20240331.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/phg-20240331.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The expected free cash flow is now increased to EUR 0.9-1.1 billion in 2024, including the receipt from insurers for the Respironics product liability claims and the remaining payment related to the economic loss settlement."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000007/phg-20240322.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips generated 2023 sales of EUR 18.2 billion and employs approximately 69,700 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 0.26 based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "resultat_net",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 0.26 based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "distributions",
+      "extrait": "40% weighting: Relative Total Shareholder Return (‘TSR’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "40% weighting: Adjusted Earnings per Share growth * ) (‘EPS’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long-Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impro…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips currently intends to propose a 2024 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a period of 3 years and based on certain criteria, including a 20% weighting for Sustainability Objectives, which would be defined under that plan as: Lives Improved, Carbon Footprint, Circular Revenu…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Comparable Sales Growth 1 ) | 30% | 0.0% | 1.5% | 3.5% | 6.0% | 175.0% | 52.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Comparable Sales Growth 1 ) | 30% | 0.0% | 1.5% | 3.5% | 6.0% | 175.0% | 52.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Adjusted EBITA margin 1 ) | 30% | 7.5% | 9.0% | 11.0% | 10.6% | 175.0% | 52.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Adjusted EBITA margin 1 ) | 30% | 7.5% | 9.0% | 11.0% | 10.6% | 175.0% | 52.5%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Free Cash Flow 1 ) | 20% | 571 | 871 | 1,171 | 1,582 | 200.0% | 40.0%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips’ Environmental, Social and Governance (ESG) approach, comprising an update on progress made with respect to the 2025 ESG key programs and sustainability commitments and aims (including circular revenues) and Philips’ aim to improve the health and well-being of 2.5 billion people per year by 2030 through meaningful innovation."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "valeur de départ / ancien objectif",
+      "metrique": "chiffre_affaires",
+      "extrait": "We aim to increase circular revenues from 15% of sales in 2020 to 25% of sales by 2025"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "We aim to increase circular revenues from 15% of sales in 2020 to 25% of sales by 2025"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Oxford Economics expects world real GDP growth of 2.3% in 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Their purchase of a 15% shareholding underlines their confidence in Philips’ growth and value potential, and their trust in the leadership, and provides for Exor to nominate one member to our Supervisory Board."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15 % applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15 % applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Circularity | Targeted circular revenue in year 3 2 ) | 15.0% – 20.1% | 20.0% | Within target range // Targeted waste to landfill in year 3 3 ) | 3.5% – 0.1% | 0.0% | Better than target range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Circularity | Targeted circular revenue in year 3 2 ) | 15.0% – 20.1% | 20.0% | Within target range // Targeted closing the loop in year 3 4 ) | 20.0% – 28.5% | 20.5% | Within target range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "financement",
+      "metrique": "capex",
+      "extrait": "Specific finance topics, capital spending and the company’s debt financing strategy (including the issuance of bonds through the Euro Medium Term Note (EMTN) program to repay the EUR 500 million Term Loan in August 2023)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution to address the root cause of chronic deep venous disease (DVD)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "resultat_net",
+      "extrait": "Furthermore, Philips’ aim when managing the net debt position is dividend stability and a pay-out ratio of 40 % to 50 % of Adjusted income from continuing operations attributable to shareholders (reconciliation to the most directly comparable IFRS measure, Net income, is provided at the end of this note)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "trimestriel",
+      "metrique": "reduction_couts",
+      "extrait": "In Q4, operating model productivity savings amounted to EUR 149 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The free cash flow from Philips' businesses is expected to amount to EUR 0.8-1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/a20260219pressrelease_an.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips generated 2025 sales of EUR 18 billion and employs approximately 64,800 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2026, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 35% weighting: Comparable Sales Growth*"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2026, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 20% weighting: Adjusted EBITA* margin"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2026, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 15% weighting: Free Cash Flow* For each of the selected performance metrics, the Supervisory Board sets challenging but realistic target levels which will be disclosed ex- post in the subsequent Remun…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "2.5% – 0.1% <0.01% Better than target range Targeted closing the loop in year 3 ⁴ 34.0% – 42.0% 20.2% Below target range Take urgent action to combat climate change and its impacts (SDG13) Carbon footprint Targeted CO2 -equivalent (in kilotonnes) in year 3 483 – 433 kilotonnes CO2 372 kilotonnes CO2 Better than target range Sustainability category Underlying objective Target range Realized perfor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "2.5% – 0.1% <0.01% Better than target range Targeted closing the loop in year 3 ⁴ 34.0% – 42.0% 20.2% Below target range Take urgent action to combat climate change and its impacts (SDG13) Carbon footprint Targeted CO2 -equivalent (in kilotonnes) in year 3 483 – 433 kilotonnes CO2 372 kilotonnes CO2 Better than target range Sustainability category Underlying objective Target range Realized perfor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "2.5% – 0.1% <0.01% Better than target range Targeted closing the loop in year 3 ⁴ 34.0% – 42.0% 20.2% Below target range Take urgent action to combat climate change and its impacts (SDG13) Carbon footprint Targeted CO2 -equivalent (in kilotonnes) in year 3 483 – 433 kilotonnes CO2 372 kilotonnes CO2 Better than target range Sustainability category Underlying objective Target range Realized perfor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "2.5% – 0.1% <0.01% Better than target range Targeted closing the loop in year 3 ⁴ 34.0% – 42.0% 20.2% Below target range Take urgent action to combat climate change and its impacts (SDG13) Carbon footprint Targeted CO2 -equivalent (in kilotonnes) in year 3 483 – 433 kilotonnes CO2 372 kilotonnes CO2 Better than target range Sustainability category Underlying objective Target range Realized perfor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "2.5% – 0.1% <0.01% Better than target range Targeted closing the loop in year 3 ⁴ 34.0% – 42.0% 20.2% Below target range Take urgent action to combat climate change and its impacts (SDG13) Carbon footprint Targeted CO2 -equivalent (in kilotonnes) in year 3 483 – 433 kilotonnes CO2 372 kilotonnes CO2 Better than target range Sustainability category Underlying objective Target range Realized perfor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "distributions",
+      "extrait": "consists of 100% performance shares of which vesting is subject to performance over a period of three years, whereby performance is measured based on the following performance metrics and weighting: • 40% weighting: Relative Total Shareholder Return (‘TSR’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "consists of 100% performance shares of which vesting is subject to performance over a period of three years, whereby performance is measured based on the following performance metrics and weighting: • 40% weighting: Adjusted Earnings per Share growth* (‘EPS’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 1.26 based on adjusted net income from continuing operations, leading to a realization of 200% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "remuneration",
+      "metrique": "resultat_net",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 1.26 based on adjusted net income from continuing operations, leading to a realization of 200% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "métrique non liée",
+      "metrique": "fcf",
+      "extrait": "Outlook For 2026, Philips expects: • Free cash flow: EUR 1.3-1.5 billion Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028:"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "• Adjusted EBITA margin: 11.3%-11.8%, now expected toward the upper end of the range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Group sales EUR 4.1 billion, reflecting a 2% decline in comparable sales growth mainly due to China; slightly ahead of company outlook due to Personal Health growth and royalty phasing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Group sales EUR 4.1 billion, reflecting a 2% decline in comparable sales growth mainly due to China; slightly ahead of company outlook due to Personal Health growth and royalty phasing"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• Philips’ outlook for comparable sales growth remains unchanged at 1%-3%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2025, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 35% weighting: Comparable Sales Growth*"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2025, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 20% weighting: Adjusted EBITA* margin"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2025, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 15% weighting: Free Cash Flow* Non-Financial element (30% weighting): At the start of each year, two to four performance categories are selected from the following list, whereby each selected category…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Annual Incentive Financial element (70% weighting): For the year 2025, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 15% weighting: Free Cash Flow* Non-Financial element (30% weighting): At the start of each year, two to four performance categories are selected from the following list, whereby each selected category…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "resultat_net",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR (0.26) based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "distributions",
+      "extrait": "consists of 100% performance shares of which vesting is subject to performance over a period of 3 years, whereby performance is measured based on the following performance metrics and weighting: • 40% weighting: Relative Total Shareholder Return (‘TSR’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "consists of 100% performance shares of which vesting is subject to performance over a period of 3 years, whereby performance is measured based on the following performance metrics and weighting: • 40% weighting: Adjusted Earnings per Share growth* (‘EPS’)"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long-Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impro…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips currently intends to propose a 2025 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a period of 3 years and based on certain criteria, including a 20% weighting for Sustainability Objectives, which would be defined under that plan as: Lives Improved, Carbon Footprint, Circular Revenu…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other Key Performance Indicators 2022 2023 2024 Lives improved, in billions 1.81 1.88 1.96 Operational carbon footprint, in kilotonnes CO₂- equivalent 438 418 474 Circular revenue 18.1 % 20.0 % 24.4 % Waste to landfill 0.0 % 0.0 % 0.0 % Closing the Loop 35.3 % 20.5 % 19.5 % Comparable order intake (3) % (6) % 1 % Lives Improved The purpose of Philips is to improve people’s health an…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other Key Performance Indicators 2022 2023 2024 Lives improved, in billions 1.81 1.88 1.96 Operational carbon footprint, in kilotonnes CO₂- equivalent 438 418 474 Circular revenue 18.1 % 20.0 % 24.4 % Waste to landfill 0.0 % 0.0 % 0.0 % Closing the Loop 35.3 % 20.5 % 19.5 % Comparable order intake (3) % (6) % 1 % Lives Improved The purpose of Philips is to improve people’s health an…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sustainability category Underlying objective Target range Realized performance Ensure healthy lives and promote well-being for all at all ages (SDG3) Lives Improved Targeted # of Lives Improved in year 3 1 1.75 – 1.91 million 1.96 million Better than target range Ensure sustainable consumption and production patterns (SDG12) Circularity Targeted circular revenue in year 3 &sup2;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sustainability category Underlying objective Target range Realized performance Ensure healthy lives and promote well-being for all at all ages (SDG3) Lives Improved Targeted # of Lives Improved in year 3 1 1.75 – 1.91 million 1.96 million Better than target range Ensure sustainable consumption and production patterns (SDG12) Circularity Targeted circular revenue in year 3 &sup2;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The following table outlines the estimated nominal value in millions of EUR for committed and anticipated transaction exposure and related hedges for Philips’ most significant currency exposures consolidated as of December 31, 2024: Philips Group Estimated transaction exposure and related hedges in millions of EUR Sales/Receivables Purchases/Payable Exposure Hedges Exposure Hedges Balance as of D…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The following table outlines the estimated nominal value in millions of EUR for committed and anticipated transaction exposure and related hedges for Philips’ most significant currency exposures consolidated as of December 31, 2024: Philips Group Estimated transaction exposure and related hedges in millions of EUR Sales/Receivables Purchases/Payable Exposure Hedges Exposure Hedges Balance as of D…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The following table outlines the estimated nominal value in millions of EUR for committed and anticipated transaction exposure and related hedges for Philips’ most significant currency exposures consolidated as of December 31, 2024: Philips Group Estimated transaction exposure and related hedges in millions of EUR Sales/Receivables Purchases/Payable Exposure Hedges Exposure Hedges Balance as of D…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The following table outlines the estimated nominal value in millions of EUR for committed and anticipated transaction exposure and related hedges for Philips’ most significant currency exposures consolidated as of December 31, 2024: Philips Group Estimated transaction exposure and related hedges in millions of EUR Sales/Receivables Purchases/Payable Exposure Hedges Exposure Hedges Balance as of D…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "General Business Principles Human Rights Policy Note XIII S2-4 – Taking action on material impacts on value chain workers, and approaches to managing material risks and pursuing material opportunities related to value chain workers, and effectiveness of those actions G1-2 – Management of relationships with suppliers Entity specific: Human rights impact assessments, Suppliers participating in Supp…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Recognizing that circularity goes beyond waste, already in 2016, we committed to deliver 15% circular revenues by 2020, building on experiences from the significant progress through our Green Revenue commitment."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Oxford Economics expects world real GDP growth of 3.3% in 2025 excluding any impact of tariffs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Across these strategic areas for circularity, we have set ambitious targets to help us deliver on our commitments to generate 25% of our revenue from products, services and solutions contributing to circularity; design all new product introductions in line with our EcoDesign requirements; embed circular practices at our sites and put zero waste to landfill; and offer responsible take-back on all…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "climat/risque",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 77% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 22 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,973 4,378 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 46% 48% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Progress towards Philips' 2025 circularity targets Metrics Unit 2020 Baseline 2022 Results 2023 Results 2024 Results 2025 Targets Key actions to deliver on 2025 targets linked to strategic circularity areas Resource inflows & outflows Circular revenues % total revenu es 14.6% 18.1% 20.0% 24.4% 25.0% Grow sales from products, services and solutions that use less virgin materials, opt…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Progress towards Philips' 2025 circularity targets Metrics Unit 2020 Baseline 2022 Results 2023 Results 2024 Results 2025 Targets Key actions to deliver on 2025 targets linked to strategic circularity areas Resource inflows & outflows Circular revenues % total revenu es 14.6% 18.1% 20.0% 24.4% 25.0% Grow sales from products, services and solutions that use less virgin materials, opt…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/0000313216-25-000004.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/0000313216-25-000004.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "• Increased productivity savings target for 2023-2025 from EUR 2 billion to EUR 2.5 billion, EUR 800 million in 2025"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable sales growth outside of China remains within the 3-5% range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Outlook for full-year 2024 revised to reflect deteriorated demand in China: comparable sales growth within an updated range 0.5%-1.5%, Adjusted EBITA margin at around 11.5%, the upper end of current range; free cashflow at around EUR 0.9 billion, at lower end of current range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000009/0000313216-24-000009.txt",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips generated 2023 sales of EUR 18.2 billion and employs approximately 69,100 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The expected free cash flow is now increased to EUR 0.9-1.1 billion in 2024, including the receipt from insurers for the Respironics product liability claims and the remaining payment related to the economic loss settlement."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000007/0000313216-24-000007.txt",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips generated 2023 sales of EUR 18.2 billion and employs approximately 69,700 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "croissance",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "marge",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "ESG Deliver on ESG Commitments All members of Board of Management 7.5% This objective measures: - Performance on our ESG index (which includes various elements such as emission- and diversity targets) - Our employee engagement score - Talent and succession development of senior roles in the organization achievement weighting vesting level TSR 0.0% 50.0% 0.0% EPS 0.0% 40.0% 0.0% Sustainability obj…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 0.26 based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "resultat_net",
+      "extrait": "Overall, this resulted in an LTI Plan EPS of EUR 0.26 based on adjusted net income from continuing operations, leading to a realization of 0% of target."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "The vesting level is determined based on the following scheme: Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 1…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "The vesting level is determined based on the following scheme: Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 1…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "trimestriel",
+      "metrique": "capex",
+      "extrait": "In each meeting the Head of Internal Audit also presented the audit schedule for the upcoming quarter. • Specific finance topics, capital spending and the company’s debt financing strategy (including the issuance of bonds through the Euro Medium Term Note (EMTN) program to repay the EUR 500 million Term Loan in August 2023)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long- Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impr…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips currently intends to propose a 2024 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a period of 3 years and based on certain criteria, including a 20% weighting for Sustainability Objectives, which would be defined under that plan as: Lives Improved, Carbon Footprint, Circular Revenu…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Philips’ Environmental, Social and Governance (ESG) approach, comprising an update on progress made with respect to the 2025 ESG key programs and sustainability commitments and aims (including circular revenues) and Philips’ aim to improve the health and well-being of 2.5 billion people per year by 2030 through meaningful innovation."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "valeur de départ / ancien objectif",
+      "metrique": "chiffre_affaires",
+      "extrait": "For example: • We aim to increase circular revenues from 15% of sales in 2020 to 25% of sales by 2025 Delivering on our plan With our global reach, market leadership positions, deep clinical and technological insights, and patient- and people-focused innovation, we believe Philips is well positioned to help deliver real change across healthcare."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For example: • We aim to increase circular revenues from 15% of sales in 2020 to 25% of sales by 2025 Delivering on our plan With our global reach, market leadership positions, deep clinical and technological insights, and patient- and people-focused innovation, we believe Philips is well positioned to help deliver real change across healthcare."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth*), low-teens Adjusted EBITA*) margin, and EUR 1.4-1.6 billion free cash flow*) now takes the proposed Respironics consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth*), low-teens Adjusted EBITA*) margin, and EUR 1.4-1.6 billion free cash flow*) now takes the proposed Respironics consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "ce 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footpri…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "vernance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "atements 11 Company financial statements 12 ESG statements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "1 Company financial statements 12 ESG statements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes %…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "G statements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science B…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "atements 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "ents 13 Further information 234 baseline year 2020 target 2025 2023 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Tar…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "3 actual Environmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 bil…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "nmental Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives impr…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "al Green/EcoDesigned revenues 73.2% 70.5% Circular revenues 14.6% 25% 20.0% Circular Materials Management 90% 95% 91% Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives improved…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Zero waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives improved in underserved communities 127 million 300 million 221 million Females in leadership positions 27% 35% 31% Total Recor…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "waste to landfill as a percentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives improved in underserved communities 127 million 300 million 221 million Females in leadership positions 27% 35% 31% Total Recordable…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "rcentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives improved in underserved communities 127 million 300 million 221 million Females in leadership positions 27% 35% 31% Total Recordable Case (TRC) rate 0.24 0.2…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The free cash flow*) from Philips' businesses is expected to amount to EUR 0.8-1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "trimestriel",
+      "metrique": "reduction_couts",
+      "extrait": "In Q4, operating model productivity savings amounted to EUR 149 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The free cash flow from Philips' businesses is expected to amount to EUR 0.8-1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "marge",
+      "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
+    }
+  ],
+  "exclusions": [],
+  "stats": {
+    "documents_lus": 84,
+    "candidats_trouves": 8,
+    "candidats_envoyes": 4,
+    "candidats_exclus": 198
+  },
+  "notes": [],
+  "interruption": null,
+  "duree_ms": 264768
+}

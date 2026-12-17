@@ -1,0 +1,1952 @@
+{
+  "symbole": "KO",
+  "demarre_le": "2026-12-17T20:18:20.222Z",
+  "documents": [
+    {
+      "type": "8-K",
+      "date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm",
+      "nb_caracteres": 4831,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm",
+      "nb_caracteres": 8178,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/ko-20261027.htm",
+      "nb_caracteres": 4153,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/ko-20260728.htm",
+      "nb_caracteres": 4255,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026048466/ko-20260716.htm",
+      "nb_caracteres": 4770,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000366/e26287_ko-8k.htm",
+      "nb_caracteres": 5603,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026029230/ko-20260429.htm",
+      "nb_caracteres": 7114,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/ko-20260428.htm",
+      "nb_caracteres": 4258,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010052/ko-20260219.htm",
+      "nb_caracteres": 5967,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+      "nb_caracteres": 610056,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/ko-20260210.htm",
+      "nb_caracteres": 4302,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-01-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000017/e26024_ko-8k.htm",
+      "nb_caracteres": 5076,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278125000454/e25454_ko-8k.htm",
+      "nb_caracteres": 5057,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/ko-20251021.htm",
+      "nb_caracteres": 4267,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045223/ko-20251016.htm",
+      "nb_caracteres": 4889,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/ko-20250722.htm",
+      "nb_caracteres": 4255,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000047/ko-20250626.htm",
+      "nb_caracteres": 6481,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000033/ko-20250430.htm",
+      "nb_caracteres": 7407,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/ko-20250429.htm",
+      "nb_caracteres": 4261,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000019/ko-20250327.htm",
+      "nb_caracteres": 5110,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2025-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+      "nb_caracteres": 612260,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-02-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/ko-20250211.htm",
+      "nb_caracteres": 4295,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000634/e24475_ko-8k.htm",
+      "nb_caracteres": 3961,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000626/e24365_ko-8k.htm",
+      "nb_caracteres": 6374,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/ko-20241023.htm",
+      "nb_caracteres": 4260,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-10-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000051/ko-20241017.htm",
+      "nb_caracteres": 4854,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000047/ko-20240821.htm",
+      "nb_caracteres": 5655,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000497/e24348_koeuro-8k.htm",
+      "nb_caracteres": 8073,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000487/e24347_kousd-8k.htm",
+      "nb_caracteres": 9073,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000465/e24341_ko-8k.htm",
+      "nb_caracteres": 9355,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000040/ko-20240719.htm",
+      "nb_caracteres": 4263,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/ko-20240723.htm",
+      "nb_caracteres": 4141,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000325/e24243_koeuro-8k.htm",
+      "nb_caracteres": 7864,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000313/e24242_ko-8k.htm",
+      "nb_caracteres": 8093,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000299/e24235_ko-8k.htm",
+      "nb_caracteres": 8638,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000261/e24215_ko-8k.htm",
+      "nb_caracteres": 11620,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/ko-20240430.htm",
+      "nb_caracteres": 4055,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/ko-20231231.htm",
+      "nb_caracteres": 610780,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/ko-20240213.htm",
+      "nb_caracteres": 4152,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-12-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ex99-1.htm",
+      "nb_caracteres": 4156,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ex99-1.htm",
+      "nb_caracteres": 9808,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ex10-1.htm",
+      "nb_caracteres": 6694,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ex10-2.htm",
+      "nb_caracteres": 9842,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+      "nb_caracteres": 77209,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/a2026q2earningsreleaseex-9.htm",
+      "nb_caracteres": 75574,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026048466/0001628280-26-048466.txt",
+      "nb_caracteres": 324808,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000366/e26287_ex99-1.htm",
+      "nb_caracteres": 3750,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-06-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000366/e26287_ex10-1.htm",
+      "nb_caracteres": 36131,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026029230/0001628280-26-029230.txt",
+      "nb_caracteres": 325361,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "nb_caracteres": 59961,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010052/exhibit101.htm",
+      "nb_caracteres": 2780,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010052/exhibit102.htm",
+      "nb_caracteres": 2460,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "nb_caracteres": 87376,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2026-01-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000017/e26024_ex99-1.htm",
+      "nb_caracteres": 11494,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278125000454/e25454_ex99-1.htm",
+      "nb_caracteres": 12384,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "nb_caracteres": 81612,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-10-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045223/a2025octoberexx991pressrel.htm",
+      "nb_caracteres": 3052,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "nb_caracteres": 80263,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000047/a20250626exhibit231.htm",
+      "nb_caracteres": 1587,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000047/ko-20250626_d2.htm",
+      "nb_caracteres": 414917,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000033/0000021344-25-000033.txt",
+      "nb_caracteres": 333370,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "nb_caracteres": 62777,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000019/a2025q1gvreclassifiedopera.htm",
+      "nb_caracteres": 64765,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2025-02-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "nb_caracteres": 89977,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000634/e24475_ex99-1.htm",
+      "nb_caracteres": 3102,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000626/e24365_ex99-1.htm",
+      "nb_caracteres": 4277,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-12-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000626/e24365_ex10-1.htm",
+      "nb_caracteres": 3453,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "nb_caracteres": 85973,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-10-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000051/ex991oct17pressreleaseofth.htm",
+      "nb_caracteres": 3854,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000047/a20240821ex-101supplementa.htm",
+      "nb_caracteres": 5483,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000047/a20240821ex-102supplementa.htm",
+      "nb_caracteres": 5717,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000497/e24348_ex4-4.htm",
+      "nb_caracteres": 29395,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000497/e24348_ex4-5.htm",
+      "nb_caracteres": 29397,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000497/e24348_ex5-1.htm",
+      "nb_caracteres": 13549,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000487/e24347_ex4-4.htm",
+      "nb_caracteres": 21015,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000487/e24347_ex4-5.htm",
+      "nb_caracteres": 21011,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000487/e24347_ex5-1.htm",
+      "nb_caracteres": 13069,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000465/e24341_ex1-1.htm",
+      "nb_caracteres": 65990,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000465/e24341_ex1-2.htm",
+      "nb_caracteres": 74125,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000040/ex991pressreleaseofthecoca.htm",
+      "nb_caracteres": 5017,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "nb_caracteres": 81301,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000325/e24243_ex4-4.htm",
+      "nb_caracteres": 29404,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000325/e24243_ex4-5.htm",
+      "nb_caracteres": 29421,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000325/e24243_ex5-1.htm",
+      "nb_caracteres": 13432,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000313/e24242_ex4-4.htm",
+      "nb_caracteres": 21075,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000313/e24242_ex4-5.htm",
+      "nb_caracteres": 21077,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000313/e24242_ex4-6.htm",
+      "nb_caracteres": 21079,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000313/e24242_ex5-1.htm",
+      "nb_caracteres": 12950,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000299/e24235_ex1-1.htm",
+      "nb_caracteres": 65135,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000299/e24235_ex1-2.htm",
+      "nb_caracteres": 75014,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000261/e24215_ex10-1.htm",
+      "nb_caracteres": 2901,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000155278124000261/e24215_ex10-2.htm",
+      "nb_caracteres": 61925,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "nb_caracteres": 63694,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "nb_caracteres": 86430,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    }
+  ],
+  "candidats": [
+    {
+      "id": "d68-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growt h of approximately 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "contexte_regles": "The company expects to deliver organic revenue (non-GAAP) growt h of approximately 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The company expects to deliver organic revenue (non-GAAP) growt h of approximately 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 45297
+    },
+    {
+      "id": "d81-c1",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growth o f 9% to 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "contexte_regles": "The company expects to deliver organic revenue (non-GAAP) growth o f 9% to 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 9,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The company expects to deliver organic revenue (non-GAAP) growth o f 9% to 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 9,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 19074
+    },
+    {
+      "id": "d93-c1",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growth of 8% to 9%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "contexte_regles": "The company expects to deliver organic revenue (non-GAAP) growth of 8% to 9%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 8,
+        "valeur_max": 9,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "The company expects to deliver organic revenue (non-GAAP) growth of 8% to 9%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 8,
+        "valeur_max": 9,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long-term"
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 18254,
+      "remplace_par": "2024-07-23, d81-c1",
+      "statut_final": "exclu : remplacé par une version plus récente (2024-07-23, d81-c1)"
+    }
+  ],
+  "ecartes": [],
+  "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "We currently expect 2026 capital expenditures to be approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/ko-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "We currently expect 2025 capital expenditures to be approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/ko-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "We currently expect 2024 capital expenditures to be approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax expense of $11 million and $14 million, respectively, for changes to the company’s uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026067403/a2026q3earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax expense of $11 million and $14 million, respectively, for changes to the company’s uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/a2026q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax benefits of $42 million and $95 million, respectively, for changes to the company’s uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026049922/a2026q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax benefits of $42 million and $95 million, respectively, for changes to the company’s uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 1% to 2% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 3% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The com pany expects to deliver organic revenue (non-GAAP) growth of 4% to 5%. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $12.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include an approximate 1% currency tailwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions and divestitures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026027723/a2026q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 3% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects an approximate 1% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 3% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The com pany expects to deliver organic revenue (non-GAAP) growth of 4% to 5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $12.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include a 2% currency tailwind based on the current rates and including the impact of hedged positions, in addition to a 1% headwind from acquisitions and divestitures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include a 2% currency tailwind based on the current rates and including the impact of hedged positions, in addition to a 1% headwind from acquisitions and divestitures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828026006642/a2025q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 2% currency tailwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The com pany expects to deliver organic revenue (non-GAAP) growth of 5% to 6%. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 1% to 2% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 1% to 2% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of approximately 8%. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow excluding the fairlife contingent consideration payment (non-GAAP) of at least $9.8 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000162828025045577/a2025q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 4% to 5% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The com pany expects to deliver organic revenue (non-GAAP) growth of 5% to 6%. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 1% to 2% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 1% to 2% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of approximately 8%. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000054/a2025q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow excluding the fairlife contingent consideration payment (non-GAAP) of approximately $9.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000047/ko-20250626_d2.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "We currently expect 2025 capital expenditures to be approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "trimestriel",
+      "metrique": "croissance",
+      "extrait": "The system launched occasion-based marketing campaigns, drove affordability and stepped-up execution in away-from-home channels, contributing to high single-digit volume growth in the quarter."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "• Capturing compelling geographic opportunities with a local approach: To capitalize on the vast opportunities in developing and emerging markets, where approximately 80% of the world’s population resides, the company is focusing on continuously improving its marketing, innovation, revenue growth management and integrated execution capabilities with system partners across local markets."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded a net income tax benefit of $138 million for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growt h of 5% to 6%. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 2% to 3% currency headwind based on the current rates and including the impact of hedged positions, in addition to a slight headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 7% to 9%. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 5% to 6% currency headwind based on the current rates and including the impact of hedged positions, in addition to a slight headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow excluding the fairlife contingent consideration payment (non-GAAP) of approximately $9.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000024/a2025q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to inclu de an approximate 3% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growt h of 5% to 6%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 3% to 4% currency headwind based on the current rates and including the impact of hedged positions, in addition to a slight headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 8% to 10%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 6% to 7% currency headwind based on the current rates and including the impact of hedged positions, in addition to a slight headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow excluding the fairlife contingent consideration payment (non-GAAP) of approximately $9.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to inclu de a 3% to 4% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 2% to 3% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 5% to 6% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 2% to 3% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000005/a2024q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 5% to 6% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 2% to 3% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax benefits of $45 million and $41 million, respectively, for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax benefits of $45 million and $41 million, respectively, for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects an approximate 5% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 9% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Comparable EPS (non-GAAP) is expected to include a 1% to 2% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 14% to 15%. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow excluding the IRS tax litigation deposit (non-GAAP) of approximately $9.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to inclu de an approximate 4% curre ncy headwind based on the current rates and including the impact of hedged positions, in addition to a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 10% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 3% to 4% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 10% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 3% to 4% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to includ e a low single-digit currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000056/a2024q3earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a mid single-digit currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax expense of $16 million and $4 million, respectively, for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded net income tax expense of $16 million and $4 million, respectively, for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "Additionally, the company recorded net income tax expense of $84 million related to the resolution of certain foreign tax matters and recorded expense of $22 million for other costs directly related to those matters."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "Additionally, the company recorded net income tax expense of $84 million related to the resolution of certain foreign tax matters and recorded expense of $22 million for other costs directly related to those matters."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 5% to 6% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an 8% to 9% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Comparable EPS (non-GAAP) is expected to include a 1% to 2% headwind from acquisitions, divestitures and structural changes. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 13% to 15%. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to includ e an approximate 4% curre ncy headwind based on the current rates and including the impact of hedged positions, in addition to a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 1% to 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 1% to 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "réalisé/passé",
+      "metrique": "resultat_net",
+      "extrait": "The company also recorded a net income tax benefit of $12 million for changes to our uncertain tax positions, including interest and penalties, as well as for various discrete tax items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 4% to 5% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 7% to 8% currency headwind based on the current rates and including the impact of hedged positions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "Comparable EPS (non-GAAP) is expected to include an approximate 2% headwind from acquisitions, divestitures and structural changes. — No Update"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver comparable currency neutral EPS (non-GAAP) growth of 11% to 13%. — Updated"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include an approximate 6% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 5% to 6% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include an approximate 6% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 5% to 6% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% to 9% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000013/a2024q1earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% to 9% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growth of 6% to 7%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 2% to 3% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "For comparable net revenues (non-GAAP), the company expects a 2% to 3% currency headwind based on the current rates and including the impact of hedged positions, in addition to a 4% to 5% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 4% to 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include a 4% to 5% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "The company expects to generate free cash flow (non-GAAP) of approximately $9.2 billion through cash flow from operations of approximately $11.4 billion, less capital expenditures of approximately $2.2 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include an approximate 4% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Comparable net revenues (non-GAAP) are expected to include an approximate 4% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 2% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000004/a2023q4earningsreleaseex-9.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Comparable EPS (non-GAAP) percentage growth is expected to include an approximate 8% currency headwind based on the current rates and including the impact of hedged positions, in addition to an approximate 1% headwind from acquisitions, divestitures and structural changes."
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "d93-c1",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2024-07-23, d81-c1",
+      "metrique": "croissance",
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growth of 8% to 9%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated"
+    }
+  ],
+  "stats": {
+    "documents_lus": 94,
+    "candidats_trouves": 3,
+    "candidats_envoyes": 3,
+    "candidats_exclus": 105
+  },
+  "notes": [
+    "1 objectif(s) remplacé(s) par une version plus récente."
+  ],
+  "interruption": null,
+  "duree_ms": 116846
+}

@@ -1,0 +1,183 @@
+# Journal INTC
+
+Démarré le 2026-12-17T20:18:08.956Z — durée 30584 ms
+
+Documents lus : 127 sur 127 — candidats trouvés : 0 — envoyés au juge : 0
+
+## Documents trouvés (tous examinés) (127)
+
+- 8-K — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm — 0 candidat(s)
+- 8-K — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670d8k.htm — 0 candidat(s)
+- 8-K — 2026-07-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/intc-20260723.htm — 0 candidat(s)
+- 8-K — 2026-05-15 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000118/intc-20260513.htm — 0 candidat(s)
+- 8-K — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2026-04-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000083/intc-20260424.htm — 0 candidat(s)
+- 8-K — 2026-04-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000077/intc-20260423.htm — 0 candidat(s)
+- 8-K — 2026-04-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000072/intc-20260408.htm — 0 candidat(s)
+- 8-K — 2026-04-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000069/intc-20260330.htm — 0 candidat(s)
+- 8-K — 2026-03-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000044/intc-20260227.htm — 0 candidat(s)
+- 8-K — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000031/intc-20260123.htm — 0 candidat(s)
+- 10-K — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm — 0 candidat(s)
+- 8-K — 2026-01-22 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/intc-20260122.htm — 0 candidat(s)
+- 8-K — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/intc-20251226.htm — 0 candidat(s)
+- 8-K — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000194/intc-20251110.htm — 0 candidat(s)
+- 8-K — 2025-10-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/intc-20251023.htm — 0 candidat(s)
+- 8-K — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000159/intc-20250926.htm — 0 candidat(s)
+- 8-K — 2025-09-18 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/intc-20250915.htm — 0 candidat(s)
+- 8-K — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000153/intc-20250912.htm — 0 candidat(s)
+- 8-K — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000149/intc-20250907.htm — 0 candidat(s)
+- 8-K — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000147/intc-20250905.htm — 0 candidat(s)
+- 8-K — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000135/intc-20250827.htm — 0 candidat(s)
+- 8-K — 2025-08-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/intc-20250822.htm — 0 candidat(s)
+- 8-K — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000126/intc-20250818.htm — 0 candidat(s)
+- 8-K — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000123/intc-20250411.htm — 0 candidat(s)
+- 8-K — 2025-07-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/intc-20250724.htm — 0 candidat(s)
+- 8-K — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000084/intc-20250506.htm — 0 candidat(s)
+- 8-K — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000079/intc-20250428.htm — 0 candidat(s)
+- 8-K — 2025-04-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000070/intc-20250424.htm — 0 candidat(s)
+- 8-K — 2025-04-17 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000063/intc-20250414.htm — 0 candidat(s)
+- 8-K — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/50863/000119312525079727/d901587d8k.htm — 0 candidat(s)
+- 8-K — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000060/intc-20250327.htm — 0 candidat(s)
+- 8-K — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000037/intc-20241201.htm — 0 candidat(s)
+- 8-K — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000036/intc-20250310.htm — 0 candidat(s)
+- 8-K — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000024/intc-20250228.htm — 0 candidat(s)
+- 10-K — 2025-01-31 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm — 0 candidat(s)
+- 8-K — 2025-01-30 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/intc-20250130.htm — 0 candidat(s)
+- 8-K — 2024-12-05 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000180/intc-20241204.htm — 0 candidat(s)
+- 8-K — 2024-12-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000173/intc-20241201.htm — 0 candidat(s)
+- 8-K — 2024-11-27 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000169/intc-20241125.htm — 0 candidat(s)
+- 8-K — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000147/intc-20241028.htm — 0 candidat(s)
+- 8-K — 2024-08-22 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000134/intc-20240819.htm — 0 candidat(s)
+- 8-K — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/intc-20240801.htm — 0 candidat(s)
+- 8-K — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000110/intc-20240612.htm — 0 candidat(s)
+- 8-K — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000103/intc-20240604.htm — 0 candidat(s)
+- 8-K — 2024-05-09 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000093/intc-20240507.htm — 0 candidat(s)
+- 8-K — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000086/intc-20240508.htm — 0 candidat(s)
+- 8-K — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000074/intc-20240425.htm — 0 candidat(s)
+- 8-K — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000068/intc-20240402.htm — 0 candidat(s)
+- 8-K — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000036/intc-20240312.htm — 0 candidat(s)
+- 8-K — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995d8k.htm — PRIORITAIRE — 0 candidat(s)
+- 8-K — 2024-02-16 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000033/intc-20240215.htm — 0 candidat(s)
+- 10-K — 2024-01-26 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm — 0 candidat(s)
+- 8-K — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000008/intc-20240125.htm — 0 candidat(s)
+- 8-K — 2024-01-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000003/intc-20231229.htm — 0 candidat(s)
+- PIECE — 2026-10-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/q326earningsrelease.htm — 0 candidat(s)
+- EX-99 — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex991.htm — 0 candidat(s)
+- EX-99 — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex992.htm — 0 candidat(s)
+- PIECE — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex11.htm — 0 candidat(s)
+- PIECE — 2026-08-12 — https://www.sec.gov/Archives/edgar/data/50863/000119312526346806/d117670dex51.htm — 0 candidat(s)
+- PIECE — 2026-07-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm — 0 candidat(s)
+- PIECE — 2026-05-15 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000118/0000050863-26-000118.txt — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex43.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex44.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex45.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex46.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000119312526197845/d143782dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000083/0000050863-26-000083.txt — 0 candidat(s)
+- PIECE — 2026-04-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000077/q126earningsrelease.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-04-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000072/0000050863-26-000072.txt — 0 candidat(s)
+- PIECE — 2026-04-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000069/0000050863-26-000069.txt — 0 candidat(s)
+- EX-99 — 2026-03-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000044/a02272026form8-kex991.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000031/a01232026formex51skaddenop.htm — 0 candidat(s)
+- PIECE — 2026-01-22 — https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/q425earningsrelease.htm — 0 candidat(s)
+- PIECE — 2025-12-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/0000050863-25-000204.txt — 0 candidat(s)
+- EX-99 — 2025-11-12 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000194/a11102025ex99-1pressrelease.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-10-23 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/q325earningsrelease.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-09-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000159/0000050863-25-000159.txt — 0 candidat(s)
+- EX-99 — 2025-09-18 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/a09152025form8-kex991.htm — 0 candidat(s)
+- PIECE — 2025-09-15 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000153/0000050863-25-000153.txt — 0 candidat(s)
+- PIECE — 2025-09-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000149/0000050863-25-000149.txt — 0 candidat(s)
+- PIECE — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000147/a09052025ex51opinion.htm — 0 candidat(s)
+- PIECE — 2025-08-29 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000135/a08272025form8-kex101.htm — 0 candidat(s)
+- EX-99 — 2025-08-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025form8-kex991.htm — 0 candidat(s)
+- PIECE — 2025-08-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000129/a08222025formex101stockand.htm — 0 candidat(s)
+- EX-99 — 2025-08-21 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000126/a08182025form8-kex991.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-08-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000123/ex101-gryphonxtransactiona.htm — 0 candidat(s)
+- PIECE — 2025-07-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/q225_earningsrelease.htm — 0 candidat(s)
+- PIECE — 2025-05-09 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000084/0000050863-25-000084.txt — 0 candidat(s)
+- PIECE — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000079/0000050863-25-000079.txt — 0 candidat(s)
+- PIECE — 2025-04-24 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000070/q125_earningsrelease.htm — 0 candidat(s)
+- PIECE — 2025-04-17 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000063/0000050863-25-000063.txt — 0 candidat(s)
+- EX-99 — 2025-04-14 — https://www.sec.gov/Archives/edgar/data/50863/000119312525079727/d901587dex991.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2025-03-28 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000060/0000050863-25-000060.txt — 0 candidat(s)
+- PIECE — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000037/0000050863-25-000037.txt — 0 candidat(s)
+- EX-99 — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000036/a03102025form8-kex991.htm — 0 candidat(s)
+- PIECE — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000036/a03102025form8-kex101.htm — 0 candidat(s)
+- PIECE — 2025-02-28 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000024/letteragreementform8-kex101.htm — 0 candidat(s)
+- PIECE — 2025-01-30 — https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/q424_earningsrelease.htm — 0 candidat(s)
+- EX-99 — 2024-12-05 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000180/a12042024ex99-1pressrelease.htm — 0 candidat(s)
+- EX-99 — 2024-12-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000173/a12012024form8-kex991.htm — 0 candidat(s)
+- EX-99 — 2024-11-27 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000169/a11252024form8-kex991.htm — 0 candidat(s)
+- PIECE — 2024-10-31 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000147/q324_earningsrelease.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-08-22 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000134/0000050863-24-000134.txt — 0 candidat(s)
+- PIECE — 2024-08-01 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000122/q224_earningsrelease.htm — 0 candidat(s)
+- PIECE — 2024-06-14 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000110/0000050863-24-000110.txt — 0 candidat(s)
+- EX-99 — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000103/a06042024form8-kex991.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000103/a06032024form8-kex102.htm — 0 candidat(s)
+- PIECE — 2024-06-04 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000103/a06042024form8-kex101.htm — 0 candidat(s)
+- PIECE — 2024-05-09 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000093/0000050863-24-000093.txt — 0 candidat(s)
+- PIECE — 2024-05-08 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000086/0000050863-24-000086.txt — 0 candidat(s)
+- PIECE — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000074/form8-kexhibit992.htm — 0 candidat(s)
+- PIECE — 2024-04-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000074/q124_earningsrelease.htm — 0 candidat(s)
+- PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000068/a04022024form8-kexhibit991.htm — PRIORITAIRE — 0 candidat(s)
+- EX-99 — 2024-03-13 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000036/a03132024form8-kex991.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex11.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex41.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex42.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex43.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex44.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-21 — https://www.sec.gov/Archives/edgar/data/50863/000119312524041435/d734995dex51.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2024-02-16 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000033/a02162024form8-kex101.htm — 0 candidat(s)
+- PIECE — 2024-01-25 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000008/q423_earningsrelease.htm — 0 candidat(s)
+- PIECE — 2024-01-03 — https://www.sec.gov/Archives/edgar/data/50863/000005086324000003/0000050863-24-000003.txt — 0 candidat(s)
+
+## Candidats (0)
+
+<details>
+<summary>Candidats exclus avant le juge : hors sujet (39)</summary>
+
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60% and a cash flow 
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60% and a cash flow 
+- [horizon court] capex — As of December 27, 2025, we had commitments for capital expenditures of $9.1 billion for 2026 and had $3.7 billion in capital expenditures committed in the long term.
+- [horizon court] capex — As of December 27, 2025, we had commitments for capital expenditures of $9.1 billion for 2026 and had $3.7 billion in capital expenditures committed in the long term.
+- [réalisé/passé] chiffre_affaires — These expenses represented 34.8% of revenue for 2025 and 41.5% of revenue for 2024.
+- [réalisé/passé] chiffre_affaires — These expenses represented 34.8% of revenue for 2025 and 41.5% of revenue for 2024.
+- [remuneration] distributions — • Performance stock units based on relative total shareholder return metrics (“TSR PSUs”), with a target number of Intel shares subject to the grant having a target valuation of $14,400,000, as determ
+- [horizon court] distributions — • Performance-based stock options based on relative total shareholder return metrics (“New Hire Options”), with a target number of Intel shares subject to the grant having a grant date value of $25,00
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60%, and a cash flow
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60%, and a cash flow
+- [financement] capex — During 2024, we issued a total of $2.6 billion aggregate principal amount of senior notes and remarketed $438 million aggregate principal amount of other bonds for general corporate purposes, includin
+- [financement] capex — During 2024, we issued a total of $2.6 billion aggregate principal amount of senior notes and remarketed $438 million aggregate principal amount of other bonds for general corporate purposes, includin
+- [horizon court] capex — As of December 28, 2024, we had commitments for capital expenditures of $14.0 billion for 2025 and had $6.0 billion in capital expenditures committed in the long term.
+- [horizon court] capex — As of December 28, 2024, we had commitments for capital expenditures of $14.0 billion for 2025 and had $6.0 billion in capital expenditures committed in the long term.
+- [trimestriel] chiffre_affaires — As a result, the Company expects revenue for the second quarter of 2024 to remain in the original range of $12.5 billion to $13.5 billion, but below the midpoint.
+- [remuneration] chiffre_affaires — Incentives offered to certain customers to accelerate purchases and to strategically position our products with customers for market segment share purposes, contributed approximately $700 million to o
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60%, and a cash flow
+- [remuneration] croissance — The PSU payout will be determined based on our performance (i) relative to annual targets for each year in the performance period with respect to a revenue growth metric, weighted 60%, and a cash flow
+- [financement] capex — During 2023 , we issued a total of $11.0 billion aggregate principal amount of senior notes for general corporate purposes, including, but not limited to, refinancing our outstanding debt and funding 
+- [horizon court] capex — As of December 30, 2023, we had commitments for capital expenditures of $20.4 billion for 2024 and had $7.1 billion in capital expenditures committed in the long term.
+- [horizon court] capex — As of December 30, 2023, we had commitments for capital expenditures of $20.4 billion for 2024 and had $7.1 billion in capital expenditures committed in the long term.
+- [horizon court] chiffre_affaires — Net proceeds resulting from the IMS minority stake sales totaled $1.4 billion.
+- [horizon court] capex — Additionally, further operational efficiencies and better utilization of construction-in-progress assets allow Intel to reduce its gross capital expenditures 1 target to $18 billion for 2025, down fro
+- [horizon court] capex — Additionally, further operational efficiencies and better utilization of construction-in-progress assets allow Intel to reduce its gross capital expenditures 1 target to $18 billion for 2025, down fro
+- [horizon court] capex — Additionally, further operational efficiencies and better utilization of construction-in-progress assets allow Intel to reduce its gross capital expenditures 1 target to $18 billion for 2025, down fro
+- [remuneration] distributions — You will be granted an award of Intel performance stock units based on relative total shareholder return metrics (“TSR PSUs”), with a target number of Intel shares subject to the grant having a target
+- [remuneration] distributions — You will be granted an award of Intel performance-based stock options based on relative total shareholder return metrics, with a target number of Intel shares subject to the grant having a grant date 
+- [marche] croissance — Intel plans to use $56 million to help train students and faculty at all education levels to support industry growth.
+- [trimestriel] reduction_couts — In the third quarter, the company made significant progress on its $10 billion cost reduction plan.
+- [horizon court] reduction_couts — ▪ Making significant progress on plan to deliver $10 billion in cost reductions in 2025.
+- [marche] reduction_couts — Announces $10 Billion Cost Reduction Plan to Increase Efficiency and Market Competitiveness
+- [horizon court] chiffre_affaires — ▪ Reducing Cost of Sales: The company expects to generate $1 billion in savings in non-variable cost of sales in 2025.
+- [horizon court] capex — Intel expects net capital spending* in 2024 of between $11 billion and $13 billion.
+- [horizon court] capex — In 2025, the company is targeting gross capital expenditures between $20 billion and $23 billion and net capital spending between $12 billion and $14 billion.
+- [horizon court] capex — In 2025, the company is targeting gross capital expenditures between $20 billion and $23 billion and net capital spending between $12 billion and $14 billion.
+- [horizon court] resultat_net — For financial reporting purposes, Intel expects to consolidate results of the joint venture through net income and account for income attributable to the 49% ownership interest in net income (loss) at
+- [trimestriel] chiffre_affaires — As a result, the Company expects revenue for the second quarter of 2024 to remain in the original range of $12.5 billion to $13.5 billion, but below the midpoint.
+- [remuneration] chiffre_affaires — Incentives offered to certain customers to accelerate purchases and to strategically position our products with customers for market segment share purposes, contributed approximately $700 million to o
+- [trimestriel] reduction_couts — David Zinsner, Intel CFO, said, “We continued to drive operational efficiencies in the fourth quarter, and comfortably achieved our commitment to deliver $3 billion in cost savings in 2023.
+
+</details>
+
