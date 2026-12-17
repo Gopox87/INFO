@@ -3,7 +3,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { raisonFiltre, rejouerObjectifs, texteSansPeriodes } from '../src/regles.js';
+import { raisonFiltre, rejouerObjectifs, texteSansPeriodes, definirHorloge } from '../src/regles.js';
+
+// Tests écrits avant la règle « échu » (runs de 2025) : horloge figée à cette époque (la règle « échu » est testée dans rejeu-f128198.test.js).
+definirHorloge(() => new Date('2025-06-30T00:00:00Z'));
 import { extraire, contexteRegles } from '../src/extracteur.js';
 import { famille } from '../src/familles.js';
 import { dedoublonnerParDate } from '../src/pipeline.js';

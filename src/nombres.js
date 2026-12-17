@@ -165,6 +165,8 @@ function assembler(v1, v2, texte) {
 }
 
 const RE_DIZAINES = new RegExp('(?<![' + L + '])(low|mid|high)[- ](\\d0)s(?![' + L + '])', 'gi');
+// « mid-teens » = 14 à 16 %, « low-teens » = 10 à 13 %, « high-teens » = 17 à 19 % (comme mid-30s, high-20s).
+const RE_TEENS = new RegExp('(?<![' + L + '])(low|mid|high)[- ]teens(?![' + L + '])', 'gi');
 const RE_UNITAIRES = new RegExp('(?<![' + L + '])(low|mid|high)[- ]single[- ]digits?(?![' + L + '])', 'gi');
 
 function approximatifs(texte) {
@@ -184,6 +186,10 @@ function approximatifs(texte) {
       debut: m.index,
       fin: m.index + m[0].length + (suffixe ? texte.slice(m.index + m[0].length).match(/^\s*%/)[0].length : 0),
     });
+  }
+  for (const m of texte.matchAll(RE_TEENS)) {
+    const [a, b] = { low: [10, 13], mid: [14, 16], high: [17, 19] }[m[1].toLowerCase()];
+    out.push({ min: a, max: b, unite: '%', devise: null, operateur: null, approx: true, debut: m.index, fin: m.index + m[0].length });
   }
   for (const m of texte.matchAll(RE_UNITAIRES)) {
     const [a, b] = bornes[m[1].toLowerCase()];

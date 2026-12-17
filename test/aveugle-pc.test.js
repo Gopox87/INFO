@@ -6,7 +6,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { extraire, decouperPhrases } from '../src/extracteur.js';
 import { extraireValeurs } from '../src/nombres.js';
-import { raisonFiltre, rejouerObjectifs } from '../src/regles.js';
+import { raisonFiltre, rejouerObjectifs, definirHorloge } from '../src/regles.js';
+
+// Règle « échu » : horloge figée à la date du run rejoué (les cibles 2027-2030 de ces rejeux ne doivent pas devenir échues avec le temps).
+definirHorloge(() => new Date('2026-12-17T00:00:00Z'));
 import { verifierCoherence } from '../src/verification.js';
 import { famille, metriqueConnue } from '../src/familles.js';
 import { dedoublonnerParDate } from '../src/pipeline.js';

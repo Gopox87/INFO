@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "symbole": "HSBC",
+  "genere_le": "2026-12-17T20:36:57Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 0.4,
+      "valeur_max": 0.4,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.",
+      "contexte_regles": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
+    },
+    {
+      "metrique": "roe",
+      "valeur_min": 17,
+      "valeur_max": 17,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-02-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm"
+      },
+      "extrait": "That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028.",
+      "contexte_regles": "That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028."
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.",
+      "contexte_regles": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis."
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm"
+      },
+      "extrait": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.",
+      "contexte_regles": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term."
+    },
+    {
+      "metrique": "roe",
+      "valeur_min": 17,
+      "valeur_max": 17,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+      "contexte_regles": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items."
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 50,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
+      "contexte_regles": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028."
+    }
+  ]
+}

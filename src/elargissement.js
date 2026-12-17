@@ -143,6 +143,17 @@ export function zonesAlternatives(candidats, courant, contexteMax, max = MAX_AIL
     .slice(0, max);
 }
 
+/**
+ * Un juge qui écrit un montant en unités pleines (2 700 000 000 pour « 2.7 billion », unité Md) est ramené à l'échelle affichée
+ * (2.7) : sans cela la vérification « le nombre figure dans le texte » rejette à tort une valeur correcte.
+ */
+export function rameneEchelle(v, unite) {
+  const facteur = { Md: 1e9, M: 1e6, k: 1e3 }[unite];
+  if (!facteur || typeof v !== 'number' || !Number.isFinite(v) || Math.abs(v) < facteur) return v;
+  const r = v / facteur;
+  return Math.round(r * 1e6) / 1e6;
+}
+
 function valeursFinales(candidat, sortie) {
   const base = {
     metrique: candidat.metrique,
@@ -155,11 +166,12 @@ function valeursFinales(candidat, sortie) {
   };
   if (sortie.verdict !== 'corrige') return base;
   const v = sortie.valeurs || {};
+  const unite = v.unite || base.unite;
   return {
     ...base,
-    valeur_min: v.valeur_min !== undefined ? v.valeur_min : base.valeur_min,
-    valeur_max: v.valeur_max !== undefined ? v.valeur_max : base.valeur_max,
-    unite: v.unite || base.unite,
+    valeur_min: v.valeur_min !== undefined ? rameneEchelle(v.valeur_min, unite) : base.valeur_min,
+    valeur_max: v.valeur_max !== undefined ? rameneEchelle(v.valeur_max, unite) : base.valeur_max,
+    unite,
     devise: v.devise !== undefined && v.devise !== null ? v.devise : base.devise,
     annee_cible: sortie.annee ?? base.annee_cible,
   };

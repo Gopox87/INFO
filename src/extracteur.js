@@ -29,13 +29,13 @@ const METRIQUES = [
   [
     'marge_operationnelle',
     re(
-      "(?:operating|EBIT|operational)\\s*(?:profit\\s+)?margins?|EBIT[\\s-]*(?:marges?|Marge)|marges?\\s+(?:op[ée]rationnelles?|d['’]exploitation|d['’]EBIT)|Betriebsmarge|margen\\s+(?:operativo|operacional|de\\s+explotaci[oó]n)"
+      "(?:operating|EBITA?|operational)\\s*(?:profit\\s+)?margins?|EBITA?[\\s-]*(?:marges?|Marge)|marges?\\s+(?:op[ée]rationnelles?|d['’]exploitation|d['’]EBIT)|Betriebsmarge|margen\\s+(?:operativo|operacional|de\\s+explotaci[oó]n)"
     ),
   ],
   ['marge_nette', re("net\\s+margins?|marges?\\s+nettes?|Nettomarge|margen\\s+neto")],
   ['marge', re("(?<![{L}])(?:margins?|marges?|Marge|m[aá]rgenes|margen)(?![{L}])")],
   ['ebitda', re("(?<![{L}])EBITDA(?![{L}])")],
-  ['ebit', re("(?<![{L}])EBIT(?![{L}])")],
+  ['ebit', re("(?<![{L}])EBITA?(?![{L}])|(?<![{L}])operating\\s+(?:profit|income|result)(?![{L}])")],
   [
     'bpa',
     re(
@@ -66,8 +66,9 @@ const RE_CIBLE = re(
 const RE_HISTO = re(
   "(?<![{L}])(?:was|were|reached|achieved|increased|decreased|grew|rose|fell|declined|reported|compared\\s+(?:to|with)|versus|vs\\.?|a\\s+atteint|a\\s+progress[ée]|s['’]est\\s+[ée]lev[ée]|erreichte|stieg|lag\\s+bei|alcanz[oó]|creci[oó])(?![{L}])"
 );
-const RE_HORIZON = re(
-  "through[\\s-]+the[\\s-]+cycle|(?:over|across|throughout)\\s+the\\s+cycle|(?:early|mid|late)[\\s-]+20[2-9]0s|(?<![\\d.,])20[2-9]0s(?![{L}\\d])|d['’]ici|(?<![{L}])mid[\\s-]?term|medium[\\s-]?term|long[\\s-]?term|moyen\\s+terme|long\\s+terme|mittelfristig|langfristig|a\\s+medio\\s+plazo|a\\s+largo\\s+plazo|(?:within|over|in)\\s+(?:the\\s+)?(?:next|coming)?\\s*\\d+\\s*(?:[-–]\\s*\\d+\\s*)?(?:years|ans|Jahren?|a[ñn]os)|\\d+\\s*(?:[-–]|to|à|bis)\\s*\\d+\\s*(?:years|ans|Jahre|a[ñn]os)|(?<![{L}])horizon(?![{L}])|(?<![{L}])bis\\s+(?:zum\\s+)?(?:Ende\\s+)?20\\d\\d"
+/** Expressions d'horizon (jamais un nom propre : « Deepwater Horizon » n'en est pas une). */
+export const RE_HORIZON = re(
+  "through[\\s-]+the[\\s-]+cycle|(?:over|across|throughout)\\s+the\\s+cycle|(?:early|mid|late)[\\s-]+20[2-9]0s|(?<![\\d.,])20[2-9]0s(?![{L}\\d])|d['’]ici|(?<![{L}])mid[\\s-]?term|medium[\\s-]?term|long[\\s-]?term|moyen\\s+terme|long\\s+terme|mittelfristig|langfristig|a\\s+medio\\s+plazo|a\\s+largo\\s+plazo|(?:within|over|in)\\s+(?:the\\s+)?(?:next|coming)?\\s*\\d+\\s*(?:[-–]\\s*\\d+\\s*)?(?:years|ans|Jahren?|a[ñn]os)|\\d+\\s*(?:[-–]|to|à|bis)\\s*\\d+\\s*(?:years|ans|Jahre|a[ñn]os)|(?<![{L}])bis\\s+(?:zum\\s+)?(?:Ende\\s+)?20\\d\\d"
 );
 const RE_ANNEE = /(?<![\d.,€$£])(?:20[2-9]\d|2100)(?!\d)(?!s(?![A-Za-z]))/g;
 const RE_ANNEE_FY = /(?<![A-Za-z\d])(?:FY|GJ|AF)\s?'?(\d{2})(?!\d)/gi;
@@ -90,6 +91,8 @@ const RE_TRIMESTRIEL = re(
   "(?<![{L}\\d])(?:Q[1-4]|[1-4]Q|(?:first|second|third|fourth|next|current|coming|last|previous)\\s+quarter|quarterly|quarters?|trimestr(?:e|es|iel|ielle|ielles)|Quartal|Quartals|quartal|trimestre)(?![{L}])"
 );
 
+const RE_PERIODE_TRIMESTRES = /\(\s*Q[1-4]\s*['’]?\s*\d{2,4}\s*(?:-{1,2}|[–—]|to)\s*Q[1-4]\s*['’]?\s*\d{2,4}\s*\)/gi;
+
 /**
  * Raison d'exclusion d'un candidat selon la phrase (et le titre de section) : 'remuneration' | 'marche' | 'carnet' |
  * 'trimestriel' | null. Sert à écarter ces candidats AVANT le juge (et de raison de rejet si le juge en reçoit quand même).
@@ -99,7 +102,8 @@ export function raisonExclusion(phrase, titre = '') {
   const t = String(titre || '');
   if (RE_REMUNERATION.test(p) || RE_REMUNERATION.test(t)) return 'remuneration';
   if (RE_CARNET.test(p)) return 'carnet';
-  if (RE_TRIMESTRIEL.test(p)) return 'trimestriel';
+  // « (Q4’24-Q3’25) » : libellé de la période des douze derniers mois, pas une prévision trimestrielle.
+  if (RE_TRIMESTRIEL.test(p.replace(RE_PERIODE_TRIMESTRES, ' '))) return 'trimestriel';
   const sansCM = p.replace(RE_CAPITAL_MARKETS, ' ');
   if (RE_MARCHE.test(sansCM) && !RE_SUJET_ENTREPRISE.test(sansCM)) return 'marche';
   return null;
@@ -337,6 +341,8 @@ const RE_SEPARATEUR = /[,;:]|(?<![A-Za-z])(?:with|and|while|whereas|but|et|und|a
 const RE_PUCE_ENTRE = new RegExp('[' + PUCES + ']');
 // Modificateurs qui suivent un chiffre dans une énumération : « 53% and higher gross margin », « 25% or more return on equity ».
 const RE_MODIF_APRES = /^\s*(?:(?:and|or)\s+(?:higher|above|more|greater|better|lower|below|less|up)|(?:and|or)\s+(?:at\s+least)|plus|\+)\s*/i;
+// Qualificatifs d'un libellé de métrique qui suit le chiffre : « mid-teens Adjusted EBITA margin », « 5% core operating margin ».
+const RE_QUALIF_LIBELLE = /(?<![A-Za-z])(?:adjusted|comparable|core|underlying|reported|organic|non-GAAP|constant[\s-]+currency|currency[\s-]+neutral|total|group|full[\s-]+year)(?![A-Za-z])/gi;
 
 function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
   let meilleur = null;
@@ -360,7 +366,7 @@ function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
   // l'emporte sur le libellé de l'élément précédent (séparé du chiffre par une virgule / « and »).
   if (meilleur && meilleur.fin <= debutVal && RE_SEPARATEUR.test(phrase.slice(meilleur.fin, debutVal))) {
     const apres = motsCles.filter((k) => k.debut >= finVal).sort((a, b) => a.debut - b.debut)[0];
-    if (apres && /^\s*$/.test(phrase.slice(finVal, apres.debut).replace(RE_MODIF_APRES, ' '))) return apres;
+    if (apres && /^\s*$/.test(phrase.slice(finVal, apres.debut).replace(RE_MODIF_APRES, ' ').replace(RE_QUALIF_LIBELLE, ' '))) return apres;
   }
   return meilleur;
 }
@@ -386,10 +392,13 @@ function tronquer(s, n = 400) {
 // Année « cible » : introduite par by/in/until/through/d'ici/en/bis… ; une année précédée de from/since/beyond/after/vs
 // (point de départ ou de comparaison) n'est une cible qu'à défaut d'autre.
 const RE_AVANT_CIBLE = /(?:\b(?:by|in|until|till|through|thru|for|to|than|d['’]ici|en|pour|jusqu['’]?(?:en|à|au)|bis|zum)|FY|GJ)\s*(?:the\s+(?:end\s+of|year)\s+)?['’]?$/i;
-const RE_AVANT_REPERE = /(?:\b(?:from|since|beyond|after|vs\.?|versus|compared\s+(?:to|with)|depuis|apr[èe]s|au-del[àa]\s+de|ab|seit)|[-–]\s*)\s*$/i;
+const RE_AVANT_REPERE = /(?:\b(?:from|since|beyond|after|vs\.?|versus|compared\s+(?:to|with)|depuis|apr[èe]s|au-del[àa]\s+de|ab|seit)|[-–]\s*|\b(?:in|on|of|since|from|as\s+of)\s+(?:early\s+|mid\s+|late\s+)?(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(?:\d{1,2}(?:st|nd|rd|th)?,?\s*)?)\s*$/i;
 
 /** Choisit l'année cible parmi des années futures d'une phrase : cible explicite d'abord, puis la plus proche de la valeur. */
 function choisirAnnee(futures, phrase, posVal) {
+  // Énumération « 2026, 2027 and 2028 » : seule la dernière année est la cible.
+  const terminales = futures.filter((a) => !futures.some((b) => b.pos > a.pos && b.pos - a.pos <= 16 && RE_LIAISON_ANNEES.test(phrase.slice(a.pos + 4, b.pos))));
+  if (terminales.length) futures = terminales;
   const proche = (liste) => liste.reduce((x, y) => (Math.abs(x.pos - posVal) <= Math.abs(y.pos - posVal) ? x : y));
   const avant = (a) => phrase.slice(Math.max(0, a.pos - 24), a.pos);
   // Période « 2025--2028 », « 2025 to 2028 » : elle ne vaut que par son année de fin (le début n'est ni une cible ni un repère à lui seul).
@@ -405,6 +414,51 @@ function choisirAnnee(futures, phrase, posVal) {
 
 // Horizon cyclique (« through the cycle ») : une distribution / un ratio « through the cycle » n'a pas d'année cible.
 const RE_CYCLE = /through[\s-]+the[\s-]+cycle|(?:over|across|throughout)\s+the\s+cycle/i;
+// Une expression d'horizon qui sert de point de COMPARAISON n'est pas l'horizon de l'objectif :
+// « 9 % to 10 %, which consists of operating performance at the high end of the company's long-term growth model ».
+const RE_REFERENCE_AVANT = /(?:(?:high(?:er)?|low(?:er)?|top|bottom|upper|lower)\s+end\s+of|in\s+line\s+with|consistent\s+with|compared\s+(?:to|with)|relative\s+to|versus|vs\.?|which\s+(?:is|are|consists?|reflects?|includes?)|based\s+on)(?![A-Za-z])[^.;]{0,70}$/i;
+/** Expressions d'horizon textuelles de `phrase` qui ne sont pas un point de comparaison (correspondances regex, dans l'ordre). */
+export function horizonsTextuels(phrase) {
+  const g = new RegExp(RE_HORIZON.source, 'gi');
+  const out = [];
+  let m;
+  while ((m = g.exec(phrase))) {
+    if (m[0].length === 0) {
+      g.lastIndex++;
+      continue;
+    }
+    if (RE_REFERENCE_AVANT.test(phrase.slice(Math.max(0, m.index - 90), m.index))) continue;
+    out.push(m);
+  }
+  return out;
+}
+/** Première expression d'horizon textuelle de `phrase` qui n'est pas un point de comparaison (ou null). */
+export function horizonTextuel(phrase) {
+  return horizonsTextuels(phrase)[0] || null;
+}
+/** Libellé « CAGR target » (objectif de croissance composée sans année) trouvé dans `phrase`, ou null. */
+export function horizonCagrCible(phrase) {
+  const mc = String(phrase).match(RE_CAGR_CIBLE);
+  return mc ? mc[0].replace(/[()]/g, '').replace(/\s+/g, ' ').trim() : null;
+}
+/** L'année `annee` n'apparaît dans `texte` que comme année de base (« with fiscal 2027 as the base ») : ce n'est pas une cible. */
+export function estAnneeDeBase(texte, annee) {
+  const g = new RegExp('(?<![\\d.,])' + annee + '(?!\\d)', 'g');
+  let m;
+  let n = 0;
+  while ((m = g.exec(texte))) {
+    n++;
+    if (!(RE_ANNEE_DE_BASE_APRES.test(texte.slice(m.index + 4, m.index + 40)) || RE_ANNEE_DE_BASE_AVANT.test(texte.slice(Math.max(0, m.index - 30), m.index)))) return false;
+  }
+  return n > 0;
+}
+// Objectif de croissance annuelle composée « sans année » : « our 5 to 7 percent CAGR target » (la croissance est pluriannuelle par nature).
+const RE_CAGR_CIBLE = /(?<![A-Za-z])(?:CAGR|TCAC|compound(?:ed)?\s+annual\s+growth(?:\s+rate)?)\)?\s+(?:target|ambition|goal|objective)(?![A-Za-z])|(?<![A-Za-z])(?:target|ambition|goal|objective)\s+(?:of\s+|for\s+)?(?:an?\s+)?(?:[\w$€£.,–-]+\s+){0,5}?(?:CAGR|compound(?:ed)?\s+annual\s+growth)(?![A-Za-z])/i;
+// Énumération / période d'années : seule la dernière vaut (« for 2026, 2027 and 2028 », « from 2026 to 2028 »).
+const RE_LIAISON_ANNEES = /^\s*(?:,\s*(?:and\s+|or\s+)?|and\s+|&\s*|(?:-{1,2}|[–—]|to|through|until|thru)\s*)(?:FY\s?|fiscal\s+(?:year\s+)?)?['’]?$/i;
+// Année de base d'un cadre financier (« with fiscal 2027 as the base ») : point de départ, jamais une cible.
+const RE_ANNEE_DE_BASE_APRES = /^\s*(?:as\s+(?:the\s+)?base(?![A-Za-z])|(?:as\s+(?:the\s+)?)?base[\s-]*year|as\s+(?:the\s+)?baseline|as\s+(?:the\s+)?starting\s+point)/i;
+const RE_ANNEE_DE_BASE_AVANT = /(?:base[\s-]*year(?:\s+of)?|baseline(?:\s+of)?|base\s+of|starting\s+point\s+of)\s*(?:fiscal\s+|FY\s?)?['’]?$/i;
 const RE_FIN_CLAUSE_TXT = /[.;:!?](?=\s)|[•▪￮●◦■○◆▸]|\[[A-Za-z0-9]{1,2}\]/g;
 
 /** Clause du chiffre : texte de `phrase` autour de `pos`, borné par la ponctuation forte, les puces et les renvois « [A] ». */
@@ -424,6 +478,11 @@ function clauseAutour(phrase, pos) {
 }
 
 // Cadre de pilotage des coûts : « operating expenses to grow at 80% to 90% of total revenue growth » (croissance des coûts rapportée à celle du CA).
+// Entre le libellé « EPS » et le mot de croissance : seulement des qualificatifs (« EPS: compound annual growth rate », « EPS annual growth »).
+const RE_LIEN_BPA = /^\s*(?:\([^)]{0,20}\)\s*)?[:–—-]?\s*(?:(?:annual|annualized|average|compound(?:ed)?|underlying|adjusted|comparable|core|cc|currency[\s-]neutral|constant[\s-]currency|non-GAAP)\s+)*$/i;
+const RE_LIBELLE_CHARGES = /(?<![A-Za-z])(?:operating\s+(?:expenditure|expenses|costs)|opex|cost\s+base)(?![A-Za-z])/gi;
+const RE_BAISSE_APRES = /^\s*(?:billion|million|bn|mn|m)?\s*(?:lower|less|reduction|savings?|cuts?|down|below|decrease|reduc|of\s+(?:savings|reductions))/i;
+const RE_BAISSE_AVANT = /(?:reduc\w*|cuts?|lower|savings?|decrease\w*|down)\s+(?:of|by|to|:)?\s*(?:around|about|approximately|~)?\s*$/i;
 const RE_COUTS_RELATIFS = /(?:operating\s+(?:expenses|costs)|opex|(?:total\s+)?(?:costs|expenses))\s+(?:to\s+|will\s+|should\s+)?(?:grow|increase|rise)[^.;]{0,40}?\d[^.;]{0,30}?%\s+(?:to\s+\d+(?:\.\d+)?%\s+)?of\s+(?:total\s+)?(?:revenues?|sales)\s+growth/i;
 
 function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte, voisines = [], mots: motsPre = null, annees: anneesPre = null, kt: ktPre = null }) {
@@ -451,6 +510,21 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   }
   if (!metrique) return null;
   if ((metrique === 'croissance' || metrique === 'cagr') && RE_COUTS_RELATIFS.test(phrase)) metrique = 'croissance_couts_relative';
+  // « Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030 » : le 16 Md$ est un NIVEAU de charges
+  // (charges_exploitation), le 6 Md$ une baisse (reduction_couts). Un montant de réduction de coûts précédé d'un libellé de charges et
+  // qui n'est ni suivi de « lower / reduction / savings » ni précédé d'un mot de baisse est un niveau.
+  if (kw && metrique === 'reduction_couts' && ['Md', 'M', 'k', 'T'].includes(v.unite) && !(kw.fin <= posVal && /reduc|saving|cut|efficien/i.test(phrase.slice(kw.debut, kw.fin)))) {
+    const avantV = phrase.slice(0, posVal);
+    const lib = [...avantV.matchAll(RE_LIBELLE_CHARGES)].pop();
+    const apresV = phrase.slice(finVal, finVal + 30);
+    const juste = avantV.slice(-25);
+    if (lib && lib.index + lib[0].length >= avantV.length - 160 && !RE_BAISSE_APRES.test(apresV) && !RE_BAISSE_AVANT.test(juste)) metrique = 'charges_exploitation';
+  }
+  // « Adjusted earnings per share: compound annual growth rate above 10% a year », « EPS growth of 8% » : croissance du BPA, pas une croissance sans sujet.
+  if (kw && (metrique === 'croissance' || metrique === 'cagr')) {
+    const bpa = mots.filter((k) => k.metrique === 'bpa' && k.fin <= kw.debut).sort((a, b) => b.fin - a.fin)[0];
+    if (bpa && RE_LIEN_BPA.test(phrase.slice(bpa.fin, kw.debut))) metrique = 'croissance_bpa';
+  }
 
   const minAn = anneeDoc || 2020;
   const annees = anneesPre || anneesDe(phrase);
@@ -467,6 +541,18 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
     }
   }
   let futures = annees.filter((a) => a.annee >= minAn);
+  // Année de base d'un cadre (« with fiscal 2027 as the base ») : ce n'est pas une cible.
+  futures = futures.filter((a) => !(RE_ANNEE_DE_BASE_APRES.test(phrase.slice(a.pos + 4, a.pos + 40)) || RE_ANNEE_DE_BASE_AVANT.test(phrase.slice(Math.max(0, a.pos - 30), a.pos))));
+  // « our 5 to 7 percent CAGR target … in 2026 » : la croissance composée est pluriannuelle ; une année proche (celle de la prévision
+  // annuelle) n'est pas son horizon.
+  let cagrCible = null;
+  {
+    const mc = phrase.match(RE_CAGR_CIBLE);
+    if (mc && futures.length && futures.every((a) => anneeDoc && a.annee < anneeDoc + 2)) {
+      futures = [];
+      cagrCible = [mc[0].replace(/[()]/g, '').replace(/\s+/g, ' ').trim()];
+    } else if (mc && !futures.length) cagrCible = [mc[0].replace(/[()]/g, '').replace(/\s+/g, ' ').trim()];
+  }
   // L'année doit être dans la même clause que la valeur : « 40–50 % … through the cycle [A] Capex … 2025--2028 » n'a pas d'année cible
   // (le 2028 est celui du capex), l'horizon est textuel.
   let cycle = null;
@@ -479,7 +565,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   // Ordre de préférence pour l'année : même phrase, puis même paragraphe (phrases voisines), puis titre de section.
   let voisine = null;
   // Horizon exprimé dans la phrase du chiffre (« through the cycle », « long-term ») : il l'emporte sur une année empruntée à une phrase voisine.
-  const horizonPropre = !futures.length ? cycle || phrase.match(RE_HORIZON) : null;
+  const horizonPropre = !futures.length ? cycle || cagrCible || horizonTextuel(phrase) : null;
   if (!futures.length && !horizonPropre) {
     for (const vo of typeof voisines === 'function' ? voisines() : voisines) {
       const af = anneesDe(vo).filter((a) => a.annee >= minAn);
@@ -512,7 +598,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
       detail.push('horizon >= 2 ans +1');
     }
   } else {
-    const mh = cycle || phrase.match(RE_HORIZON);
+    const mh = cycle || cagrCible || horizonTextuel(phrase);
     if (mh) {
       horizon = mh[0].trim();
       score += 2;
@@ -521,7 +607,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   }
   if (!anneeCible && !horizon) {
     const tAn = anneesDe(titreSection || '').filter((a) => a.annee >= minAn);
-    const th = (titreSection || '').match(RE_HORIZON);
+    const th = horizonTextuel(titreSection || '');
     if (tAn.length) {
       anneeCible = tAn[tAn.length - 1].annee;
       score += 2;

@@ -6,7 +6,10 @@ import { readFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { extraire } from '../src/extracteur.js';
-import { raisonFiltre, rejouerObjectifs } from '../src/regles.js';
+import { raisonFiltre, rejouerObjectifs, definirHorloge } from '../src/regles.js';
+
+// Règle « échu » : horloge figée à la date du run rejoué (les cibles 2027-2030 de ces rejeux ne doivent pas devenir échues avec le temps).
+definirHorloge(() => new Date('2026-12-17T00:00:00Z'));
 import { verifierCoherence } from '../src/verification.js';
 import { metriqueConnue } from '../src/familles.js';
 import { dedoublonnerParDate, traiterEntreprise } from '../src/pipeline.js';

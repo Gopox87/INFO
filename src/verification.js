@@ -31,8 +31,8 @@ export function verifierSortie(sortie, contexteTexte) {
 
 // ------------------------------------------------- cohérence métrique / unité
 
-const METRIQUES_POURCENTAGE = ['marge_brute', 'marge_ebitda', 'marge_operationnelle', 'marge_nette', 'marge', 'croissance', 'cagr', 'roic', 'roe', 'ratio_cout_revenu', 'croissance_couts_relative'];
-const METRIQUES_MONTANT = ['chiffre_affaires', 'ebitda', 'ebit', 'resultat_net', 'fcf', 'capex', 'reduction_couts'];
+const METRIQUES_POURCENTAGE = ['marge_brute', 'marge_ebitda', 'marge_operationnelle', 'marge_nette', 'marge', 'croissance', 'cagr', 'roic', 'roe', 'ratio_cout_revenu', 'croissance_couts_relative', 'croissance_bpa'];
+const METRIQUES_MONTANT = ['chiffre_affaires', 'ebitda', 'ebit', 'resultat_net', 'fcf', 'capex', 'reduction_couts', 'charges_exploitation'];
 // Pourcentage (croissance du FCF par action, part du flux de trésorerie distribuée) OU montant avec devise (dividende par action, rachats).
 const METRIQUES_PCT_OU_MONTANT = ['fcf_par_action', 'distributions'];
 const ECHELLES = ['Md', 'M', 'k', 'T'];

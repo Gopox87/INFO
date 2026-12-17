@@ -81,16 +81,15 @@ test('submissions : dépôts de filings.files[] chargés si la fenêtre n\'est p
 
 // ---------------------------------------------------------------- 3. périmé
 
-test('périmé : année cible < année de référence écartée (journal), année en cours conservée', async () => {
+test('échu : année cible <= année de référence écartée (journal), année en cours échue aussi, 2030 conservé', async () => {
   const docs = [{ type: '8-K', date: '2022-03-01', url: BASE + '2/a.htm', texte: 'By 2025, we target net sales of €40bn.\n\nBy 2026, we aim to reach EBITDA of €7bn.\n\nBy 2030, we target free cash flow of €9bn.' }];
   const dj = mkdtempSync(join(tmpdir(), 'j-'));
   const r = await traiterEntreprise({ symbole: 'X', nom: 'X', cik: '1' }, { client: null, juge: creerJugeFactice(), documents: docs, dossierJournaux: dj, dateReference: '2026-06-01' });
   const annees = r.objectifs.map((o) => o.annee_cible).sort();
-  assert.ok(!annees.includes(2025));
-  assert.ok(annees.includes(2026) && annees.includes(2030));
-  const peri = r.journal.donnees.candidats.filter((c) => /périmé/.test(c.statut_final || ''));
-  assert.equal(peri.length, 1);
-  assert.equal(peri[0].valeurs.annee_cible, 2025);
+  assert.deepEqual(annees, [2030]);
+  // 2025 et 2026 (année de référence : échue) sont écartés avant le juge par la règle « échu ».
+  const echus = r.journal.donnees.exclus.filter((c) => c.raison === 'échu');
+  assert.equal(echus.length, 2);
 });
 
 // ---------------------------------------------------------------- 4. familles / versions successives

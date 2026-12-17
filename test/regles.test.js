@@ -4,7 +4,10 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { raisonFiltre, dedoublonnerIdentiques, departagerScenarios, rejouerObjectifs } from '../src/regles.js';
+import { raisonFiltre, dedoublonnerIdentiques, departagerScenarios, rejouerObjectifs, definirHorloge } from '../src/regles.js';
+
+// Ces tests (écrits avant la règle « échu ») datent des runs de 2025 : horloge figée à cette époque (la règle « échu » est testée dans rejeu-f128198.test.js).
+definirHorloge(() => new Date('2025-06-30T00:00:00Z'));
 import { famille, cleFamille } from '../src/familles.js';
 import { dedoublonnerParDate } from '../src/pipeline.js';
 import { creerJournal, compterExclusions, ecrireResume } from '../src/journal.js';

@@ -250,10 +250,44 @@ function convertirTitres(s) {
   return morceaux.join('');
 }
 
+const LETTRE = 'A-Za-z\u00C0-\u00FF';
+const RE_JONCTION = new RegExp('([' + LETTRE + '])((?:<\\/?(?:span|font|b|i|u|em|strong|a)\\b[^<>]*>)+)(?=[' + LETTRE + '])', 'gi');
+
+/** Recolle « growt</span><span>h » en « growth » si « growth » figure ailleurs dans le document ; sinon laisse la balise (donc un espace). */
+function recollerMotsCoupes(s) {
+  let vocabulaire = null;
+  const mots = () => {
+    if (!vocabulaire) vocabulaire = new Set(retirerBalises(s).toLowerCase().match(new RegExp('[' + LETTRE + ']{2,}', 'g')) || []);
+    return vocabulaire;
+  };
+  const reLettre = new RegExp('[' + LETTRE + ']');
+  return s.replace(RE_JONCTION, (m, lettre, balises, offset, src) => {
+    let d = offset;
+    while (d > 0 && reLettre.test(src[d - 1])) d--;
+    let f = offset + m.length;
+    while (f < src.length && reLettre.test(src[f])) f++;
+    const joint = (src.slice(d, offset) + lettre + src.slice(offset + m.length, f)).toLowerCase();
+    return mots().has(joint) ? lettre : m;
+  });
+}
+
+// Du HTML échappé dans le texte (blocs de texte d'un instance XBRL d'un dépôt complet « .txt » : « &lt;div style=… &gt; ») une fois les entités décodées.
+const RE_BALISE_ECHAPPEE = /<\/?(?:span|div|p|td|th|tr|table|tbody|font|br|b|i|u|a|li|ul|ol|h[1-6]|sup|sub|strong|em|style|ix:[a-z]+)\b[^<>]{0,300}>/i;
+
 /** HTML -> texte brut structuré : titres « # », paragraphes séparés, lignes de tableau « a | b ». Temps linéaire. */
 export function htmlVersTexte(html) {
-  let s = String(html);
+  const t = convertirHtml(String(html));
+  return RE_BALISE_ECHAPPEE.test(t) ? convertirHtml(t) : t;
+}
+
+function convertirHtml(html) {
+  let s = html;
   s = retirerBlocs(s);
+  // Balises « inline XBRL » (ix:nonNumeric, ix:nonFraction…) : enveloppes invisibles, jamais un séparateur (« $<ix:nonFraction>60 », « 2026</ix:nonNumeric>, »).
+  s = s.replace(/<\/?ix:(?:nonnumeric|nonfraction|continuation|exclude)\b[^<>]*>/gi, '');
+  // Mot coupé entre deux éléments en ligne (« growt</span><span>h of 5% », « inclu</span><span>de ») : on recolle seulement si le mot
+  // reconstitué existe ailleurs dans le document (« growth »), jamais deux mots distincts (« operating</span><span>margin »).
+  s = recollerMotsCoupes(s);
   s = convertirTitres(s);
   s = s.replace(/<\/t[dh]\s*>/gi, ' | ');
   s = s.replace(/<\/tr\s*>/gi, '\n');

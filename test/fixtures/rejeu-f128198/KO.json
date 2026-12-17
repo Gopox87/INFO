@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "symbole": "KO",
+  "genere_le": "2026-12-17T20:20:17Z",
+  "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 9,
+      "valeur_max": 10,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2024-07-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000037/a2024q2earningsreleaseex-9.htm"
+      },
+      "extrait": "The company expects to deliver organic revenue (non-GAAP) growth o f 9% to 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated",
+      "contexte_regles": "The company expects to deliver organic revenue (non-GAAP) growth o f 9% to 10%, which consists of operating performance at the high end of the company’s long-term growth model and the anticipated pricing impact of a number of markets experiencing intense inflation. — Updated"
+    }
+  ]
+}

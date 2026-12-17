@@ -10,7 +10,7 @@ const RE_CROISSANCE_GROUPE = /(?<![A-Za-z])(?:we|our|the\s+group)\b[^.;]{0,60}?(
 const RE_MARGE_OPE = /(?<![A-Za-z])(?:core|operating|operational|EBIT|op[ée]rationnelle|d['’]exploitation|Betriebs)/i;
 
 /** Familles explicites (valeurs possibles de famille()). */
-export const FAMILLES = ['chiffre_affaires', 'croissance_ca', 'marge_operationnelle', 'marge_brute', 'marge_ebitda', 'marge_nette', 'ebitda', 'ebit', 'bpa', 'fcf', 'resultat_net', 'roic', 'roe', 'ratio_cout_revenu', 'fcf_par_action', 'distributions', 'reduction_couts', 'capex', 'croissance_couts_relative'];
+export const FAMILLES = ['chiffre_affaires', 'croissance_ca', 'marge_operationnelle', 'marge_brute', 'marge_ebitda', 'marge_nette', 'ebitda', 'ebit', 'bpa', 'fcf', 'resultat_net', 'roic', 'roe', 'ratio_cout_revenu', 'fcf_par_action', 'distributions', 'reduction_couts', 'capex', 'croissance_couts_relative', 'croissance_bpa', 'charges_exploitation'];
 
 /**
  * Famille d'un objectif {metrique, extrait}. Retourne null si la métrique est ambiguë (CAGR / croissance sans

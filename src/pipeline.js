@@ -202,7 +202,8 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   const exclusTous = [];
   const prioParUrl = new Map();
   // Année de référence (génération) : un objectif dont l'année cible est antérieure est périmé.
-  const anneeRef = Number(jourReference(dateReference || genereLe || null).slice(0, 4));
+  const aujourdhui = jourReference(dateReference || genereLe || null);
+  const anneeRef = Number(aujourdhui.slice(0, 4));
   let nbLus = 0;
   for (let i = 0; i < docs.length; i++) {
     const doc = docs[i];
@@ -267,7 +268,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     const propres = [];
     for (const cand of ex.candidats.slice(0, maxCandidats)) {
       // Règles déterministes avant le juge (horizon court, marché, réalisé/passé, métrique non liée) : le juge n'y gaspille pas son budget.
-      const f = raisonFiltre(cand, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles });
+      const f = raisonFiltre(cand, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles, aujourdhui });
       if (f) exclusTous.push({ raison: f.raison, metrique: cand.metrique, extrait: cand.extrait, document: doc.url, detail: f.detail });
       else propres.push(cand);
     }
@@ -382,14 +383,14 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       }
       if (!obj) continue;
       // Règles déterministes après le juge (il peut avoir corrigé l'année ou les valeurs).
-      const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles });
+      const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles, aujourdhui });
       if (filtre) {
         journal.exclusion(idJ(e), filtre.raison, filtre.detail, cand);
         continue;
       }
-      // Objectif périmé : année cible antérieure à l'année de génération (l'année en cours reste valable).
-      if (obj.annee_cible && obj.annee_cible < anneeRef) {
-        journal.final(idJ(e), 'périmé : année cible ' + obj.annee_cible + ' < ' + anneeRef);
+      // Objectif échu : l'année cible doit être postérieure à l'année de génération (l'année en cours est échue).
+      if (obj.annee_cible && obj.annee_cible <= anneeRef) {
+        journal.final(idJ(e), 'échu : année cible ' + obj.annee_cible + ' <= ' + anneeRef);
         continue;
       }
       const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');

@@ -2,8 +2,9 @@
 // chiffre réalisé / passé, année cible absente du texte, doublons, scénarios, versions plus récentes.
 // Les données récupérées restent inertes : ce module ne fait que lire des chaînes et comparer.
 
-import { cleFamille } from './familles.js';
-import { nombresPresents, cleNombre } from './nombres.js';
+import { cleFamille, anneeFin } from './familles.js';
+import { nombresPresents, cleNombre, extraireValeurs } from './nombres.js';
+import { RE_HORIZON, horizonsTextuels, horizonCagrCible, estAnneeDeBase } from './extracteur.js';
 
 const L = 'A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF';
 const re = (src, flags = 'i') => new RegExp(src.replace(/\{L\}/g, L), flags);
@@ -25,6 +26,28 @@ export const RAISON_QUESTION = 'question/transcription';
 export const RAISON_CONTRAT = 'engagement contractuel';
 export const RAISON_OPERATION = 'effet d’une opération';
 export const RAISON_ANCIEN = 'valeur de départ / ancien objectif';
+export const RAISON_ECHU = 'échu';
+export const RAISON_AJUSTEMENT = 'ajustement / composante';
+export const RAISON_NON_FINANCIER = 'non financier';
+export const RAISON_PART = 'part / proportion';
+
+/**
+ * Année courante pour la règle « échu » : `ctx.aujourdhui` (Date, timestamp ou « AAAA-MM-JJ », injectable pour les tests),
+ * sinon l'horloge du système.
+ */
+let horloge = () => new Date();
+/** Remplace l'horloge par défaut de la règle « échu » (tests) ; sans argument, rétablit l'horloge du système. */
+export function definirHorloge(f = null) {
+  horloge = typeof f === 'function' ? f : () => new Date();
+}
+
+export function anneeCourante(ctx = {}) {
+  const a = ctx.aujourdhui;
+  if (a instanceof Date && !Number.isNaN(a.getTime())) return a.getUTCFullYear();
+  if (typeof a === 'number' && Number.isFinite(a)) return new Date(a).getUTCFullYear();
+  if (typeof a === 'string' && /^\d{4}/.test(a)) return Number(a.slice(0, 4));
+  return horloge().getUTCFullYear();
+}
 
 // ----------------------------------------------------------------------------------------- outils texte
 
@@ -167,7 +190,7 @@ const MOTS_METRIQUE = {
   marge_nette: 'margins?|marges?',
   marge: 'margins?|marges?',
   ebitda: 'EBITDA',
-  ebit: 'EBIT',
+  ebit: 'EBITA?|operating\\s+(?:profit|income|result)',
   bpa: "EPS|earnings|b[ée]n[ée]fices?|BPA",
   fcf: "free\\s+cash|FCF|cash[\\s-]*flow",
   resultat_net: "net\\s+income|net\\s+profit|net\\s+earnings|r[ée]sultat",
@@ -176,7 +199,9 @@ const MOTS_METRIQUE = {
   ratio_cout_revenu: "cost[\\s/-]*(?:to[\\s/-]*)?(?:income|revenues?)|efficiency\\s+ratio|C/I|coefficient\\s+d['’]exploitation",
   fcf_par_action: "(?:free\\s+cash[\\s-]*flow|FCF|cash[\\s-]*flow)(?:\\s+growth)?\\s+per[\\s-]*share|FCF\\s*/\\s*share",
   distributions: "distributions?|payout|(?:cash\\s+|capital\\s+)?returns?\\s+to\\s+(?:share|stock)holders|(?:share|stock)holder\\s+returns?|cash\\s+flow\\s+from\\s+operating|CFFO|operating\\s+cash\\s+flow",
-  reduction_couts: "(?:costs?|expenses?)\\s+(?:reductions?|savings?|cuts?|efficienc(?:y|ies))|savings?|reduc(?:e|ing)\\s+(?:\\w+\\s+)?costs|(?:r[ée]duction|[ée]conomies)\\s+(?:de|des)\\s+co[uû]ts|Kosteneinsparungen",
+  croissance_bpa: 'growth|grow|grows|growing|CAGR|TCAC|EPS|earnings|croissance',
+  charges_exploitation: 'operating\\s+(?:expenditure|expenses|costs)|opex|cost\\s+base',
+  reduction_couts: "(?:operating\\s+(?:expenditure|expenses|costs)|opex|cost\\s+base)|(?:costs?|expenses?)\\s+(?:reductions?|savings?|cuts?|efficienc(?:y|ies))|savings?|reduc(?:e|ing)\\s+(?:\\w+\\s+)?costs|(?:r[ée]duction|[ée]conomies)\\s+(?:de|des)\\s+co[uû]ts|Kosteneinsparungen",
   capex: "capital\\s+(?:expenditures?|spending)|capex|d[ée]penses\\s+d['’]investissement|Investitionsausgaben",
 };
 // Tous les mots de métrique (ancrage d'un chiffre dans sa phrase), quelle que soit la métrique.
@@ -211,9 +236,29 @@ const RE_OPERATION = re(
 );
 // Croissance d'un volume physique (production, barils) : pas un objectif financier de croissance.
 const RE_PHYSIQUE = re("(?<![{L}])(?:production|output|kboe/?d?|boe/?d|barrels?|tonnes?)(?![{L}])");
+// Chiffre qualifié par « excluding / including $X » : ajustement ou composante du chiffre principal, pas un objectif distinct.
+const RE_AJUSTEMENT_AVANT = re(
+  "(?<![{L}])(?:excluding|including|excludes?|includes?|net\\s+of|exclusive\\s+of|inclusive\\s+of|other\\s+than|except(?:\\s+for)?|ex[\\s-]+)\\s+(?:the\\s+)?(?:(?:more|less)\\s+than\\s+|at\\s+least\\s+|up\\s+to\\s+|around\\s+|approximately\\s+|about\\s+|roughly\\s+|~\\s*|c\\.\\s*)?$"
+);
+// Grandeur non financière (le sujet de la « croissance » n'est ni un chiffre d'affaires ni un résultat).
+const RE_NON_FINANCIER = re(
+  "(?<![{L}])(?:lives\\s+improved|lives|patients?|users?|subscribers?|employees?|headcount|women|diversity|safety|NPS|net\\s+promoter|customer\\s+satisfaction|engagement|volunteers?|beneficiar(?:y|ies)|students?|children|communities)(?![{L}])"
+);
+const RE_MOT_FINANCIER = re(
+  "(?<![{L}])(?:revenues?|net\\s+sales|sales|turnover|EPS|earnings|income|profits?|EBIT\\w*|cash|FCF|dividends?|margins?|ROIC|ROE|ROTE|costs?|expenses?|savings|capex|chiffre\\s+d['’]affaires)(?![{L}])"
+);
+// « 90 % of NIKE, Inc.'s revenue growth » : part d'une grandeur, pas un taux de croissance.
+const RE_PART_DE = re("^[\\d.,\\s–—$€£-]{0,24}?\\s?(?:%|percent(?:age)?)\\s+(?:of|des?)\\s+[^;]{0,60}?(?<![{L}])(?:revenues?|sales|growth|profits?|earnings|income)(?![{L}])");
+// « revenue and cost opportunities of around $0.4bn » : opportunités / synergies, pas le chiffre d'affaires.
+// (« revenue opportunity of €44-60bn » au singulier est un objectif de chiffre d'affaires : seuls le pluriel, les synergies et « revenue and cost opportunities » sont visés.)
+const RE_OPPORTUNITES = re("(?<![{L}])(?:(?:revenues?|sales)\\s+(?:and|&|/)\\s+costs?\\s+opportunit(?:y|ies)|(?:revenues?|sales)\\s+(?:opportunities|synerg(?:y|ies)|benefits|uplifts?))(?![{L}])");
 // Marché fort : « global demand for LNG to rise by 60% », « demand for X to grow ». Le sujet est la demande, pas l'entreprise.
 const RE_DEMANDE = re(
   "(?<![{L}])(?:(?:global|world(?:wide)?|overall|total|market|industry|end)\\s+demand|demand\\s+for\\s+(?!our\\b|its\\b|the\\s+company|the\\s+group|[{L}]+['’]s\\s)[^.;,]{1,40}?\\s+(?:to\\s+)?(?:rise|grow|increase|reach|expand|double|climb|exceed))(?![{L}])"
+);
+// Demande / trafic en sujet de la hausse : « end-user data traffic demand will increase at a CAGR of 22% to 25% ».
+const RE_DEMANDE_HAUSSE = re(
+  "(?<![{L}])(?:[{L}-]+\\s+){0,3}?demand\\s+(?:will|is\\s+(?:expected|projected|forecast(?:ed)?|set|likely|anticipated)\\s+to|are\\s+(?:expected|projected)\\s+to|to|should|could|may|might)\\s+(?:be\\s+)?(?:[{L}]+\\s+)?(?:rise|grow|increase|reach|expand|double|triple|climb|exceed)(?![{L}])|(?<![{L}])(?:data|network|internet|mobile|end[\\s-]+user)\\s+traffic(?![{L}])"
 );
 // Valeur de départ : « from 30–40% to 40–50% », « lowered to $20–22 billion … from $22–25 billion ».
 const RE_PRECEDE_DE = /(?<![A-Za-z])from(?:\s+(?:approximately|about|around|roughly|circa|c\.|~))?\s*$/i;
@@ -282,6 +327,8 @@ export function texteSansPeriodes(texte, anneeDoc = null) {
   const fin = (a, b) => (b.length === 2 ? a.slice(0, 2) + b : b);
   t = t.replace(/between\s+(?:FY\s?)?(20\d\d)\s+and\s+(?:FY\s?)?(20\d\d)(?!\d)/gi, (m, a, b) => b);
   t = t.replace(/(?<![\d.,])(?:FY\s?)?(20\d\d)\s*(?:[-–—]|to|through|until|thru)\s*(?:FY\s?)?(20\d\d|\d\d)(?![\d%])/gi, (m, a, b) => fin(a, b));
+  // Énumération « 2026, 2027 and 2028 » : seule la dernière année vaut.
+  t = t.replace(/(?<![\d.,])(?:FY\s?)?20\d\d(?:\s*(?:,\s*(?:and\s+|or\s+)?|and\s+|&\s*)(?:FY\s?)?20\d\d)+(?![\d%])/gi, (m) => [...m.matchAll(/20\d\d/g)].pop()[0]);
   return t;
 }
 
@@ -406,8 +453,28 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     if (m) return { raison: RAISON_CLIMAT, detail: '« ' + m[0].trim() + ' »' };
   }
 
+  // --- ajustement : « excluding $5.7 billion of … », « including more than $3.5 billion savings » (composante du chiffre principal)
+  if (i >= 0) {
+    const debutAvant = Math.max(0, ws[i].d - 45);
+    const m = RE_AJUSTEMENT_AVANT.exec(texte.slice(debutAvant, ws[i].d));
+    if (m && extraireValeurs(texte.slice(0, debutAvant + m.index)).length > 0)
+      return { raison: RAISON_AJUSTEMENT, detail: 'valeur introduite par « ' + m[0].trim() + ' » : ajustement ou composante du chiffre principal, pas un objectif distinct' };
+  }
+
   // --- 1. horizon long terme
   const long = horizonExplicite(texte, anneeDoc);
+  // Horizon textuel : une vraie expression d'horizon (long-term, through the cycle…), jamais un nom propre (« Deepwater Horizon »)
+  // ni un point de comparaison (« at the high end of the company's long-term growth model »).
+  if (!o.annee_cible && o.horizon && !/\d/.test(o.horizon)) {
+    const norm = (x) => String(x).toLowerCase().replace(/[\s-]+/g, '');
+    const h = norm(o.horizon);
+    const cagr = horizonCagrCible(texte);
+    const estExpression = RE_HORIZON.test(o.horizon) || (cagr && norm(cagr) === h);
+    if (!estExpression) return { raison: RAISON_HORIZON, detail: 'horizon « ' + o.horizon + ' » : pas une expression d’horizon (nom propre ?)' };
+    const toutes = [...texte.matchAll(new RegExp(RE_HORIZON.source, 'gi'))].filter((x) => norm(x[0]) === h);
+    if (toutes.length && !horizonsTextuels(texte).some((x) => norm(x[0]) === h) && !(cagr && norm(cagr) === h))
+      return { raison: RAISON_HORIZON, detail: 'horizon « ' + o.horizon + ' » : simple point de comparaison dans la phrase, pas l’horizon de l’objectif' };
+  }
   if (!long) {
     let seg = texte;
     if (i >= 0) {
@@ -426,6 +493,13 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     } else return { raison: RAISON_HORIZON, detail: 'ni année cible ni horizon pluriannuel' };
   }
 
+  // Objectif échu : l'année de fin doit être postérieure à l'année courante (horloge injectable : ctx.aujourdhui).
+  {
+    const courante = anneeCourante(ctx);
+    const fin = o.annee_cible || anneeFin({ ...o, source: { date: ctx.date || null } });
+    if (fin && fin <= courante) return { raison: RAISON_ECHU, detail: 'année de fin ' + fin + ' <= année courante ' + courante };
+  }
+
   // --- 2. marché plutôt qu'entreprise
   const noms = [ctx.symbole, ...String(ctx.nom || '').split(/[\s,.]+/)].filter((s) => s && s.length >= 4 && !/^(?:holding|group|corp|corporation|company|inc|plc|ltd|limited|n\.?v\.?|s\.?a\.?|ag|se|ab)$/i.test(s));
   const reNom = noms.length ? new RegExp('(?<![A-Za-z])(?:' + noms.map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![A-Za-z])', 'i') : null;
@@ -434,6 +508,8 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     const [lo, hi] = fenetre(ws, i, 14, true);
     const dm = texte.slice(ws[lo].d, ws[hi].f).match(RE_DEMANDE);
     if (dm) return { raison: RAISON_MARCHE, detail: 'demande du marché « ' + dm[0].trim() + ' » (sujet de la hausse), pas l’entreprise' };
+    const dh = texte.slice(ws[lo].d, ws[hi].f).match(RE_DEMANDE_HAUSSE);
+    if (dh && !/(?<![A-Za-z])(?:our|its|ours|their)(?![A-Za-z])/i.test(dh[0])) return { raison: RAISON_MARCHE, detail: 'demande / trafic du marché « ' + dh[0].trim() + ' » (sujet de la hausse), pas l’entreprise' };
   }
   const marche = marcheLocal(sansCM, ws, i, o, reNom);
   if (marche) return { raison: RAISON_MARCHE, detail: marche };
@@ -451,11 +527,21 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     const [lo, hi] = fenetre(ws, ic, 18);
     const reMetrique = re('(?<![{L}])(?:' + MOTS_METRIQUE[o.metrique] + ')(?![{L}])');
     const propres = occurrencesSpan(texte, ws, lo, hi, reMetrique).filter(([k0, k1]) => (k1 >= ic - 8 && k1 <= i + 8) || (k0 <= i + 8 && k0 >= ic - 8));
+    // Libellé suivi de deux-points (« Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion ») :
+    // il qualifie tous les chiffres de la phrase qui suit (jusqu'à 16 mots), sans ponctuation forte entre-temps.
+    let parLibelle = false;
+    if (!propres.length) {
+      const lib = occurrencesSpan(texte, ws, 0, ws.length - 1, reMetrique).find(([, k1]) => k1 < ic && /:$/.test(ws[k1].t) && ic - k1 <= 16 && !ws.slice(k1 + 1, ic).some((w) => /[.;!?]$/.test(w.t)));
+      if (lib) {
+        propres.push(lib);
+        parLibelle = true;
+      }
+    }
     if (!propres.length) return { raison: RAISON_NON_LIEE, detail: 'aucun mot « ' + o.metrique + ' » à moins de 8 mots du chiffre' };
     // Énumération (« 15-20% revenue CAGR, 53% and higher gross margin ») : si la clause du chiffre (entre virgules) nomme une AUTRE
     // métrique et pas la sienne, le chiffre appartient à l'autre.
     const [cl, ch] = fenetre(ws, i, 7, true);
-    if (!propres.some(([k0, k1]) => k1 >= cl && k0 <= ch)) {
+    if (!parLibelle && !propres.some(([k0, k1]) => k1 >= cl && k0 <= ch)) {
       const clause = texte.slice(ws[cl].d, ws[ch].f);
       const groupe = (m) => (m === 'cagr' || m === 'croissance' ? 'croissance' : /^marge/.test(m) ? 'marge' : m);
       for (const [m, src] of Object.entries(MOTS_METRIQUE)) {
@@ -470,6 +556,7 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   // (« November 19, 2026 ») n'est jamais l'année cible.
   if (o.annee_cible) {
     const a = o.annee_cible;
+    if (estAnneeDeBase(texte, a)) return { raison: RAISON_ANNEE, detail: 'année ' + a + ' = année de base du cadre (point de départ), pas une année cible' };
     const t2 = texteSansPeriodes(texte, anneeDoc);
     const present = new RegExp('(?<![\\d.,])' + a + '(?!\\d)').test(t2) || new RegExp("(?<![A-Za-z\\d])(?:FY|GJ|AF)\\s?['’]?" + String(a).slice(2) + '(?!\\d)', 'i').test(t2) || new RegExp("['’]" + String(a).slice(2) + '(?!\\d)').test(t2);
     if (!present && !horizonCompatible(texte, a, anneeDoc)) {
@@ -500,8 +587,28 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   if ((o.metrique === 'cagr' || o.metrique === 'croissance') && i >= 0) {
     const [lo, hi] = fenetre(ws, i, 12, true);
     const clause = texte.slice(ws[lo].d, ws[hi].f);
-    const ph = clause.match(RE_PHYSIQUE);
-    if (ph && !RE_CA_MOT.test(clause)) return { raison: RAISON_NON_LIEE, detail: 'croissance d’un volume physique « ' + ph[0] + ' », pas un objectif financier' };
+    // « Upstream production: growth of 2% a year » : le libellé placé avant les deux-points qualifie la croissance.
+    let etiquette = '';
+    if (lo > 0 && /:$/.test(ws[lo - 1].t)) {
+      let k = lo - 1;
+      while (k > 0 && lo - 1 - k < 5 && !/[.;!?]$/.test(ws[k - 1].t)) k--;
+      etiquette = texte.slice(ws[k].d, ws[lo - 1].f);
+    }
+    const ph = (clause + ' ' + etiquette).match(RE_PHYSIQUE);
+    if (ph && !RE_CA_MOT.test(clause + ' ' + etiquette)) return { raison: RAISON_NON_LIEE, detail: 'croissance d’un volume physique « ' + ph[0] + ' », pas un objectif financier' };
+    // Grandeur non financière (« Lives Improved growth rate »).
+    const nf = clause.match(RE_NON_FINANCIER);
+    if (nf && !RE_MOT_FINANCIER.test(clause)) return { raison: RAISON_NON_FINANCIER, detail: 'croissance d’une grandeur non financière « ' + nf[0] + ' »' };
+  }
+  // --- 5 ter quater. part d'une grandeur (« more than 90% of NIKE, Inc.'s revenue growth ») et opportunités (« revenue and cost opportunities »)
+  if (['cagr', 'croissance', 'croissance_bpa', 'chiffre_affaires'].includes(o.metrique) && o.unite === '%' && i >= 0) {
+    const part = RE_PART_DE.exec(texte.slice(ws[i].d));
+    if (part) return { raison: RAISON_PART, detail: 'part d’une grandeur « ' + part[0].trim().slice(0, 80) + ' », pas un taux de croissance' };
+  }
+  if (o.metrique === 'chiffre_affaires' && i >= 0) {
+    const [lo, hi] = fenetre(ws, i, 10, true);
+    const op = texte.slice(ws[lo].d, ws[hi].f).match(RE_OPPORTUNITES);
+    if (op) return { raison: RAISON_NON_LIEE, detail: 'opportunités / synergies « ' + op[0].trim() + ' », pas le chiffre d’affaires' };
   }
 
   // --- 5 quater. fragment tronqué (« of a 9% CAGR between 2025-2030 ») sans sujet : on ne sait pas de qui est la croissance
@@ -635,6 +742,18 @@ export function dedoublonnerIdentiques(objectifs) {
     for (const sg of sousGroupes.values()) {
       if (sg.length < 2) continue;
       const m = sg.reduce(meilleur);
+      for (const o of sg) if (o !== m) retire.set(o, m);
+    }
+    // Même famille, mêmes valeurs, même document, années différentes (« 12-14 % » publié 2031 et 2027) : un seul objectif, la fin de période l'emporte.
+    const parDocument = new Map();
+    for (const o of g) {
+      if (retire.has(o) || !o.annee_cible || !o.source) continue;
+      if (!parDocument.has(o.source.url)) parDocument.set(o.source.url, []);
+      parDocument.get(o.source.url).push(o);
+    }
+    for (const sg of parDocument.values()) {
+      if (sg.length < 2) continue;
+      const m = sg.reduce((a, b) => (b.annee_cible > a.annee_cible ? b : a));
       for (const o of sg) if (o !== m) retire.set(o, m);
     }
   }
