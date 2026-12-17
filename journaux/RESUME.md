@@ -1,23 +1,20 @@
 # Résumé des extractions
 
-- Entreprises traitées : 10
-- Candidats examinés : 49
-- Validés : 10
-- Corrigés : 22
-- Rejetés : 14 (taux de rejet 28.6 %)
-- Incertains / non confirmés : 3
-- Candidats ayant eu au moins un « contexte insuffisant » : 5 (10.2 %)
-- Élargissement moyen par candidat : 0.24 étape(s) sur 4
+- Entreprises traitées : 5
+- Documents lus : 475
+- Candidats trouvés : 394 — envoyés au juge : 151
+- Candidats examinés : 122
+- Validés : 26
+- Corrigés : 15
+- Rejetés : 63 (taux de rejet 51.6 %)
+- Incertains / non confirmés : 18
+- Candidats ayant eu au moins un « contexte insuffisant » : 23 (18.9 %)
+- Élargissement moyen par candidat : 0.39 étape(s) sur 4
 
 | Entreprise | Candidats | Validés | Corrigés | Rejetés | Incertains |
 |---|---|---|---|---|---|
-| ASML | 15 | 5 | 10 | 0 | 0 |
-| AZN | 1 | 0 | 0 | 1 | 0 |
-| AMD | 7 | 0 | 1 | 6 | 0 |
-| NVS | 9 | 4 | 3 | 2 | 0 |
-| RHM | 0 | 0 | 0 | 0 | 0 |
-| IDR | 0 | 0 | 0 | 0 | 0 |
-| HEXA-B | 0 | 0 | 0 | 0 | 0 |
-| DTG | 0 | 0 | 0 | 0 | 0 |
-| MSFT | 17 | 1 | 8 | 5 | 3 |
-| NESN | 0 | 0 | 0 | 0 | 0 |
+| ASML | 17 | 11 | 3 | 3 | 0 |
+| AZN | 40 | 2 | 0 | 23 | 15 |
+| AMD | 14 | 0 | 0 | 14 | 0 |
+| NVS | 37 | 13 | 9 | 15 | 0 |
+| MSFT | 14 | 0 | 3 | 8 | 3 |

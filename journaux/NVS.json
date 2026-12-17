@@ -1,67 +1,501 @@
 {
   "symbole": "NVS",
-  "demarre_le": "2026-12-17T07:33:40.819Z",
+  "demarre_le": "2026-12-17T08:58:36.563Z",
   "documents": [
     {
       "type": "6-K",
       "date": "2026-12-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
       "nb_caracteres": 12741,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-11-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
       "nb_caracteres": 16637,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-11-19",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "nb_caracteres": 10843,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 8
     },
     {
       "type": "6-K",
       "date": "2026-11-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_6k.htm",
       "nb_caracteres": 2333,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm",
       "nb_caracteres": 1520,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-09-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
       "nb_caracteres": 11221,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
       "date": "2026-09-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm",
       "nb_caracteres": 11804,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-09-01",
       "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm",
       "nb_caracteres": 16480,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-07-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000012/nvs-20260630.htm",
+      "nb_caracteres": 1615,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-06-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326004052/f6k_061126.htm",
+      "nb_caracteres": 11179,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000010/a260428-6k.htm",
+      "nb_caracteres": 1516,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-03-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926031037/tm268725d5_6k.htm",
+      "nb_caracteres": 2821,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000008/a260204rnfmar-6k.htm",
+      "nb_caracteres": 973,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000007/a260204-6k.htm",
+      "nb_caracteres": 964,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "nb_caracteres": 865539,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 20
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007547/f6k_112425.htm",
+      "nb_caracteres": 11488,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "nb_caracteres": 13869,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 5
+    },
+    {
+      "type": "6-K",
+      "date": "2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465925107058/tm2529850d5_6k.htm",
+      "nb_caracteres": 2750,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444825000003/a251028-6k.htm",
+      "nb_caracteres": 964,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm",
+      "nb_caracteres": 16819,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 3
+    },
+    {
+      "type": "6-K",
+      "date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006196/f6k_093025.htm",
+      "nb_caracteres": 12715,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-08-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325005290/f6k_081125.htm",
+      "nb_caracteres": 13180,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325004531/f6k_071725.htm",
+      "nb_caracteres": 7609,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000012/nvs-20250630.htm",
+      "nb_caracteres": 1058,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325003556/f6k_060225.htm",
+      "nb_caracteres": 12599,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000010/a250429-6k.htm",
+      "nb_caracteres": 960,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325001979/f6k_040325.htm",
+      "nb_caracteres": 16380,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325001805/f6k_032825.htm",
+      "nb_caracteres": 15378,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000008/a250131nisar-6k.htm",
+      "nb_caracteres": 1229,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2025-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000007/a250131-6k.htm",
+      "nb_caracteres": 1211,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2025-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "nb_caracteres": 858264,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 20
+    },
+    {
+      "type": "6-K",
+      "date": "2024-12-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324007096/f6k_123024.htm",
+      "nb_caracteres": 14338,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "nb_caracteres": 10347,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 7
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324005855/f6k_102924.htm",
+      "nb_caracteres": 24335,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000022/a241029-6k.htm",
+      "nb_caracteres": 1195,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465924100991/tm2423681d8_6k.htm",
+      "nb_caracteres": 2352,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-09-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324005228/f6k_091724.htm",
+      "nb_caracteres": 22725,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-08-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324004539/f6k_080724.htm",
+      "nb_caracteres": 16521,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000019/nvs-20240630.htm",
+      "nb_caracteres": 1301,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000017/a240423-6k.htm",
+      "nb_caracteres": 1191,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131nisar-6k.htm",
+      "nb_caracteres": 1214,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-6k.htm",
+      "nb_caracteres": 1195,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "nb_caracteres": 967972,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 13
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324000110/f6k_010824.htm",
+      "nb_caracteres": 18700,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     }
   ],
   "candidats": [
     {
-      "id": "c1",
+      "id": "d6-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
+      "score": 9.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "tableau avec année +0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 33069
+    },
+    {
+      "id": "d3-c1",
+      "rang": 2,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "marge",
       "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
@@ -117,10 +551,11 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 39180
+      "duree_ms": 32399
     },
     {
-      "id": "c2",
+      "id": "d3-c2",
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "croissance",
       "extrait": "35+ potentially submission-enabling readouts through 2031 and 30+ potential high-value pipeline assets, including 10 in late-stage development with multi-billion-dollar peak sales guidance, expected to support sustained mid-single-digit growth long term",
@@ -182,10 +617,11 @@
         "devise": null,
         "annee_cible": 2031
       },
-      "duree_ms": 41125
+      "duree_ms": 33351
     },
     {
-      "id": "c3",
+      "id": "d3-c3",
+      "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "cagr",
       "extrait": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029.",
@@ -247,10 +683,11 @@
         "devise": null,
         "annee_cible": 2031
       },
-      "duree_ms": 45593
+      "duree_ms": 37214
     },
     {
-      "id": "c4",
+      "id": "d3-c4",
+      "rang": 5,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "chiffre_affaires",
       "extrait": "“The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031.",
@@ -269,13 +706,127 @@
         "annee_cible": 2031,
         "horizon": null
       },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "“As a pure-play innovative medicines company, Novartis has a strong track record of sales growth and core margin expansion, and in 2026 we expect to grow through the largest loss-of-exclusivity impact in our history,” said Vas Narasimhan, CEO of Novartis. “The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031. Alongside our late-stage programs advancing through Phase III, our full Phase I and II pipeline gives us further confidence that we can sustain mid-single-digit growth over the longer term.”",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40213
+    },
+    {
+      "id": "d17-c1",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "metrique": "cagr",
+      "extrait": "Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029
+      },
+      "duree_ms": 31123
+    },
+    {
+      "id": "d17-c2",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "metrique": "cagr",
+      "extrait": "Basel, November 20, 2025 – Novartis today rolled forward its mid-term guidance to 2025-2030 with a sales CAGR of +5-6% cc.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
       "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "“As a pure-play innovative medicines company, Novartis has a strong track record of sales growth and core margin expansion, and in 2026 we expect to grow through the largest loss-of-exclusivity impact in our history,” said Vas Narasimhan, CEO of Novartis. “The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031. Alongside our late-stage programs advancing through Phase III, our full Phase I and II pipeline gives us further confidence that we can sustain mid-single-digit growth over the longer term.”",
+          "contexte_envoye": "Basel, November 20, 2025 – Novartis today rolled forward its mid-term guidance to 2025-2030 with a sales CAGR of +5-6% cc. The updated outlook will be featured at its Meet Novartis Management event in London today and reflects continued strong momentum from in-market growth drivers and upcoming launches, most with issued US patent protection throughout the 2030s.",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -297,19 +848,303 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "chiffre_affaires",
+        "metrique": "cagr",
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 36685
+    },
+    {
+      "id": "d20-c1",
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm",
+      "metrique": "cagr",
+      "extrait": "Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
         "valeur_min": 5,
         "valeur_max": 5,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2031,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "&middot; Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029
+      },
+      "duree_ms": 33596
+    },
+    {
+      "id": "d20-c3",
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm",
+      "metrique": "croissance",
+      "extrait": "Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "&middot; Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 49664
+      "duree_ms": 33659
     },
     {
-      "id": "c5",
+      "id": "d33-c1",
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "metrique": "cagr",
+      "extrait": "Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028
+      },
+      "duree_ms": 33072
+    },
+    {
+      "id": "d33-c2",
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "30+ high-value medicines in the pipeline expected to support continued mid-single digit sales growth beyond 2029",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "30+ high-value medicines in the pipeline expected to support continued mid-single digit sales growth beyond 2029",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 29207
+    },
+    {
+      "id": "d33-c3",
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Previous guidance for +5% sales CAGR 2023-2028 was upgraded to +6%, driven by strong momentum of in-market growth drivers and upcoming launches, most of which have expected US exclusivity in the 2030’s or beyond.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Basel, November 21, 2024 – Today Novartis announced an upgrade to its mid-term guidance, in advance of its Meet Novartis Management event for investors and analysts in London. Previous guidance for +5% sales CAGR 2023-2028 was upgraded to +6%, driven by strong momentum of in-market growth drivers and upcoming launches, most of which have expected US exclusivity in the 2030’s or beyond.",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 37075
+    },
+    {
+      "id": "d3-c5",
+      "rang": 15,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Together, these are expected to support sustained mid-single-digit sales growth over the long term.",
@@ -346,10 +1181,1148 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 41250
+      "duree_ms": 34559
     },
     {
-      "id": "c6",
+      "id": "d33-c4",
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "metrique": "marge",
+      "extrait": "The company remains on track to deliver core operating income margin 1 of 40%+ by 2027, benefiting from continued strong sales growth and productivity improvements.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Rolling forward its mid-term guidance with strong 2024 performance as the base year, Novartis now expects to grow sales at +5% CAGR 2024-2029. The company remains on track to deliver core operating income margin 1 of 40%+ by 2027, benefiting from continued strong sales growth and productivity improvements.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 36259
+    },
+    {
+      "id": "d31-c1",
+      "rang": 18,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 target in cc, largely driven by Cosentyx and Entresto. •Recent launches: Leqvio, Scemblix, Lutathera, Fabhaltaand Pluvictoachievedcombined sales in line with 2024 target in cc.•US sales grew strongly 18%, mainly driven by Entresto, Cosentyx, Kesimpta, Kisqali, Pluvictoand Leqvio, partly offset by the Xiidra® divestment and the impact of generic competition on Gilenya.• Achieved 110% of target sales calls across our top 8 markets.Significantly aboveDeliver pipeline and drive R&D productivity (10%)•7 (vs. target of 6) key approvals secured: iptacopan (Fabhalta) for PNH approved in EU, China and Japan, and for IgAN approved in the US, Kisqali for early breast cancer approved in the US and EU, as well as Scemblix 1L in the US.•15 (vs. target of 10) regulatory filings submitted, including AtrasentanIgAN in US and China, Scemblix 1L in the US, China and Japan, Iptacopan C3G in US, EU, China and Japan, IgAN in China, PluvictomCRPC, pre-taxane in US and PluvictomCRPC, post-taxane in China. Remibrutinib CSU submission was delayed to early 2025.•8 (vs. target of 6) new compounds transitioned into late-stage clinical development.•24 complementary BD&L/M&A deals signed, including the acquisitions of MorphoSys, Mariana Oncology, Kate Therapeutics, Calypso and IFM Due; deals with PTC Therapeutics, Arvinas, PeptiDream, DrenBio, Lindy Biosciences, Baiyu, Monte Rosa Tx, Ratio Therapeutics; and a partnership with Versant to create Borealis. The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was launched in Turkey and Spain, and towards deployment in Germany, Netherlands, UK and the US.•Workday, our Human Capital Management program was successfully launched on schedule in April.•AI tools and technologies were used to generate: 3 (vs. 2 target) molecular leads, which progressed to in vivo studies, 1 (vs. 1 target) new target for Parkinson’s disease, and 10 (vs. 10 target) trial design improvements.MetStrengthen foundations (ESG / Human Capital) (10%)•Maintained strong reputation across key external ESG indices: #1 in the 2024 Access to Medicine Index, CDP’s Climate Change and Water Security “A Lists” (only company in our peer group to achieve that score), AA ratings with MSCI.•Across our portfolio, our medicines reached 296 million patients in approximately 120 countries. We continued to implement a global access strategy for 100% of new medicines launched.•Collaboration with The Max Foundation provided access to >100,000 patients across over 70 LMICs to key Novartis medicines such as Glivec, Tasigna, Scemblix, Kisqali and Femara.•Scope 1, Scope 2 and Scope 3 emissions reduced by 15% from a 2022 base year, keeping us on track for our 2040 net zero target. Water consumption and waste reduced by 9% and 17% from the prior year, respectively.AboveTotal100Overall assessment and payout for CEOAbove",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027
+      },
+      "duree_ms": 86747
+    },
+    {
+      "id": "d31-c2",
+      "rang": 19,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 38.7,
+        "valeur_max": 38.7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 target in cc, largely driven by Cosentyx and Entresto. •Recent launches: Leqvio, Scemblix, Lutathera, Fabhaltaand Pluvictoachievedcombined sales in line with 2024 target in cc.•US sales grew strongly 18%, mainly driven by Entresto, Cosentyx, Kesimpta, Kisqali, Pluvictoand Leqvio, partly offset by the Xiidra® divestment and the impact of generic competition on Gilenya.• Achieved 110% of target sales calls across our top 8 markets.Significantly aboveDeliver pipeline and drive R&D productivity (10%)•7 (vs. target of 6) key approvals secured: iptacopan (Fabhalta) for PNH approved in EU, China and Japan, and for IgAN approved in the US, Kisqali for early breast cancer approved in the US and EU, as well as Scemblix 1L in the US.•15 (vs. target of 10) regulatory filings submitted, including AtrasentanIgAN in US and China, Scemblix 1L in the US, China and Japan, Iptacopan C3G in US, EU, China and Japan, IgAN in China, PluvictomCRPC, pre-taxane in US and PluvictomCRPC, post-taxane in China. Remibrutinib CSU submission was delayed to early 2025.•8 (vs. target of 6) new compounds transitioned into late-stage clinical development.•24 complementary BD&L/M&A deals signed, including the acquisitions of MorphoSys, Mariana Oncology, Kate Therapeutics, Calypso and IFM Due; deals with PTC Therapeutics, Arvinas, PeptiDream, DrenBio, Lindy Biosciences, Baiyu, Monte Rosa Tx, Ratio Therapeutics; and a partnership with Versant to create Borealis. The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was launched in Turkey and Spain, and towards deployment in Germany, Netherlands, UK and the US.•Workday, our Human Capital Management program was successfully launched on schedule in April.•AI tools and technologies were used to generate: 3 (vs. 2 target) molecular leads, which progressed to in vivo studies, 1 (vs. 1 target) new target for Parkinson’s disease, and 10 (vs. 10 target) trial design improvements.MetStrengthen foundations (ESG / Human Capital) (10%)•Maintained strong reputation across key external ESG indices: #1 in the 2024 Access to Medicine Index, CDP’s Climate Change and Water Security “A Lists” (only company in our peer group to achieve that score), AA ratings with MSCI.•Across our portfolio, our medicines reached 296 million patients in approximately 120 countries. We continued to implement a global access strategy for 100% of new medicines launched.•Collaboration with The Max Foundation provided access to >100,000 patients across over 70 LMICs to key Novartis medicines such as Glivec, Tasigna, Scemblix, Kisqali and Femara.•Scope 1, Scope 2 and Scope 3 emissions reduced by 15% from a 2022 base year, keeping us on track for our 2040 net zero target. Water consumption and waste reduced by 9% and 17% from the prior year, respectively.AboveTotal100Overall assessment and payout for CEOAbove",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 38.7,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 38.7,
+        "valeur_max": 38.7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027
+      },
+      "duree_ms": 87306
+    },
+    {
+      "id": "d31-c3",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "TargetMeasureWeight (%) / PerformanceachievementStrategic objectives40 AboveMaintain growth momentum and ensure successful launches (10%)•Sales performance for growth drivers was 106% of the 2024 target in cc, largely driven by Cosentyx and Entresto. •Recent launches: Leqvio, Scemblix, Lutathera, Fabhaltaand Pluvictoachievedcombined sales in line with 2024 target in cc.•US sales grew strongly 18%, mainly driven by Entresto, Cosentyx, Kesimpta, Kisqali, Pluvictoand Leqvio, partly offset by the Xiidra® divestment and the impact of generic competition on Gilenya.• Achieved 110% of target sales calls across our top 8 markets.Significantly aboveDeliver pipeline and drive R&D productivity (10%)•7 (vs. target of 6) key approvals secured: iptacopan (Fabhalta) for PNH approved in EU, China and Japan, and for IgAN approved in the US, Kisqali for early breast cancer approved in the US and EU, as well as Scemblix 1L in the US.•15 (vs. target of 10) regulatory filings submitted, including AtrasentanIgAN in US and China, Scemblix 1L in the US, China and Japan, Iptacopan C3G in US, EU, China and Japan, IgAN in China, PluvictomCRPC, pre-taxane in US and PluvictomCRPC, post-taxane in China. Remibrutinib CSU submission was delayed to early 2025.•8 (vs. target of 6) new compounds transitioned into late-stage clinical development.•24 complementary BD&L/M&A deals signed, including the acquisitions of MorphoSys, Mariana Oncology, Kate Therapeutics, Calypso and IFM Due; deals with PTC Therapeutics, Arvinas, PeptiDream, DrenBio, Lindy Biosciences, Baiyu, Monte Rosa Tx, Ratio Therapeutics; and a partnership with Versant to create Borealis. The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was launched in Turkey and Spain, and towards deployment in Germany, Netherlands, UK and the US.•Workday, our Human Capital Management program was successfully launched on schedule in April.•AI tools and technologies were used to generate: 3 (vs. 2 target) molecular leads, which progressed to in vivo studies, 1 (vs. 1 target) new target for Parkinson’s disease, and 10 (vs. 10 target) trial design improvements.MetStrengthen foundations (ESG / Human Capital) (10%)•Maintained strong reputation across key external ESG indices: #1 in the 2024 Access to Medicine Index, CDP’s Climate Change and Water Security “A Lists” (only company in our peer group to achieve that score), AA ratings with MSCI.•Across our portfolio, our medicines reached 296 million patients in approximately 120 countries. We continued to implement a global access strategy for 100% of new medicines launched.•Collaboration with The Max Foundation provided access to >100,000 patients across over 70 LMICs to key Novartis medicines such as Glivec, Tasigna, Scemblix, Kisqali and Femara.•Scope 1, Scope 2 and Scope 3 emissions reduced by 15% from a 2022 base year, keeping us on track for our 2040 net zero target. Water consumption and waste reduced by 9% and 17% from the prior year, respectively.AboveTotal100Overall assessment and payout for CEOAbove",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 87937
+    },
+    {
+      "id": "d15-c4",
+      "rang": 21,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 150,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 36823
+    },
+    {
+      "id": "d15-c5",
+      "rang": 22,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 100,
+        "valeur_max": 100,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 36813
+    },
+    {
+      "id": "d15-c6",
+      "rang": 23,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 37073
+    },
+    {
+      "id": "d15-c7",
+      "rang": 24,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 36121
+    },
+    {
+      "id": "d15-c8",
+      "rang": 25,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 180,
+        "valeur_max": 180,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 36912
+    },
+    {
+      "id": "d15-c9",
+      "rang": 26,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 188,
+        "valeur_max": 188,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 39956
+    },
+    {
+      "id": "d15-c10",
+      "rang": 27,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "cagr",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 39954
+    },
+    {
+      "id": "d15-c11",
+      "rang": 28,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "cagr",
+      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 150,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 150,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 38630
+    },
+    {
+      "id": "d31-c9",
+      "rang": 33,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 160,
+        "valeur_max": 160,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40096
+    },
+    {
+      "id": "d31-c10",
+      "rang": 34,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 158,
+        "valeur_max": 158,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40261
+    },
+    {
+      "id": "d31-c12",
+      "rang": 36,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 102,
+        "valeur_max": 102,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 102,
+        "valeur_max": 102,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2024,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 40025
+    },
+    {
+      "id": "d31-c13",
+      "rang": 37,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 130,
+        "valeur_max": 130,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 130,
+        "valeur_max": 130,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2024,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 40185
+    },
+    {
+      "id": "d43-c5",
+      "rang": 42,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 185,
+        "valeur_max": 185,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40418
+    },
+    {
+      "id": "d43-c6",
+      "rang": 43,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 122,
+        "valeur_max": 122,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40591
+    },
+    {
+      "id": "d43-c8",
+      "rang": 45,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "cagr",
+      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 158,
+        "valeur_max": 158,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 158,
+        "valeur_max": 158,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2021,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 40095
+    },
+    {
+      "id": "d43-c9",
+      "rang": 46,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "cagr",
+      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 108,
+        "valeur_max": 108,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 108,
+        "valeur_max": 108,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2021,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 40399
+    },
+    {
+      "id": "d43-c10",
+      "rang": 47,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "cagr",
+      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 120,
+        "valeur_max": 120,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 120,
+        "valeur_max": 120,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2023,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 40327
+    },
+    {
+      "id": "d3-c6",
+      "rang": 48,
       "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
       "metrique": "cagr",
       "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
@@ -404,57 +2377,35 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 43409
+      "duree_ms": 34130
     },
     {
-      "id": "c7",
-      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
-      "score": 5,
+      "id": "d17-c4",
+      "rang": 49,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "metrique": "cagr",
+      "extrait": "Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1",
+      "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
+        "année cible = année du document +1",
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 3,
-        "valeur_max": 10,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
         "horizon": null
       },
       "decision": "corrige",
       "raison": null,
-      "etape_max": 1,
+      "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029\n\nPeak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
+          "contexte_envoye": "Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1",
           "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
@@ -468,7 +2419,7 @@
             "raison": null,
             "manquants": []
           },
-          "nb_avant": 1,
+          "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
           "notes": false
@@ -476,33 +2427,289 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 3,
-        "valeur_max": 10,
-        "unite": "Md",
-        "devise": "USD",
+        "metrique": "cagr",
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
         "annee_cible": 2029,
         "horizon": null
       },
       "avant": {
-        "valeur_min": 3,
-        "valeur_max": 10,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025
       },
-      "duree_ms": 88094
+      "duree_ms": 33924
     },
     {
-      "id": "c8",
-      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
-      "score": 5,
+      "id": "d17-c5",
+      "rang": 50,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "metrique": "marge",
+      "extrait": "Novartis delivered a core operating income margin 1 of 41.2% in the first nine months of 2025 – two years ahead of plan – and expects to return to 40%+ margins by 2029, after absorbing 1-2 percentage points of dilution from the planned acquisition of Avidity Biosciences, which is expected to close in the first half of 2026, subject to completion of the separation of SpinCo from Avidity and other…",
+      "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
+        "année cible = année du document +1",
         "vocabulaire d’objectif +2"
       ],
+      "valeurs": {
+        "valeur_min": 41.2,
+        "valeur_max": 41.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Novartis delivered a core operating income margin 1 of 41.2% in the first nine months of 2025 – two years ahead of plan – and expects to return to 40%+ margins by 2029, after absorbing 1-2 percentage points of dilution from the planned acquisition of Avidity Biosciences, which is expected to close in the first half of 2026, subject to completion of the separation of SpinCo from Avidity and other customary closing conditions.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 41.2,
+        "valeur_max": 41.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 41.2,
+        "valeur_max": 41.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025
+      },
+      "duree_ms": 36032
+    }
+  ],
+  "ecartes": [
+    {
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm",
+      "metrique": "marge",
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 29,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 150,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 30,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 100,
+        "valeur_max": 100,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 31,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 32,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 35,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 38,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 150,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 39,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 100,
+        "valeur_max": 100,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 40,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 41,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 44,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 102,
+        "valeur_max": 102,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "Long-Term"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 54,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "chiffre_affaires",
       "valeurs": {
         "valeur_min": 8,
         "valeur_max": 8,
@@ -511,136 +2718,362 @@
         "annee_cible": null,
         "horizon": null
       },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 2,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "Leqvio raised from USD 4 billion to USD 5 billion\n\nThis follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 2,
-          "contexte_envoye": "Leqvio raised from USD 4 billion to USD 5 billion\n\nThis follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.\n\nNovartis now has nine de-risked, in-market assets with peak sales potential of USD 3-10 billion: Kisqali, Rhapsido, Cosentyx, Kesimpta, Pluvicto, Scemblix, Leqvio, the Zolgensma Group (Zolgensma and Itvisma) and Fabhalta.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 1,
-          "nb_apres": 1,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "duree_ms": 122560
+      "score": 5,
+      "motif": "écarté au pré-tri"
     },
     {
-      "id": "c1",
-      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
-      "score": 9.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "tableau avec année +0.5"
-      ],
+      "rang": 55,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "marge",
       "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 6,
+        "valeur_min": 10,
+        "valeur_max": 10,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2030,
+        "annee_cible": 2027,
         "horizon": null
       },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 5,
-        "valeur_max": 6,
+      "score": 7.5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 56,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "marge",
+      "valeurs": {
+        "valeur_min": 40.1,
+        "valeur_max": 40.1,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2030,
+        "annee_cible": 2027,
         "horizon": null
       },
-      "avant": null,
-      "duree_ms": 42326
+      "score": 7.5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 57,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "marge",
+      "valeurs": {
+        "valeur_min": 0.3,
+        "valeur_max": 0.3,
+        "unite": "Md",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 7.5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 58,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 7.5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 59,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 400,
+        "valeur_max": 400,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 60,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 190,
+        "valeur_max": 270,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 61,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 62,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 63,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "fcf",
+      "valeurs": {
+        "valeur_min": 30,
+        "valeur_max": 30,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 64,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "fcf",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 150,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 65,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 66,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 140,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 67,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 68,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 69,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 70,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 2.2,
+        "valeur_max": 2.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 71,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 4.2,
+        "valeur_max": 4.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 72,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 7.2,
+        "valeur_max": 7.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 73,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 9,
+        "valeur_max": 9,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 74,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 325,
+        "valeur_max": 325,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
+    },
+    {
+      "rang": 75,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "cagr",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 76,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 325,
+        "valeur_max": 325,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 77,
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 180,
+        "valeur_max": 260,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "écarté au pré-tri"
     }
   ],
-  "notes": [],
-  "duree_ms": 515759
+  "stats": {
+    "documents_lus": 44,
+    "candidats_trouves": 77,
+    "candidats_envoyes": 40
+  },
+  "notes": [
+    "Budget de temps du juge atteint : 3 candidat(s) non jugé(s) (rangs 51 et suivants)."
+  ],
+  "duree_ms": 1528928
 }

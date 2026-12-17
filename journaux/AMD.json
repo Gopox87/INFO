@@ -1,67 +1,492 @@
 {
   "symbole": "AMD",
-  "demarre_le": "2026-12-17T07:28:43.880Z",
+  "demarre_le": "2026-12-17T08:49:34.749Z",
   "documents": [
     {
       "type": "8-K",
       "date": "2026-12-08",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
       "nb_caracteres": 3985,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-11-20",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
       "nb_caracteres": 5348,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-11-03",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
       "nb_caracteres": 4401,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-09-28",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
       "nb_caracteres": 3749,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-08-19",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000163/amd-20260817.htm",
       "nb_caracteres": 5029,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-08-17",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm",
       "nb_caracteres": 15067,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amd-20260804.htm",
       "nb_caracteres": 4392,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
       "date": "2026-07-01",
       "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
       "nb_caracteres": 8464,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 7
+    },
+    {
+      "type": "8-K",
+      "date": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526226746/d118163d8k.htm",
+      "nb_caracteres": 13802,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/amd-20260505.htm",
+      "nb_caracteres": 4376,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm",
+      "nb_caracteres": 7003,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm",
+      "nb_caracteres": 9773,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 1
+    },
+    {
+      "type": "10-K",
+      "date": "2026-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+      "nb_caracteres": 397221,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-02-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/amd-20260203.htm",
+      "nb_caracteres": 4496,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2026-01-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000002/amd-20260116.htm",
+      "nb_caracteres": 4259,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000182/amd-20251212.htm",
+      "nb_caracteres": 4810,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/amd-20251104.htm",
+      "nb_caracteres": 4401,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525250803/d917887d8k.htm",
+      "nb_caracteres": 5516,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm",
+      "nb_caracteres": 6669,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-08-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000147/amd-20250822.htm",
+      "nb_caracteres": 3935,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/amd-20250805.htm",
+      "nb_caracteres": 4334,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "nb_caracteres": 8997,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 6
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525122121/d831221d8k.htm",
+      "nb_caracteres": 14194,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000064/amd-20250514.htm",
+      "nb_caracteres": 6618,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/amd-20250506.htm",
+      "nb_caracteres": 4318,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm",
+      "nb_caracteres": 5448,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962d8k.htm",
+      "nb_caracteres": 14988,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525061366/d914634d8k.htm",
+      "nb_caracteres": 10422,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-03-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525052173/d925853d8k.htm",
+      "nb_caracteres": 7587,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000026/amd-20250218.htm",
+      "nb_caracteres": 3510,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2025-02-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+      "nb_caracteres": 379657,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2025-02-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/amd-20250204.htm",
+      "nb_caracteres": 4444,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000172/amd-20241113.htm",
+      "nb_caracteres": 5303,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/amd-20241029.htm",
+      "nb_caracteres": 4332,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312524202457/d808469d8k.htm",
+      "nb_caracteres": 14528,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/amd-20240730.htm",
+      "nb_caracteres": 5640,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000115/amd-20240720.htm",
+      "nb_caracteres": 3131,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "nb_caracteres": 8384,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 6
+    },
+    {
+      "type": "8-K",
+      "date": "2024-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000076/amd-20240508.htm",
+      "nb_caracteres": 4903,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/amd-20240430.htm",
+      "nb_caracteres": 5599,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-02-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000162828024005593/amd-20240213.htm",
+      "nb_caracteres": 5198,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "10-K",
+      "date": "2024-01-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+      "nb_caracteres": 399219,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "8-K",
+      "date": "2024-01-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/amd-20240130.htm",
+      "nb_caracteres": 5446,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525250803/d917887dex991.htm",
+      "nb_caracteres": 5367,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-10-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189dex991.htm",
+      "nb_caracteres": 10842,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-05-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525122121/d831221dex991.htm",
+      "nb_caracteres": 8556,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2025-03-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962dex991.htm",
+      "nb_caracteres": 7055,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "EX-99",
+      "date": "2024-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312524202457/d808469dex991.htm",
+      "nb_caracteres": 10634,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
     }
   ],
   "candidats": [
     {
-      "id": "c1",
+      "id": "d8-c1",
+      "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
       "metrique": "bpa",
       "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
@@ -100,10 +525,11 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 40875
+      "duree_ms": 33627
     },
     {
-      "id": "c2",
+      "id": "d8-c2",
+      "rang": 2,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
       "metrique": "bpa",
       "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
@@ -142,10 +568,11 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 41356
+      "duree_ms": 34203
     },
     {
-      "id": "c3",
+      "id": "d8-c3",
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
       "metrique": "bpa",
       "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
@@ -184,17 +611,21 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 41538
+      "duree_ms": 34120
     },
     {
-      "id": "c4",
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "id": "d22-c1",
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
-      "score": 6,
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
+      "score": 8.5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3"
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
       ],
       "valeurs": {
         "valeur_min": 0,
@@ -210,7 +641,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
           "verdict": "rejete",
           "raison": "chiffre_historique",
           "erreur": null,
@@ -223,13 +654,266 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 43563
+      "duree_ms": 33580
     },
     {
-      "id": "c5",
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "id": "d22-c2",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 34155
+    },
+    {
+      "id": "d22-c3",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 34291
+    },
+    {
+      "id": "d38-c4",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 33325
+    },
+    {
+      "id": "d38-c5",
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 33988
+    },
+    {
+      "id": "d38-c6",
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire historique -2"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 33970
+    },
+    {
+      "id": "d38-c1",
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS.",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3"
+      ],
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2025 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 37201
+    },
+    {
+      "id": "d38-c2",
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS.",
       "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -240,29 +924,25 @@
         "valeur_max": 25,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2027,
+        "annee_cible": 2025,
         "horizon": null
       },
-      "decision": "corrige",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "autre_metrique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
-          "verdict": "corrige",
-          "raison": "aucune",
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2025 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
           "erreur": null,
           "verification": {
             "ok": true,
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -270,29 +950,16 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "bpa",
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027
-      },
-      "duree_ms": 46245
+      "apres": null,
+      "avant": null,
+      "duree_ms": 37720
     },
     {
-      "id": "c6",
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "id": "d38-c3",
+      "rang": 18,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS.",
       "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -303,7 +970,7 @@
         "valeur_max": 50,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2027,
+        "annee_cible": 2025,
         "horizon": null
       },
       "decision": "rejete",
@@ -312,7 +979,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2025 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
           "verdict": "rejete",
           "raison": "chiffre_historique",
           "erreur": null,
@@ -325,10 +992,11 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 44022
+      "duree_ms": 36933
     },
     {
-      "id": "c7",
+      "id": "d8-c7",
+      "rang": 19,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Name and Title | Target Value // Darren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
@@ -364,9 +1032,176 @@
       "ailleurs": [],
       "apres": null,
       "avant": null,
-      "duree_ms": 36581
+      "duree_ms": 30682
+    },
+    {
+      "id": "d12-c1",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm",
+      "metrique": "cagr",
+      "extrait": "In determining the stock price hurdles, the Committee considered the Company’s all-time stock price high as of the Grant Date of $267.08, as well as the most recent five-year stock price CAGRs of both the S&P 500 and its current Information Technology constituents, and set the target hurdle price well above the 50 th percentile of the most recent five-year CAGR observed for both groups.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 267.08,
+        "valeur_max": 267.08,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "In determining the stock price hurdles, the Committee considered the Company’s all-time stock price high as of the Grant Date of $267.08, as well as the most recent five-year stock price CAGRs of both the S&P 500 and its current Information Technology constituents, and set the target hurdle price well above the 50 th percentile of the most recent five-year CAGR observed for both groups.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2021"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "(1) The stock price hurdles shown as percentages will be calculated based on the price per share that would result if the price increased from the Baseline Price to the price necessary to achieve a five-year compound annual growth rate (“CAGR”) equal to such stated percentage. Final stock price hurdle for Tranche 1, Tranche 2 and Tranche 3 will be calculated on the Grant Date and rounded to the nearest $5.00.\n\nIn determining the stock price hurdles, the Committee considered the Company’s all-time stock price high as of the Grant Date of $267.08, as well as the most recent five-year stock price CAGRs of both the S&P 500 and its current Information Technology constituents, and set the target hurdle price well above the 50 th percentile of the most recent five-year CAGR observed for both groups.",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : cagr doit être en % (unité reçue : aucune)",
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 79545
     }
   ],
+  "ecartes": [
+    {
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "stats": {
+    "documents_lus": 48,
+    "candidats_trouves": 20,
+    "candidats_envoyes": 14
+  },
   "notes": [],
-  "duree_ms": 296938
+  "duree_ms": 541813
 }

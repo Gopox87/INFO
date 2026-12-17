@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "MSFT",
-  "genere_le": "2026-12-17T08:13:11Z",
+  "genere_le": "2026-12-17T09:49:48Z",
   "objectifs": [
     {
       "metrique": "chiffre_affaires",
@@ -20,93 +20,33 @@
     },
     {
       "metrique": "chiffre_affaires",
-      "valeur_min": 30,
-      "valeur_max": 30,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "10-K",
-        "date": "2026-07-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
-      },
-      "extrait": "We expect to recognize approximately 30 % of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next 12 months and the remainder thereafter."
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 89.85,
-      "valeur_max": 90.95,
+      "valeur_min": 19.95,
+      "valeur_max": 20.15,
       "unite": "Md",
       "devise": "USD",
-      "annee_cible": 2026,
+      "annee_cible": 2024,
       "statut": "confirme",
       "source": {
         "type": "EX-99",
-        "date": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm"
+        "date": "2024-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524204403/d846847dex991.htm"
       },
-      "extrait": "As provided on July 29, 2026 Foreign currency impact Decrease to total revenue growth by less than 1 point, with roughly 1 point in Productivity and Business Processes, less than 1 point in Intelligent Cloud, and no meaningful impact in More Personal Computing No meaningful impact to COGS or operating expense growth Total Company Revenue of $89.85 to $90.95 billion Productivity and Business Proce…"
+      "extrait": "As provided on July 30, 2024 Updated outlook Foreign currency impact Decrease to revenue growth at the total company and all individual segment levels of less than 1 point Decrease to COGS growth of less than 1 point and no meaningful impact to Opex growth No change Productivity and Business Processes Revenue of $20.3 to $20.6 billion Revenue of $27.75 to $28.05 billion Intelligent Cloud Revenue…"
     },
     {
       "metrique": "chiffre_affaires",
-      "valeur_min": 36.7,
-      "valeur_max": 37,
+      "valeur_min": 15.2,
+      "valeur_max": 15.3,
       "unite": "Md",
       "devise": "USD",
-      "annee_cible": 2026,
+      "annee_cible": 2024,
       "statut": "confirme",
       "source": {
         "type": "EX-99",
-        "date": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm"
+        "date": "2024-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312524204403/d846847dex991.htm"
       },
-      "extrait": "As provided on July 29, 2026 Foreign currency impact Decrease to total revenue growth by less than 1 point, with roughly 1 point in Productivity and Business Processes, less than 1 point in Intelligent Cloud, and no meaningful impact in More Personal Computing No meaningful impact to COGS or operating expense growth Total Company Revenue of $89.85 to $90.95 billion Productivity and Business Proce…"
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 40.95,
-      "valeur_max": 41.25,
-      "unite": "Md",
-      "devise": "USD",
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm"
-      },
-      "extrait": "As provided on July 29, 2026 Foreign currency impact Decrease to total revenue growth by less than 1 point, with roughly 1 point in Productivity and Business Processes, less than 1 point in Intelligent Cloud, and no meaningful impact in More Personal Computing No meaningful impact to COGS or operating expense growth Total Company Revenue of $89.85 to $90.95 billion Productivity and Business Proce…"
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 12.2,
-      "valeur_max": 12.7,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm"
-      },
-      "extrait": "As provided on July 29, 2026 Foreign currency impact Decrease to total revenue growth by less than 1 point, with roughly 1 point in Productivity and Business Processes, less than 1 point in Intelligent Cloud, and no meaningful impact in More Personal Computing No meaningful impact to COGS or operating expense growth Total Company Revenue of $89.85 to $90.95 billion Productivity and Business Proce…"
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 16.8,
-      "valeur_max": 16.9,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "EX-99",
-        "date": "2026-09-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm"
-      },
-      "extrait": "As provided on July 29, 2026 Foreign currency impact Decrease to total revenue growth by less than 1 point, with roughly 1 point in Productivity and Business Processes, less than 1 point in Intelligent Cloud, and no meaningful impact in More Personal Computing No meaningful impact to COGS or operating expense growth Total Company Revenue of $89.85 to $90.95 billion Productivity and Business Proce…"
+      "extrait": "As provided on July 30, 2024 Updated outlook Foreign currency impact Decrease to revenue growth at the total company and all individual segment levels of less than 1 point Decrease to COGS growth of less than 1 point and no meaningful impact to Opex growth No change Productivity and Business Processes Revenue of $20.3 to $20.6 billion Revenue of $27.75 to $28.05 billion Intelligent Cloud Revenue…"
     },
     {
       "metrique": "croissance",

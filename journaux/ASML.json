@@ -1,67 +1,340 @@
 {
   "symbole": "ASML",
-  "demarre_le": "2026-12-17T07:17:06.621Z",
+  "demarre_le": "2026-12-17T08:17:24.166Z",
   "documents": [
     {
       "type": "6-K",
       "date": "2026-10-14",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
       "nb_caracteres": 2173,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
       "date": "2026-07-15",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
       "nb_caracteres": 2285,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
       "date": "2026-04-23",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026026703/form6-kagmdisclosureofagmr.htm",
       "nb_caracteres": 1700,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-04-15",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
       "nb_caracteres": 2177,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
       "date": "2026-03-11",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/form6-kagm.htm",
       "nb_caracteres": 1837,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "20-F",
       "date": "2026-02-25",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
-      "nb_caracteres": 0,
-      "erreur": "document trop volumineux"
+      "nb_caracteres": 1374522,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
       "date": "2026-02-25",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/form6-kannualreportbasedon.htm",
       "nb_caracteres": 1317,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
       "date": "2026-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
       "nb_caracteres": 2173,
-      "erreur": null
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2025-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2867,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2025-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2937,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 2
+    },
+    {
+      "type": "6-K",
+      "date": "2025-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2823,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/form6-kannualreportbasedon.htm",
+      "nb_caracteres": 1305,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2025-03-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+      "nb_caracteres": 1486257,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 4
+    },
+    {
+      "type": "6-K",
+      "date": "2025-01-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2827,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/form6-kinvestordaypresenta.htm",
+      "nb_caracteres": 3053,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-11-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000024/form6-kinvestorday.htm",
+      "nb_caracteres": 2490,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000022/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2807,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 1
+    },
+    {
+      "type": "6-K",
+      "date": "2024-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000019/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2973,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-04-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2723,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/form6-kannualreportbasedon.htm",
+      "nb_caracteres": 1315,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "20-F",
+      "date": "2024-02-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm",
+      "nb_caracteres": 1233695,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
+    },
+    {
+      "type": "6-K",
+      "date": "2024-01-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/form6-kquarterlyfilings.htm",
+      "nb_caracteres": 2799,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "nb_candidats": 0
     }
   ],
   "candidats": [
     {
-      "id": "c1",
+      "id": "d6-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "metrique": "cagr",
+      "extrait": "of a 9% CAGR between 2025-2030, projected",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 9,
+        "valeur_max": 9,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "of a 9% CAGR between 2025-2030, projected",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 9,
+        "valeur_max": 9,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 32152
+    },
+    {
+      "id": "d13-c1",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "With the semiconductor industry projected to grow to $1 trillion in sales by 2030, ASML will need to",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 1,
+        "valeur_max": 1,
+        "unite": "T",
+        "devise": "USD",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "non_verifie",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "With the semiconductor industry projected to grow to $1 trillion in sales by 2030, ASML will need to",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=1000000000",
+              "valeur_max=1000000000"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 32046
+    },
+    {
+      "id": "d1-c1",
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026",
@@ -73,7 +346,7 @@
       ],
       "valeurs": {
         "valeur_min": 44,
-        "valeur_max": 44,
+        "valeur_max": 45,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
@@ -109,81 +382,18 @@
       "apres": {
         "metrique": "chiffre_affaires",
         "valeur_min": 44,
-        "valeur_max": 44,
+        "valeur_max": 45,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 46180
+      "duree_ms": 36819
     },
     {
-      "id": "c2",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026. Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 44,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
-      },
-      "duree_ms": 40704
-    },
-    {
-      "id": "c3",
+      "id": "d1-c2",
+      "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
       "metrique": "marge_brute",
       "extrait": "Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%\", press release dated October 14, 2026",
@@ -233,7 +443,7 @@
         "valeur_min": 56,
         "valeur_max": 56,
         "unite": "%",
-        "devise": "EUR",
+        "devise": null,
         "annee_cible": 2026,
         "horizon": null
       },
@@ -244,10 +454,11 @@
         "devise": null,
         "annee_cible": 2026
       },
-      "duree_ms": 44803
+      "duree_ms": 36103
     },
     {
-      "id": "c1",
+      "id": "d2-c1",
+      "rang": 5,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
       "metrique": "chiffre_affaires",
       "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
@@ -259,7 +470,7 @@
       ],
       "valeurs": {
         "valeur_min": 43,
-        "valeur_max": 43,
+        "valeur_max": 45,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
@@ -295,81 +506,19 @@
       "apres": {
         "metrique": "chiffre_affaires",
         "valeur_min": 43,
-        "valeur_max": 43,
+        "valeur_max": 45,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 46694
+      "duree_ms": 37281,
+      "remplace_par": "2026-10-14, d1-c1"
     },
     {
-      "id": "c2",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €9.3 billion total net sales and €2.9 billion net income in Q2 2026. ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 43,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 45,
-        "valeur_max": 45,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
-      },
-      "duree_ms": 40208
-    },
-    {
-      "id": "c3",
+      "id": "d2-c2",
+      "rang": 6,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
       "metrique": "marge_brute",
       "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
@@ -381,7 +530,7 @@
       ],
       "valeurs": {
         "valeur_min": 54,
-        "valeur_max": 54,
+        "valeur_max": 56,
         "unite": "%",
         "devise": null,
         "annee_cible": 2026,
@@ -417,81 +566,19 @@
       "apres": {
         "metrique": "marge_brute",
         "valeur_min": 54,
-        "valeur_max": 54,
+        "valeur_max": 56,
         "unite": "%",
         "devise": null,
         "annee_cible": 2026,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 45818
+      "duree_ms": 36532,
+      "remplace_par": "2026-10-14, d1-c2"
     },
     {
-      "id": "c4",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 56,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €9.3 billion total net sales and €2.9 billion net income in Q2 2026. ASML increases outlook, expects 2026 total net sales to be between €43 billion and €45 billion, with a gross margin between 54% and 56%\", press release dated July 15, 2026",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 54,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 56,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026
-      },
-      "duree_ms": 40632
-    },
-    {
-      "id": "c1",
+      "id": "d4-c1",
+      "rang": 7,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
       "metrique": "chiffre_affaires",
       "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
@@ -503,20 +590,20 @@
       ],
       "valeurs": {
         "valeur_min": 36,
-        "valeur_max": 36,
+        "valeur_max": 40,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "99.1 “ASML reports €8.8 billion total net sales and €2.8 billion net income in Q1 2026. ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -545,81 +632,13 @@
         "annee_cible": 2026,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 36,
-        "valeur_max": 36,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
-      },
-      "duree_ms": 45755
+      "avant": null,
+      "duree_ms": 37147,
+      "remplace_par": "2026-10-14, d1-c1"
     },
     {
-      "id": "c2",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": 40,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €8.8 billion total net sales and €2.8 billion net income in Q1 2026. ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 36,
-        "valeur_max": 40,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 40,
-        "valeur_max": 40,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
-      },
-      "duree_ms": 41255
-    },
-    {
-      "id": "c3",
+      "id": "d4-c2",
+      "rang": 8,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
       "metrique": "marge_brute",
       "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
@@ -631,7 +650,7 @@
       ],
       "valeurs": {
         "valeur_min": 51,
-        "valeur_max": 51,
+        "valeur_max": 53,
         "unite": "%",
         "devise": null,
         "annee_cible": 2026,
@@ -667,81 +686,19 @@
       "apres": {
         "metrique": "marge_brute",
         "valeur_min": 51,
-        "valeur_max": 51,
+        "valeur_max": 53,
         "unite": "%",
         "devise": null,
         "annee_cible": 2026,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 46370
+      "duree_ms": 36702,
+      "remplace_par": "2026-10-14, d1-c2"
     },
     {
-      "id": "c4",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 53,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €8.8 billion total net sales and €2.8 billion net income in Q1 2026. ASML now expects 2026 total net sales to be between €36 billion and €40 billion, with a gross margin between 51% and 53%\", press release dated April 15, 2026",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 51,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 53,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026
-      },
-      "duree_ms": 40903
-    },
-    {
-      "id": "c1",
+      "id": "d8-c1",
+      "rang": 9,
       "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
       "metrique": "chiffre_affaires",
       "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
@@ -753,20 +710,20 @@
       ],
       "valeurs": {
         "valeur_min": 34,
-        "valeur_max": 34,
+        "valeur_max": 39,
         "unite": "Md",
         "devise": "EUR",
         "annee_cible": 2026,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "99.1 “ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025. ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -795,20 +752,16 @@
         "annee_cible": 2026,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 34,
-        "valeur_max": 34,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
-      },
-      "duree_ms": 45065
+      "avant": null,
+      "duree_ms": 36630,
+      "remplace_par": "2026-10-14, d1-c1"
     },
     {
-      "id": "c2",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
+      "id": "d9-c1",
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/form6-kquarterlyfilings.htm",
+      "metrique": "croissance",
+      "extrait": "Full-year 2025 expected total net sales growth of around 15% with gross margin around 52%\", press release dated October 15, 2025",
       "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -816,11 +769,11 @@
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 39,
-        "valeur_max": 39,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
+        "valeur_min": 15,
+        "valeur_max": 15,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
         "horizon": null
       },
       "decision": "corrige",
@@ -829,7 +782,72 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025. ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
+          "contexte_envoye": "99.1 “ASML reports €7.5 billion total net sales and €2.1 billion net income in Q3 2025. Full-year 2025 expected total net sales growth of around 15% with gross margin around 52%\", press release dated October 15, 2025",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 15,
+        "valeur_max": 15,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 15,
+        "valeur_max": 15,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025
+      },
+      "duree_ms": 32377
+    },
+    {
+      "id": "d9-c2",
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/form6-kquarterlyfilings.htm",
+      "metrique": "marge_brute",
+      "extrait": "Full-year 2025 expected total net sales growth of around 15% with gross margin around 52%\", press release dated October 15, 2025",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible = année du document +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 52,
+        "valeur_max": 52,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "99.1 “ASML reports €7.5 billion total net sales and €2.1 billion net income in Q3 2025. Full-year 2025 expected total net sales growth of around 15% with gross margin around 52%\", press release dated October 15, 2025",
           "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
@@ -852,27 +870,28 @@
       "ailleurs": [],
       "apres": {
         "metrique": "marge_brute",
-        "valeur_min": 34,
-        "valeur_max": 39,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026,
+        "valeur_min": 52,
+        "valeur_max": 52,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
         "horizon": null
       },
       "avant": {
-        "valeur_min": 39,
-        "valeur_max": 39,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2026
+        "valeur_min": 52,
+        "valeur_max": 52,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025
       },
-      "duree_ms": 40623
+      "duree_ms": 32517
     },
     {
-      "id": "c3",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
+      "id": "d11-c1",
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/form6-kquarterlyfilings.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "2025 total net sales expected to be between €30 billion and €35 billion\", press release dated April 16, 2025",
       "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -880,11 +899,11 @@
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 51,
-        "valeur_max": 51,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
+        "valeur_min": 30,
+        "valeur_max": 35,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2025,
         "horizon": null
       },
       "decision": "valide",
@@ -893,7 +912,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025. ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
+          "contexte_envoye": "99.1 “ASML reports €7.7 billion total net sales and €2.4 billion net income in Q1 2025. 2025 total net sales expected to be between €30 billion and €35 billion\", press release dated April 16, 2025",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -915,22 +934,23 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 51,
-        "valeur_max": 51,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
+        "metrique": "chiffre_affaires",
+        "valeur_min": 30,
+        "valeur_max": 35,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2025,
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 42539
+      "duree_ms": 35782
     },
     {
-      "id": "c4",
-      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
-      "metrique": "marge_brute",
-      "extrait": "ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
+      "id": "d17-c1",
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000022/form6-kquarterlyfilings.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "ASML expects total net sales for 2024 of around €28 billion\", press release dated October 15, 2024",
       "score": 6,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -938,21 +958,21 @@
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 53,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
+        "valeur_min": 28,
+        "valeur_max": 28,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2024,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "99.1 “ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025. ASML expects 2026 total net sales to be between €34 billion and €39 billion, with a gross margin between 51% and 53%\", press release dated January 28, 2026",
-          "verdict": "corrige",
+          "contexte_envoye": "99.1 “ASML reports €7.5 billion total net sales and €2.1 billion net income in Q3 2024. ASML expects total net sales for 2024 of around €28 billion\", press release dated October 15, 2024",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -973,24 +993,392 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 51,
-        "valeur_max": 53,
-        "unite": "%",
+        "metrique": "chiffre_affaires",
+        "valeur_min": 28,
+        "valeur_max": 28,
+        "unite": "Md",
         "devise": "EUR",
-        "annee_cible": 2026,
+        "annee_cible": 2024,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 53,
-        "valeur_max": 53,
+      "avant": null,
+      "duree_ms": 36033
+    },
+    {
+      "id": "d6-c2",
+      "rang": 18,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "expect global semi sales to grow at 9% CAGR",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 9,
+        "valeur_max": 9,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2026
+        "annee_cible": null,
+        "horizon": null
       },
-      "duree_ms": 40926
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "expect global semi sales to grow at 9% CAGR",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 31311
+    },
+    {
+      "id": "d13-c2",
+      "rang": 19,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+      "metrique": "marge_brute",
+      "extrait": "expected gross margin is between 51% and",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 51,
+        "valeur_max": 51,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 3,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "expected gross margin is between 51% and",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2025"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "consistent with previous guidance . The\n\nexpected gross margin is between 51% and",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2025"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 2,
+          "contexte_envoye": "consistent with previous guidance . The\n\nexpected gross margin is between 51% and\n\n53%, which would be an increase compared",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2025"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 1,
+          "nb_apres": 1,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 3,
+          "contexte_envoye": "FINANCIALS\n\nLooking ahead to 2025, we anticipate total\n\nnet sales between €30 billion and €35 billion,\n\nconsistent with previous guidance . The\n\nexpected gross margin is between 51% and\n\n53%, which would be an increase compared",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 3,
+          "nb_apres": 1,
+          "titres": true,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge_brute",
+        "valeur_min": 51,
+        "valeur_max": 51,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 130244,
+      "remplace_par": "2025-10-15, d9-c2"
+    },
+    {
+      "id": "d13-c3",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+      "metrique": "cagr",
+      "extrait": "we expect an EUV litho spending CAGR of 10-20% and",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 10,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "we expect an EUV litho spending CAGR of 10-20% and",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2025"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "For the period from 2025 to 2030, for Advanced Logic,\n\nwe expect an EUV litho spending CAGR of 10-20% and",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 10,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 65327
+    },
+    {
+      "id": "d13-c4",
+      "rang": 21,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+      "metrique": "croissance",
+      "extrait": "€32 million because of the expected growth",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 32,
+        "valeur_max": 32,
+        "unite": "M",
+        "devise": "EUR",
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "€32 million because of the expected growth",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 31372
     }
   ],
-  "notes": [],
-  "duree_ms": 653333
+  "ecartes": [
+    {
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/form6-kquarterlyfilings.htm",
+      "metrique": "marge_brute",
+      "valeurs": {
+        "valeur_min": 51,
+        "valeur_max": 53,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/form6-kquarterlyfilings.htm",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 15,
+        "valeur_max": 15,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/form6-kquarterlyfilings.htm",
+      "metrique": "marge_brute",
+      "valeurs": {
+        "valeur_min": 52,
+        "valeur_max": 52,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/form6-kquarterlyfilings.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 30,
+        "valeur_max": 35,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2025,
+        "horizon": null
+      },
+      "score": 6,
+      "motif": "doublon d’un candidat mieux classé"
+    }
+  ],
+  "stats": {
+    "documents_lus": 22,
+    "candidats_trouves": 21,
+    "candidats_envoyes": 17
+  },
+  "notes": [
+    "6 objectif(s) remplacé(s) par une version plus récente."
+  ],
+  "duree_ms": 726602
 }
