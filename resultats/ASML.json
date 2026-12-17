@@ -1,38 +1,8 @@
 {
   "version": 1,
   "symbole": "ASML",
-  "genere_le": "2026-12-17T10:21:05Z",
+  "genere_le": "2026-12-17T12:37:32Z",
   "objectifs": [
-    {
-      "metrique": "croissance",
-      "valeur_min": 9,
-      "valeur_max": 9,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2026-02-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm"
-      },
-      "extrait": "Market outlook At our 2024 Investor Day, we communicated an expected semiconductor market growth of a 9% CAGR between 2025-2030, projected to surpass $1 trillion by 2030."
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 9,
-      "valeur_max": 9,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2026-02-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm"
-      },
-      "extrait": "Market outlook At our 2024 Investor Day, we communicated an expected semiconductor market growth of a 9% CAGR between 2025-2030, projected to surpass $1 trillion by 2030."
-    },
     {
       "metrique": "chiffre_affaires",
       "valeur_min": 44,
@@ -50,108 +20,18 @@
     },
     {
       "metrique": "cagr",
-      "valeur_min": 10,
-      "valeur_max": 20,
+      "valeur_min": 9,
+      "valeur_max": 9,
       "unite": "%",
       "devise": null,
       "annee_cible": 2030,
       "statut": "confirme",
       "source": {
         "type": "autre",
-        "date": "2026-02-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm"
+        "date": "2025-03-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm"
       },
-      "extrait": "For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%."
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 15,
-      "valeur_max": 25,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2026-02-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm"
-      },
-      "extrait": "For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%."
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 5,
-      "valeur_max": 5,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm"
-      },
-      "extrait": "Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($bn) Wired & wireless Infrastructure ($bn) Automotive ($bn) Personal Computing ($bn) Servers, Datacenters & Storage ($bn) Industrial Electronics ($bn) Consumer Electronics ($bn) Total Semiconductor ($b…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 4,
-      "valeur_max": 4,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm"
-      },
-      "extrait": "Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($bn) Wired & wireless Infrastructure ($bn) Automotive ($bn) Personal Computing ($bn) Servers, Datacenters & Storage ($bn) Industrial Electronics ($bn) Consumer Electronics ($bn) Total Semiconductor ($b…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 6,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm"
-      },
-      "extrait": "Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($bn) Wired & wireless Infrastructure ($bn) Automotive ($bn) Personal Computing ($bn) Servers, Datacenters & Storage ($bn) Industrial Electronics ($bn) Consumer Electronics ($bn) Total Semiconductor ($b…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 3,
-      "valeur_max": 3,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm"
-      },
-      "extrait": "Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($bn) Wired & wireless Infrastructure ($bn) Automotive ($bn) Personal Computing ($bn) Servers, Datacenters & Storage ($bn) Industrial Electronics ($bn) Consumer Electronics ($bn) Total Semiconductor ($b…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 7,
-      "valeur_max": 7,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit993.htm"
-      },
-      "extrait": "Public Semi sales expected to grow at 9% CAGR (2025-2030) & surpass $1tn by 2030 Sharp increase in growth for Servers, Datacenters & Storage offsets most of moderation elsewhere Page 13 Smartphone ($bn) Wired & wireless Infrastructure ($bn) Automotive ($bn) Personal Computing ($bn) Servers, Datacenters & Storage ($bn) Industrial Electronics ($bn) Consumer Electronics ($bn) Total Semiconductor ($b…"
+      "extrait": "We expect that the microchip market will continue to grow in line with a 9% CAGR from 2025 to 2030 and surpass $1 trillion by 2030."
     },
     {
       "metrique": "marge_brute",
@@ -167,36 +47,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm"
       },
       "extrait": "Investments create value We expect substantial growth opportunities in this decade Based on different market and technology scenarios, we see an opportunity to achieve the following by 2030: • Annual revenue between approximately €44 billion and €60 billion with gross margin between approximately 56% and 60% Market and technology opportunity Expected growth in semiconductor end markets and increa…"
-    },
-    {
-      "metrique": "marge_brute",
-      "valeur_min": 52,
-      "valeur_max": 58,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit997.htm"
-      },
-      "extrait": "This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margi…"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 5,
-      "valeur_max": 8,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2024-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000026/exhibit998.htm"
-      },
-      "extrait": "As a result, we expect global semi sales to grow at 9% CAGR (2025-2030) & surpass $1T by 2030. • This translates into an overall wafer demand growth of 780K wafer starts per month per year (2025-2030). • The rise of AI as a leading end driver also implies a positive mix-shift in the wafer demand profile from litho spending perspective. • We expect 5-8% extra overall wafer capacity by 2030 on top…"
     }
   ]
 }

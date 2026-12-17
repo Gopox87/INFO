@@ -1,6 +1,6 @@
 {
   "symbole": "AMD",
-  "demarre_le": "2026-12-17T10:00:30.926Z",
+  "demarre_le": "2026-12-17T12:11:55.291Z",
   "documents": [
     {
       "type": "8-K",
@@ -90,7 +90,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 4
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
@@ -130,7 +130,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "10-K",
@@ -240,7 +240,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
@@ -410,7 +410,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "8-K",
@@ -510,7 +510,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -580,7 +580,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -590,7 +590,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 4
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -620,7 +620,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -660,7 +660,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -680,7 +680,7 @@
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -720,7 +720,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "EX-99",
@@ -790,7 +790,7 @@
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -800,7 +800,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -860,7 +860,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -960,7 +960,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 4
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -990,7 +990,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "EX-99",
@@ -1030,7 +1030,7 @@
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -1050,7 +1050,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -1080,7 +1080,7 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 3
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -1110,277 +1110,13 @@
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
-      "nb_candidats": 1
+      "nb_candidats": 0
     }
   ],
   "candidats": [
     {
-      "id": "d9-c1",
-      "rang": 1,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 22485
-    },
-    {
-      "id": "d9-c2",
-      "rang": 2,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 22485
-    },
-    {
-      "id": "d9-c3",
-      "rang": 3,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 22485
-    },
-    {
-      "id": "d24-c1",
-      "rang": 7,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 16146
-    },
-    {
-      "id": "d24-c2",
-      "rang": 8,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 16146
-    },
-    {
-      "id": "d24-c3",
-      "rang": 9,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 16146
-    },
-    {
       "id": "d34-c1",
-      "rang": 13,
+      "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
       "metrique": "marge",
       "extrait": "Each SOFR Loan will bear interest at a rate per annum equal to the applicable SOFR plus a margin between 0.575% and 1.20%.",
@@ -1398,16 +1134,26 @@
         "annee_cible": 2027,
         "horizon": null
       },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
+      "decision": "corrige",
+      "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "The Company has $ 3 billion available under a revolving credit agreement, as amended, that expires on April 29, 2027 (Revolving Credit Agreement). As of December 28, 2024 and December 30, 2023, the Company had no outstanding borrowings under the Revolving Credit Agreement. Revolving loans under the Revolving Credit Agreement can be either Secure Overnight Financing Rate (SOFR) Loans or Base Rate Loans (each as defined in the Revolving Credit Agreement) at the Company's option. Each SOFR Loan will bear interest at a rate per annum equal to the applicable SOFR plus a margin between 0.575% and 1.20%. Each Base Rate Loan will bear interest equal to the Base Rate plus a margin between 0.000% and 0.20%. The Revolving Credit Agreement also contains a sustainability-linked pricing component which provides for interest rate and facility fee reductions or increases based on the Company meeting or missing targets related to environmental sustainability, specifically greenhouse gas emissions. The Revolving Credit Agreement contains customary representations and warranties, affirmative and negative covenants, and events of default applicable to the Company and its subsidiaries. As of December 28, 2024, the Company was in compliance with these covenants.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
+          "verdict": "corrige",
+          "raison": "aucune",
           "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1415,14 +1161,28 @@
         }
       ],
       "ailleurs": [],
-      "apres": null,
-      "avant": null,
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 0.575,
+        "valeur_max": 1.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 0.575,
+        "valeur_max": 1.2,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027
+      },
       "groupe": 2,
-      "duree_ms": 24112
+      "duree_ms": 33918
     },
     {
       "id": "d34-c2",
-      "rang": 14,
+      "rang": 2,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
       "metrique": "marge",
       "extrait": "Each Base Rate Loan will bear interest equal to the Base Rate plus a margin between 0.000% and 0.20%.",
@@ -1460,1889 +1220,12 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 24112
-    },
-    {
-      "id": "d41-c1",
-      "rang": 17,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire historique -2"
-      ],
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14996
-    },
-    {
-      "id": "d41-c2",
-      "rang": 18,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire historique -2"
-      ],
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14996
-    },
-    {
-      "id": "d41-c3",
-      "rang": 19,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
-      "metrique": "bpa",
-      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire historique -2"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14996
-    },
-    {
-      "id": "d68-c1",
-      "rang": 23,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 55%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 55,
-        "valeur_max": 55,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the first quarter of 2026, AMD expects revenue to be approximately $9.8 billion, plus or minus $300 million, including approximately $100 million of AMD Instinct MI308 sales to China. The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%. Non-GAAP gross margin is expected to be approximately 55%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 55,
-        "valeur_max": 55,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 55,
-        "valeur_max": 55,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026
-      },
-      "groupe": 3,
-      "duree_ms": 22022,
-      "remplace_par": "2026-08-04, d58-c1"
-    },
-    {
-      "id": "d68-c2",
-      "rang": 26,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 32,
-        "valeur_max": 32,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the first quarter of 2026, AMD expects revenue to be approximately $9.8 billion, plus or minus $300 million, including approximately $100 million of AMD Instinct MI308 sales to China. The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%. Non-GAAP gross margin is expected to be approximately 55%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 32,
-        "valeur_max": 32,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 22020,
-      "remplace_par": "2026-08-04, d58-c2"
-    },
-    {
-      "id": "d68-c3",
-      "rang": 27,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the first quarter of 2026, AMD expects revenue to be approximately $9.8 billion, plus or minus $300 million, including approximately $100 million of AMD Instinct MI308 sales to China. The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%. Non-GAAP gross margin is expected to be approximately 55%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 22020
-    },
-    {
-      "id": "d79-c1",
-      "rang": 24,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 54%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2025, AMD expects revenue to be approximately $8.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%. Non-GAAP gross margin is expected to be approximately 54%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China as our license applications are currently under review by the U.S. Government.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 28,
-        "valeur_max": 28,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025
-      },
-      "groupe": 3,
-      "duree_ms": 15934,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d79-c2",
-      "rang": 28,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 28,
-        "valeur_max": 28,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2025, AMD expects revenue to be approximately $8.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%. Non-GAAP gross margin is expected to be approximately 54%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China as our license applications are currently under review by the U.S. Government.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 13,
-        "valeur_max": 13,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 28,
-        "valeur_max": 28,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025
-      },
-      "groupe": 3,
-      "duree_ms": 15933,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d79-c3",
-      "rang": 29,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 13,
-        "valeur_max": 13,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2025, AMD expects revenue to be approximately $8.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%. Non-GAAP gross margin is expected to be approximately 54%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China as our license applications are currently under review by the U.S. Government.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 13,
-        "valeur_max": 13,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025
-      },
-      "groupe": 3,
-      "duree_ms": 15933,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d103-c1",
-      "rang": 25,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 53.5%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 53.5,
-        "valeur_max": 53.5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2024, AMD expects revenue to be approximately $6.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%. Non-GAAP gross margin is expected to be approximately 53.5%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 16,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 53.5,
-        "valeur_max": 53.5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024
-      },
-      "groupe": 3,
-      "duree_ms": 14671,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d103-c2",
-      "rang": 30,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 16,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2024, AMD expects revenue to be approximately $6.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%. Non-GAAP gross margin is expected to be approximately 53.5%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 15,
-        "valeur_max": 15,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 16,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024
-      },
-      "groupe": 3,
-      "duree_ms": 14670,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d103-c3",
-      "rang": 31,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 15,
-        "valeur_max": 15,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2024, AMD expects revenue to be approximately $6.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%. Non-GAAP gross margin is expected to be approximately 53.5%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14670
-    },
-    {
-      "id": "d58-c1",
-      "rang": 33,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 56%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 56,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2026, AMD expects revenue to be approximately $13 billion, plus or minus $300 million. The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%. Non-GAAP gross margin is expected to be approximately 56%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 56,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 19849
-    },
-    {
-      "id": "d58-c2",
-      "rang": 41,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 41,
-        "valeur_max": 41,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2026, AMD expects revenue to be approximately $13 billion, plus or minus $300 million. The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%. Non-GAAP gross margin is expected to be approximately 56%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 41,
-        "valeur_max": 41,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 19849,
-      "remplace_par": "2026-11-03, d51-c3"
-    },
-    {
-      "id": "d58-c3",
-      "rang": 42,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 13,
-        "valeur_max": 13,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the third quarter of 2026, AMD expects revenue to be approximately $13 billion, plus or minus $300 million. The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%. Non-GAAP gross margin is expected to be approximately 56%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 13,
-        "valeur_max": 13,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 19849,
-      "remplace_par": "2026-11-03, d51-c3"
-    },
-    {
-      "id": "d72-c1",
-      "rang": 35,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 54.5%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 54.5,
-        "valeur_max": 54.5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2025, AMD expects revenue to be approximately $9.6 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 54.5%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 54.5,
-        "valeur_max": 54.5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 54.5,
-        "valeur_max": 54.5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025
-      },
-      "groupe": 3,
-      "duree_ms": 15538,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d72-c2",
-      "rang": 45,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2025, AMD expects revenue to be approximately $9.6 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 54.5%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 15538,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d72-c3",
-      "rang": 46,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 4,
-        "valeur_max": 4,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2025, AMD expects revenue to be approximately $9.6 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 54.5%. Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 15538
-    },
-    {
-      "id": "d99-c1",
-      "rang": 37,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 54%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%. Non-GAAP gross margin is expected to be approximately 54%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14548,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d99-c2",
-      "rang": 51,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 22,
-        "valeur_max": 22,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%. Non-GAAP gross margin is expected to be approximately 54%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 22,
-        "valeur_max": 22,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14548,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d99-c3",
-      "rang": 52,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 10,
-        "valeur_max": 10,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%. Non-GAAP gross margin is expected to be approximately 54%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 10,
-        "valeur_max": 10,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 10,
-        "valeur_max": 10,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024
-      },
-      "groupe": 3,
-      "duree_ms": 14548,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d108-c1",
-      "rang": 38,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
-      "metrique": "marge_brute",
-      "extrait": "Non-GAAP gross margin is expected to be approximately 53%.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 53,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the second quarter of 2024, AMD expects revenue to be approximately $5.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 53%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge_brute",
-        "valeur_min": 53,
-        "valeur_max": 53,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14059,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d108-c2",
-      "rang": 53,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 6,
-        "valeur_max": 6,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the second quarter of 2024, AMD expects revenue to be approximately $5.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 53%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 6,
-        "valeur_max": 6,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 3,
-      "duree_ms": 14059,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d108-c3",
-      "rang": 54,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 4,
-        "valeur_max": 4,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the second quarter of 2024, AMD expects revenue to be approximately $5.7 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%. Non-GAAP gross margin is expected to be approximately 53%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 4,
-        "valeur_max": 4,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 4,
-        "valeur_max": 4,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2024
-      },
-      "groupe": 3,
-      "duree_ms": 14059,
-      "statut_final": "périmé : année cible 2024 < 2026"
-    },
-    {
-      "id": "d51-c2",
-      "rang": 39,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 66,
-        "valeur_max": 66,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%. The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%. Non-GAAP gross margin is expected to be approximately 55%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 16123
-    },
-    {
-      "id": "d51-c3",
-      "rang": 40,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 27,
-        "valeur_max": 27,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%. The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%. Non-GAAP gross margin is expected to be approximately 55%.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 27,
-        "valeur_max": 27,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 16124
-    },
-    {
-      "id": "d62-c2",
-      "rang": 43,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 46,
-        "valeur_max": 46,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million. The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%. Non-GAAP gross margin is expected to be approximately 56%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 15928
-    },
-    {
-      "id": "d62-c3",
-      "rang": 44,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
-      "metrique": "croissance",
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 9,
-        "valeur_max": 9,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million. The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%. Non-GAAP gross margin is expected to be approximately 56%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 15928
-    },
-    {
-      "id": "d96-c2",
-      "rang": 48,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "“Data Center segment annual revenue nearly doubled as EPYC processor adoption accelerated and we delivered more than $5 billion of AMD Instinct accelerator revenue.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "“2024 was a transformative year for AMD as we delivered record annual revenue and strong earnings growth,” said AMD Chair and CEO Dr. Lisa Su. “Data Center segment annual revenue nearly doubled as EPYC processor adoption accelerated and we delivered more than $5 billion of AMD Instinct accelerator revenue. Looking into 2025, we see clear opportunities for continued growth based on the strength of our product portfolio and growing demand for high-performance and adaptive computing.”",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 5,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 5,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025
-      },
-      "groupe": null,
-      "duree_ms": 21326,
-      "statut_final": "périmé : année cible 2025 < 2026"
-    },
-    {
-      "id": "d96-c3",
-      "rang": 49,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 30,
-        "valeur_max": 30,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the first quarter of 2025, AMD expects revenue to be approximately $7.1 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%. Non-GAAP gross margin is expected to be approximately 54%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 16587
-    },
-    {
-      "id": "d96-c4",
-      "rang": 50,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
-      "metrique": "croissance",
-      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible dans le même paragraphe +2.5"
-      ],
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": 7,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "For the first quarter of 2025, AMD expects revenue to be approximately $7.1 billion, plus or minus $300 million. At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%. Non-GAAP gross margin is expected to be approximately 54%.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 16587
-    },
-    {
-      "id": "d9-c4",
-      "rang": 55,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "Name and Title | Target Value // Darren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 7500000,
-        "valeur_max": 7500000,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 1,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Name and Title | Target Value\n\nDarren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2025"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "Name and Title | Target Value\n\nMark Papermaster, Executive Vice President and Chief Technology Officer | $10,000,000\n\nDarren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 39220
+      "duree_ms": 33916
     }
   ],
   "ecartes": [
     {
-      "rang": 4,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 5,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 6,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 10,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 11,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 12,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 15,
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
       "metrique": "marge",
       "valeurs": {
@@ -3357,7 +1240,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 16,
+      "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
       "metrique": "marge",
       "valeurs": {
@@ -3370,171 +1253,6 @@
       },
       "score": 6.5,
       "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 20,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 0,
-        "valeur_max": 0,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 21,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 22,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 32,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-      "metrique": "marge_brute",
-      "valeurs": {
-        "valeur_min": 55,
-        "valeur_max": 55,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 7.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 34,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
-      "metrique": "marge_brute",
-      "valeurs": {
-        "valeur_min": 56,
-        "valeur_max": 56,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 7.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 36,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
-      "metrique": "marge_brute",
-      "valeurs": {
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "score": 7.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 47,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/q12025991.htm",
-      "metrique": "marge_brute",
-      "valeurs": {
-        "valeur_min": 54,
-        "valeur_max": 54,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "score": 5.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 56,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 7500000,
-        "valeur_max": 7500000,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 57,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm",
-      "metrique": "cagr",
-      "valeurs": {
-        "valeur_min": 267.08,
-        "valeur_max": 267.08,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "écarté au pré-tri"
-    },
-    {
-      "rang": 58,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/0000002488-26-000029.txt",
-      "metrique": "cagr",
-      "valeurs": {
-        "valeur_min": 267.08,
-        "valeur_max": 267.08,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 59,
-      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/q42023991final.htm",
-      "metrique": "marge_brute",
-      "valeurs": {
-        "valeur_min": 52,
-        "valeur_max": 52,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "écarté au pré-tri"
     }
   ],
   "exclus": [
@@ -3557,6 +1275,42 @@
       "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Name and Title | Target Value // Darren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/amd-20260210.htm",
+      "raison": "horizon court",
+      "metrique": "cagr",
+      "extrait": "In determining the stock price hurdles, the Committee considered the Company’s all-time stock price high as of the Grant Date of $267.08, as well as the most recent five-year stock price CAGRs of both the S&P 500 and its current Information Technology constituents, and set the target hurdle price well above the 50 th percentile of the most recent five-year CAGR observed for both groups."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2027 earnings, but after the Company reports its fiscal 2026 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2026 non-GAAP EPS exceeds its fiscal 2025 non-GAAP EPS."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
       "raison": "remuneration",
       "metrique": "bpa",
@@ -3570,9 +1324,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
-      "raison": "remuneration",
+      "raison": "métrique non liée",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2027 earnings, but after the Company reports its fiscal 2026 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2026 non-GAAP EPS exceeds its fiscal 2025 non-GAAP EPS."
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/amd-20250627.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
@@ -3591,6 +1357,24 @@
       "raison": "remuneration",
       "metrique": "bpa",
       "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/amd-20240627.htm",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amdq32026earningsslidesf.htm",
@@ -3719,6 +1503,24 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 55%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm",
       "raison": "trimestriel",
       "metrique": "marge_brute",
@@ -3785,6 +1587,30 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 56%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 41% and a sequential increase of approximately 13%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
       "raison": "remuneration",
       "metrique": "bpa",
@@ -3798,9 +1624,27 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
-      "raison": "remuneration",
+      "raison": "métrique non liée",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS."
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/0000002488-26-000115.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Name and Title | Target Value // Darren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/amdq126earningsslidesfin.htm",
@@ -3915,6 +1759,30 @@
       "raison": "remuneration",
       "metrique": "ebitda",
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 56%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 46% and a sequential increase of approximately 9%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000029/0000002488-26-000029.txt",
+      "raison": "horizon court",
+      "metrique": "cagr",
+      "extrait": "In determining the stock price hurdles, the Committee considered the Company’s all-time stock price high as of the Grant Date of $267.08, as well as the most recent five-year stock price CAGRs of both the S&P 500 and its current Information Technology constituents, and set the target hurdle price well above the 50 th percentile of the most recent five-year CAGR observed for both groups."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/amdq425earningsslidesfin.htm",
@@ -4041,6 +1909,24 @@
       "raison": "remuneration",
       "metrique": "marge_brute",
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 55%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 32% and a sequential decline of approximately 5%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/amdq325earningsslidesfin.htm",
@@ -4205,6 +2091,24 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 54.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 25% and sequential growth of approximately 4%."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/amdq225earningsslidesfin.htm",
       "raison": "trimestriel",
       "metrique": "marge_brute",
@@ -4307,6 +2211,30 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue percent, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate i…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 54%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 28% and sequential growth of approximately 13%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2027 earnings, but after the Company reports its fiscal 2026 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2026 non-GAAP EPS exceeds its fiscal 2025 non-GAAP EPS."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
       "raison": "remuneration",
       "metrique": "bpa",
@@ -4320,9 +2248,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
-      "raison": "remuneration",
+      "raison": "métrique non liée",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2027 earnings, but after the Company reports its fiscal 2026 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2026 non-GAAP EPS exceeds its fiscal 2025 non-GAAP EPS."
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000099/0000002488-25-000099.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2027 as compared to the Company’s target fiscal 2025 non-GAAP EPS."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/amdq125earningsslides.htm",
@@ -4409,6 +2349,12 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue%, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its c…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/q12025991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Excluding this charge, non-GAAP gross margin would be approximately 54%."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962dex101.htm",
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
@@ -4481,6 +2427,30 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue%, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its c…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 54%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "“Data Center segment annual revenue nearly doubled as EPYC processor adoption accelerated and we delivered more than $5 billion of AMD Instinct accelerator revenue."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 30% and a sequential decline of approximately 7%."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/amdq324earningsslides.htm",
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
@@ -4611,6 +2581,24 @@
       "raison": "remuneration",
       "metrique": "ebitda",
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating expenses/revenue%, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its c…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 54%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 22% and sequential growth of approximately 10%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/amdq224earningsslides.htm",
@@ -4739,6 +2727,30 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP gross margin, non-GAAP operating expenses, non-GAAP operating income, non-GAAP operating margin, non-GAAP net income and non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its computation of the non-GAAP income tax…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 53.5%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 16% and sequential growth of approximately 15%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
+      "raison": "remuneration",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
       "raison": "remuneration",
       "metrique": "bpa",
@@ -4752,9 +2764,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
-      "raison": "remuneration",
+      "raison": "métrique non liée",
       "metrique": "bpa",
-      "extrait": "If a change of control occurs before the Company reports its fiscal 2026 earnings, but after the Company reports its fiscal 2025 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2025 non-GAAP EPS exceeds its fiscal 2024 non-GAAP EPS."
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000109/0000002488-24-000109.txt",
+      "raison": "métrique non liée",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2026 as compared to the Company’s fiscal 2024 non-GAAP EPS."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/amdq124earningsslides.htm",
@@ -4919,6 +2943,24 @@
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP operating expenses, non-GAAP operating income, non-GAAP net income, non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its computation of the non-GAAP income tax provision to provide better consistency across the re…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 53%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "At the mid-point of the revenue range, this represents year-over-year growth of approximately 6% and sequential growth of approximately 4%."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/amdq423earningsslides.htm",
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
@@ -4971,16 +3013,22 @@
       "raison": "remuneration",
       "metrique": "ebitda",
       "extrait": "(*) | In this earnings press release, in addition to GAAP financial results, AMD has provided non-GAAP financial measures including non-GAAP gross profit, non-GAAP operating expenses, non-GAAP operating income, non-GAAP net income, non-GAAP diluted earnings per share. AMD uses a normalized tax rate in its computation of the non-GAAP income tax provision to provide better consistency across the re…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/q42023991final.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "Non-GAAP gross margin is expected to be approximately 52%."
     }
   ],
+  "exclusions": [],
   "stats": {
     "documents_lus": 111,
-    "candidats_trouves": 59,
-    "candidats_envoyes": 40,
-    "candidats_exclus": 239
+    "candidats_trouves": 4,
+    "candidats_envoyes": 2,
+    "candidats_exclus": 294
   },
-  "notes": [
-    "4 objectif(s) remplacé(s) par une version plus récente."
-  ],
-  "duree_ms": 740424
+  "notes": [],
+  "interruption": null,
+  "duree_ms": 97050
 }

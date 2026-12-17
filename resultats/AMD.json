@@ -1,37 +1,22 @@
 {
   "version": 1,
   "symbole": "AMD",
-  "genere_le": "2026-12-17T10:12:51Z",
+  "genere_le": "2026-12-17T12:13:32Z",
   "objectifs": [
     {
-      "metrique": "marge_brute",
-      "valeur_min": 56,
-      "valeur_max": 56,
+      "metrique": "marge",
+      "valeur_min": 0.575,
+      "valeur_max": 1.2,
       "unite": "%",
       "devise": null,
-      "annee_cible": 2026,
+      "annee_cible": 2027,
       "statut": "confirme",
       "source": {
-        "type": "autre",
-        "date": "2026-08-04",
-        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm"
+        "type": "10-K",
+        "date": "2025-02-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
       },
-      "extrait": "Non-GAAP gross margin is expected to be approximately 56%."
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 27,
-      "valeur_max": 27,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2026-11-03",
-        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
-      },
-      "extrait": "The mid-point of the revenue range represents year-over-year growth of approximately 66% and a sequential increase of approximately 27%."
+      "extrait": "Each SOFR Loan will bear interest at a rate per annum equal to the applicable SOFR plus a margin between 0.575% and 1.20%."
     }
   ]
 }
