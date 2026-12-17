@@ -45,26 +45,27 @@ jobs:
       - name: Lire la configuration du modèle et de llama.cpp
         run: |
           node -e '
-            const c = JSON.parse(require("fs").readFileSync("config/modele.json", "utf8"));
+            const fs = require("fs");
+            const c = JSON.parse(fs.readFileSync("config/modele.json", "utf8"));
             const m = c.modeles[c.defaut];
+            const parties = m.parties || [{ fichier: m.fichier, url: m.url, sha256: m.sha256 }];
+            const ok = (v) => /^[A-Za-z0-9._:\/@+-]+$/.test(String(v));
+            const lignes = [];
+            for (const p of parties) {
+              if (![p.fichier, p.url, p.sha256].every(ok) || !/^https:\/\/huggingface\.co\//.test(p.url)) { console.error("partie invalide"); process.exit(1); }
+              if (!/^[0-9a-f]{64}$/.test(p.sha256)) { console.error("sha256 non renseigné : " + p.fichier); process.exit(1); }
+              lignes.push(p.sha256 + " " + p.fichier + " " + p.url);
+            }
+            fs.writeFileSync("parties-modele.txt", lignes.join("\n") + "\n");
             const sortie = {
-              MODELE_FICHIER: m.fichier, MODELE_URL: m.url, MODELE_SHA256: m.sha256,
+              MODELE_FICHIER: parties[0].fichier, MODELE_CLE: parties.map((p) => p.sha256.slice(0, 16)).join("-"),
               LLAMA_DEPOT: c.llama_cpp.depot, LLAMA_TAG: c.llama_cpp.tag, LLAMA_COMMIT: c.llama_cpp.commit,
             };
             for (const [k, v] of Object.entries(sortie)) {
-              if (!/^[A-Za-z0-9._:\/@+-]+$/.test(String(v))) { console.error("valeur invalide : " + k); process.exit(1); }
-              require("fs").appendFileSync(process.env.GITHUB_ENV, k + "=" + v + "\n");
+              if (!ok(v) || v === "A_REMPLIR_AVANT_TEST") { console.error("valeur invalide : " + k); process.exit(1); }
+              fs.appendFileSync(process.env.GITHUB_ENV, k + "=" + v + "\n");
             }
           '
-
-      - name: Refuser les valeurs non renseignées
-        run: |
-          for v in "$MODELE_SHA256" "$LLAMA_TAG" "$LLAMA_COMMIT"; do
-            if [ "$v" = "A_REMPLIR_AVANT_TEST" ]; then
-              echo "config/modele.json contient encore A_REMPLIR_AVANT_TEST : arrêt." >&2
-              exit 1
-            fi
-          done
 
       - name: Cache du build llama.cpp
         id: cache-llama
@@ -91,16 +92,21 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: modeles
-          key: modele-${{ env.MODELE_SHA256 }}
+          key: modele-${{ env.MODELE_CLE }}
 
       - name: Télécharger le modèle
         if: steps.cache-modele.outputs.cache-hit != 'true'
         run: |
           mkdir -p modeles
-          curl --fail --location --retry 3 --output "modeles/$MODELE_FICHIER" "$MODELE_URL"
+          while read -r sha fichier url; do
+            curl --fail --location --retry 3 --output "modeles/$fichier" "$url"
+          done < parties-modele.txt
 
       - name: Vérifier le sha256 du modèle (échec si différent)
-        run: echo "$MODELE_SHA256  modeles/$MODELE_FICHIER" | sha256sum --check --strict -
+        run: |
+          while read -r sha fichier url; do
+            echo "$sha  modeles/$fichier" | sha256sum --check --strict -
+          done < parties-modele.txt
 
       - name: Démarrer llama-server (local, sans outil, sans accès sortant)
         run: |

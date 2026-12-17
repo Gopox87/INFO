@@ -12,11 +12,23 @@
     "7b": {
       "famille": "Qwen2.5-7B-Instruct",
       "quantification": "Q4_K_M",
-      "fichier": "qwen2.5-7b-instruct-q4_k_m.gguf",
-      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/main/qwen2.5-7b-instruct-q4_k_m.gguf",
-      "sha256": "A_REMPLIR_AVANT_TEST",
-      "licence": "Apache-2.0 (à confirmer avant usage)",
-      "remarque": "Choisi par l'utilisateur le 17.12.2026. URL et sha256 à vérifier au moment du test (huggingface.co pas encore autorisé) : le dépôt officiel peut découper le GGUF en plusieurs parties."
+      "licence": "Apache-2.0 (vérifiée sur la fiche du modèle le 17.12.2026)",
+      "remarque": "GGUF officiel découpé en 2 parties ; llama.cpp charge la suite à partir de la première. URL épinglées sur la révision.",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+      "parties": [
+        {
+          "fichier": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "sha256": "dfce12e3862a5283ccfb88221b48480e58745165de856439950d0f22590580db",
+          "taille": 3993201344
+        },
+        {
+          "fichier": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf",
+          "sha256": "539cf93f78e887edea1c04e2d7d8cdaca9d01dae9c9025bcb8accbe29df3d72a",
+          "taille": 689872288
+        }
+      ]
     }
   },
   "llama_cpp": {
