@@ -1,13 +1,13 @@
 {
   "version": 1,
   "symbole": "GSK",
-  "genere_le": "2026-12-17T21:11:44Z",
+  "genere_le": "2026-12-17T22:19:39Z",
   "objectifs": [
     {
       "metrique": "chiffre_affaires",
       "valeur_min": 40,
       "valeur_max": null,
-      "unite": "M",
+      "unite": "Md",
       "devise": "GBP",
       "annee_cible": 2031,
       "statut": "confirme",

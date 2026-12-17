@@ -1,6 +1,6 @@
 # Journal HSBC
 
-Démarré le 2026-12-17T21:00:29.710Z — durée 1127435 ms
+Démarré le 2026-12-17T22:08:01.087Z — durée 837830 ms
 
 ## Notes
 
@@ -8,11 +8,11 @@ Démarré le 2026-12-17T21:00:29.710Z — durée 1127435 ms
 - Texte plafonné (PIECE 2025-07-30 0001089113-25-000052.txt) : 7382850 -> 1111422 caractères (début + passages d’objectifs conservés).
 - Texte plafonné (PIECE 2024-07-31 0001089113-24-000015.txt) : 15044395 -> 1103467 caractères (début + passages d’objectifs conservés).
 - Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).
-- 3 objectif(s) remplacé(s) par une version plus récente.
+- 2 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge : 12
+Documents lus : 1869 sur 1870 — candidats trouvés : 70 — envoyés au juge : 11
 
-## Documents trouvés (tous examinés) (1869)
+## Documents trouvés (tous examinés) (1870)
 
 - 6-K — 2026-12-17 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010630/a8222h.htm — 0 candidat(s)
 - 6-K — 2026-12-16 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426010580/a6222h.htm — 0 candidat(s)
@@ -75,7 +75,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - 6-K — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009183/a8562a.htm — 0 candidat(s)
 - 6-K — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009176/a8299a.htm — 0 candidat(s)
 - 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009164/a6046a.htm — 0 candidat(s)
-- 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm — PRIORITAIRE — 4 candidat(s)
+- 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm — PRIORITAIRE — 3 candidat(s)
 - 6-K — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm — PRIORITAIRE — 3 candidat(s)
 - 6-K — 2026-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008935/a9341y.htm — 0 candidat(s)
 - 6-K — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008885/a5576y.htm — 0 candidat(s)
@@ -181,7 +181,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004387/a2242d.htm — 0 candidat(s)
 - 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004376/a0880d.htm — 0 candidat(s)
 - 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004374/a0111d.htm — 0 candidat(s)
-- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm — 2 candidat(s)
+- 6-K — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm — 1 candidat(s)
 - 6-K — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm — 0 candidat(s)
 - 6-K — 2026-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004252/a8575c.htm — 0 candidat(s)
 - 6-K — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004117/a6505c.htm — 0 candidat(s)
@@ -994,7 +994,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - PIECE — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009183/0001654954-26-009183.txt — 0 candidat(s)
 - PIECE — 2026-10-28 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009176/0001654954-26-009176.txt — 0 candidat(s)
 - PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009164/0001654954-26-009164.txt — 0 candidat(s)
-- PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt — PRIORITAIRE — 4 candidat(s)
+- PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2026-10-27 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2026-10-14 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008935/0001654954-26-008935.txt — 0 candidat(s)
 - PIECE — 2026-10-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426008885/0001654954-26-008885.txt — 0 candidat(s)
@@ -1108,7 +1108,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004387/0001654954-26-004387.txt — 0 candidat(s)
 - PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004376/0001654954-26-004376.txt — 0 candidat(s)
 - PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004374/0001654954-26-004374.txt — 0 candidat(s)
-- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt — 2 candidat(s)
+- PIECE — 2026-05-06 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt — 1 candidat(s)
 - PIECE — 2026-05-05 — https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt — 0 candidat(s)
 - PIECE — 2026-05-01 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004252/0001654954-26-004252.txt — 0 candidat(s)
 - PIECE — 2026-04-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426004117/0001654954-26-004117.txt — 0 candidat(s)
@@ -1156,6 +1156,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - PIECE — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426001074/0001654954-26-001074.txt — 0 candidat(s)
 - PIECE — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000747/0001654954-26-000747.txt — 0 candidat(s)
 - PIECE — 2026-01-26 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000583/0001654954-26-000583.txt — 0 candidat(s)
+- PIECE — 2026-01-23 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000547/0001654954-26-000547.txt — 0 candidat(s)
 - PIECE — 2026-01-13 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000291/0001654954-26-000291.txt — 0 candidat(s)
 - PIECE — 2026-01-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000172/0001654954-26-000172.txt — 0 candidat(s)
 - PIECE — 2026-01-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495426000065/0001654954-26-000065.txt — 0 candidat(s)
@@ -1781,7 +1782,7 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - PIECE — 2024-04-08 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004349/0001654954-24-004349.txt — 0 candidat(s)
 - PIECE — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004302/0001654954-24-004302.txt — 0 candidat(s)
 - PIECE — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004280/0001654954-24-004280.txt — 0 candidat(s)
-- PIECE — 2024-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt — 0 candidat(s)
+- PIECE — 2024-04-04 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt — 0 candidat(s) — ERREUR : HTTP 504 pour https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt
 - PIECE — 2024-04-03 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004216/0001654954-24-004216.txt — 0 candidat(s)
 - PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004161/0001654954-24-004161.txt — 0 candidat(s)
 - PIECE — 2024-04-02 — https://www.sec.gov/Archives/edgar/data/1089113/000165495424004074/0001654954-24-004074.txt — PRIORITAIRE — 0 candidat(s)
@@ -1884,11 +1885,11 @@ Documents lus : 1869 sur 1869 — candidats trouvés : 74 — envoyés au juge :
 - PIECE — 2023-12-19 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015765/0001654954-23-015765.txt — 0 candidat(s)
 - PIECE — 2023-12-18 — https://www.sec.gov/Archives/edgar/data/1089113/000165495423015692/0001654954-23-015692.txt — 0 candidat(s)
 
-## Candidats (12)
+## Candidats (11)
 
 ### d62-c1 — roe — score 9
 
-Verdict : **corrigé : 17 % — 2028 → 17 % — 2028** — élargissement jusqu’à l’étape 0 — 46076 ms
+Verdict : **corrigé : 17 % — 2028 → 17 % — 2028** — élargissement jusqu’à l’étape 0 — 51733 ms
 
 Extrait de l’algorithme :
 ```
@@ -1906,7 +1907,7 @@ We remain confident in achieving the targets we set out in February 2026, includ
 
 ### d62-c2 — distributions — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18722 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18150 ms
 
 Extrait de l’algorithme :
 ```
@@ -1915,34 +1916,16 @@ We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 202
 
 Valeurs candidates : 50 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028. Our target basis payout ratio is calculated as a percentage of earnings per share, excluding material notable items and related impacts.
 ```
 
-### d62-c3 — chiffre_affaires — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 27944 ms
-
-Extrait de l’algorithme :
-```
-Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
-```
-
-Valeurs candidates : 0.5 Md USD — 2028
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-On 26 January 2026, we completed our privatisation of Hang Seng Bank, following shareholder and Court approval. Hang Seng Bank is now a wholly-owned subsidiary of the HSBC Group and Hang Seng Bank shares have been withdrawn from the Hong Kong Stock Exchange. Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028. We expect to incur associated restructuring costs of $0.6bn, of which one-off income statement impacts would be reported as material notable items. We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
-```
-
 ### d242-c1 — roe — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 17011 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 16537 ms
 
 Extrait de l’algorithme :
 ```
@@ -1960,7 +1943,7 @@ Contexte envoyé :
 
 ### d3-c1 — bpa — score 8.5
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 23798 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 24446 ms
 
 Extrait de l’algorithme :
 ```
@@ -1969,7 +1952,7 @@ HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 
 
 Valeurs candidates : 50 % — 2028
 
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)
 
 Contexte envoyé :
 ```
@@ -1978,7 +1961,7 @@ HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 
 
 ### d62-c5 — croissance — score 8.5
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19086 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17418 ms
 
 Extrait de l’algorithme :
 ```
@@ -1987,7 +1970,7 @@ We continue to target year-on-year growth in revenue from 2026 to 2028, rising t
 
 Valeurs candidates : 5 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -1996,7 +1979,7 @@ We continue to target year-on-year growth in revenue from 2026 to 2028, rising t
 
 ### d205-c3 — chiffre_affaires — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16773 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 15338 ms
 
 Extrait de l’algorithme :
 ```
@@ -2014,7 +1997,7 @@ revenue from 2026 to 2028, rising to 5%
 
 ### d244-c3 — croissance — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16766 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16863 ms
 
 Extrait de l’algorithme :
 ```
@@ -2036,7 +2019,7 @@ Contexte envoyé :
 
 > remplacé par une version plus récente (2026-10-27, d62-c2)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17434 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16305 ms
 
 Extrait de l’algorithme :
 ```
@@ -2054,11 +2037,7 @@ Contexte envoyé :
 
 ### d503-c5 — roe — score 7
 
-> écarté : exclu : remplacé par une version plus récente (2026-10-27, d62-c1)
-
-> remplacé par une version plus récente (2026-10-27, d62-c1)
-
-Verdict : **corrigé : 14 à 16 % — sans date → 14 à 16 % — medium term** — élargissement jusqu’à l’étape 0 — 15308 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 14333 ms
 
 Extrait de l’algorithme :
 ```
@@ -2067,20 +2046,20 @@ external commitment of mid-teens RoTE over the medium term.
 
 Valeurs candidates : 14 à 16 % — medium term
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=15, valeur_max=15
 
 Contexte envoyé :
 ```
 external commitment of mid-teens RoTE over the medium term.
 ```
 
-### d336-c9 — croissance — score 5
+### d336-c8 — croissance — score 5
 
 > écarté : exclu : remplacé par une version plus récente (2025-10-28, d244-c3)
 
 > remplacé par une version plus récente (2025-10-28, d244-c3)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16156 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14919 ms
 
 Extrait de l’algorithme :
 ```
@@ -2098,9 +2077,7 @@ to achieve long-term profit growth of 3.00% .
 
 ### d503-c13 — roe — score 5
 
-> écarté : exclu : doublon (identique à d503-c5 (2025-02-20))
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15429 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 15418 ms
 
 Extrait de l’algorithme :
 ```
@@ -2109,7 +2086,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 
 Valeurs candidates : 14 à 16 % — medium-term
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=15, valeur_max=15
 
 Contexte envoyé :
 ```
@@ -2117,76 +2094,74 @@ sustainable returns and mid-teens RoTE over the medium-term.
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (62)</summary>
+<summary>Candidats écartés au pré-tri (59)</summary>
 
-- doublon d’un candidat mieux classé (rang 4) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 5) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 6) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 7) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 8) — chiffre_affaires 0.5 Md USD — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 3) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 4) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 5) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 6) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 7) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 8) — distributions 50 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 9) — roe 17 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 10) — distributions 50 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 11) — roe 17 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 12) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 13) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 14) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 13) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 14) — roe 17 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 15) — distributions 50 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 16) — roe 17 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 17) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 18) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 19) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 19) — roe 14 à 16 % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 20) — roe 14 à 16 % — 2027 — score 9
 - doublon d’un candidat mieux classé (rang 21) — roe 14 à 16 % — 2027 — score 9
 - doublon d’un candidat mieux classé (rang 22) — roe 14 à 16 % — 2027 — score 9
 - doublon d’un candidat mieux classé (rang 23) — roe 14 à 16 % — 2027 — score 9
 - doublon d’un candidat mieux classé (rang 24) — roe 14 à 16 % — 2027 — score 9
 - doublon d’un candidat mieux classé (rang 25) — roe 14 à 16 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 26) — roe 14 à 16 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 27) — roe 14 à 16 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 29) — bpa 50 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 27) — bpa 50 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 29) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 30) — croissance 5 % — 2028 — score 8.5
 - doublon d’un candidat mieux classé (rang 31) — croissance 5 % — 2028 — score 8.5
 - doublon d’un candidat mieux classé (rang 32) — croissance 5 % — 2028 — score 8.5
 - doublon d’un candidat mieux classé (rang 33) — croissance 5 % — 2028 — score 8.5
-- doublon d’un candidat mieux classé (rang 34) — croissance 5 % — 2028 — score 8.5
-- doublon d’un candidat mieux classé (rang 35) — croissance 5 % — 2028 — score 8.5
+- doublon d’un candidat mieux classé (rang 36) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 37) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 38) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 39) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 40) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 41) — roe 14 à 16 % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 42) — roe 14 à 16 % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 43) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 39) — roe 14 à 16 % — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 40) — roe 14 à 16 % — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 41) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 42) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 44) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 46) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 47) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 48) — distributions 14 à 14.5 % — medium-term — score 7
+- doublon d’un candidat mieux classé (rang 45) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 46) — distributions 14 à 14.5 % — medium-term — score 7
+- doublon d’un candidat mieux classé (rang 48) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 49) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 50) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 51) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 52) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 53) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 54) — croissance 4 à 6 % — long term — score 7
 - doublon d’un candidat mieux classé (rang 55) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 56) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 57) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 59) — croissance 3 % — long-term — score 5
+- doublon d’un candidat mieux classé (rang 57) — croissance 3 % — long-term — score 5
+- doublon d’un candidat mieux classé (rang 59) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 60) — distributions 50 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 61) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 62) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 63) — distributions 50 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 64) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 65) — croissance 5 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 66) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 62) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 63) — croissance 5 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 64) — distributions 50 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 65) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 66) — croissance 5 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 67) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 68) — croissance 5 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 69) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 70) — chiffre_affaires 0.5 Md USD — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 71) — roe 17 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 72) — chiffre_affaires 0.5 Md USD — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 73) — croissance 4 à 6 % — long term — score 7
-- doublon d’un candidat mieux classé (rang 74) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 68) — roe 17 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 69) — croissance 4 à 6 % — long term — score 7
+- doublon d’un candidat mieux classé (rang 70) — croissance 4 à 6 % — long term — score 7
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (437)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (445)</summary>
 
+- [effet d’une opération] chiffre_affaires — Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
 - [horizon court] croissance — The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
 - [réalisé/passé] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
@@ -2202,7 +2177,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] croissance — – The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
 - [horizon court] reduction_couts — annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs.
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
-- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
+- [effet d’une opération] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
 - [métrique non liée] croissance — – Long-term asset growth rate: 3.25% (31 December 2025: 3.25% ) for periods after 2029, which is the rate that assets are expected to grow to
 - [marché] croissance — – Long-term profit growth rate: 3.00% (31 December 2025: 3.00% ) for periods after 2029, which does not exceed forecast GDP growth in the
 - [métrique non liée] distributions — around $0.4bn by the end of 2028 across
@@ -2226,10 +2201,12 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [effet d’une opération] chiffre_affaires — Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
 - [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
 - [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [réalisé/passé] roe — Each of our four businesses contributed to firm-wide revenue growth and each delivered an annualised RoTE in excess of 17%, excluding notable items.
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
@@ -2237,7 +2214,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028
 - [horizon court] roe — – We retain all of the Group financial targets we announced at our full year 2025 annual results in February 2026, including a RoTE of 17% or
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
-- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
+- [effet d’une opération] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
 - [métrique non liée] croissance — – Long-term asset growth rate: 3.25% (2024: 3.25% ) for periods after 2029, which is the rate that assets are expected to grow to achieve long-
 - [marché] croissance — – Long-term profit growth rate: 3.00% (2024: 3.00% ) for periods after 2029, which does not exceed forecast GDP growth in mainland China and
 - [métrique non liée] distributions — around $0.4bn by the end of 2028 across
@@ -2280,6 +2257,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [réalisé/passé] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
 - [horizon court] chiffre_affaires — This included the planned sales of our private banking and custody businesses in Germany ($2.1bn, 31 December 2024: $2.2bn); our business in Uruguay ($1.8bn, 31 December 2024: nil); our business in So
 - [horizon court] distributions — HSBC continues to target a dividend payout ratio for 2025 of 50% of earnings per ordinary share excluding material notable items and related impacts.
+- [sensibilite] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
 - [métrique non liée] croissance — – Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for
 - [marché] croissance — – Long-term profit growth rate: 3.00% (31 December 2024: 3.00% ) for periods after 2028, which does not exceed forecast GDP growth in
@@ -2287,14 +2265,13 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] roe — RoTE (annualised) 4 %
 - [horizon court] chiffre_affaires — $89m), comprising a decrease in revenue, including loss on net monetary
 - [horizon court] marge — contractual service margin (‘CSM’) of $0.1bn.
-- [horizon court] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
 - [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,
 - [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,
 - [métrique non liée] croissance — – Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar
 - [réalisé/passé] croissance — – Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar
 - [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term.
 - [réalisé/passé] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term.
-- [horizon court] ebit — 2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of 
+- [sensibilite] ebit — 2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of 
 - [année absente du texte] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
 - [métrique non liée] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
 - [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
@@ -2322,7 +2299,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] reduction_couts — aims to generate approximately $ 0.3bn of cost reductions in 2025.
 - [horizon court] croissance — 5% , in line with our cost growth target.
 - [réalisé/passé] chiffre_affaires — revenue of $1,929m in 2024.
-- [année absente du texte] roe — average tangible equity (‘RoTE’) of 14.6%.
+- [réalisé/passé] roe — average tangible equity (‘RoTE’) of 14.6%.
 - [horizon court] roe — target a mid-teens RoTE 1 , excluding the
 - [réalisé/passé] chiffre_affaires — sales in 2024 exceeded 20%, however this is
 - [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 7.5% to 9.5% (2023: 9.0% to 10.0% ) in the short to medium term, which is
@@ -2338,7 +2315,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
 - [horizon court] distributions — - We intend to continue to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable item
 - [horizon court] croissance — We are targeting growth in target basis operating expenses of approximately 3% in 2025 compared with 2024.
-- [trimestriel] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
+- [sensibilite] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
 - [financement] roe — – We continue to target a mid-teens return on average tangible equity (‘RoTE‘) in 2024 and 2025, excluding the impact of notable items, while acknowledging the outlook for interest rates has changed, 
 - [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
 - [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
@@ -2405,6 +2382,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [trimestriel] marge — (ii) from (and including) November 3, 2036 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity
 - [financement] marge — (ii) From (and including) November 3, 2031 to (but excluding) the 2032 Fixed/Floating Rate Notes Maturity Date (the “ 2032 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
 - [financement] marge — (ii) From (and including) November 3, 2036 to (but excluding) the 2037 Fixed/Floating Rate Notes Maturity Date (the “ 2037 Fixed/Floating Rate Notes Floating Rate Period ”), the interest rate on the 2
+- [effet d’une opération] chiffre_affaires — Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
 - [horizon court] croissance — The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
 - [réalisé/passé] reduction_couts — At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by
@@ -2420,7 +2398,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] croissance — – The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis.
 - [horizon court] reduction_couts — annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs.
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
-- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
+- [effet d’une opération] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in
 - [trimestriel] marge — (ii) from (and including) September 11, 2034 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturi
 - [financement] marge — (b) From (and including) September 11, 2034 to (but excluding) the Maturity Date (the “Floating Rate Period”), the interest rate on the Notes will be equal to Compounded Daily SONIA plus 1.440% per an
 - [trimestriel] marge — (ii) from (and including) August 14, 2031 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity 
@@ -2455,10 +2433,12 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
 - [trimestriel] reduction_couts — To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0
+- [effet d’une opération] chiffre_affaires — Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.
 - [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
 - [horizon court] roe — Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
+- [réalisé/passé] roe — Each of our four businesses contributed to firm-wide revenue growth and each delivered an annualised RoTE in excess of 17%, excluding notable items.
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
 - [horizon court] chiffre_affaires — This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 Decemb
@@ -2466,7 +2446,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [métrique non liée] chiffre_affaires — We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028
 - [horizon court] roe — – We retain all of the Group financial targets we announced at our full year 2025 annual results in February 2026, including a RoTE of 17% or
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for 2026.
-- [horizon court] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
+- [effet d’une opération] chiffre_affaires — the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by
 - [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
 - [financement] marge — From (and including) each Reset Date to (but excluding) the next following Reset Date, the applicable per annum interest rate shall be equal to the sum of the applicable Reference Rate on the relevant
 - [trimestriel] marge — (ii) from (and including) March 10, 2029 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturity D
@@ -2506,6 +2486,9 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] distributions — HSBC continues to target a dividend payout ratio for 2025 of 50% of earnings per ordinary share excluding material notable items and related impacts.
 - [trimestriel] marge — (ii) from (and including) September 10, 2035 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturi
 - [financement] marge — (b) From (and including) September 10, 2035 to (but excluding) the Maturity Date (the “Floating Rate Period”), the interest rate on the Notes will be equal to the Benchmark plus 1.960% per annum (the 
+- [sensibilite] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
+- [sensibilite] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
+- [sensibilite] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
 - [métrique non liée] croissance — – Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow
 - [horizon court] distributions — We have established a dividend payout ratio target basis of 50% for
 - [marché] croissance — – Long-term profit growth rate: 3.00% (31 December 2024: 3.00% ) for periods after 2028, which does not exceed forecast GDP growth in
@@ -2513,14 +2496,13 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [horizon court] roe — RoTE (annualised) 4 %
 - [horizon court] chiffre_affaires — $89m), comprising a decrease in revenue, including loss on net monetary
 - [horizon court] marge — contractual service margin (‘CSM’) of $0.1bn.
-- [horizon court] ebit — 2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves
 - [métrique non liée] croissance — – Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,
 - [réalisé/passé] croissance — – Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,
 - [métrique non liée] croissance — – Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar
 - [réalisé/passé] croissance — – Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar
 - [métrique non liée] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term.
 - [réalisé/passé] ratio_cout_revenu — – Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term.
-- [horizon court] ebit — 2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of 
+- [sensibilite] ebit — 2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of 
 - [année absente du texte] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
 - [métrique non liée] reduction_couts — Together, we are making meaningful progress in our mission to deliver $1.5bn of annualised savings, with actions taken in the first half resulting in $0.7bn of these cost saves.
 - [horizon court] distributions — - We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2025, excluding material notable items and relate
@@ -2566,7 +2548,7 @@ sustainable returns and mid-teens RoTE over the medium-term.
 - [financement] marge — (ii) From (and including) November 19, 2029 to (but excluding) the 2030 Fixed/Floating Rate Notes Maturity Date (the  2030 Fixed/Floating Rate Notes Floating Rate Period ), the interest rate on the 
 - [trimestriel] marge — (ii) from (and including) November 18, 2034 or the most recent Interest Payment Date during the Floating Rate Period on which interest has been paid or duly provided for to (but excluding) the Maturit
 - [financement] marge — (b) From (and including) November 18, 2034 to (but excluding) the Maturity Date (the Floating Rate Period), the interest rate on the Notes will be equal to the Benchmark plus 1.90% per annum (the M
-- [trimestriel] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
+- [sensibilite] roe — RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom.
 - [financement] roe — – We continue to target a mid-teens return on average tangible equity (‘RoTE‘) in 2024 and 2025, excluding the impact of notable items, while acknowledging the outlook for interest rates has changed, 
 - [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r
 - [horizon court] distributions — – We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and r

@@ -1,6 +1,6 @@
 # Journal CAT
 
-Démarré le 2026-12-17T21:00:43.260Z — durée 81584 ms
+Démarré le 2026-12-17T22:11:52.887Z — durée 90022 ms
 
 Documents lus : 101 sur 101 — candidats trouvés : 1 — envoyés au juge : 1
 
@@ -112,9 +112,7 @@ Documents lus : 101 sur 101 — candidats trouvés : 1 — envoyés au juge : 1
 
 ### d10-c1 — cagr — score 6.5
 
-> écarté : exclu : horizon court (année cible 2026 < 2028 (document 2026))
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 53739 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 56560 ms
 
 Extrait de l’algorithme :
 ```

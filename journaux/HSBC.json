@@ -1,6 +1,6 @@
 {
   "symbole": "HSBC",
-  "demarre_le": "2026-12-17T21:00:29.710Z",
+  "demarre_le": "2026-12-17T22:08:01.087Z",
   "documents": [
     {
       "type": "6-K",
@@ -744,7 +744,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -2016,7 +2016,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -11772,7 +11772,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -13140,7 +13140,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -13699,6 +13699,18 @@
       "date": "2026-01-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426000583/0001654954-26-000583.txt",
       "nb_caracteres": 10060,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-01-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426000547/0001654954-26-000547.txt",
+      "nb_caracteres": 10833,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -21210,8 +21222,8 @@
       "type": "PIECE",
       "date": "2024-04-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt",
-      "nb_caracteres": 4070,
-      "erreur": null,
+      "nb_caracteres": 0,
+      "erreur": "HTTP 504 pour https://www.sec.gov/Archives/edgar/data/1089113/000165495424004247/0001654954-24-004247.txt",
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
@@ -22498,7 +22510,7 @@
         "annee_cible": 2028
       },
       "groupe": null,
-      "duree_ms": 46076
+      "duree_ms": 51733
     },
     {
       "id": "d62-c2",
@@ -22537,11 +22549,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -22560,73 +22568,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 18722
-    },
-    {
-      "id": "d62-c3",
-      "rang": 3,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
-      "contexte_regles": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "On 26 January 2026, we completed our privatisation of Hang Seng Bank, following shareholder and Court approval. Hang Seng Bank is now a wholly-owned subsidiary of the HSBC Group and Hang Seng Bank shares have been withdrawn from the Hong Kong Stock Exchange. Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028. We expect to incur associated restructuring costs of $0.6bn, of which one-off income statement impacts would be reported as material notable items. We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 27944
+      "duree_ms": 18150
     },
     {
       "id": "d242-c1",
-      "rang": 20,
+      "rang": 18,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
       "metrique": "roe",
       "extrait": "– We maintain confidence in our ability to deliver our mid-teens RoTE target, excluding notable items for 2026 and 2027.",
@@ -22674,11 +22620,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 17011
+      "duree_ms": 16537
     },
     {
       "id": "d3-c1",
-      "rang": 28,
+      "rang": 26,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm",
       "metrique": "bpa",
       "extrait": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.",
@@ -22700,15 +22646,21 @@
         "horizon": null
       },
       "decision": "rejete",
-      "raison": "pas_un_objectif",
+      "raison": "autre_metrique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings. For 2027 and 2028, being the remainder of the period for which targets have been set, HSBC intends to adjust the dividend calculation to maintain consistency with the basis used when the target was originally set. Accordingly, HSBC intends that the dividends per share for 2027 and 2028 will not be impacted by this accounting change.",
           "verdict": "rejete",
-          "raison": "pas_un_objectif",
+          "raison": "autre_metrique",
           "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -22719,11 +22671,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 23798
+      "duree_ms": 24446
     },
     {
       "id": "d62-c5",
-      "rang": 30,
+      "rang": 28,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
       "metrique": "croissance",
       "extrait": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.",
@@ -22759,11 +22711,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -22782,11 +22730,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 19086
+      "duree_ms": 17418
     },
     {
       "id": "d205-c3",
-      "rang": 36,
+      "rang": 34,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "metrique": "chiffre_affaires",
       "extrait": "revenue from 2026 to 2028, rising to 5%",
@@ -22831,11 +22779,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 16773
+      "duree_ms": 15338
     },
     {
       "id": "d244-c3",
-      "rang": 37,
+      "rang": 35,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
       "metrique": "croissance",
       "extrait": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.",
@@ -22887,11 +22835,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16766
+      "duree_ms": 16863
     },
     {
       "id": "d428-c3",
-      "rang": 45,
+      "rang": 43,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
       "metrique": "distributions",
       "extrait": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target",
@@ -22943,13 +22891,13 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17434,
+      "duree_ms": 16305,
       "remplace_par": "2026-10-27, d62-c2",
       "statut_final": "exclu : remplacé par une version plus récente (2026-10-27, d62-c2)"
     },
     {
       "id": "d503-c5",
-      "rang": 49,
+      "rang": 47,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "metrique": "roe",
       "extrait": "external commitment of mid-teens RoTE over the medium term.",
@@ -22968,8 +22916,8 @@
         "annee_cible": null,
         "horizon": "medium term"
       },
-      "decision": "corrige",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "non_verifie",
       "etape_max": 0,
       "etapes": [
         {
@@ -22979,9 +22927,12 @@
           "raison": "aucune",
           "erreur": null,
           "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=15",
+              "valeur_max=15"
+            ]
           },
           "nb_avant": 0,
           "nb_apres": 0,
@@ -22990,30 +22941,14 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "roe",
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "medium term"
-      },
-      "avant": {
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null
-      },
+      "apres": null,
+      "avant": null,
       "groupe": null,
-      "duree_ms": 15308,
-      "remplace_par": "2026-10-27, d62-c1",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-10-27, d62-c1)"
+      "duree_ms": 14333
     },
     {
-      "id": "d336-c9",
-      "rang": 58,
+      "id": "d336-c8",
+      "rang": 56,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "metrique": "croissance",
       "extrait": "to achieve long-term profit growth of 3.00% .",
@@ -23064,13 +22999,13 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16156,
+      "duree_ms": 14919,
       "remplace_par": "2025-10-28, d244-c3",
       "statut_final": "exclu : remplacé par une version plus récente (2025-10-28, d244-c3)"
     },
     {
       "id": "d503-c13",
-      "rang": 60,
+      "rang": 58,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "metrique": "roe",
       "extrait": "sustainable returns and mid-teens RoTE over the medium-term.",
@@ -23088,20 +23023,23 @@
         "annee_cible": null,
         "horizon": "medium-term"
       },
-      "decision": "valide",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "non_verifie",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "sustainable returns and mid-teens RoTE over the medium-term.",
-          "verdict": "valide",
+          "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
           "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=15",
+              "valeur_max=15"
+            ]
           },
           "nb_avant": 0,
           "nb_apres": 0,
@@ -23110,24 +23048,15 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "roe",
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "medium-term"
-      },
+      "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 15429,
-      "statut_final": "exclu : doublon (identique à d503-c5 (2025-02-20))"
+      "duree_ms": 15418
     }
   ],
   "ecartes": [
     {
-      "rang": 4,
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
       "metrique": "roe",
       "valeurs": {
@@ -23142,12 +23071,27 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 5,
+      "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
       "metrique": "distributions",
       "valeurs": {
         "valeur_min": 50,
         "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
@@ -23159,21 +23103,6 @@
     {
       "rang": 6,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 7,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "metrique": "distributions",
       "valeurs": {
         "valeur_min": 50,
@@ -23187,14 +23116,29 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 8,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "metrique": "chiffre_affaires",
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "metrique": "roe",
       "valeurs": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
         "annee_cible": 2028,
         "horizon": null
       },
@@ -23203,7 +23147,7 @@
     },
     {
       "rang": 9,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 17,
@@ -23218,7 +23162,7 @@
     },
     {
       "rang": 10,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
       "metrique": "distributions",
       "valeurs": {
         "valeur_min": 50,
@@ -23233,7 +23177,7 @@
     },
     {
       "rang": 11,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 17,
@@ -23248,7 +23192,7 @@
     },
     {
       "rang": 12,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
       "metrique": "distributions",
       "valeurs": {
         "valeur_min": 50,
@@ -23263,36 +23207,6 @@
     },
     {
       "rang": 13,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 14,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 15,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "metrique": "distributions",
       "valeurs": {
@@ -23307,8 +23221,38 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 16,
+      "rang": 14,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 17,
@@ -23323,26 +23267,11 @@
     },
     {
       "rang": 17,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
       "metrique": "distributions",
       "valeurs": {
         "valeur_min": 50,
         "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 18,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
@@ -23353,21 +23282,6 @@
     },
     {
       "rang": 19,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 21,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
       "metrique": "roe",
       "valeurs": {
@@ -23382,7 +23296,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 22,
+      "rang": 20,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
       "metrique": "roe",
       "valeurs": {
@@ -23397,8 +23311,38 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 23,
+      "rang": 21,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 22,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 23,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 14,
@@ -23413,7 +23357,7 @@
     },
     {
       "rang": 24,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 14,
@@ -23428,22 +23372,7 @@
     },
     {
       "rang": 25,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 26,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 14,
@@ -23458,21 +23387,6 @@
     },
     {
       "rang": 27,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/0001654954-26-010570.txt",
       "metrique": "bpa",
       "valeurs": {
@@ -23487,7 +23401,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 31,
+      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23502,7 +23416,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 32,
+      "rang": 30,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23517,7 +23431,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 33,
+      "rang": 31,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23532,7 +23446,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 34,
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23547,7 +23461,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 35,
+      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23562,7 +23476,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 38,
+      "rang": 36,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23577,7 +23491,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 39,
+      "rang": 37,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23592,7 +23506,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 40,
+      "rang": 38,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23607,7 +23521,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 41,
+      "rang": 39,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/a2384h.htm",
       "metrique": "roe",
       "valeurs": {
@@ -23622,7 +23536,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 42,
+      "rang": 40,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/0001654954-25-005028.txt",
       "metrique": "roe",
       "valeurs": {
@@ -23637,7 +23551,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 43,
+      "rang": 41,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/a5303g.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23652,7 +23566,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 44,
+      "rang": 42,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23667,7 +23581,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 46,
+      "rang": 44,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/0001654954-25-004763.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23682,7 +23596,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 47,
+      "rang": 45,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23697,7 +23611,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 48,
+      "rang": 46,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
       "metrique": "distributions",
       "valeurs": {
@@ -23712,7 +23626,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 50,
+      "rang": 48,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23727,7 +23641,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 51,
+      "rang": 49,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/0001654954-25-001665.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23742,7 +23656,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 52,
+      "rang": 50,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23757,7 +23671,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 53,
+      "rang": 51,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23772,7 +23686,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 54,
+      "rang": 52,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/a5457y.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23787,7 +23701,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 55,
+      "rang": 53,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/0001654954-24-009663.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23802,7 +23716,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 56,
+      "rang": 54,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23817,7 +23731,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 57,
+      "rang": 55,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23832,7 +23746,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 59,
+      "rang": 57,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23847,7 +23761,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 61,
+      "rang": 59,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
       "metrique": "distributions",
       "valeurs": {
@@ -23862,7 +23776,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 62,
+      "rang": 60,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
       "metrique": "distributions",
       "valeurs": {
@@ -23877,7 +23791,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 63,
+      "rang": 61,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
       "metrique": "distributions",
       "valeurs": {
@@ -23892,7 +23806,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 64,
+      "rang": 62,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
       "metrique": "roe",
       "valeurs": {
@@ -23907,7 +23821,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 65,
+      "rang": 63,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23922,7 +23836,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 66,
+      "rang": 64,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
       "metrique": "distributions",
       "valeurs": {
@@ -23937,8 +23851,38 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 67,
+      "rang": 65,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 66,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 67,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
       "metrique": "roe",
       "valeurs": {
         "valeur_min": 17,
@@ -23953,11 +23897,11 @@
     },
     {
       "rang": 68,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
-      "metrique": "croissance",
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "metrique": "roe",
       "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 5,
+        "valeur_min": 17,
+        "valeur_max": 17,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
@@ -23968,66 +23912,6 @@
     },
     {
       "rang": 69,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 70,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 71,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 72,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 73,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -24042,7 +23926,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 74,
+      "rang": 70,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -24058,6 +23942,12 @@
     }
   ],
   "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "raison": "effet d’une opération",
+      "metrique": "chiffre_affaires",
+      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
+    },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
       "raison": "métrique non liée",
@@ -24150,7 +24040,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
-      "raison": "horizon court",
+      "raison": "effet d’une opération",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in"
     },
@@ -24294,6 +24184,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
+      "raison": "effet d’une opération",
+      "metrique": "chiffre_affaires",
+      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
       "raison": "métrique non liée",
       "metrique": "chiffre_affaires",
       "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
@@ -24315,6 +24211,12 @@
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
+      "raison": "réalisé/passé",
+      "metrique": "roe",
+      "extrait": "Each of our four businesses contributed to firm-wide revenue growth and each delivered an annualised RoTE in excess of 17%, excluding notable items."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
@@ -24360,7 +24262,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm",
-      "raison": "horizon court",
+      "raison": "effet d’une opération",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by"
     },
@@ -24618,6 +24520,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow"
@@ -24660,12 +24568,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
@@ -24702,7 +24604,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
-      "raison": "horizon court",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
     },
@@ -24870,7 +24772,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
-      "raison": "année absente du texte",
+      "raison": "réalisé/passé",
       "metrique": "roe",
       "extrait": "average tangible equity (‘RoTE’) of 14.6%."
     },
@@ -24966,7 +24868,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "roe",
       "extrait": "RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom."
     },
@@ -25368,6 +25270,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "raison": "effet d’une opération",
+      "metrique": "chiffre_affaires",
+      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "raison": "métrique non liée",
       "metrique": "chiffre_affaires",
       "extrait": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
@@ -25458,7 +25366,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
-      "raison": "horizon court",
+      "raison": "effet d’une opération",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in"
     },
@@ -25668,6 +25576,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "raison": "effet d’une opération",
+      "metrique": "chiffre_affaires",
+      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
       "raison": "métrique non liée",
       "metrique": "chiffre_affaires",
       "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
@@ -25689,6 +25603,12 @@
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "raison": "réalisé/passé",
+      "metrique": "roe",
+      "extrait": "Each of our four businesses contributed to firm-wide revenue growth and each delivered an annualised RoTE in excess of 17%, excluding notable items."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
@@ -25734,7 +25654,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt",
-      "raison": "horizon court",
+      "raison": "effet d’une opération",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in pre-tax revenue and cost synergies across both our brands in Hong Kong by"
     },
@@ -25974,6 +25894,24 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow"
@@ -26016,12 +25954,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
@@ -26058,7 +25990,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
-      "raison": "horizon court",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
     },
@@ -26334,7 +26266,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "roe",
       "extrait": "RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom."
     },
@@ -26683,13 +26615,6 @@
   ],
   "exclusions": [
     {
-      "id": "d503-c13",
-      "raison": "doublon",
-      "detail": "identique à d503-c5 (2025-02-20)",
-      "metrique": "roe",
-      "extrait": "sustainable returns and mid-teens RoTE over the medium-term."
-    },
-    {
       "id": "d428-c3",
       "raison": "remplacé par une version plus récente",
       "detail": "2026-10-27, d62-c2",
@@ -26697,14 +26622,7 @@
       "extrait": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target"
     },
     {
-      "id": "d503-c5",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2026-10-27, d62-c1",
-      "metrique": "roe",
-      "extrait": "external commitment of mid-teens RoTE over the medium term."
-    },
-    {
-      "id": "d336-c9",
+      "id": "d336-c8",
       "raison": "remplacé par une version plus récente",
       "detail": "2025-10-28, d244-c3",
       "metrique": "croissance",
@@ -26713,17 +26631,17 @@
   ],
   "stats": {
     "documents_lus": 1869,
-    "candidats_trouves": 74,
-    "candidats_envoyes": 12,
-    "candidats_exclus": 437
+    "candidats_trouves": 70,
+    "candidats_envoyes": 11,
+    "candidats_exclus": 445
   },
   "notes": [
     "Texte plafonné (PIECE 2026-08-04 0001089113-26-000025.txt) : 7172358 -> 1079653 caractères (début + passages d’objectifs conservés).",
     "Texte plafonné (PIECE 2025-07-30 0001089113-25-000052.txt) : 7382850 -> 1111422 caractères (début + passages d’objectifs conservés).",
     "Texte plafonné (PIECE 2024-07-31 0001089113-24-000015.txt) : 15044395 -> 1103467 caractères (début + passages d’objectifs conservés).",
     "Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).",
-    "3 objectif(s) remplacé(s) par une version plus récente."
+    "2 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 1127435
+  "duree_ms": 837830
 }

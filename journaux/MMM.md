@@ -1,10 +1,10 @@
 # Journal MMM
 
-Démarré le 2026-12-17T21:20:54.310Z — durée 192198 ms
+Démarré le 2026-12-17T22:07:49.804Z — durée 80132 ms
 
-Documents lus : 107 sur 107 — candidats trouvés : 1 — envoyés au juge : 1
+Documents lus : 108 sur 108 — candidats trouvés : 1 — envoyés au juge : 1
 
-## Documents trouvés (tous examinés) (107)
+## Documents trouvés (tous examinés) (108)
 
 - 8-K — 2026-11-04 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000318/mmm-20261103.htm — PRIORITAIRE — 0 candidat(s)
 - 8-K — 2026-10-20 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000308/mmm-20261020.htm — PRIORITAIRE — 0 candidat(s)
@@ -58,6 +58,7 @@ Documents lus : 107 sur 107 — candidats trouvés : 1 — envoyés au juge : 1
 - PIECE — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/66740/000110465926106710/tm2624999d1_ex4-2.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/66740/000110465926106710/tm2624999d1_ex4-3.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-09-10 — https://www.sec.gov/Archives/edgar/data/66740/000110465926106710/tm2624999d1_ex5-1.htm — PRIORITAIRE — 0 candidat(s)
+- PIECE — 2026-08-19 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000268/0000066740-26-000268.txt — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-07-21 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000242/q22026-8kerexx991.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-06-08 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000229/pressreleasejune2026v2.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-05-13 — https://www.sec.gov/Archives/edgar/data/66740/000006674026000221/0000066740-26-000221.txt — PRIORITAIRE — 0 candidat(s)
@@ -116,9 +117,9 @@ Documents lus : 107 sur 107 — candidats trouvés : 1 — envoyés au juge : 1
 
 ## Candidats (1)
 
-### d74-c1 — marge_operationnelle — score 7
+### d75-c1 — marge_operationnelle — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 43912 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 49849 ms
 
 Extrait de l’algorithme :
 ```
@@ -127,7 +128,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 25 % — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -135,7 +136,7 @@ Contexte envoyé :
 ```
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (96)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (98)</summary>
 
 - [financement] marge — The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the B
 - [financement] marge — The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the B
@@ -192,6 +193,8 @@ Contexte envoyé :
 - [horizon court] chiffre_affaires — 3M does not consider the elements of the net costs associated with these matters to be normal, operating expenses related to the Company’s ongoing operations, revenue generating activities, business s
 - [horizon court] chiffre_affaires — re the failure to so qualify or be in good standing would not result in a Material Adverse Effect; and each subsidiary of the Company with annual revenues (excluding inter-company activity) exceeding 
 - [horizon court] chiffre_affaires — uch qualifications, except where the failure to so qualify or be in good standing would not result in a Material Adverse Effect; the only subsidiaries of the Company which meet the Revenue Target are 
+- [financement] marge — The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the B
+- [financement] marge — The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the B
 - [valeur de départ / ancien objectif] bpa — • 2026 adjusted EPS guidance increased from $8.50 - $8.70 to $8.80 - $8.95
 - [horizon court] bpa — • 2026 adjusted EPS guidance increased from $8.50 - $8.70 to $8.80 - $8.95
 - [horizon court] chiffre_affaires — 3M does not consider the elements of the net costs associated with these matters to be normal, operating expenses related to the Company’s ongoing operations, revenue generating activities, business s

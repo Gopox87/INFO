@@ -1,12 +1,12 @@
 # Journal STLA
 
-Démarré le 2026-12-17T21:21:02.246Z — durée 565412 ms
+Démarré le 2026-12-17T22:08:40.910Z — durée 370050 ms
 
 ## Notes
 
-- 3 objectif(s) remplacé(s) par une version plus récente.
+- 1 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 18
+Documents lus : 272 sur 272 — candidats trouvés : 18 — envoyés au juge : 13
 
 ## Documents trouvés (tous examinés) (272)
 
@@ -38,7 +38,7 @@ Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 1
 - 6-K — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000028/a6k03112026_stla.htm — 0 candidat(s)
 - 6-K — 2026-03-03 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000026/a6k03022026_stla.htm — 0 candidat(s)
 - 6-K — 2026-02-26 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000023/a6-kcoverpagefy2025supplem.htm — 0 candidat(s)
-- 20-F — 2026-02-26 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm — 2 candidat(s)
+- 20-F — 2026-02-26 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm — 1 candidat(s)
 - 6-K — 2026-02-26 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000019/a6-kcoverpagefy2025pressre.htm — 0 candidat(s)
 - 6-K — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000011/a6k02162026_stla.htm — 0 candidat(s)
 - 6-K — 2026-02-06 — https://www.sec.gov/Archives/edgar/data/1605484/000160548426000009/a6k02062026_stla.htm — 0 candidat(s)
@@ -68,7 +68,7 @@ Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 1
 - 6-K — 2025-03-11 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000019/a6k03112025_stla.htm — 0 candidat(s)
 - 6-K — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000017/a6k03052025_stla.htm — 0 candidat(s)
 - 6-K — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000015/a6-kcoverpagefy2024supplem.htm — 0 candidat(s)
-- 20-F — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm — 1 candidat(s)
+- 20-F — 2025-02-27 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm — 0 candidat(s)
 - 6-K — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/a6-kcoverpagefy2024pressre.htm — 0 candidat(s)
 - 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000006/a6k02052025_stla.htm — 0 candidat(s)
 - 6-K — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000004/a6k02032025_stla.htm — 0 candidat(s)
@@ -119,7 +119,7 @@ Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 1
 - 6-K — 2024-03-04 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000028/a6k03012024_stla.htm — 0 candidat(s)
 - 6-K — 2024-02-28 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000026/a6k02282024_stla.htm — 0 candidat(s)
 - 6-K — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000024/a6-kcoverpagefy2023supplem.htm — 0 candidat(s)
-- 20-F — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm — 1 candidat(s)
+- 20-F — 2024-02-22 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm — 0 candidat(s)
 - 6-K — 2024-02-15 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000015/a6k02152024_stla.htm — 0 candidat(s)
 - 6-K — 2024-02-15 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/a6-kcoverpagefy2023pressre.htm — 0 candidat(s)
 - 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000008/a6k01312024_stla.htm — 0 candidat(s)
@@ -185,7 +185,7 @@ Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 1
 - PIECE — 2025-09-30 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000075/a99109292025_stla.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-09-05 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000071/a99109042025.htm — 0 candidat(s)
 - PIECE — 2025-07-30 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000061/stellantisnv20250630supple.htm — 0 candidat(s)
-- PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm — 1 candidat(s)
+- PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm — 0 candidat(s)
 - PIECE — 2025-07-29 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm — 0 candidat(s)
 - PIECE — 2025-07-21 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000050/a99107212025_stla.htm — 0 candidat(s)
 - PIECE — 2025-07-21 — https://www.sec.gov/Archives/edgar/data/1605484/000160548425000050/a99207212025_stla.htm — 0 candidat(s)
@@ -283,11 +283,11 @@ Documents lus : 272 sur 272 — candidats trouvés : 22 — envoyés au juge : 1
 - PIECE — 2024-01-18 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000006/a99101182024_stla.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-01-16 — https://www.sec.gov/Archives/edgar/data/1605484/000160548424000004/a99101162024_stla.htm — PRIORITAIRE — 0 candidat(s)
 
-## Candidats (18)
+## Candidats (13)
 
 ### d134-c2 — croissance — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 47733 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 46732 ms
 
 Extrait de l’algorithme :
 ```
@@ -305,7 +305,7 @@ Contexte envoyé :
 
 ### d134-c4 — marge — score 9
 
-Verdict : **corrigé : 5 % — 2028 → 5 à 7 % — 2028** — élargissement jusqu’à l’étape 0 — 14569 ms — jugé en groupe de 2
+Verdict : **corrigé : 5 % — 2028 → 5 % — 2028** — élargissement jusqu’à l’étape 0 — 12988 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -323,14 +323,14 @@ Contexte envoyé :
 
 ### d134-c5 — marge — score 9
 
-Verdict : **corrigé : 7 % — 2028 → 5 à 7 % — 2028** — élargissement jusqu’à l’étape 0 — 14568 ms — jugé en groupe de 2
+Verdict : **corrigé : 7 % — 2030 → 7 % — 2030** — élargissement jusqu’à l’étape 0 — 12988 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
 • AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;
 ```
 
-Valeurs candidates : 7 % — 2028
+Valeurs candidates : 7 % — 2030
 
 - étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
@@ -341,7 +341,7 @@ Contexte envoyé :
 
 ### d139-c1 — croissance — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19167 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17888 ms
 
 Extrait de l’algorithme :
 ```
@@ -359,7 +359,7 @@ AMSTERDAM, May 21, 2026 – Stellantis today unveils FaSTLAne 2030, its €60 bi
 
 ### d269-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 19673 ms — jugé en groupe de 2
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 17677 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -377,7 +377,7 @@ AMSTERDAM, February 15, 2024 - Stellantis N.V. today reported record full year 2
 
 ### d269-c2 — chiffre_affaires — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 19673 ms — jugé en groupe de 2
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 17678 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -395,7 +395,7 @@ AMSTERDAM, February 15, 2024 - Stellantis N.V. today reported record full year 2
 
 ### d134-c8 — chiffre_affaires — score 8
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 18520 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17306 ms
 
 Extrait de l’algorithme :
 ```
@@ -413,7 +413,7 @@ Contexte envoyé :
 
 ### d140-c3 — croissance — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17851 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16842 ms
 
 Extrait de l’algorithme :
 ```
@@ -422,34 +422,16 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 190 Md EUR — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : M)
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : Md)
 
 Contexte envoyé :
 ```
 • Revenue growth, from €154 billion in 2025 to €190 billion by 2030;
 ```
 
-### d140-c4 — marge — score 7
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17142 ms
-
-Extrait de l’algorithme :
-```
-• AOI margin of 7% by 2030, with significant improvements in the near term;
-```
-
-Valeurs candidates : 7 % — 2030
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-• AOI margin of 7% by 2030, with significant improvements in the near term;
-```
-
 ### d140-c5 — fcf — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17044 ms
+Verdict : **corrigé : 6 Md EUR — 2030 → 6 Md EUR — 2030** — élargissement jusqu’à l’étape 0 — 15736 ms
 
 Extrait de l’algorithme :
 ```
@@ -458,7 +440,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 6 Md EUR — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -467,7 +449,7 @@ Contexte envoyé :
 
 ### d167-c1 — croissance — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21642 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20577 ms
 
 Extrait de l’algorithme :
 ```
@@ -485,7 +467,7 @@ Contexte envoyé :
 
 ### d134-c11 — reduction_couts — score 5
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19220 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17015 ms
 
 Extrait de l’algorithme :
 ```
@@ -494,7 +476,7 @@ The recently launched multi‑year Value Creation Program is set to deliver appr
 
 Valeurs candidates : 6 Md EUR — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -507,7 +489,7 @@ The recently launched multi‑year Value Creation Program is set to deliver appr
 
 > remplacé par une version plus récente (2026-07-30, d134-c4)
 
-Verdict : **corrigé : … à 50 % — sans date → … à 50 % — across the cycle** — élargissement jusqu’à l’étape 0 — 15196 ms
+Verdict : **corrigé : … à 50 % — sans date → … à 50 % — across the cycle** — élargissement jusqu’à l’étape 0 — 14275 ms
 
 Extrait de l’algorithme :
 ```
@@ -525,7 +507,7 @@ Ability to deliver double-digit margins across the cycle, with a < 50% break-eve
 
 ### d29-c1 — chiffre_affaires — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17252 ms
+Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 15788 ms
 
 Extrait de l’algorithme :
 ```
@@ -534,129 +516,35 @@ percent electric vehicles (“EV”) sales in Europe and 50 percent in the Unite
 
 Valeurs candidates : 50 % — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
+- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
 
 Contexte envoyé :
 ```
 percent electric vehicles (“EV”) sales in Europe and 50 percent in the United States by 2030 . Following the
 ```
 
-### d29-c3 — croissance — score 5
-
-Verdict : **validé** — élargissement jusqu’à l’étape 1 — 31423 ms
-
-Extrait de l’algorithme :
-```
-time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2
-```
-
-Valeurs candidates : 1.9 à 2.2 % — long-term
-
-- étape 0 (avant 0, après 0) : contexte insuffisant — vérification finale : ok — année absente du contexte envoyé : contexte insuffisant (pas un rejet)
-
-Contexte envoyé :
-```
-time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2
-```
-
-- étape 1 (avant 1, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-• The expected future cash flows include a normalized terminal period to estimate the future result beyond the
-
-time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2
-```
-
-### d176-c1 — marge — score 5
-
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 25353 ms
-
-Extrait de l’algorithme :
-```
-However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying…
-```
-
-Valeurs candidates : … à 2 % — long-term
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=-2, valeur_max=-2
-
-Contexte envoyé :
-```
-The Maserati operating segment’s recoverable amount was marginally in excess of the carrying amount and no impairment was recorded. However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying value. The normalized terminal period assumptions consider a profit margin of 10 percent. The discount rate used has been determined consistently with the methodology disclosed in the Consolidated Financial Statements at December 31, 2024, reflecting current market conditions and the specific risks associated with the operating segment. The assumptions used are considered reasonable and represent the best estimate of expected conditions in the operating segment.
-```
-
-### d59-c4 — croissance — score 5
-
-> écarté : exclu : remplacé par une version plus récente (2026-02-26, d29-c3)
-
-> remplacé par une version plus récente (2026-02-26, d29-c3)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15971 ms
-
-Extrait de l’algorithme :
-```
-period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .
-```
-
-Valeurs candidates : 1.9 à 2.1 % — long-term
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .
-```
-
-### d110-c3 — croissance — score 5
-
-> écarté : exclu : remplacé par une version plus récente (2026-02-26, d29-c3)
-
-> remplacé par une version plus récente (2026-02-26, d29-c3)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 1 — 28000 ms
-
-Extrait de l’algorithme :
-```
-the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent
-```
-
-Valeurs candidates : 2 % — long-term
-
-- étape 0 (avant 0, après 0) : contexte insuffisant — vérification finale : ok — année absente du contexte envoyé : contexte insuffisant (pas un rejet)
-
-Contexte envoyé :
-```
-the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent
-```
-
-- étape 1 (avant 1, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond
-
-the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent
-```
-
 <details>
-<summary>Candidats écartés au pré-tri (4)</summary>
+<summary>Candidats écartés au pré-tri (5)</summary>
 
 - doublon d’un candidat mieux classé (rang 5) — croissance 60 Md EUR — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 9) — chiffre_affaires 6.5 à 7 % — 2030 — score 8
+- doublon d’un candidat mieux classé (rang 11) — marge 7 % — 2030 — score 7
 - doublon d’un candidat mieux classé (rang 15) — reduction_couts 6 Md EUR — 2028 — score 5
 - doublon d’un candidat mieux classé (rang 16) — reduction_couts 6 Md EUR — 2028 — score 5
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (136)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (154)</summary>
 
+- [sensibilite] croissance — time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2
 - [part / proportion] chiffre_affaires — requires that ZEV sales increase to 100 percent of new vehicle sales by the 2035 model year.
+- [sensibilite] croissance — period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .
 - [part / proportion] chiffre_affaires — increase to 100 percent of new vehicle sales by the 2035 model year.
 - [horizon court] chiffre_affaires — European LEV sales mix at 15%
 - [horizon court] chiffre_affaires — • European LEV sales mix < 9%
 - [remuneration] distributions — Milestones and €4,293,090 of expense relating to the Shareholder Return Incentive.
+- [sensibilite] croissance — the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent
 - [part / proportion] chiffre_affaires — ACC II requires that ZEV sales increase to 100 percent of new vehicle sales by the 2035
 - [horizon court] chiffre_affaires — European LEV sales mix at 15%
 - [métrique non liée] chiffre_affaires — In addition, the Company has contingent capital commitments amounting to €82 million, which become payable in June 2027 and June 2028 upon sales targets being achieved for the all-new Peugeot and Jeep
@@ -668,6 +556,13 @@ the time period explicitly considered which incorporated a long-term growth rate
 - [trimestriel] chiffre_affaires — In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota.
 - [trimestriel] chiffre_affaires — In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota.
 - [trimestriel] chiffre_affaires — In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota.
+- [sensibilite] chiffre_affaires — (G) Includes a net gain of €317 million within Cost of revenues related to renegotiated contractual commitments for the purchase of regulatory compliance credits
+- [sensibilite] chiffre_affaires — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
+- [sensibilite] chiffre_affaires — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
+- [sensibilite] ebit — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
+- [sensibilite] ebit — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
+- [sensibilite] ebit — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
+- [sensibilite] ebit — (G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits re
 - [part / proportion] chiffre_affaires — • Full-year capital expenditures and R&D spending estimated at 6.5% of Net revenues; consistent with the FaSTLAne 2030 investment plan for this year
 - [horizon court] chiffre_affaires — Net revenues: Mid-Single Digit % Increase
 - [horizon court] marge — AOI margin % (2) : Low-Single Digit %
@@ -702,6 +597,13 @@ the time period explicitly considered which incorporated a long-term growth rate
 - [horizon court] marge — • Asia Pacific: Targeted revenue growth of 100 percent and an AOI margin of 4–6 percent, leveraging strategic partnerships to enable asset-light growth locally and to export products to support other 
 - [trimestriel] resultat_net — Net profit improved to €0.3 billion in Q2 2026, reflecting higher volumes and a gradual improvement in operating performance.
 - [marche] chiffre_affaires — The region retained its No. 2 position in passenger car and LCV sales and gained leadership in LCVs, with a 24.7% market share.
+- [sensibilite] chiffre_affaires — (E) Includes a net gain of €317 million within Cost of revenues related to renegotiated contractual commitments for the purchase of regulatory compliance credits
+- [sensibilite] chiffre_affaires — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
+- [sensibilite] chiffre_affaires — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
+- [sensibilite] ebit — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
+- [sensibilite] ebit — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
+- [sensibilite] ebit — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
+- [sensibilite] ebit — (F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credit
 - [horizon court] chiffre_affaires — Net revenues: Mid-Single Digit % Increase
 - [horizon court] marge — AOI margin % (2) : Low-Single Digit %
 - [horizon court] fcf — Industrial free cash flows (3) : Improved Y-o-Y (incl. ~€2B in cash payments related to H2 '25 charges)
@@ -756,8 +658,9 @@ the time period explicitly considered which incorporated a long-term growth rate
 - [horizon court] marge — 61 | 61 | — | Net revenues | 726 | 1,040 | (314) // AOI margin | 4.0% | (2.9)% | +690 | bps
 - [métrique non liée] croissance — ▪ $13 billion of investment over the next 4 years to drive growth in the U.S.
 - [métrique non liée] croissance — • More than $5 billion CAD invested in NextStar Energy to date, reinforcing long-term growth, innovation, and commitment to high-quality Canadian jobs at Canada’s first and only commercial-scale batte
+- [sensibilite] marge — However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 perce
 - [remuneration] ebit — • Adjusted operating income down 100%, due to higher sales incentives, lower volumes and unfavorable mix, partially offset by reduced sales of vehicles with a buyback commitment
-- [horizon court] chiffre_affaires — • Total industrial available liquidity at June 30, 2025 was €47.2 billion, above targeted ratio to Net Revenues
+- [réalisé/passé] chiffre_affaires — • Total industrial available liquidity at June 30, 2025 was €47.2 billion, above targeted ratio to Net Revenues
 - [horizon court] chiffre_affaires — The Company expects to see increased Net revenues, low-single digit AOI (2) profitability, and improved Industrial FCF (3) results in H2 2025.
 - [horizon court] chiffre_affaires — • In the U.S., stabilization of retail share with a >10% y-o-y retail sales increase in the Jeep® Grand Cherokee and Compass, as well as the Ram 1500 and 2500.
 - [marche] croissance — • 2025 financial guidance of "Positive" Net Revenue Growth, "Mid-Single Digits" AOI margin and "Positive" industrial free cash flows, reflecting both the early stage of the commercial recovery as well
@@ -784,10 +687,10 @@ the time period explicitly considered which incorporated a long-term growth rate
 - [marche] chiffre_affaires — In EU30 BEV sales, Pro One also takes the top spot with 33% market share.
 - [réalisé/passé] chiffre_affaires — Global BEV sales were up 8% and North America PHEV sales were up 79% year-over-year.
 - [réalisé/passé] chiffre_affaires — Global BEV sales were up 8% and North America PHEV sales were up 79% year-over-year.
-- [année absente du texte] chiffre_affaires — Stellantis delivered continued growth outside Enlarged Europe and North America with the "third engine" (5) delivering a 13% increase in Net revenues.
+- [réalisé/passé] chiffre_affaires — Stellantis delivered continued growth outside Enlarged Europe and North America with the "third engine" (5) delivering a 13% increase in Net revenues.
 - [métrique non liée] croissance — In China, Stellantis invested €1.4 billion in Leapmotor, a pure play NEV OEM, and now holds approximately 21 % equity, giving Stellantis a leading role in supporting their promising growth in China as
 - [métrique non liée] croissance — In China, Stellantis invested €1.4 billion in Leapmotor, a pure play NEV OEM, and now holds approximately 21 % equity, giving Stellantis a leading role in supporting their promising growth in China as
-- [horizon court] croissance — Embracing a circular consumption model, the Company opened its first Circular Economy Hub in Italy, creating a center of excellence aimed at industrializing the recovery and sustainable reuse of mater
+- [réalisé/passé] croissance — Embracing a circular consumption model, the Company opened its first Circular Economy Hub in Italy, creating a center of excellence aimed at industrializing the recovery and sustainable reuse of mater
 
 </details>
 

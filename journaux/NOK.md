@@ -1,6 +1,6 @@
 # Journal NOK
 
-Démarré le 2026-12-17T21:00:43.718Z — durée 571979 ms
+Démarré le 2026-12-17T22:11:10.112Z — durée 596693 ms
 
 ## Notes
 
@@ -22,9 +22,9 @@ Démarré le 2026-12-17T21:00:43.718Z — durée 571979 ms
 - Texte plafonné (PIECE 2024-07-18 0001104659-24-080645.txt) : 5783337 -> 999988 caractères (début + passages d’objectifs conservés).
 - Texte plafonné (PIECE 2024-04-18 0001104659-24-048737.txt) : 4664172 -> 999974 caractères (début + passages d’objectifs conservés).
 - Texte plafonné (PIECE 2024-01-25 0001104659-24-006543.txt) : 5539592 -> 999894 caractères (début + passages d’objectifs conservés).
-- 2 objectif(s) remplacé(s) par une version plus récente.
+- 1 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 15
+Documents lus : 333 sur 333 — candidats trouvés : 36 — envoyés au juge : 14
 
 ## Documents trouvés (tous examinés) (333)
 
@@ -73,7 +73,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 1
 - 6-K — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/924613/000110465926008496/tm264585d1_6k.htm — 0 candidat(s)
 - 6-K — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007630/tm264427d3_6k.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007621/tm264427d2_6k.htm — 0 candidat(s)
-- 6-K — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm — 5 candidat(s)
+- 6-K — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm — 4 candidat(s)
 - 6-K — 2026-01-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465926003690/tm263194d1_6k.htm — 0 candidat(s)
 - 6-K — 2025-12-11 — https://www.sec.gov/Archives/edgar/data/924613/000110465925120204/tm2533276d1_6k.htm — 0 candidat(s)
 - 6-K — 2025-12-09 — https://www.sec.gov/Archives/edgar/data/924613/000110465925119668/tm2533085d1_6k.htm — 0 candidat(s)
@@ -238,7 +238,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 1
 - PIECE — 2026-01-30 — https://www.sec.gov/Archives/edgar/data/924613/000110465926008496/0001104659-26-008496.txt — 0 candidat(s)
 - PIECE — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007630/0001104659-26-007630.txt — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007621/0001104659-26-007621.txt — 0 candidat(s)
-- PIECE — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt — 5 candidat(s) — TEXTE PLAFONNÉ (4768141 -> 999973 caractères)
+- PIECE — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt — 4 candidat(s) — TEXTE PLAFONNÉ (4768141 -> 999973 caractères)
 - PIECE — 2026-01-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465926003690/0001104659-26-003690.txt — 0 candidat(s)
 - PIECE — 2025-12-11 — https://www.sec.gov/Archives/edgar/data/924613/000110465925120204/0001104659-25-120204.txt — 0 candidat(s)
 - PIECE — 2025-12-09 — https://www.sec.gov/Archives/edgar/data/924613/000110465925119668/0001104659-25-119668.txt — 0 candidat(s)
@@ -290,7 +290,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 1
 - PIECE — 2025-04-08 — https://www.sec.gov/Archives/edgar/data/924613/000110465925032903/0001104659-25-032903.txt — 0 candidat(s)
 - PIECE — 2025-04-02 — https://www.sec.gov/Archives/edgar/data/924613/000110465925031216/0001104659-25-031216.txt — 0 candidat(s)
 - PIECE — 2025-03-20 — https://www.sec.gov/Archives/edgar/data/924613/000110465925026084/0001104659-25-026084.txt — 0 candidat(s)
-- EX-99 — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf — PRIORITAIRE — 1 candidat(s)
+- EX-99 — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf — PRIORITAIRE — 2 candidat(s)
 - EX-99 — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-2.htm — PRIORITAIRE — 0 candidat(s)
 - EX-99 — 2025-03-14 — https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/924613/000110465925021263/0001104659-25-021263.txt — 0 candidat(s)
@@ -331,7 +331,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 1
 - PIECE — 2024-07-18 — https://www.sec.gov/Archives/edgar/data/924613/000110465924080645/0001104659-24-080645.txt — 0 candidat(s) — TEXTE PLAFONNÉ (5783337 -> 999988 caractères)
 - EX-99 — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex991.htm — 0 candidat(s)
 - EX-99 — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex992.htm — 0 candidat(s)
-- EX-99 — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm — PRIORITAIRE — 2 candidat(s)
+- EX-99 — 2024-06-28 — https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm — PRIORITAIRE — 1 candidat(s)
 - PIECE — 2024-06-27 — https://www.sec.gov/Archives/edgar/data/924613/000110465924075625/0001104659-24-075625.txt — 0 candidat(s)
 - PIECE — 2024-06-13 — https://www.sec.gov/Archives/edgar/data/924613/000110465924071000/0001104659-24-071000.txt — 0 candidat(s)
 - PIECE — 2024-05-30 — https://www.sec.gov/Archives/edgar/data/924613/000110465924066547/0001104659-24-066547.txt — 0 candidat(s)
@@ -362,15 +362,11 @@ Documents lus : 333 sur 333 — candidats trouvés : 38 — envoyés au juge : 1
 - PIECE — 2024-01-17 — https://www.sec.gov/Archives/edgar/data/924613/000110465924004358/0001104659-24-004358.txt — 0 candidat(s)
 - PIECE — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/924613/000110465924000003/0001104659-24-000003.txt — 0 candidat(s)
 
-## Candidats (15)
+## Candidats (14)
 
 ### d52-c1 — ebit — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2026-01-29, d46-c6)
-
-> remplacé par une version plus récente (2026-01-29, d46-c6)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 46787 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 56076 ms
 
 Extrait de l’algorithme :
 ```
@@ -379,7 +375,7 @@ The company now targets to grow its annual comparable operating profit to a rang
 
 Valeurs candidates : 2.7 à 3.2 Md EUR — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -388,7 +384,7 @@ Espoo, Finland – Nokia is holding its Capital Markets Day 2025 today and annou
 
 ### d52-c3 — cagr — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15529 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16645 ms
 
 Extrait de l’algorithme :
 ```
@@ -397,7 +393,7 @@ sales growth in Network Infrastructure: Nokia targets 6-8% net sales CAGR during
 
 Valeurs candidates : 6 à 8 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -406,7 +402,7 @@ sales growth in Network Infrastructure: Nokia targets 6-8% net sales CAGR during
 
 ### d263-c1 — cagr — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 54359 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 55673 ms
 
 Extrait de l’algorithme :
 ```
@@ -415,7 +411,7 @@ We expect it to grow moderately, at a 2% compound annual growth rate (CAGR) betw
 
 Valeurs candidates : 2 % — 2029
 
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : cagr doit être en % (unité reçue : M)
 
 Contexte envoyé :
 ```
@@ -423,27 +419,9 @@ I’m proud of the work we have done in re-establishing Nokia’s competitivenes
 [… tronqué dans le journal …]
 ```
 
-### d304-c1 — ebit — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15508 ms
-
-Extrait de l’algorithme :
-```
-Targeted net comparable operating profit synergies of EUR 200 million by 2027*.
-```
-
-Valeurs candidates : 200 M EUR — 2027
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-Targeted net comparable operating profit synergies of EUR 200 million by 2027*.
-```
-
 ### d304-c2 — bpa — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 14742 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16011 ms
 
 Extrait de l’algorithme :
 ```
@@ -461,7 +439,7 @@ Expected to be accretive to Nokias comparable operating profit and EPS in year
 
 ### d320-c1 — cagr — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 52951 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 55207 ms
 
 Extrait de l’algorithme :
 ```
@@ -480,7 +458,7 @@ Nokia maintains a consolidated view of the Nokia total addressable market based 
 
 ### d200-c7 — chiffre_affaires — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 73916 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 78350 ms
 
 Extrait de l’algorithme :
 ```
@@ -489,7 +467,7 @@ We have secured annual contracted recurring revenue of over EUR 800 million thro
 
 Valeurs candidates : 800 à … M EUR — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -499,7 +477,9 @@ Our business groups Mobile Networks Mobile Networks creates high-performing prod
 
 ### d52-c4 — marge_operationnelle — score 7
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 18363 ms — jugé en groupe de 2
+> écarté : exclu : année absente du texte (année cible 2028 absente du texte)
+
+Verdict : **corrigé : 13 à … % — sans date → 13 à … % — 2028** — élargissement jusqu’à l’étape 0 — 21382 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -508,7 +488,7 @@ This is a separate long-term target for Nokia, not part of the group level finan
 
 Valeurs candidates : 13 à … % — long-term
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=2700000000, valeur_max=3200000000
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -517,7 +497,7 @@ Nokia is introducing a new long-term financial target to achieve comparable oper
 
 ### d52-c5 — ebit — score 7
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18363 ms — jugé en groupe de 2
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 21381 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -535,7 +515,7 @@ Nokia is introducing a new long-term financial target to achieve comparable oper
 
 ### d52-c6 — marge_operationnelle — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14808 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15494 ms
 
 Extrait de l’algorithme :
 ```
@@ -544,7 +524,7 @@ Infrastructure operating margin: 13% to 17% by 2028
 
 Valeurs candidates : 13 à 17 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -553,7 +533,7 @@ Infrastructure operating margin: 13% to 17% by 2028
 
 ### d52-c7 — marge_brute — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14182 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15132 ms
 
 Extrait de l’algorithme :
 ```
@@ -562,7 +542,7 @@ Infrastructure gross margin: 48-50% by 2028
 
 Valeurs candidates : 48 à 50 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -571,9 +551,9 @@ Infrastructure gross margin: 48-50% by 2028
 
 ### d13-c5 — reduction_couts — score 6.5
 
-> écarté : exclu : échu (année de fin 2026 <= année courante 2026)
+> écarté : correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées
 
-Verdict : **corrigé : 200 M EUR — sans date → 200 M EUR — 2026** — élargissement jusqu’à l’étape 0 — 20107 ms
+Verdict : **corrigé : 200 M EUR — sans date → 350 à 400 M EUR — 2-3 years** — élargissement jusqu’à l’étape 0 — 21473 ms
 
 Extrait de l’algorithme :
 ```
@@ -582,35 +562,35 @@ At the time this was expected to take 2-3 years with integration charges of betw
 
 Valeurs candidates : 200 M EUR — 2-3 years
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — année du juge 2026 ignorée : horizon pluriannuel « 2-3 years » conservé
 
 Contexte envoyé :
 ```
 taken full ownership of its joint venture in China it would integrate the operations into its global operating model. At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings. Nokia now expects to recognize EUR 350 million of the planned integration charges by the end of 2026 as we target to complete the integration within 2 years.
 ```
 
-### d46-c6 — ebit — score 7
+### d263-c20 — chiffre_affaires — score 5
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 68960 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 60703 ms
 
 Extrait de l’algorithme :
 ```
-Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028.
+Number of employees by contract type and country / region, 2024 Employees by country/region Asia-Pacific India Europe (w/o Finland) Finland LAT MEA NAM China Total Number of permanent employees 3 443 17 270 25 295 6 316 2 669 2 929 9 064 8 641 75 627 Number of temporary employees 78 514 1 423 400 80 41 223 48 2 807 Number of non-guaranteed hours employees 0 0 0 0 0 0 0 0 0 Number of employees 3 5…
 ```
 
-Valeurs candidates : 1.5 Md EUR — 2028
+Valeurs candidates : 12 % — 30–50 years
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
 
 Contexte envoyé :
 ```
-Outlook Full Year 2026 Comparable operating profit(1),(2) EUR 2.0 billion to EUR 2.5 billion (1) Please refer to Alternative performance measures section in this report for a full explanation of how this term is defined. (2) Outlook is based on a EUR:USD rate of 1.18 for full year 2026. The outlook, underlying outlook assumptions and Nokia's long-term target and KPIs are forward-looking statements subject to a number of risks and uncertainties as described or referred to in the Risk Factors section later in this report. Along with Nokia's official outlook targets provided above, Nokia provides the below new additional assumptions that support the group level financial outlook for 2026. Full year 2026 Comment Q1 Seasonality Historic seasonality has seen a 24% q-o-q decline in Nokia's net sales excluding Nokia Technologies. Considering the above normal seasonality seen in Q4 2025, Nokia currently expects Q1 2026 net sales to decline somewhat more than normal seasonality with an operating margin only slightly higher than the prior year. Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR. Growth in combined IP and Optical Networks is expected to also be consistent with the long-term target to grow 10-12% in 2026. Comparable financial income and expenses Positive EUR 50 to 150 million Comparable income tax rate ~26-27% Nokia's effective tax rate remains sensitive to geog
+Number of employees by contract type and country / region, 2024 Employees by country/region Asia-Pacific India Europe (w/o Finland) Finland LAT MEA NAM China Total Number of permanent employees 3 443 17 270 25 295 6 316 2 669 2 929 9 064 8 641 75 627 Number of temporary employees 78 514 1 423 400 80 41 223 48 2 807 Number of non-guaranteed hours employees 0 0 0 0 0 0 0 0 0 Number of employees 3 521 17 784 26 718 6 716 2 749 2 970 9 287 8 689 78 434 Employee turnover, 2024 Employee turnover in reporting period 2024 2023 Total number of employees left the company 8 934 6 543 Turnover rate, % 12% 8% Number of non-employees, 2024 Number of non-employees 2024 Number of non-employees in own workforce 1 869 Employees at top management level, 2024 Employees at top management Number Share, % Female 597 17% Male 2816 83% Total 3 413 100% Business overview Corporate governance Board review Financial statements Other information 151 Social information continued Nokia in 2024 Employees by age group, 2024 Employees by age Number Share, % Under 30 years old 10 292 13% 30–50 years old 45 600 58% Over 50 years old 21 451 27% Unknown(1) 1 091 1% Total 78 434 100% (1) The age group of the remaining employees is unknown. Employees skills development, 2024 Employee gender Employees who participated in regular performance and career development reviews, % Employee 95% Female 23% Male 72% Training hours, 2024 Employee gender Average number of training hours per employee Employee 19 Female 17 Male 1
 [… tronqué dans le journal …]
 ```
 
 ### d99-c1 — chiffre_affaires — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14028 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14697 ms
 
 Extrait de l’algorithme :
 ```
@@ -619,7 +599,7 @@ net sales of EUR 1 billion by 2028.
 
 Valeurs candidates : 1 Md EUR — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -632,7 +612,7 @@ net sales of EUR 1 billion by 2028.
 
 > remplacé par une version plus récente (2025-03-13, d99-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22681 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 25744 ms
 
 Extrait de l’algorithme :
 ```
@@ -649,15 +629,15 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (23)</summary>
+<summary>Candidats écartés au pré-tri (22)</summary>
 
 - doublon d’un candidat mieux classé (rang 3) — ebit 2.7 à 3.2 Md EUR — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 4) — cagr 6 à 8 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 14) — marge_operationnelle 13 à … % — long-term — score 7
-- doublon d’un candidat mieux classé (rang 15) — ebit 55 à 85 % — long-term — score 7
-- doublon d’un candidat mieux classé (rang 16) — marge_operationnelle 13 à 17 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 17) — marge_brute 48 à 50 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 19) — reduction_couts 200 M EUR — 2-3 years — score 6.5
+- doublon d’un candidat mieux classé (rang 13) — marge_operationnelle 13 à … % — long-term — score 7
+- doublon d’un candidat mieux classé (rang 14) — ebit 55 à 85 % — long-term — score 7
+- doublon d’un candidat mieux classé (rang 15) — marge_operationnelle 13 à 17 % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 16) — marge_brute 48 à 50 % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 18) — reduction_couts 200 M EUR — 2-3 years — score 6.5
 - doublon d’un candidat mieux classé (rang 20) — cagr 6 à 8 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 21) — cagr 6 à 8 % — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 22) — bpa 10 à … % — 2027 — score 9
@@ -667,18 +647,17 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - doublon d’un candidat mieux classé (rang 26) — marge_operationnelle 13 à 17 % — 2028 — score 8
 - doublon d’un candidat mieux classé (rang 27) — marge_brute 48 à 50 % — 2028 — score 8
 - doublon d’un candidat mieux classé (rang 28) — ebit 2.7 à 3.2 Md EUR — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 30) — ebit 2.7 à 3.2 Md EUR — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 31) — ebit 1.5 Md EUR — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 33) — chiffre_affaires 1 Md EUR — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 1 Md EUR — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 36) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 7
-- doublon d’un candidat mieux classé (rang 37) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 5
-- doublon d’un candidat mieux classé (rang 38) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 5
+- doublon d’un candidat mieux classé (rang 29) — ebit 2.7 à 3.2 Md EUR — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 31) — chiffre_affaires 1 Md EUR — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 32) — chiffre_affaires 1 Md EUR — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 7
+- doublon d’un candidat mieux classé (rang 35) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 5
+- doublon d’un candidat mieux classé (rang 36) — chiffre_affaires 1.4 à 1.5 Md EUR — mid-term — score 5
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (2256)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (2280)</summary>
 
 - [trimestriel] chiffre_affaires — Net sales by region EUR million Q3'26 Q3'25 YoY change Constant currency YoY change Q1-Q3'26 Q1-Q3'25 YoY change Constant currency and portfolio YoY change Americas 1 833 1 686 9% 7% 5 129 4 708 9% 8%
 - [trimestriel] chiffre_affaires — Net sales by region EUR million Q3'26 Q3'25 YoY change Constant currency YoY change Q1-Q3'26 Q1-Q3'25 YoY change Constant currency and portfolio YoY change Americas 1 833 1 686 9% 7% 5 129 4 708 9% 8%
@@ -827,9 +806,9 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] croissance — e Americas 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 
 - [trimestriel] croissance — as 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 6% (6)% 
 - [trimestriel] croissance — 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 6% (6)% 0% 
-- [horizon court] ebit — However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit 
+- [variation de guidance] ebit — However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit 
 - [horizon court] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
-- [horizon court] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
+- [réalisé/passé] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
 - [métrique non liée] reduction_couts — At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings.
 - [horizon court] capex — Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 800 - 900 million (update) Reduced assumption primarily due to changes in real estate plans.
 - [horizon court] capex — Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 800 - 900 million (update) Reduced assumption primarily due to changes in real estate plans.
@@ -919,11 +898,12 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] chiffre_affaires — Net sales by customer type EUR million Q4'25 Q4'24 YoY change Q1-Q4'25 Q1-Q4'24 YoY change Communications service providers (CSP) 4 736 4 828 (2)% 15 313 15 085 2% Enterprise 1 016 689 47% 3 085 2 180
 - [trimestriel] chiffre_affaires — Net sales by customer type EUR million Q4'25 Q4'24 YoY change Q1-Q4'25 Q1-Q4'24 YoY change Communications service providers (CSP) 4 736 4 828 (2)% 15 313 15 085 2% Enterprise 1 016 689 47% 3 085 2 180
 - [horizon court] ebit — Free cash flow conversion Nokia targets to deliver free cash flow conversion from comparable operating profit of between 65% and 75%.
+- [valeur de départ / ancien objectif] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [métrique non liée] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [métrique non liée] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [horizon court] chiffre_affaires — Historic seasonality has been a 24% q-o-q decline in Nokia's net sales excluding Nokia Technologies.
-- [année absente du texte] reduction_couts — Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies.
-- [année absente du texte] reduction_couts — Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies.
+- [effet d’une opération] reduction_couts — Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies.
+- [effet d’une opération] reduction_couts — Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies.
 - [horizon court] ebit — introduces financial guidance for 2026 and targets EUR 2.0 to 2.5 billion of comparable operating profit.
 - [horizon court] croissance — Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR.
 - [horizon court] cagr — Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR.
@@ -1038,14 +1018,14 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
-- [horizon court] ebit — However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion.
+- [variation de guidance] ebit — However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion.
 - [horizon court] ebit — The change in presentation of venture fund investments leads to a technical increase of EUR 0.1 billion to our comparable operating profit outlook which is now EUR 1.7 to 2.2 billion.
 - [horizon court] ebit — In Nokia Technologies we expect approximately EUR 1.1 billion in operating profit.
-- [horizon court] ebit — (1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion).
+- [réalisé/passé] ebit — (1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion).
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.7 billion to EUR 2.2 billion (technical revision from EUR 1.6 billion to 2.1 billion) Free cash flow(1) 50% to 80% conversion from compara
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.7 billion to EUR 2.2 billion (technical revision from EUR 1.6 billion to 2.1 billion) Free cash flow(1) 50% to 80% conversion from compara
 - [question/transcription] croissance — Cloud and Network Services delivered 13% net sales growth as operator investments in 5G Core remain strong.
-- [horizon court] croissance — Mobile Networks delivered 4% growth and we continue to see the market stabilize.
+- [réalisé/passé] croissance — Mobile Networks delivered 4% growth and we continue to see the market stabilize.
 - [financement] chiffre_affaires — 471 (75)% EPS for the period, diluted 0.01 0.03 (67)% 0.02 0.08 (75)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 1
 - [financement] chiffre_affaires — the period, diluted 0.01 0.03 (67)% 0.02 0.08 (75)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 12% 13 774 13 236 4
 - [financement] marge_brute — 5)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 12% 13 774 13 236 4% Constant currency and portfolio YoY change(2) 
@@ -1204,11 +1184,11 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] croissance — 0% 10% 8% Mobile Networks Americas (25)% (5)% 0% (30)% (7)% (2)% 0% (9)% APAC (20)% (4)% 0% (24)% (10)% (2)% 0% (12)% EMEA 4% (2)% 0% 2% (3)% (1)% 0% (4)% Cloud and Network Services Americas 19% (7)% 
 - [trimestriel] croissance — 10% 8% Mobile Networks Americas (25)% (5)% 0% (30)% (7)% (2)% 0% (9)% APAC (20)% (4)% 0% (24)% (10)% (2)% 0% (12)% EMEA 4% (2)% 0% 2% (3)% (1)% 0% (4)% Cloud and Network Services Americas 19% (7)% 0% 
 - [horizon court] ebit — In Nokia Technologies we expect approximately EUR 1.1 billion in operating profit.
-- [horizon court] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
-- [horizon court] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
+- [réalisé/passé] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
+- [réalisé/passé] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.6 billion to EUR 2.1 billion (adjusted from EUR 1.9 billion to 2.4 billion) Free cash flow(1) 50% to 80% conversion from comparable operat
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.6 billion to EUR 2.1 billion (adjusted from EUR 1.9 billion to 2.4 billion) Free cash flow(1) 50% to 80% conversion from comparable operat
-- [horizon court] ebit — announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from compa
+- [réalisé/passé] ebit — announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from compa
 - [financement] chiffre_affaires — ) 36 296 (88)% EPS for the period, diluted 0.02 (0.03) 0.01 0.05 (80)% Net cash and interest-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 
 - [financement] chiffre_affaires — EPS for the period, diluted 0.02 (0.03) 0.01 0.05 (80)% Net cash and interest-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 2% 8 941 8 910 
 - [financement] marge_brute — est-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 2% 8 941 8 910 0% Constant currency and portfolio YoY change(1) (1)% (2)% Gross margin % 
@@ -1313,7 +1293,7 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] fcf — Our free cash flow guidance remains between 50% and 80% of comparable operating profit.
 - [horizon court] ebit — It was also impacted by a contract settlement charge with a net impact of EUR 120 million in Mobile Networks. ▪ Full year 2025 outlook unchanged with comparable operating profit of between EUR 1.9 bil
 - [financement] marge_brute — luted (0.01) 0.08 Net cash and interest-bearing financial investments 2 988 5 137 (42)% Comparable results Net sales 4 390 4 444 (1)% Constant currency and portfolio YoY change(1) (3)% Gross margin % 
-- [horizon court] croissance — Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar
+- [réalisé/passé] croissance — Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar
 - [horizon court] chiffre_affaires — This added EUR 143 million of net sales to Optical Networks for the month of March.
 - [horizon court] reduction_couts — This included approximately EUR 90 million cash outflow related to restructuring and associated items from the current and previous cost savings programs.
 - [horizon court] marge_operationnelle — Q1'25 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 722 1 729 56
@@ -1329,7 +1309,7 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] chiffre_affaires — Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 54
 - [horizon court] chiffre_affaires — Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 54
 - [marché] cagr — strongly, at 8% CAGR until 2029, excluding the impact of
-- [échu] ebit — Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million
+- [effet d’une opération] ebit — Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million
 - [trimestriel] croissance — We saw a strong finish to 2024 with 9% net sales growth year-on-year in Q4.
 - [trimestriel] marge_operationnelle — Alongside the net sales growth, we saw excellent profitability in Q4 with a comparable operating margin of 19.1%.
 - [trimestriel] chiffre_affaires — Our annual net sales run-rate increased to approximately between EUR 1.3 and 1.4 billion in Q4, progressing towards our mid-term EUR 1.4 to 1.5 billion target.
@@ -1462,7 +1442,7 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] ebit — Nokia Technologies is expected to deliver approximately EUR 1.1 billion of operating profit.
 - [horizon court] ebit — We also target free cash flow conversion from comparable operating profit of between 50% and 80%.
 - [horizon court] ebit — Nokia expects comparable operating profit of between EUR 1.9 billion and 2.4 billion and free cash flow conversion from comparable operating profit of between 50% and 80%.
-- [horizon court] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
+- [réalisé/passé] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
 - [horizon court] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
 - [métrique non liée] chiffre_affaires — We will invest up to an additional EUR 100 million in annual operating expenses with a view to driving incremental net sales of EUR 1 billion by 2028.
 - [horizon court] marge_operationnelle — Nokia sees further opportunities to increase margins beyond 2026 and believes an operating margin of 14% remains achievable over the longer term.
@@ -1502,8 +1482,8 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] fcf — equipment and intangible assets (95) (127) (207) (359) Free cash flow 394 (460) 1 349 (609) Adjusted free cash flow by business group Amounts presented in the below tables are rounded to the nearest E
 - [trimestriel] fcf — EUR million Q2'24 Network Infrastructure(1) (210) Mobile Networks 690 Cloud and Network Services 10 Nokia Technologies 130 Group Common and Other(2) (120) Adjusted free cash flow by business group 500
 - [trimestriel] fcf — EUR million Q2'24 Network Infrastructure(1) (210) Mobile Networks 690 Cloud and Network Services 10 Nokia Technologies 130 Group Common and Other(2) (120) Adjusted free cash flow by business group 500
-- [trimestriel] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
-- [trimestriel] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
+- [sensibilite] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
+- [sensibilite] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
 - [trimestriel] ebit — 1 013 (19)% (18)% Gross margin % 44.7% 40.2% 450bps 47.6% 39.6% 800bps Research and development expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 
 - [trimestriel] marge_operationnelle — ment expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 0% (1 194) (1 239) (4)% Operating profit 423 619 (32)% 1 023 1 090 (6)% Operating margin % 
 - [trimestriel] marge_operationnelle — expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 0% (1 194) (1 239) (4)% Operating profit 423 619 (32)% 1 023 1 090 (6)% Operating margin % 9.5% 
@@ -1866,9 +1846,9 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] croissance — e Americas 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 
 - [trimestriel] croissance — as 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 6% (6)% 
 - [trimestriel] croissance — 25% (1)% 0% 24% 20% (5)% 11% 26% APAC (3)% (2)% 0% (5)% (4)% (5)% 3% (6)% EMEA 4% 0% 0% 4% 1% (1)% 3% 3% Mobile Infrastructure Americas 3% (1)% 0% 2% (5)% (5)% 0% (10)% APAC 13% (4)% 0% 9% 6% (6)% 0% 
-- [horizon court] ebit — However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit 
+- [variation de guidance] ebit — However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit 
 - [horizon court] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
-- [horizon court] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
+- [réalisé/passé] ebit — As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion).
 - [métrique non liée] reduction_couts — At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings.
 - [horizon court] capex — Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 800 - 900 million (update) Reduced assumption primarily due to changes in real estate plans.
 - [horizon court] capex — Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 800 - 900 million (update) Reduced assumption primarily due to changes in real estate plans.
@@ -1886,6 +1866,12 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] chiffre_affaires — (2) Includes Core Software net sales of EUR 1 040 million, Radio Networks net sales of EUR 3 351 million and Technology Standards net sales of EUR 792 million.
 - [horizon court] chiffre_affaires — (2) Includes Core Software net sales of EUR 1 044 million, Radio Networks net sales of EUR 3 340 million and Technology Standards net sales of EUR 727 million.
 - [remuneration] ebit — In addition, he received compensation for the loss of forfeited awards on leaving his previous employer on a like-for-like basis. ▪ Justin Hotard’s 2025 short-term incentive (STI) was subject to a sco
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
@@ -1950,6 +1936,12 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] marge_operationnelle — Segment net sales (EURm) +23% 6 917 6 518 7 986 2023 2024 2025 Segment operating margin -190 bps 14.7% 11.7% 9.8% 2023 2024 2025 Cloud and Network Services Cloud and Networks Services provides open, s
 - [horizon court] marge_operationnelle — Segment net sales (EURm) +23% 6 917 6 518 7 986 2023 2024 2025 Segment operating margin -190 bps 14.7% 11.7% 9.8% 2023 2024 2025 Cloud and Network Services Cloud and Networks Services provides open, s
 - [financement] chiffre_affaires — Segment net sales (EURm) +1% 2 728 2 589 2 606 2023 2024 2025 Segment operating margin +500 bps 7.1% 8.0% 13.0% 2023 2024 2025 Mobile Networks Mobile Networks creates high-performance products and ser
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
+- [sensibilite] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
 - [remuneration] bpa — Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and 
@@ -1964,12 +1956,6 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [climat/risque] bpa — These vest in 2028 subject to relative TSR (50%), cumulative earnings per share (40%) and GHG emission reduction (10%) and continued holding of the purchased shares Target EUR 5.6 m In line with Polic
 - [climat/risque] bpa — These vest in 2028 subject to relative TSR (50%), cumulative earnings per share (40%) and GHG emission reduction (10%) and continued holding of the purchased shares Target EUR 5.6 m In line with Polic
 - [climat/risque] bpa — These vest in 2028 subject to relative TSR (50%), cumulative earnings per share (40%) and GHG emission reduction (10%) and continued holding of the purchased shares Target EUR 5.6 m In line with Polic
-- [réalisé/passé] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
-- [réalisé/passé] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
-- [réalisé/passé] fcf — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash positio
 - [trimestriel] chiffre_affaires — Group Common and Other EUR million Q4'25 Q4'24 YoY change Constant currency YoY change Q1-Q4'25 Q1-Q4'24 YoY change Constant currency YoY change Net sales 6 6 0% 0% 17 34 (50) % (50)% Gross profit/(lo
 - [trimestriel] chiffre_affaires — Group Common and Other EUR million Q4'25 Q4'24 YoY change Constant currency YoY change Q1-Q4'25 Q1-Q4'24 YoY change Constant currency YoY change Net sales 6 6 0% 0% 17 34 (50) % (50)% Gross profit/(lo
 - [trimestriel] marge_brute — Q4'25 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 2 407 2 502 83
@@ -2033,11 +2019,12 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] chiffre_affaires — Net sales by customer type EUR million Q4'25 Q4'24 YoY change Q1-Q4'25 Q1-Q4'24 YoY change Communications service providers (CSP) 4 736 4 828 (2)% 15 313 15 085 2% Enterprise 1 016 689 47% 3 085 2 180
 - [trimestriel] chiffre_affaires — Net sales by customer type EUR million Q4'25 Q4'24 YoY change Q1-Q4'25 Q1-Q4'24 YoY change Communications service providers (CSP) 4 736 4 828 (2)% 15 313 15 085 2% Enterprise 1 016 689 47% 3 085 2 180
 - [horizon court] ebit — Free cash flow conversion Nokia targets to deliver free cash flow conversion from comparable operating profit of between 65% and 75%.
+- [valeur de départ / ancien objectif] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [métrique non liée] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [métrique non liée] ebit — Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and
 - [horizon court] chiffre_affaires — Historic seasonality has been a 24% q-o-q decline in Nokia's net sales excluding Nokia Technologies.
-- [année absente du texte] reduction_couts — Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies.
-- [année absente du texte] reduction_couts — Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies.
+- [effet d’une opération] reduction_couts — Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies.
+- [effet d’une opération] reduction_couts — Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies.
 - [horizon court] ebit — introduces financial guidance for 2026 and targets EUR 2.0 to 2.5 billion of comparable operating profit.
 - [horizon court] croissance — Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR.
 - [horizon court] cagr — Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR.
@@ -2152,14 +2139,14 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
 - [trimestriel] chiffre_affaires — Group net sales by region EUR million Q3'25 Q3'24 YoY change Q1-Q3'25 Q1-Q3'24 YoY change Americas 1 715 1 438 19% 4 773 4 199 14% Latin America 201 222 (9)% 540 608 (11)% North America 1 514 1 216 25
-- [horizon court] ebit — However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion.
+- [variation de guidance] ebit — However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion.
 - [horizon court] ebit — The change in presentation of venture fund investments leads to a technical increase of EUR 0.1 billion to our comparable operating profit outlook which is now EUR 1.7 to 2.2 billion.
 - [horizon court] ebit — In Nokia Technologies we expect approximately EUR 1.1 billion in operating profit.
-- [horizon court] ebit — (1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion).
+- [réalisé/passé] ebit — (1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion).
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.7 billion to EUR 2.2 billion (technical revision from EUR 1.6 billion to 2.1 billion) Free cash flow(1) 50% to 80% conversion from compara
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.7 billion to EUR 2.2 billion (technical revision from EUR 1.6 billion to 2.1 billion) Free cash flow(1) 50% to 80% conversion from compara
 - [question/transcription] croissance — Cloud and Network Services delivered 13% net sales growth as operator investments in 5G Core remain strong.
-- [horizon court] croissance — Mobile Networks delivered 4% growth and we continue to see the market stabilize.
+- [réalisé/passé] croissance — Mobile Networks delivered 4% growth and we continue to see the market stabilize.
 - [financement] chiffre_affaires — 471 (75)% EPS for the period, diluted 0.01 0.03 (67)% 0.02 0.08 (75)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 1
 - [financement] chiffre_affaires — the period, diluted 0.01 0.03 (67)% 0.02 0.08 (75)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 12% 13 774 13 236 4
 - [financement] marge_brute — 5)% Net cash and interest-bearing financial investments 3 001 5 460 (45)% 3 001 5 460 (45)% Comparable results Net sales 4 833 4 326 12% 13 774 13 236 4% Constant currency and portfolio YoY change(2) 
@@ -2318,11 +2305,11 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] croissance — 0% 10% 8% Mobile Networks Americas (25)% (5)% 0% (30)% (7)% (2)% 0% (9)% APAC (20)% (4)% 0% (24)% (10)% (2)% 0% (12)% EMEA 4% (2)% 0% 2% (3)% (1)% 0% (4)% Cloud and Network Services Americas 19% (7)% 
 - [trimestriel] croissance — 10% 8% Mobile Networks Americas (25)% (5)% 0% (30)% (7)% (2)% 0% (9)% APAC (20)% (4)% 0% (24)% (10)% (2)% 0% (12)% EMEA 4% (2)% 0% 2% (3)% (1)% 0% (4)% Cloud and Network Services Americas 19% (7)% 0% 
 - [horizon court] ebit — In Nokia Technologies we expect approximately EUR 1.1 billion in operating profit.
-- [horizon court] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
-- [horizon court] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
+- [réalisé/passé] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
+- [réalisé/passé] ebit — Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.6 billion to EUR 2.1 billion (adjusted from EUR 1.9 billion to 2.4 billion) Free cash flow(1) 50% to 80% conversion from comparable operat
 - [horizon court] fcf — Outlook Full Year 2025 Comparable operating profit(1,2) EUR 1.6 billion to EUR 2.1 billion (adjusted from EUR 1.9 billion to 2.4 billion) Free cash flow(1) 50% to 80% conversion from comparable operat
-- [horizon court] ebit — announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from compa
+- [réalisé/passé] ebit — announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from compa
 - [financement] chiffre_affaires — ) 36 296 (88)% EPS for the period, diluted 0.02 (0.03) 0.01 0.05 (80)% Net cash and interest-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 
 - [financement] chiffre_affaires — EPS for the period, diluted 0.02 (0.03) 0.01 0.05 (80)% Net cash and interest-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 2% 8 941 8 910 
 - [financement] marge_brute — est-bearing financial investments 2 879 5 475 (47)% 2 879 5 475 (47)% Comparable results Net sales 4 551 4 466 2% 8 941 8 910 0% Constant currency and portfolio YoY change(1) (1)% (2)% Gross margin % 
@@ -2434,9 +2421,10 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [question/transcription] fcf — MCV'W_$+C#N+K;OVU$] O(7Z>@@GRH#2]^!KO'WU.^K7_ .7?A/\ Y4,_]ZS7 MJ0V=4=KHR4 Z3M)9:Y/74Y)5'.C--WLUGT+QSS.K/QMBL_(;[)^&MT M-' :I:#RUS?G$1%XQ;C>U6^Q/CU(HOLW4A]OZ*[0 MM';L>1L:\^Y'FH_UKY/ @9%Q=:;V'7, P%M/_WZ
 - [question/transcription] fcf — MCV'W_$+C#N+K;OVU$] O(7Z>@@GRH#2]^!KO'WU.^K7_ .7?A/\ Y4,_]ZS7 MJ0V=4=KHR4 Z3M)9:Y/74Y)5'.C--WLUGT+QSS.K/QMBL_(;[)^&MT M-' :I:#RUS?G$1%XQ;C>U6^Q/CU(HOLW4A]OZ*[0 MM';L>1L:\^Y'FH_UKY/ @9%Q=:;V'7, P%M/_WZ
 - [question/transcription] fcf — MCV'W_$+C#N+K;OVU$] O(7Z>@@GRH#2]^!KO'WU.^K7_ .7?A/\ Y4,_]ZS7 MJ0V=4=KHR4 Z3M)9:Y/74Y)5'.C--WLUGT+QSS.K/QMBL_(;[)^&MT M-' :I:#RUS?G$1%XQ;C>U6^Q/CU(HOLW4A]OZ*[0 MM';L>1L:\^Y'FH_UKY/ @9%Q=:;V'7, P%M/_WZ
+- [question/transcription] fcf — MCV'W_$+C#N+K;OVU$] O(7Z>@@GRH#2]^!KO'WU.^K7_ .7?A/\ Y4,_]ZS7 MJ0V=4=KHR4 Z3M)9:Y/74Y)5'.C--WLUGT+QSS.K/QMBL_(;[)^&MT M-' :I:#RUS?G$1%XQ;C>U6^Q/CU(HOLW4A]OZ*[0 MM';L>1L:\^Y'FH_UKY/ @9%Q=:;V'7, P%M/_WZ
 - [horizon court] ebit — It was also impacted by a contract settlement charge with a net impact of EUR 120 million in Mobile Networks. ▪ Full year 2025 outlook unchanged with comparable operating profit of between EUR 1.9 bil
 - [financement] marge_brute — luted (0.01) 0.08 Net cash and interest-bearing financial investments 2 988 5 137 (42)% Comparable results Net sales 4 390 4 444 (1)% Constant currency and portfolio YoY change(1) (3)% Gross margin % 
-- [horizon court] croissance — Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar
+- [réalisé/passé] croissance — Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar
 - [horizon court] chiffre_affaires — This added EUR 143 million of net sales to Optical Networks for the month of March.
 - [horizon court] reduction_couts — This included approximately EUR 90 million cash outflow related to restructuring and associated items from the current and previous cost savings programs.
 - [horizon court] marge_operationnelle — Q1'25 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 722 1 729 56
@@ -2447,12 +2435,18 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] chiffre_affaires — Q1'25 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 722 1 729 56
 - [horizon court] marge_operationnelle — Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 54
 - [horizon court] marge_operationnelle — Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 54
-- [horizon court] marge_operationnelle — Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 54
 - [trimestriel] chiffre_affaires — To support that ambition, at the fourth quarter results, we announced our intention to invest up to an additional EUR 100 million in annual operating expenses in data center IP networking, with a view
 - [trimestriel] chiffre_affaires — To support that ambition, at the fourth quarter results, we announced our intention to invest up to an additional EUR 100 million in annual operating expenses in data center IP networking, with a view
 - [remuneration] ebit — The 2024 comparable operating profit(1) outcome of EUR 2 619 million against the target of EUR 2 782 million resulted in a payout of 83% of target for this element.
 - [remuneration] ebit — The 2024 comparable operating profit(1) outcome of EUR 2 619 million against the target of EUR 2 782 million resulted in a payout of 83% of target for this element.
 - [remuneration] ebit — The 2024 comparable operating profit(1) outcome of EUR 2 619 million against the target of EUR 2 782 million resulted in a payout of 83% of target for this element.
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
@@ -2489,26 +2483,27 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] chiffre_affaires — Segment net sales (EURm) -21% Segment operating margin -210 bps READ MORE ON PAGES 23 TO 24 → Cloud and Network Services Cloud and Network Services provides open, secure, automated and scalable softwa
 - [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
 - [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [échu] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
+- [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
+- [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
+- [horizon court] capex — TAXONOMY-NON-ELIGIBLE ACTIVITIES CapEx of Taxonomy-non-eligible activities (B) 391 62% Total (A+B) 628 100% Y - Yes, Taxonomy-eligible and Taxonomy-aligned activity with the relevant environmental obj
+- [horizon court] capex — TAXONOMY-NON-ELIGIBLE ACTIVITIES CapEx of Taxonomy-non-eligible activities (B) 391 62% Total (A+B) 628 100% Y - Yes, Taxonomy-eligible and Taxonomy-aligned activity with the relevant environmental obj
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
 - [remuneration] bpa — The performance conditions for the 2024 performance shares are based on 50% relative TSR against our global peer group(1), 40% cumulative earnings per share (EPS) and 10% carbon emission reduction tar
 - [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
 - [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [horizon court] ebit — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [échu] bpa — Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lo
-- [échu] ebit — Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million
+- [effet d’une opération] ebit — Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million
 - [trimestriel] croissance — We saw a strong finish to 2024 with 9% net sales growth year-on-year in Q4.
 - [trimestriel] marge_operationnelle — Alongside the net sales growth, we saw excellent profitability in Q4 with a comparable operating margin of 19.1%.
 - [trimestriel] chiffre_affaires — Our annual net sales run-rate increased to approximately between EUR 1.3 and 1.4 billion in Q4, progressing towards our mid-term EUR 1.4 to 1.5 billion target.
@@ -2641,7 +2636,7 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] ebit — Nokia Technologies is expected to deliver approximately EUR 1.1 billion of operating profit.
 - [horizon court] ebit — We also target free cash flow conversion from comparable operating profit of between 50% and 80%.
 - [horizon court] ebit — Nokia expects comparable operating profit of between EUR 1.9 billion and 2.4 billion and free cash flow conversion from comparable operating profit of between 50% and 80%.
-- [horizon court] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
+- [réalisé/passé] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
 - [horizon court] ebit — This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion.
 - [métrique non liée] chiffre_affaires — We will invest up to an additional EUR 100 million in annual operating expenses with a view to driving incremental net sales of EUR 1 billion by 2028.
 - [horizon court] marge_operationnelle — Nokia sees further opportunities to increase margins beyond 2026 and believes an operating margin of 14% remains achievable over the longer term.
@@ -2681,8 +2676,8 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [trimestriel] fcf — equipment and intangible assets (95) (127) (207) (359) Free cash flow 394 (460) 1 349 (609) Adjusted free cash flow by business group Amounts presented in the below tables are rounded to the nearest E
 - [trimestriel] fcf — EUR million Q2'24 Network Infrastructure(1) (210) Mobile Networks 690 Cloud and Network Services 10 Nokia Technologies 130 Group Common and Other(2) (120) Adjusted free cash flow by business group 500
 - [trimestriel] fcf — EUR million Q2'24 Network Infrastructure(1) (210) Mobile Networks 690 Cloud and Network Services 10 Nokia Technologies 130 Group Common and Other(2) (120) Adjusted free cash flow by business group 500
-- [trimestriel] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
-- [trimestriel] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
+- [sensibilite] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
+- [sensibilite] fcf — Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance E
 - [trimestriel] ebit — 1 013 (19)% (18)% Gross margin % 44.7% 40.2% 450bps 47.6% 39.6% 800bps Research and development expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 
 - [trimestriel] marge_operationnelle — ment expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 0% (1 194) (1 239) (4)% Operating profit 423 619 (32)% 1 023 1 090 (6)% Operating margin % 
 - [trimestriel] marge_operationnelle — expenses (1 064) (1 015) 5% (2 140) (2 096) 2% Selling, general and administrative expenses (610) (607) 0% (1 194) (1 239) (4)% Operating profit 423 619 (32)% 1 023 1 090 (6)% Operating margin % 9.5% 
@@ -2759,6 +2754,8 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] ebit — Nokia expects cash generation in Nokia Technologies to be EUR 700 million below operating profit in 2024 due to prepayments received in 2023.
 - [échu] fcf — Free cash flow (1) 55% to 85% conversion from comparable operating profit
 - [horizon court] capex — (xii) incur or commit to incur any capital expenditures other than (i) consistent with, or with respect to any item set forth in the budget, not more than ten percent (10%) in excess of the amount all
+- [sensibilite] bpa — The transaction is expected to be accretive to Nokias comparable EPS in the first year post close and to deliver over 10% comparable EPS accretion by 2027*, with a return on invested capital (RoIC) c
+- [effet d’une opération] ebit — Targeted net comparable operating profit synergies of EUR 200 million by 2027*.
 - [année absente du texte] croissance — Nokia targets mid-single digit organic growth for the overall Network Infrastructure business and to improve its operating margin to mid-to-high teens level.
 - [année absente du texte] marge_operationnelle — Nokia targets mid-single digit organic growth for the overall Network Infrastructure business and to improve its operating margin to mid-to-high teens level.
 - [trimestriel] chiffre_affaires — As expected, the ongoing market weakness drove a 19% year-on-year constant currency decline in net sales in the first quarter.
@@ -2831,6 +2828,14 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [horizon court] marge_operationnelle — Nokia business group assumptions (full year 2024) Net sales growth (constant currency) Operating margin Network Infrastructure +2% to +8% 11.5% to 14.5% Mobile Networks -15% to -10% 1.0% to 4.0% Cloud
 - [horizon court] marge_operationnelle — Nokia business group assumptions (full year 2024) Net sales growth (constant currency) Operating margin Network Infrastructure +2% to +8% 11.5% to 14.5% Mobile Networks -15% to -10% 1.0% to 4.0% Cloud
 - [horizon court] marge_operationnelle — Nokia business group assumptions (full year 2024) Net sales growth (constant currency) Operating margin Network Infrastructure +2% to +8% 11.5% to 14.5% Mobile Networks -15% to -10% 1.0% to 4.0% Cloud
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
 - [marche] reduction_couts — The current plan envisages achieving gross cost savings of EUR 1 000 million within the 2024–2026 program although this remains subject to change depending on the evolution of end market demand.
 - [marche] chiffre_affaires — In addition to the remaining addressable smartphone market, it will continue to focus on opportunities to grow the annual net sales run-rate through patent licensing in areas such as automotive, consu
 - [marche] chiffre_affaires — Management has estimated that these unsatisfied performance obligations will be recognized as revenue as follows: 2023 2022 Within 1 year 51% 75% 2-3 years 30% 21% More than 3 years 19% 4% Total 100% 
@@ -2852,22 +2857,20 @@ Nokia Technologies had a very strong start to the year as we concluded a number 
 - [année absente du texte] marge_operationnelle — While a build-up in customer inventory – along with macroeconomic uncertainty – acted to depress revenue, strong demand for our technology innovation helped raise segment operating margin by 90 basis 
 - [horizon court] marge_operationnelle — Segment net sales (EURm) Segment operating margin (%) -11% ‘+’90 bps Mobile Networks Mobile Networks creates products and services covering all mobile technology generations.
 - [horizon court] chiffre_affaires — We also continued to diversify and expand the share of enterprise in our customer mix, with enterprise customers making up more than 10% of our Group net sales in 2023.
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
 - [horizon court] chiffre_affaires — As a result, at the conclusion of the smartphone patent license renewal cycle, Nokia Technologies currently has an annual net sales run-rate (contracted recurring net sales) of approximately EUR 1.3 b
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
 - [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [réalisé/passé] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
-- [échu] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [horizon court] chiffre_affaires — Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) 
+- [financement] chiffre_affaires — From a cash perspective, Nokia aims to maintain the balance of its cash and cash equivalents and interest-bearing financial investments less interest-bearing liabilities at 10-15% of annual net sales 
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] ebit — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
+- [sensibilite] bpa — Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury
 - [trimestriel] chiffre_affaires — Technologies expects significant catch-up payments in Q1 2024 and now has an annual net sales run-rate of approximately EUR 1.3 billion
 - [marche] chiffre_affaires — In addition to the remaining addressable smartphone market, it will continue to focus on opportunities to grow the annual net sales run-rate through patent licensing in areas such as automotive, consu
 - [trimestriel] chiffre_affaires — Considering the many agreements Nokia Technologies has signed in the quarter, its Q1 net sales are expected to benefit from significant catch-up net sales in excess of EUR 400 million related to prior

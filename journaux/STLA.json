@@ -1,6 +1,6 @@
 {
   "symbole": "STLA",
-  "demarre_le": "2026-12-17T21:21:02.246Z",
+  "demarre_le": "2026-12-17T22:08:40.910Z",
   "documents": [
     {
       "type": "6-K",
@@ -348,7 +348,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -708,7 +708,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -1320,7 +1320,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -2112,7 +2112,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -3316,7 +3316,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 47733
+      "duree_ms": 46732
     },
     {
       "id": "d134-c4",
@@ -3370,7 +3370,7 @@
       "apres": {
         "metrique": "marge",
         "valeur_min": 5,
-        "valeur_max": 7,
+        "valeur_max": 5,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
@@ -3384,7 +3384,7 @@
         "annee_cible": 2028
       },
       "groupe": 2,
-      "duree_ms": 14569
+      "duree_ms": 12988
     },
     {
       "id": "d134-c5",
@@ -3405,7 +3405,7 @@
         "valeur_max": 7,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2028,
+        "annee_cible": 2030,
         "horizon": null
       },
       "decision": "corrige",
@@ -3437,11 +3437,11 @@
       "ailleurs": [],
       "apres": {
         "metrique": "marge",
-        "valeur_min": 5,
+        "valeur_min": 7,
         "valeur_max": 7,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2028,
+        "annee_cible": 2030,
         "horizon": null
       },
       "avant": {
@@ -3449,10 +3449,10 @@
         "valeur_max": 7,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2028
+        "annee_cible": 2030
       },
       "groupe": 2,
-      "duree_ms": 14568
+      "duree_ms": 12988
     },
     {
       "id": "d139-c1",
@@ -3502,7 +3502,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 19167
+      "duree_ms": 17888
     },
     {
       "id": "d269-c1",
@@ -3546,7 +3546,7 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 19673
+      "duree_ms": 17677
     },
     {
       "id": "d269-c2",
@@ -3590,7 +3590,7 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 19673
+      "duree_ms": 17678
     },
     {
       "id": "d134-c8",
@@ -3640,7 +3640,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 18520
+      "duree_ms": 17306
     },
     {
       "id": "d140-c3",
@@ -3678,7 +3678,7 @@
             "raison": null,
             "manquants": []
           },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -3689,68 +3689,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 17851
-    },
-    {
-      "id": "d140-c4",
-      "rang": 11,
-      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
-      "metrique": "marge",
-      "extrait": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
-      "contexte_regles": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
-      "score": 7,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": 7,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "marge",
-        "valeur_min": 7,
-        "valeur_max": 7,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 17142
+      "duree_ms": 16842
     },
     {
       "id": "d140-c5",
@@ -3773,14 +3712,14 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "valide",
+      "decision": "corrige",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
-          "verdict": "valide",
+          "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -3809,9 +3748,15 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "avant": null,
+      "avant": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2030
+      },
       "groupe": null,
-      "duree_ms": 17044
+      "duree_ms": 15736
     },
     {
       "id": "d167-c1",
@@ -3860,7 +3805,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 21642
+      "duree_ms": 20577
     },
     {
       "id": "d134-c11",
@@ -3899,11 +3844,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -3922,7 +3863,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 19220
+      "duree_ms": 17015
     },
     {
       "id": "d239-c2",
@@ -3983,7 +3924,7 @@
         "annee_cible": null
       },
       "groupe": null,
-      "duree_ms": 15196,
+      "duree_ms": 14275,
       "remplace_par": "2026-07-30, d134-c4",
       "statut_final": "exclu : remplacé par une version plus récente (2026-07-30, d134-c4)"
     },
@@ -4009,21 +3950,15 @@
         "horizon": null
       },
       "decision": "rejete",
-      "raison": "autre_metrique",
+      "raison": "pas_un_objectif",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "percent electric vehicles (“EV”) sales in Europe and 50 percent in the United States by 2030 . Following the",
           "verdict": "rejete",
-          "raison": "autre_metrique",
+          "raison": "pas_un_objectif",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4034,274 +3969,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 17252
-    },
-    {
-      "id": "d29-c3",
-      "rang": 19,
-      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
-      "metrique": "croissance",
-      "extrait": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
-      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2"
-      ],
-      "valeurs": {
-        "valeur_min": 1.9,
-        "valeur_max": 2.2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 1,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the\n\ntime period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 1.9,
-        "valeur_max": 2.2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 31423
-    },
-    {
-      "id": "d176-c1",
-      "rang": 20,
-      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm",
-      "metrique": "marge",
-      "extrait": "However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying…",
-      "contexte_regles": "However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying value.",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2"
-      ],
-      "valeurs": {
-        "valeur_min": null,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "decision": "rejete",
-      "raison": "non_verifie",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "The Maserati operating segment’s recoverable amount was marginally in excess of the carrying amount and no impairment was recorded. However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying value. The normalized terminal period assumptions consider a profit margin of 10 percent. The discount rate used has been determined consistently with the methodology disclosed in the Consolidated Financial Statements at December 31, 2024, reflecting current market conditions and the specific risks associated with the operating segment. The assumptions used are considered reasonable and represent the best estimate of expected conditions in the operating segment.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "valeur_min=-2",
-              "valeur_max=-2"
-            ]
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 25353
-    },
-    {
-      "id": "d59-c4",
-      "rang": 21,
-      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
-      "metrique": "croissance",
-      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
-      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2"
-      ],
-      "valeurs": {
-        "valeur_min": 1.9,
-        "valeur_max": 2.1,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 1.9,
-        "valeur_max": 2.1,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 15971,
-      "remplace_par": "2026-02-26, d29-c3",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-02-26, d29-c3)"
-    },
-    {
-      "id": "d110-c3",
-      "rang": 22,
-      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
-      "metrique": "croissance",
-      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
-      "contexte_regles": "◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
-      "score": 5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2"
-      ],
-      "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 1,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2024"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond\n\nthe time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long-term"
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 28000,
-      "remplace_par": "2026-02-26, d29-c3",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-02-26, d29-c3)"
+      "duree_ms": 15788
     }
   ],
   "ecartes": [
@@ -4333,6 +4001,21 @@
         "horizon": null
       },
       "score": 8,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm",
+      "metrique": "marge",
+      "valeurs": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 7,
       "motif": "doublon d’un candidat mieux classé"
     },
     {
@@ -4369,9 +4052,21 @@
   "exclus": [
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+      "raison": "sensibilite",
+      "metrique": "croissance",
+      "extrait": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
       "raison": "part / proportion",
       "metrique": "chiffre_affaires",
       "extrait": "requires that ZEV sales increase to 100 percent of new vehicle sales by the 2035 model year."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
+      "raison": "sensibilite",
+      "metrique": "croissance",
+      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm",
@@ -4396,6 +4091,12 @@
       "raison": "remuneration",
       "metrique": "distributions",
       "extrait": "Milestones and €4,293,090 of expense relating to the Shareholder Return Incentive."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
+      "raison": "sensibilite",
+      "metrique": "croissance",
+      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm",
@@ -4462,6 +4163,48 @@
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
       "extrait": "In major markets, Q3 2026 delivered year-over-year sales improvement with Fiat Strada up 13% and Toro up 26%, Fiat Pulse up 20% and the Ram brand up 33%, driven by the all-new Dakota."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(G) Includes a net gain of €317 million within Cost of revenues related to renegotiated contractual commitments for the purchase of regulatory compliance credits"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(G) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is excluded f…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000090/stellantisnvq32026pressrel.htm",
@@ -4666,6 +4409,48 @@
       "raison": "marche",
       "metrique": "chiffre_affaires",
       "extrait": "The region retained its No. 2 position in passenger car and LCV sales and gained leadership in LCVs, with a 24.7% market share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(E) Includes a net gain of €317 million within Cost of revenues related to renegotiated contractual commitments for the purchase of regulatory compliance credits"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "(F) As a result of the elimination of CAFE fines with the enactment of the One Big Beautiful Bill Act, the Company recognized a net expense of €97 million, comprised of net €172 million of CAFE credits recognized as a reduction of Cost of revenues, which remains included in Adjusted operating income as these amounts reduced prior year CAFE fines, and a net expense of €269 million, which is exclud…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000062/stellantisnvh12026pressrel.htm",
@@ -4992,6 +4777,12 @@
       "extrait": "• More than $5 billion CAD invested in NextStar Energy to date, reinforcing long-term growth, innovation, and commitment to high-quality Canadian jobs at Canada’s first and only commercial-scale battery manufacturing facility."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000059/stellantisnv20250630semi-a.htm",
+      "raison": "sensibilite",
+      "metrique": "marge",
+      "extrait": "However, the projected future cash flows are sensitive to certain assumptions, primarily the projected margins for the terminal period and the discount rate, such that a reduction of less than 2 percentage points in the long-term profit margin applied for the terminal period or an increase of less than 2 percent percentage points in the discount rate would reduce the value-in-use to its carrying…"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
       "raison": "remuneration",
       "metrique": "ebit",
@@ -4999,7 +4790,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "• Total industrial available liquidity at June 30, 2025 was €47.2 billion, above targeted ratio to Net Revenues"
     },
@@ -5161,7 +4952,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
-      "raison": "année absente du texte",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "Stellantis delivered continued growth outside Enlarged Europe and North America with the \"third engine\" (5) delivering a 13% increase in Net revenues."
     },
@@ -5179,7 +4970,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000013/stellantisnvfy2023pressrel.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
       "extrait": "Embracing a circular consumption model, the Company opened its first Circular Economy Hub in Italy, creating a center of excellence aimed at industrializing the recovery and sustainable reuse of materials, and the business realized 18% year-over-year sales growth."
     }
@@ -5191,31 +4982,17 @@
       "detail": "2026-07-30, d134-c4",
       "metrique": "marge",
       "extrait": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point"
-    },
-    {
-      "id": "d59-c4",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2026-02-26, d29-c3",
-      "metrique": "croissance",
-      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent ."
-    },
-    {
-      "id": "d110-c3",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2026-02-26, d29-c3",
-      "metrique": "croissance",
-      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent"
     }
   ],
   "stats": {
     "documents_lus": 272,
-    "candidats_trouves": 22,
-    "candidats_envoyes": 18,
-    "candidats_exclus": 136
+    "candidats_trouves": 18,
+    "candidats_envoyes": 13,
+    "candidats_exclus": 154
   },
   "notes": [
-    "3 objectif(s) remplacé(s) par une version plus récente."
+    "1 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 565412
+  "duree_ms": 370050
 }

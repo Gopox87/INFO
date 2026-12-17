@@ -1,12 +1,12 @@
 # Journal BCS
 
-Démarré le 2026-12-17T21:21:18.277Z — durée 418080 ms
+Démarré le 2026-12-17T22:08:02.323Z — durée 365536 ms
 
 ## Notes
 
-- 2 objectif(s) remplacé(s) par une version plus récente.
+- 1 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 333 sur 333 — candidats trouvés : 31 — envoyés au juge : 8
+Documents lus : 333 sur 333 — candidats trouvés : 27 — envoyés au juge : 6
 
 ## Documents trouvés (tous examinés) (333)
 
@@ -39,7 +39,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 31 — envoyés au juge : 8
 - 6-K — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/312069/000165495426007018/a6285o.htm — 0 candidat(s)
 - 6-K — 2026-07-29 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006964/a2429o.htm — 0 candidat(s)
 - 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000201/bcs-20260630.htm — 0 candidat(s)
-- 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/a0595o.htm — 3 candidat(s)
+- 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/a0595o.htm — 2 candidat(s)
 - 6-K — 2026-07-01 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006403/junebatch-updated.htm — 0 candidat(s)
 - 6-K — 2026-06-26 — https://www.sec.gov/Archives/edgar/data/312069/000119312526284760/d121908d6k.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2026-06-25 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006195/a6420j.htm — 0 candidat(s)
@@ -194,7 +194,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 31 — envoyés au juge : 8
 - PIECE — 2026-07-29 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006964/0001654954-26-006964.txt — 0 candidat(s)
 - EX-99 — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000201/barclaysplc6-kex992h126.htm — 0 candidat(s)
 - PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000201/bcs-20260630_d2.htm — 1 candidat(s)
-- PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/0001654954-26-006931.txt — 3 candidat(s)
+- PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/0001654954-26-006931.txt — 2 candidat(s)
 - PIECE — 2026-07-01 — https://www.sec.gov/Archives/edgar/data/312069/000165495426006403/0001654954-26-006403.txt — 0 candidat(s)
 - PIECE — 2026-06-26 — https://www.sec.gov/Archives/edgar/data/312069/000119312526284760/d121908dex12.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-06-26 — https://www.sec.gov/Archives/edgar/data/312069/000119312526284760/d121908dex48.htm — PRIORITAIRE — 0 candidat(s)
@@ -213,7 +213,7 @@ Documents lus : 333 sur 333 — candidats trouvés : 31 — envoyés au juge : 8
 - PIECE — 2026-04-29 — https://www.sec.gov/Archives/edgar/data/312069/000165495426004070/0001654954-26-004070.txt — 0 candidat(s)
 - PIECE — 2026-04-29 — https://www.sec.gov/Archives/edgar/data/312069/000165495426004036/0001654954-26-004036.txt — 0 candidat(s)
 - EX-99 — 2026-04-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000100/barclaysplc6-kex992q126.htm — 0 candidat(s)
-- PIECE — 2026-04-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000100/bplcq126resultsannouncement.htm — 3 candidat(s)
+- PIECE — 2026-04-28 — https://www.sec.gov/Archives/edgar/data/312069/000031206926000100/bplcq126resultsannouncement.htm — 1 candidat(s)
 - PIECE — 2026-04-28 — https://www.sec.gov/Archives/edgar/data/312069/000165495426003973/0001654954-26-003973.txt — 3 candidat(s)
 - PIECE — 2026-04-13 — https://www.sec.gov/Archives/edgar/data/312069/000165495426003449/0001654954-26-003449.txt — 0 candidat(s)
 - EX-99 — 2026-04-07 — https://www.sec.gov/Archives/edgar/data/312069/000199937126007830/ex99-1.htm — 0 candidat(s)
@@ -344,11 +344,11 @@ Documents lus : 333 sur 333 — candidats trouvés : 31 — envoyés au juge : 8
 - PIECE — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/312069/000165495424000056/0001654954-24-000056.txt — 0 candidat(s)
 - EX-99 — 2023-12-18 — https://www.sec.gov/Archives/edgar/data/312069/000183988223033953/ex99-1.htm — 0 candidat(s)
 
-## Candidats (8)
+## Candidats (6)
 
 ### d100-c2 — chiffre_affaires — score 9.5
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 97273 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 132415 ms
 
 Extrait de l’algorithme :
 ```
@@ -367,14 +367,14 @@ Climate action roadmap Barclays has been taking action on climate change for a n
 
 ### d11-c1 — reduction_couts — score 9
 
-Verdict : **corrigé : 2 Md GBP — 2028 → 2 Md GBP — 2028** — élargissement jusqu’à l’étape 0 — 17308 ms
+Verdict : **corrigé : 2 à … Md GBP — 2028 → 2 à … Md GBP — 2028** — élargissement jusqu’à l’étape 0 — 16800 ms
 
 Extrait de l’algorithme :
 ```
 Cost target includes total gross efficiency savings of greater than £2bn in 2026-2028
 ```
 
-Valeurs candidates : 2 Md GBP — 2028
+Valeurs candidates : 2 à … Md GBP — 2028
 
 - étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
@@ -383,80 +383,40 @@ Contexte envoyé :
 Costs: Group cost: income ratio of low 50s in percentage terms. Cost target includes total gross efficiency savings of greater than £2bn in 2026-2028
 ```
 
-### d30-c1 — roe — score 9
+### d46-c1 — reduction_couts — score 9
 
-Verdict : **corrigé : 14.8 % — 2028 → 14.8 % — 2028** — élargissement jusqu’à l’étape 0 — 19040 ms
+> écarté : exclu : remplacé par une version plus récente (2026-10-22, d11-c1)
 
-Extrait de l’algorithme :
-```
-Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
-```
+> remplacé par une version plus récente (2026-10-22, d11-c1)
 
-Valeurs candidates : 14.8 % — 2028
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
-```
-
-### d204-c1 — roe — score 9
-
-> écarté : exclu : remplacé par une version plus récente (2026-07-28, d30-c1)
-
-> remplacé par une version plus récente (2026-07-28, d30-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15354 ms — jugé en groupe de 2
+Verdict : **corrigé : 2 Md GBP — 2028 → 2 Md GBP — 2028** — élargissement jusqu’à l’étape 0 — 16279 ms
 
 Extrait de l’algorithme :
 ```
-(RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
+Cost target includes total gross efficiency savings of c.£2bn in 2026-2028
 ```
 
-Valeurs candidates : 13.5 % — 2028
+Valeurs candidates : 2 Md GBP — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 2 Md GBP » : unité M GBP corrigée en Md GBP
 
 Contexte envoyé :
 ```
-(RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
-```
-
-### d204-c2 — roe — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 15354 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-(RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
-```
-
-Valeurs candidates : 500 M GBP — 2028
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : roe doit être en % (unité reçue : M)
-
-Contexte envoyé :
-```
-(RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
+Costs: Group cost: income ratio of low 50s in percentage terms. Cost target includes total gross efficiency savings of c.£2bn in 2026-2028
 ```
 
 ### d61-c1 — roe — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2026-07-28, d30-c1)
-
-> remplacé par une version plus récente (2026-07-28, d30-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19938 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 21303 ms
 
 Extrait de l’algorithme :
 ```
 Barclays is on track to deliver 2026 targets and is announcing new targets to 2028, including RoTE of greater than 14% in 2028 and capital distributions of greater than £15bn between 2026 and 2028
 ```
 
-Valeurs candidates : 14 % — 2028
+Valeurs candidates : 14 à … % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -465,16 +425,16 @@ Barclays achieved all financial guidance in 2025 including a return on tangible 
 
 ### d61-c3 — distributions — score 9
 
-Verdict : **corrigé : 15 Md GBP — 2028 → 15 M GBP — 2028** — élargissement jusqu’à l’étape 0 — 22421 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 23208 ms
 
 Extrait de l’algorithme :
 ```
 Our aim is to secure sustainably higher returns through to 2028 and beyond, delivering Group RoTE of greater than 14% in 2028 and greater than £15bn of capital distributions to shareholders between 2026 and 2028."
 ```
 
-Valeurs candidates : 15 Md GBP — 2028
+Valeurs candidates : 15 à … Md GBP — 2028
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -483,16 +443,16 @@ Our progress in the past two years provides a strong foundation to deliver more 
 
 ### d11-c4 — cagr — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15875 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15439 ms
 
 Extrait de l’algorithme :
 ```
 Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 ```
 
-Valeurs candidates : 5 % — 2028
+Valeurs candidates : 5 à … % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -500,36 +460,34 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (23)</summary>
+<summary>Candidats écartés au pré-tri (21)</summary>
 
 - doublon d’un candidat mieux classé (rang 2) — chiffre_affaires 10 % — 2030 — score 9.5
-- doublon d’un candidat mieux classé (rang 4) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 6) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 7) — roe 14.8 % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 4) — reduction_couts 2 à … Md GBP — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 5) — reduction_couts 2 à … Md GBP — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 6) — reduction_couts 2 à … Md GBP — 2028 — score 9
 - doublon d’un candidat mieux classé (rang 8) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 9) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 12) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 15) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 16) — roe 14 % — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 17) — distributions 15 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 18) — reduction_couts 2 Md GBP — 2028 — score 9
-- doublon d’un candidat mieux classé (rang 20) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 21) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 22) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 23) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 24) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 25) — roe 14 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 26) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 27) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 28) — roe 14 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 29) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 30) — cagr 5 % — 2028 — score 7
-- doublon d’un candidat mieux classé (rang 31) — cagr 5 % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 11) — reduction_couts 2 Md GBP — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 12) — roe 14 à … % — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 13) — distributions 15 à … Md GBP — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 14) — reduction_couts 2 Md GBP — 2028 — score 9
+- doublon d’un candidat mieux classé (rang 16) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 17) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 18) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 19) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 20) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 21) — roe 14 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 22) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 23) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 24) — roe 14 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 25) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 26) — cagr 5 à … % — 2028 — score 7
+- doublon d’un candidat mieux classé (rang 27) — cagr 5 à … % — 2028 — score 7
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (507)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (559)</summary>
 
 - [trimestriel] roe — Barclays delivered a return on tangible equity (RoTE) of 11.7% in Q326, announced a £500m share buyback, and is on track to deliver its 2026 and 2028 targets
 - [trimestriel] roe — Barclays delivered a return on tangible equity (RoTE) of 11.7% in Q326, announced a £500m share buyback, and is on track to deliver its 2026 and 2028 targets
@@ -539,19 +497,29 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] croissance — In Q326 we drove 7% year-on-year loan growth in our highest returning UK businesses 1 , with particular strength in UK Corporate Bank, up 14% year-on-year.
 - [horizon court] croissance — UK and US GDP growth in 2027 is expected to be 1.2% and 2.1%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2027 is expected to be 1.2% and 2.1%, respectively.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [réalisé/passé] roe — Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
 - [métrique non liée] roe — Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%, respectively.
-- [horizon court] roe — We also delivered a RoTE of 16.1%.
+- [réalisé/passé] roe — We also delivered a RoTE of 16.1%.
 - [financement] croissance — We continued deploying balance sheet in the UK, with year-on-year loan growth of 5%, and the Investment Bank performed well in a favourable environment, with a RoTE of 16.0%.
 - [financement] roe — We continued deploying balance sheet in the UK, with year-on-year loan growth of 5%, and the Investment Bank performed well in a favourable environment, with a RoTE of 16.0%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [trimestriel] roe — For Q126, Barclays delivered a return on tangible equity (RoTE) of 13.5%, announced a £500m buyback and reiterated all 2026 and 2028 targets
 - [trimestriel] roe — For Q126, Barclays delivered a return on tangible equity (RoTE) of 13.5%, announced a £500m buyback and reiterated all 2026 and 2028 targets
 - [trimestriel] roe — "Barclays delivered another solid quarter with a 13.5% RoTE in Q126, and double-digit returns in all our businesses.
-- [trimestriel] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
-- [trimestriel] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
+- [sensibilite] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
+- [sensibilite] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [remuneration] roe — • Delivered Group statutory RoE of 9.8 % and RoTE of 11.3%, in line with our upgraded target of >11%, with all five
 - [remuneration] roe — • Delivered Group statutory RoE of 9.8 % and RoTE of 11.3%, in line with our upgraded target of >11%, with all five
 - [remuneration] roe — • Delivered Group statutory RoE of 9.8 % and RoTE of 11.3%, in line with our upgraded target of >11%, with all five
@@ -561,22 +529,24 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [remuneration] roe — 50% of award vests for average 2026-2028 RoTE of
 - [trimestriel] roe — 1 Group RoTE guidance was updated at Q325 Results, from c.11% to greater than 11%.
 - [métrique non liée] croissance — 6 % to £ 989 m, reflecting higher investment spend to support business growth ambitions, with ongoing efficiency savings offsetting
+- [métrique non liée] croissance — 6 % to £ 989 m, reflecting higher investment spend to support business growth ambitions, with ongoing efficiency savings offsetting
+- [métrique non liée] croissance — • Total operating expenses increased 10 % to £1,013m , reflecting higher investment spend to support business growth ambitions, with
 - [métrique non liée] croissance — • Total operating expenses increased 10 % to £1,013m , reflecting higher investment spend to support business growth ambitions, with
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.1% and 2.0%
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.1% and 2.0%
 - [horizon court] chiffre_affaires — up to 10% of global turnover for breaches of
 - [marché] reduction_couts — and inflation, partially offset by c.£700m of cost efficiency
-- [métrique non liée] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
+- [réalisé/passé] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
+- [réalisé/passé] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
 - [année absente du texte] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
+- [réalisé/passé] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
 - [année absente du texte] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
-- [année absente du texte] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
-- [année absente du texte] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
-- [métrique non liée] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
+- [réalisé/passé] roe — • Barclays delivered a profit before tax of £9,139m (FY24: £8,108m ), RoE of 9.8% , (FY24: 9.1% ), RoTE of 11.3% (FY24: 10.5% ) and
 - [année absente du texte] croissance — Equities, Tesco Bank NII and lending growth, partially offset by the non-repeat of the £556m day 1 gain from the acquisition of Tesco
+- [réalisé/passé] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
+- [réalisé/passé] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
 - [année absente du texte] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
-- [année absente du texte] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
-- [année absente du texte] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
-- [métrique non liée] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
+- [réalisé/passé] roe — Barclays UK delivered a RoE of 15.5% (FY 24: 16.9% ) and RoTE of 20.7% (FY24: 23.1% )
 - [métrique non liée] roe — Barclays is on track to deliver 2026 targets and is announcing new targets to 2028, including RoTE of greater than 14% in 2028 and capital distributions of greater than £15bn between 2026 and 2028
 - [réalisé/passé] roe — Barclays achieved all financial guidance in 2025 including a return on tangible equity (RoTE) of 11.3%.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.1% and 2.0%, respectively.
@@ -595,14 +565,20 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] roe — Guidance for 2025 Group RoTE upgraded to greater than 11% from c.11%, and 2025 Group net interest income (NII) excluding Barclays Investment Bank and Head Office upgraded to greater than £12.6bn from 
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [trimestriel] croissance — At the mid-point of the plan, with six quarters of consistent execution, we have achieved over half of the c.£30bn planned UK risk weighted assets (RWAs) growth, half of the target income growth and r
 - [trimestriel] reduction_couts — At the mid-point of the plan, with six quarters of consistent execution, we have achieved over half of the c.£30bn planned UK risk weighted assets (RWAs) growth, half of the target income growth and r
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
-- [horizon court] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
-- [horizon court] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [réalisé/passé] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
 - [horizon court] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
 - [trimestriel] roe — In Q125 Barclays delivered a return on tangible equity (RoTE) of 14.0%, and is on track to deliver 2025 guidance and 2026 targets
 - [trimestriel] reduction_couts — Delivered c.£150m of gross cost efficiency savings in Q125 (FY25 guidance of c.£0.5bn)
@@ -610,6 +586,9 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [remuneration] roe — 2024 actuals 2026 targets 9.1% Statutory RoE 10.5% Statutory RoTE c.10.6% excl. inorganic&nbsp;activity1 56% Investment Bank RWAs &gt;12% Statutory RoTE2 c.50% Investment Bank RWAs % of Group &pound;3
 - [remuneration] roe — 2024 actuals 2026 targets 9.1% Statutory RoE 10.5% Statutory RoTE c.10.6% excl. inorganic&nbsp;activity1 56% Investment Bank RWAs &gt;12% Statutory RoTE2 c.50% Investment Bank RWAs % of Group &pound;3
 - [remuneration] roe — 2024 actuals 2026 targets 9.1% Statutory RoE 10.5% Statutory RoTE c.10.6% excl. inorganic&nbsp;activity1 56% Investment Bank RWAs &gt;12% Statutory RoTE2 c.50% Investment Bank RWAs % of Group &pound;3
@@ -685,13 +664,13 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] cagr — We aim to achieve this through high single-digit compound annual growth rate (CAGR) income growth, disciplined cost management and increase in capital efficiency.
 - [horizon court] roe — PBT will be weighted 55%, as a key building block for RoTE (a key external target), alongside cost: income ratio weighted 10%.
 - [horizon court] roe — PBT will be weighted 55%, as a key building block for RoTE (a key external target), alongside cost: income ratio weighted 10%.
-- [horizon court] roe — Delivered consistent RoTE in excess of 10% each year1, achieving our previous longstanding RoTE target of greater than 10% &#8226;
+- [réalisé/passé] roe — Delivered consistent RoTE in excess of 10% each year1, achieving our previous longstanding RoTE target of greater than 10% &#8226;
 - [horizon court] roe — Maximum pay, &pound;14.3m and &pound;8.1m respectively, only for outstanding performance well beyond our external targets, including average RoTE of at least 14%, compared to our external target of gr
 - [horizon court] roe — Maximum pay, &pound;14.3m and &pound;8.1m respectively, only for outstanding performance well beyond our external targets, including average RoTE of at least 14%, compared to our external target of gr
 - [horizon court] roe — Maximum pay, &pound;14.3m and &pound;8.1m respectively, only for outstanding performance well beyond our external targets, including average RoTE of at least 14%, compared to our external target of gr
 - [métrique non liée] roe — Investment Bank and&nbsp;Head Office: &pound;11.2bn4 Supporting targets c.&pound;30bn Income 62% Cost: income High 50s% Cost: income&pound;6.6bn Barclays UK NII &pound;6.5bn4 Barclays UK NII 46bps5 Lo
 - [métrique non liée] roe — Investment Bank and&nbsp;Head Office: &pound;11.2bn4 Supporting targets c.&pound;30bn Income 62% Cost: income High 50s% Cost: income&pound;6.6bn Barclays UK NII &pound;6.5bn4 Barclays UK NII 46bps5 Lo
-- [horizon court] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
+- [réalisé/passé] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
 - [horizon court] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] roe — Our new guidance for 2025, including Group RoTE of c.11%, represents an important next step in the journey towards our 2026 targets, including Group RoTE of greater than 12%.
@@ -705,12 +684,12 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — In Q324 Barclays delivered a RoTE of 12.3%, supporting our target of greater than 10% in 2024.
 - [trimestriel] roe — Group statutory RoTE of 12.3% in Q324 and 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
 - [trimestriel] roe — Group statutory RoTE of 12.3% in Q324 and 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
 - [trimestriel] roe — When including disposal costs and accounting adjustments as required by IFRS 5 (Non-current Assets Held for Sale and Discontinued Operations), Barclays has recorded a £20m loss for the disposal group 
 - [échu] roe — Whilst there is more work to do, the Group is on track to achieve its target of greater than 12% RoTE in 2026.
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [trimestriel] reduction_couts — Delivered a further £0.2bn of gross cost efficiency savings in Q224 resulting in H124 savings of £0.4bn.
@@ -718,7 +697,7 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — UKCB delivered a RoTE of 16.6% (H123: 27.3%) , with stable average deposits supporting strong returns despite lower liquidity pool income, continued investment to support growth ambitions and the esti
 - [trimestriel] roe — UKCB delivered a RoTE of 16.6% (H123: 27.3%) , with stable average deposits supporting strong returns despite lower liquidity pool income, continued investment to support growth ambitions and the esti
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
+- [réalisé/passé] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
 - [horizon court] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
 - [horizon court] croissance — US GDP growth falls to 1.7% in 2025 but then stabilises at 2.0%.
 - [horizon court] croissance — US GDP growth falls to 1.7% in 2025 but then stabilises at 2.0%.
@@ -729,11 +708,11 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
+- [sensibilite] roe — IB delivered a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income from lower client 
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] roe — RoTE target of greater than 10% in 2024 remains unchanged
 - [horizon court] roe — This will be partially offset by increased income of c.£75m through lower funding costs during 2024, with an expected overall net full year Group RoTE impact of c.0.1%.
-- [horizon court] roe — UKCB delivered a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investment to support futur
-- [horizon court] roe — IB delivered a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income from lower client 
+- [réalisé/passé] roe — UKCB delivered a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investment to support futur
 - [remuneration] roe — Leverage our UK brand 2026 targets Return on tangible equity1 &gt;12% Total payout 2024-2026 at least &pound;10bn2 Investment Bank RWAs c.50% of Group Supporting targets Income c.&pound;30bn Cost:inco
 - [remuneration] roe — Leverage our UK brand 2026 targets Return on tangible equity1 &gt;12% Total payout 2024-2026 at least &pound;10bn2 Investment Bank RWAs c.50% of Group Supporting targets Income c.&pound;30bn Cost:inco
 - [remuneration] roe — Leverage our UK brand 2026 targets Return on tangible equity1 &gt;12% Total payout 2024-2026 at least &pound;10bn2 Investment Bank RWAs c.50% of Group Supporting targets Income c.&pound;30bn Cost:inco
@@ -839,14 +818,21 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] croissance — In Q326 we drove 7% year-on-year loan growth in our highest returning UK businesses 1 , with particular strength in UK Corporate Bank, up 14% year-on-year.
 - [horizon court] croissance — UK and US GDP growth in 2027 is expected to be 1.2% and 2.1%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2027 is expected to be 1.2% and 2.1%, respectively.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%,
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%,
+- [réalisé/passé] roe — Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
 - [métrique non liée] roe — Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 0.4% and 1.7%, respectively.
-- [horizon court] roe — We also delivered a RoTE of 16.1%.
+- [réalisé/passé] roe — We also delivered a RoTE of 16.1%.
 - [financement] croissance — We continued deploying balance sheet in the UK, with year-on-year loan growth of 5%, and the Investment Bank performed well in a favourable environment, with a RoTE of 16.0%.
 - [financement] roe — We continued deploying balance sheet in the UK, with year-on-year loan growth of 5%, and the Investment Bank performed well in a favourable environment, with a RoTE of 16.0%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [métrique non liée] marge — UST 4.125% due June 15, 2029
 - [métrique non liée] marge — UST 4.125% due May 31, 2031
 - [métrique non liée] marge — UST 4.375% due May 15, 2036
@@ -856,15 +842,20 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [financement] marge — From (and including) the Par Redemption Date to (but excluding) the Maturity Date (the “ Floating Rate Period ”), interest will accrue on the Securities at a floating rate equal to the Benchmark (as d
 - [financement] marge — From (and including) the Par Redemption Date to (but excluding) the Maturity Date (the “ Floating Rate Period ”), interest will accrue on the Securities at a floating rate equal to the Benchmark (as d
 - [financement] marge — From (and including) the Par Redemption Date to (but excluding) the Maturity Date (the “ Floating Rate Period ”), interest will accrue on the Securities at a floating rate equal to the Benchmark (as d
+- [trimestriel] roe — (RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
+- [trimestriel] roe — (RoTE) of 13.5% , announced a £500m buyback and reiterated all 2026 and 2028 targets
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
 - [trimestriel] roe — For Q126, Barclays delivered a return on tangible equity (RoTE) of 13.5%, announced a £500m buyback and reiterated all 2026 and 2028 targets
 - [trimestriel] roe — For Q126, Barclays delivered a return on tangible equity (RoTE) of 13.5%, announced a £500m buyback and reiterated all 2026 and 2028 targets
 - [trimestriel] roe — "Barclays delivered another solid quarter with a 13.5% RoTE in Q126, and double-digit returns in all our businesses.
-- [trimestriel] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
-- [trimestriel] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
+- [sensibilite] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
+- [sensibilite] roe — PBWM delivered a RoTE of 25.5% (Q125: 34.5% ), reflecting higher costs from accelerated investment to support future growth and efficiency ambitions, and a lower credit impairment release.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2026 is expected to be 1.0% and 2.4%, respectively.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprised the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [métrique non liée] marge — UST 3.500% due February 15, 2029
 - [métrique non liée] marge — UST 3.750% due January 31, 2031
 - [métrique non liée] marge — UST 4.125% due February 15, 2036
@@ -893,6 +884,9 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] roe — Guidance for 2025 Group RoTE upgraded to greater than 11% from c.11%, and 2025 Group net interest income (NII) excluding Barclays Investment Bank and Head Office upgraded to greater than £12.6bn from 
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [trimestriel] roe — Barclays delivered a return on equity (RoE) of 9.2% in Q325 and return on tangible equity (RoTE) of 10.6% in Q325, announced a £500m share buyback, and is on track to deliver against 2025 guidance and
 - [trimestriel] roe — Barclays delivered a return on equity (RoE) of 9.2% in Q325 and return on tangible equity (RoTE) of 10.6% in Q325, announced a £500m share buyback, and is on track to deliver against 2025 guidance and
 - [trimestriel] roe — Barclays delivered a return on equity (RoE) of 9.2% in Q325 and return on tangible equity (RoTE) of 10.6% in Q325, announced a £500m share buyback, and is on track to deliver against 2025 guidance and
@@ -904,24 +898,33 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] roe — • Guidance for 2025 Group RoTE upgraded to greater than 11% 1 from c.11%, and 2025 Group net interest income (NII) excluding Barclays Investment Bank and Head Office upgraded to greater than £12.6bn 2
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.6% and 1.0%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [financement] marge — The 2029 Notes Floating Interest Rate for any 2029 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark (as defined below), as determined on the applicable Interest De
 - [financement] marge — The 2046 Notes Floating Interest Rate for any 2046 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark, as determined on the applicable Interest Determination Date, p
 - [financement] marge — From (and including) the Issue Date, interest will accrue on the Securities at a floating rate equal to the Benchmark (as defined below and such term being subject to the provisions of Annex I to the 
 - [trimestriel] croissance — At the mid-point of the plan, with six quarters of consistent execution, we have achieved over half of the c.£30bn planned UK risk weighted assets (RWAs) growth, half of the target income growth and r
 - [trimestriel] reduction_couts — At the mid-point of the plan, with six quarters of consistent execution, we have achieved over half of the c.£30bn planned UK risk weighted assets (RWAs) growth, half of the target income growth and r
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
-- [horizon court] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
-- [horizon court] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [réalisé/passé] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
 - [horizon court] roe — IB delivered a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, supporting income in a range of environ
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] reduction_couts — • Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
-- [horizon court] reduction_couts — • Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — • Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
+- [réalisé/passé] reduction_couts — • Delivered c.£350m of gross cost efficiency savings in H125 (FY25 guidance of c.£500m)
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 0.7% and 1.9%, respectively.
-- [horizon court] roe — IB delivered a RoE of 14.2% (H124: 10.8%) and a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, suppor
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.4%.
+- [réalisé/passé] roe — IB delivered a RoE of 14.2% (H124: 10.8%) and a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, suppor
 - [horizon court] roe — IB delivered a RoE of 14.2% (H124: 10.8%) and a RoTE of 14.2% (H124: 10.8%) as progress on strategic ambitions has enabled structurally higher returns, reflecting deepened client relationships, suppor
 - [trimestriel] roe — In Q125 Barclays delivered a return on equity (RoE) of 12.1% and return on tangible equity (RoTE) of 14.0%, and is on track to deliver 2025 guidance and 2026 targets
 - [trimestriel] roe — In Q125 Barclays delivered a return on equity (RoE) of 12.1% and return on tangible equity (RoTE) of 14.0%, and is on track to deliver 2025 guidance and 2026 targets
@@ -930,12 +933,18 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [trimestriel] roe — In Q125 Barclays delivered a return on tangible equity (RoTE) of 14.0%, and is on track to deliver 2025 guidance and 2026 targets
 - [trimestriel] reduction_couts — Delivered c.£150m of gross cost efficiency savings in Q125 (FY25 guidance of c.£0.5bn)
 - [trimestriel] reduction_couts — Delivered c.£150m of gross cost efficiency savings in Q125 (FY25 guidance of c.£0.5bn)
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
 - [horizon court] croissance — UK and US GDP growth in 2025 is expected to be 1.0% and 2.4%, respectively.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
+- [horizon court] levier — This comprises the 3.25% minimum requirement, a G-SII additional leverage ratio buffer (G-SII ALRB) of 0.53% and a countercyclical leverage ratio buffer (CCLB) of 0.3%.
 - [financement] marge — The 2029 Notes Floating Interest Rate for any 2029 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark (as defined below), as determined on the applicable Interest De
 - [financement] marge — The 2031 Notes Floating Interest Rate for any 2031 Notes Floating Rate Interest Period (as defined below) will be equal the Benchmark, as determined on the applicable Interest Determination Date, plus
 - [financement] marge — The 2036 Notes Floating Interest Rate for any 2036 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark, as determined on the applicable Interest Determination Date, p
@@ -944,7 +953,7 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [financement] marge — From (and including) the Par Redemption Date to (but excluding) the Maturity Date (the  Floating Rate Period ), interest will accrue on the Securities at a floating rate equal to the Benchmark (as d
 - [trimestriel] marge — From and including each Reset Date to (but excluding) the next following Reset Date (each such period, a Reset Period), the applicable per annum interest rate (the Subsequent Interest Rate) will, 
 - [trimestriel] marge — From and including September 15, 2035 and each fifth anniversary date thereafter, commencing September 15, 2035 (each such date, a  Reset Date ) to (but excluding) the next following Reset Date (eac
-- [horizon court] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
+- [réalisé/passé] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
 - [horizon court] roe — In 2024 Barclays delivered a return on tangible equity (RoTE) of 10.5%, with total capital distributions of £3.0bn, achieving 2024 targets and on track to deliver 2026 targets
 - [horizon court] reduction_couts — Cost target includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] roe — Our new guidance for 2025, including Group RoTE of c.11%, represents an important next step in the journey towards our 2026 targets, including Group RoTE of greater than 12%.
@@ -960,11 +969,11 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — • Group RoE of 10.6% and statutory RoTE of 12.3% in Q324 and RoE of 9.9% and RoTE of 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
 - [trimestriel] roe — • Group RoE of 10.6% and statutory RoTE of 12.3% in Q324 and RoE of 9.9% and RoTE of 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
 - [trimestriel] roe — • Group RoE of 10.6% and statutory RoTE of 12.3% in Q324 and RoE of 9.9% and RoTE of 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
+- [sensibilite] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
+- [sensibilite] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
+- [sensibilite] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
 - [trimestriel] roe — When including disposal costs and accounting adjustments as required by IFRS 5 (Non-current Assets Held for Sale and Discontinued Operations), Barclays has recorded a £20m loss for the disposal group 
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
-- [horizon court] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
-- [horizon court] resultat_net — – The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisiti
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [trimestriel] roe — Barclays delivered a return on tangible equity (RoTE) of 12.3% in Q324 and 11.5% for Q324 YTD, on track to deliver against 2024 and 2026 targets
@@ -973,12 +982,12 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — In Q324 Barclays delivered a RoTE of 12.3%, supporting our target of greater than 10% in 2024.
 - [trimestriel] roe — Group statutory RoTE of 12.3% in Q324 and 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
 - [trimestriel] roe — Group statutory RoTE of 12.3% in Q324 and 11.5% in Q324 YTD, 2024 Group RoTE targets remain unchanged
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
+- [sensibilite] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
 - [trimestriel] roe — When including disposal costs and accounting adjustments as required by IFRS 5 (Non-current Assets Held for Sale and Discontinued Operations), Barclays has recorded a £20m loss for the disposal group 
 - [échu] roe — Whilst there is more work to do, the Group is on track to achieve its target of greater than 12% RoTE in 2026.
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
-- [horizon court] resultat_net — The acquisition is expected to generate an income gain of c.£0.5bn as a result of consideration payable for the net assets being lower than fair value, partially offset by an expected post-acquisition
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [horizon court] croissance — US GDP growth falls to 1.8% in 2025 but then stabilises at 2.0%.
 - [financement] marge — The 2028 Notes Floating Interest Rate for any 2028 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark (as defined below), as determined on the applicable Interest De
@@ -1001,7 +1010,7 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [trimestriel] roe — UKCB delivered a RoTE of 16.6% (H123: 27.3%) , with stable average deposits supporting strong returns despite lower liquidity pool income, continued investment to support growth ambitions and the esti
 - [trimestriel] roe — UKCB delivered a RoTE of 16.6% (H123: 27.3%) , with stable average deposits supporting strong returns despite lower liquidity pool income, continued investment to support growth ambitions and the esti
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
-- [horizon court] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
+- [réalisé/passé] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
 - [horizon court] roe — “We are making good progress on our three-year plan, with a RoTE of 11.1% in the first half of 2024, which puts us on track for our target of greater than 10% RoTE in 2024.
 - [horizon court] croissance — US GDP growth falls to 1.7% in 2025 but then stabilises at 2.0%.
 - [horizon court] croissance — US GDP growth falls to 1.7% in 2025 but then stabilises at 2.0%.
@@ -1012,20 +1021,21 @@ Income: greater than 5% compound annual growth rate (CAGR) 2025-2028
 - [échu] roe — First, to grow our returns, with a target to deliver a greater than 12% RoTE by 2026.
 - [trimestriel] roe — In Q124 Barclays delivered a return on equity (RoE) of 10.6%, return on tangible equity (RoTE) of 12.3%, a net asset value (NAV) per share of 387p and a tangible net asset value (TNAV) per share of 33
 - [trimestriel] roe — In Q124 Barclays delivered a return on equity (RoE) of 10.6%, return on tangible equity (RoTE) of 12.3%, a net asset value (NAV) per share of 387p and a tangible net asset value (TNAV) per share of 33
+- [sensibilite] roe — IB delivered a RoE of 12.0% and a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income
+- [sensibilite] roe — IB delivered a RoE of 12.0% and a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] roe — RoTE 1 target of greater than 10% in 2024 remains unchanged
 - [horizon court] roe — This will be partially offset by increased income of c.£75m through lower funding costs during 2024, with an expected overall net full year Group RoE impact of c.0.1% and Group RoTE impact of c.0.1%.
-- [horizon court] roe — UKCB delivered a RoE of 15.2% and a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investme
-- [horizon court] roe — IB delivered a RoE of 12.0% and a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income
+- [réalisé/passé] roe — UKCB delivered a RoE of 15.2% and a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investme
 - [trimestriel] roe — In Q124 Barclays delivered a return on tangible equity (RoTE) of 12.3% and a tangible net asset value (TNAV) per share of 335p.
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
 - [trimestriel] roe — “In Q124 Barclays delivered a RoTE of 12.3% as we progress towards our targets of >10% RoTE in 2024, and >12% in 2026.
+- [sensibilite] roe — IB delivered a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income from lower client 
 - [échu] reduction_couts — This includes total gross efficiency savings of c.£2bn by 2026
 - [horizon court] roe — RoTE target of greater than 10% in 2024 remains unchanged
 - [horizon court] roe — This will be partially offset by increased income of c.£75m through lower funding costs during 2024, with an expected overall net full year Group RoTE impact of c.0.1%.
-- [horizon court] roe — UKCB delivered a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investment to support futur
-- [horizon court] roe — IB delivered a RoTE of 12.0% reflecting the benefit of diversified income streams with an increase in Equities and Investment Banking fee income, offset by a decrease in FICC income from lower client 
+- [réalisé/passé] roe — UKCB delivered a RoTE of 15.2% , with stable average deposits supporting strong returns despite lower liquidity pool income, the impact of the BoE levy scheme and continued investment to support futur
 - [financement] marge — The 2028 Notes Floating Interest Rate for any 2028 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark (as defined below), as determined on the applicable Interest De
 - [financement] marge — The 2030 Notes Floating Interest Rate for any 2030 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark, as determined on the applicable Interest Determination Date, p
 - [financement] marge — The 2055 Notes Floating Interest Rate for any 2055 Notes Floating Rate Interest Period (as defined below) will be equal to the Benchmark, as determined on the applicable Interest Determination Date, p

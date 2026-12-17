@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "NKE",
-  "genere_le": "2026-12-17T21:03:05Z",
+  "genere_le": "2026-12-17T22:16:41Z",
   "objectifs": [
     {
       "metrique": "reduction_couts",
@@ -13,10 +13,10 @@
       "statut": "confirme",
       "source": {
         "type": "autre",
-        "date": "2026-11-17",
-        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm"
+        "date": "2026-12-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm"
       },
-      "extrait": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030."
+      "extrait": "In October 2026, NIKE announced Pace, which is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030."
     },
     {
       "metrique": "marge_operationnelle",
@@ -47,21 +47,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm"
       },
       "extrait": "Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031."
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 5,
-      "valeur_max": 5,
-      "unite": "Md",
-      "devise": "USD",
-      "annee_cible": 2031,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2026-11-17",
-        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm"
-      },
-      "extrait": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031"
     }
   ]
 }

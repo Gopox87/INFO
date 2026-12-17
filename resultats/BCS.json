@@ -1,12 +1,12 @@
 {
   "version": 1,
   "symbole": "BCS",
-  "genere_le": "2026-12-17T21:28:16Z",
+  "genere_le": "2026-12-17T22:14:07Z",
   "objectifs": [
     {
       "metrique": "reduction_couts",
       "valeur_min": 2,
-      "valeur_max": 2,
+      "valeur_max": null,
       "unite": "Md",
       "devise": "GBP",
       "annee_cible": 2028,
@@ -20,24 +20,24 @@
     },
     {
       "metrique": "roe",
-      "valeur_min": 14.8,
-      "valeur_max": 14.8,
+      "valeur_min": 14,
+      "valeur_max": null,
       "unite": "%",
       "devise": null,
       "annee_cible": 2028,
       "statut": "confirme",
       "source": {
         "type": "6-K",
-        "date": "2026-07-28",
-        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426006931/a0595o.htm"
+        "date": "2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/312069/000165495426001080/a3262s.htm"
       },
-      "extrait": "Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126, announced £2.3bn total capital distributions, and is on track to deliver its 2026 and 2028 targets"
+      "extrait": "Barclays is on track to deliver 2026 targets and is announcing new targets to 2028, including RoTE of greater than 14% in 2028 and capital distributions of greater than £15bn between 2026 and 2028"
     },
     {
       "metrique": "distributions",
       "valeur_min": 15,
-      "valeur_max": 15,
-      "unite": "M",
+      "valeur_max": null,
+      "unite": "Md",
       "devise": "GBP",
       "annee_cible": 2028,
       "statut": "confirme",
@@ -51,7 +51,7 @@
     {
       "metrique": "cagr",
       "valeur_min": 5,
-      "valeur_max": 5,
+      "valeur_max": null,
       "unite": "%",
       "devise": null,
       "annee_cible": 2028,

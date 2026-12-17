@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "HSBC",
-  "genere_le": "2026-12-17T21:19:17Z",
+  "genere_le": "2026-12-17T22:21:58Z",
   "objectifs": [
     {
       "metrique": "roe",
@@ -32,21 +32,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
       },
       "extrait": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028."
-    },
-    {
-      "metrique": "chiffre_affaires",
-      "valeur_min": 0.5,
-      "valeur_max": 0.5,
-      "unite": "Md",
-      "devise": "USD",
-      "annee_cible": 2028,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-10-27",
-        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
-      },
-      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
     },
     {
       "metrique": "croissance",

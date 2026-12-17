@@ -1,6 +1,6 @@
 {
   "symbole": "TTE",
-  "demarre_le": "2026-12-17T21:21:25.477Z",
+  "demarre_le": "2026-12-17T22:08:49.028Z",
   "documents": [
     {
       "type": "6-K",
@@ -192,7 +192,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -456,7 +456,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 5
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -684,7 +684,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 5
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -2064,7 +2064,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "EX-99",
@@ -5657,11 +5657,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -5680,7 +5676,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 42074
+      "duree_ms": 47010
     },
     {
       "id": "d91-c1",
@@ -5719,11 +5715,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2035 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -5742,13 +5734,13 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 20171
+      "duree_ms": 21913
     },
     {
       "id": "d230-c1",
       "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-17.htm",
-      "metrique": "capex",
+      "metrique": "reduction_couts",
       "extrait": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030.",
       "contexte_regles": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030.",
       "score": 9,
@@ -5781,6 +5773,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "cohérence valeur / écriture : écriture du texte « 7.5 Md USD » : unité M USD corrigée en Md USD",
           "verification_annee": {
             "ok": true,
             "raison": null,
@@ -5794,7 +5787,7 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "capex",
+        "metrique": "reduction_couts",
         "valeur_min": 7.5,
         "valeur_max": 7.5,
         "unite": "Md",
@@ -5810,9 +5803,7 @@
         "annee_cible": 2030
       },
       "groupe": null,
-      "duree_ms": 22900,
-      "remplace_par": "2026-02-11, d172-c1",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-02-11, d172-c1)"
+      "duree_ms": 23489
     },
     {
       "id": "d303-c1",
@@ -5851,7 +5842,7 @@
             "raison": null,
             "manquants": []
           },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -5862,7 +5853,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 20312
+      "duree_ms": 20485
     },
     {
       "id": "d230-c2",
@@ -5902,11 +5893,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -5925,7 +5912,7 @@
       },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 20867,
+      "duree_ms": 21492,
       "remplace_par": "2026-11-02, d73-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-11-02, d73-c1)"
     },
@@ -5952,22 +5939,26 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "rejete",
-      "raison": "autre_metrique",
+      "decision": "corrige",
+      "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 2 compared to 2024 at $70/b and $8/Mbtu. This is driven by 50% sales growth that is mainly coming from LNG projects in the United States and Qatar (Rio Grande LNG Train 1-4 in the United-States, NFE and NFS in Qatar), which are among the most competitive in the world. In addition, the Company will develop gas-to-power integration, mainly in the United States and Europe, in order to complete its Integrated Power business model.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
+          "verdict": "corrige",
+          "raison": "aucune",
           "erreur": null,
           "verification": {
             "ok": true,
             "raison": null,
             "manquants": []
           },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : aucune)",
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -5975,10 +5966,26 @@
         }
       ],
       "ailleurs": [],
-      "apres": null,
-      "avant": null,
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 70,
+        "valeur_max": 70,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 70,
+        "valeur_max": 70,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": 2030
+      },
       "groupe": 2,
-      "duree_ms": 20868
+      "duree_ms": 21493,
+      "remplace_par": "2026-11-02, d73-c1",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-11-02, d73-c1)"
     },
     {
       "id": "d91-c4",
@@ -6016,11 +6023,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6039,7 +6042,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 19007,
+      "duree_ms": 19526,
       "remplace_par": "2026-11-02, d73-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-11-02, d73-c1)"
     },
@@ -6064,14 +6067,14 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "This growth of cash accretive new productions will translate into a strong free cash flow increase of around $10 billion from 2025 to 2030 at same price deck, representing an increase of more than $4 per share.",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -6079,11 +6082,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6100,15 +6099,9 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 10,
-        "valeur_max": 10,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
+      "avant": null,
       "groupe": null,
-      "duree_ms": 17525
+      "duree_ms": 17871
     },
     {
       "id": "d91-c8",
@@ -6157,7 +6150,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 20785
+      "duree_ms": 22840
     },
     {
       "id": "d91-c9",
@@ -6195,7 +6188,7 @@
             "raison": null,
             "manquants": []
           },
-          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : Md)",
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6206,7 +6199,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 16301
+      "duree_ms": 16392
     },
     {
       "id": "d230-c8",
@@ -6244,11 +6237,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6267,7 +6256,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 20557,
+      "duree_ms": 20848,
       "remplace_par": "2026-11-02, d73-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-11-02, d73-c1)"
     },
@@ -6336,7 +6325,7 @@
         "annee_cible": 2030
       },
       "groupe": null,
-      "duree_ms": 16712,
+      "duree_ms": 16967,
       "remplace_par": "2026-11-02, d73-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-11-02, d73-c1)"
     },
@@ -6388,7 +6377,7 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 19026
+      "duree_ms": 19425
     },
     {
       "id": "d230-c17",
@@ -6432,7 +6421,7 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 19025
+      "duree_ms": 19425
     },
     {
       "id": "d345-c5",
@@ -6482,10 +6471,10 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 23706
+      "duree_ms": 23737
     },
     {
-      "id": "d172-c1",
+      "id": "d172-c2",
       "rang": 20,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm",
       "metrique": "capex",
@@ -6499,21 +6488,21 @@
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 1,
-        "valeur_max": 1,
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "Md",
         "devise": "USD",
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -6521,11 +6510,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6542,318 +6527,17 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 1,
-        "valeur_max": 1,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
-      "groupe": 2,
-      "duree_ms": 20020,
-      "statut_final": "correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées"
-    },
-    {
-      "id": "d172-c2",
-      "rang": 21,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm",
-      "metrique": "capex",
-      "extrait": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
-      "contexte_regles": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 14,
-        "valeur_max": 16,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "carnet",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
-          "verdict": "rejete",
-          "raison": "carnet",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
       "avant": null,
-      "groupe": 2,
-      "duree_ms": 20020
+      "groupe": null,
+      "duree_ms": 19861
     },
     {
-      "id": "d38-c3",
+      "id": "d16-c17",
       "rang": 28,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
-      "metrique": "resultat_net",
-      "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.",
-      "contexte_regles": "// Ø taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "tableau avec année +0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0.2,
-        "valeur_max": 0.2,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "resultat_net",
-        "valeur_min": 0.2,
-        "valeur_max": 0.2,
-        "unite": "M",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 0.2,
-        "valeur_max": 0.2,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
-      "groupe": null,
-      "duree_ms": 18918
-    },
-    {
-      "id": "d38-c4",
-      "rang": 29,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
-      "metrique": "resultat_net",
-      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.",
-      "contexte_regles": "// Ø taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "tableau avec année +0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "resultat_net",
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 0.5,
-        "valeur_max": 0.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2030
-      },
-      "groupe": null,
-      "duree_ms": 18006
-    },
-    {
-      "id": "d57-c3",
-      "rang": 30,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
-      "metrique": "resultat_net",
-      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.",
-      "contexte_regles": "// Ø Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "tableau avec année +0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0.2,
-        "valeur_max": 0.2,
-        "unite": "aucune",
-        "devise": "USD",
-        "annee_cible": 2029,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 18605
-    },
-    {
-      "id": "d57-c4",
-      "rang": 31,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
-      "metrique": "resultat_net",
-      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.",
-      "contexte_regles": "// Ø Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.",
-      "score": 7.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "tableau avec année +0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 0.8,
-        "valeur_max": 0.8,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2029,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "resultat_net",
-        "valeur_min": 0.8,
-        "valeur_max": 0.8,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2029,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 0.8,
-        "valeur_max": 0.8,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2029
-      },
-      "groupe": null,
-      "duree_ms": 17765,
-      "remplace_par": "2025-03-31, d38-c4",
-      "statut_final": "exclu : remplacé par une version plus récente (2025-03-31, d38-c4)"
-    },
-    {
-      "id": "d38-c16",
-      "rang": 35,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
       "metrique": "chiffre_affaires",
-      "extrait": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
-      "contexte_regles": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+      "extrait": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
+      "contexte_regles": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
       "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -6870,21 +6554,15 @@
         "horizon": null
       },
       "decision": "rejete",
-      "raison": "autre_metrique",
+      "raison": "chiffre_historique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+          "contexte_envoye": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
           "verdict": "rejete",
-          "raison": "autre_metrique",
+          "raison": "chiffre_historique",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -6895,15 +6573,15 @@
       "apres": null,
       "avant": null,
       "groupe": 3,
-      "duree_ms": 14774
+      "duree_ms": 13572
     },
     {
-      "id": "d38-c17",
-      "rang": 36,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "id": "d16-c18",
+      "rang": 29,
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
       "metrique": "chiffre_affaires",
-      "extrait": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
-      "contexte_regles": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+      "extrait": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
+      "contexte_regles": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
       "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -6925,7 +6603,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+          "contexte_envoye": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
           "verdict": "rejete",
           "raison": "chiffre_historique",
           "erreur": null,
@@ -6939,15 +6617,15 @@
       "apres": null,
       "avant": null,
       "groupe": 3,
-      "duree_ms": 14773
+      "duree_ms": 13573
     },
     {
-      "id": "d38-c18",
-      "rang": 37,
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "id": "d16-c19",
+      "rang": 30,
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
       "metrique": "chiffre_affaires",
-      "extrait": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
-      "contexte_regles": "The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+      "extrait": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
+      "contexte_regles": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
       "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -6969,7 +6647,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.",
+          "contexte_envoye": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.",
           "verdict": "rejete",
           "raison": "chiffre_historique",
           "erreur": null,
@@ -6983,7 +6661,7 @@
       "apres": null,
       "avant": null,
       "groupe": 3,
-      "duree_ms": 14773
+      "duree_ms": 13572
     }
   ],
   "ecartes": [
@@ -7048,9 +6726,9 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 22,
+      "rang": 21,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
-      "metrique": "capex",
+      "metrique": "reduction_couts",
       "valeurs": {
         "valeur_min": 7.5,
         "valeur_max": 7.5,
@@ -7063,7 +6741,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 23,
+      "rang": 22,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925009436/tm254590d2_ex99-1.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7078,7 +6756,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 24,
+      "rang": 23,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-2.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7093,7 +6771,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 25,
+      "rang": 24,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7108,7 +6786,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 26,
+      "rang": 25,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7123,7 +6801,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 27,
+      "rang": 26,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-2.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -7138,7 +6816,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 32,
+      "rang": 27,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7153,7 +6831,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 33,
+      "rang": 31,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -7168,7 +6846,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 34,
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
       "metrique": "distributions",
       "valeurs": {
@@ -7183,7 +6861,52 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 38,
+      "rang": 33,
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 30,
+        "valeur_max": 30,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 34,
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 35,
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 20,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 36,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-2.htm",
       "metrique": "fcf",
       "valeurs": {
@@ -7198,7 +6921,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 39,
+      "rang": 37,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924112845/tm2426879d2_ex99-2.htm",
       "metrique": "distributions",
       "valeurs": {
@@ -7213,7 +6936,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 40,
+      "rang": 38,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -7228,7 +6951,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 41,
+      "rang": 39,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -7243,7 +6966,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 42,
+      "rang": 40,
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -7309,51 +7032,75 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "horizon court",
+      "raison": "marche",
       "metrique": "croissance",
-      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
+      "extrait": "Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries such as India. However, the partly inelastic nature of domestic U.S. natural gas and electricity demand (gas-to-power) may act as a brake on the decline in feedgas prices for LNG terminals, limiting…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "horizon court",
+      "raison": "marche",
       "metrique": "croissance",
-      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
+      "extrait": "Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries such as India. However, the partly inelastic nature of domestic U.S. natural gas and electricity demand (gas-to-power) may act as a brake on the decline in feedgas prices for LNG terminals, limiting…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "climat/risque",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "climat/risque",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "climat/risque",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
-      "raison": "climat/risque",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
@@ -7394,7 +7141,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
       "raison": "horizon court",
-      "metrique": "distributions",
+      "metrique": "levier",
       "extrait": "In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end ‑ 2026."
     },
     {
@@ -7426,6 +7173,12 @@
       "raison": "horizon court",
       "metrique": "ebit",
       "extrait": "Exposure resulting from these stakes is limited, as it represents 2.5% ($3.6 billion at December 31, 2025) of the Company’s capital employed and only $398 million of net operating income in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
@@ -7465,15 +7218,39 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
-      "raison": "métrique non liée",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
-      "raison": "métrique non liée",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm",
@@ -7567,15 +7344,39 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
-      "raison": "métrique non liée",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
-      "raison": "métrique non liée",
+      "raison": "sensibilite",
       "metrique": "resultat_net",
       "extrait": "Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
+      "raison": "sensibilite",
+      "metrique": "resultat_net",
+      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm",
@@ -7600,6 +7401,24 @@
       "raison": "climat/risque",
       "metrique": "chiffre_affaires",
       "extrait": "TotalEnergies' ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain, and to work with local partners to promote the transition from coal to natural gas."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for the first quarter of 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for the first quarter of 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for the first quarter of 2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm",
@@ -7639,8 +7458,8 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm",
-      "raison": "métrique non liée",
-      "metrique": "distributions",
+      "raison": "année absente du texte",
+      "metrique": "levier",
       "extrait": "Furthermore, the Board confirms a shareholder return of at least 40% of cash flow while deleveraging the Company, with a gearing ratio lower than 10%."
     },
     {
@@ -7696,6 +7515,18 @@
       "raison": "trimestriel",
       "metrique": "ebit",
       "extrait": "Integrated Power generated adjusted cash flow of $700 million, up strongly, by 25%, supported by the contribution, in line with expectations, of EPH assets since early May, net operating income is stable quarter-to-quarter."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_ex99-7.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "The gearing ratio stood at 13.1% at the end of the quarter, an improvement of 2.4 percentage points, benefiting from a $3.3 billion reduction in net debt."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_ex99-7.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "The gearing ratio stood at 13.1% at the end of the quarter, an improvement of 2.4 percentage points, benefiting from a $3.3 billion reduction in net debt."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926089374/tm2621809d1_ex99-7.htm",
@@ -7801,6 +7632,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926055939/tm2613468d2_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "The impact of the $-€ sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals. ** In a 60-70 $/b Brent environment."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926055939/tm2613468d2_ex99-1.htm",
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and growth in Integrated Power."
@@ -7868,14 +7705,8 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926055939/tm2613468d2_ex99-1.htm",
       "raison": "horizon court",
-      "metrique": "distributions",
+      "metrique": "levier",
       "extrait": "In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end-2026."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926055939/tm2613468d2_ex99-1.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "The impact of the $-€ sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals. ** In a 60-70 $/b Brent environment."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926055939/tm2613468d2_ex99-1.htm",
@@ -7927,13 +7758,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_ex99-10.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of the average liquids price and the accretive contribution of the new projects."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_ex99-10.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of the average liquids price and the accretive contribution of the new projects."
     },
@@ -7975,13 +7806,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_ex99-10.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926054533/tm2613468d1_ex99-10.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion."
     },
@@ -8132,7 +7963,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926021800/tm267417d1_ex99-7.htm",
       "raison": "horizon court",
-      "metrique": "distributions",
+      "metrique": "levier",
       "extrait": "In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end‑2026."
     },
     {
@@ -8234,7 +8065,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-1.htm",
       "raison": "horizon court",
-      "metrique": "distributions",
+      "metrique": "levier",
       "extrait": "In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end - 2026."
     },
     {
@@ -8248,6 +8079,12 @@
       "raison": "horizon court",
       "metrique": "marge",
       "extrait": "At the start of the year, refining margins are hovering around $5/b in a context of volatile crude prices."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm",
+      "raison": "variation de guidance",
+      "metrique": "capex",
+      "extrait": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm",
@@ -8272,6 +8109,18 @@
       "raison": "marché",
       "metrique": "croissance",
       "extrait": "The As Sufun project is part of Round 6 of the National Renewable Energy Program (NREP) overseen by the Ministry of Energy, aiming to reduce reliance on liquid fuels in electricity generation, in line with Saudi Vision 2030 , where Saudi Arabia aims to increase the installed capacity shares from renewable energy sources and energy storage systems to reach Up to 50% by 2030, subject to electricity…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925105118/tm2529941d1_ex99-12.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 15-16%. * * * * To listen to the conference call with Chairman & CEO Patrick Pouyanné and CFO Jean-Pierre Sbraire today at 1:00pm (Paris time), please log on to totalenergies.com or dial +33 (0) 1 70…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925105118/tm2529941d1_ex99-12.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 15-16%. * * * * To listen to the conference call with Chairman & CEO Patrick Pouyanné and CFO Jean-Pierre Sbraire today at 1:00pm (Paris time), please log on to totalenergies.com or dial +33 (0) 1 70…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925105118/tm2529941d1_ex99-12.htm",
@@ -8382,10 +8231,10 @@
       "extrait": "Sales of petroleum products are down 8% year-on-year as a result of focusing the portfolio on higher margin activities."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
-      "raison": "marche",
-      "metrique": "chiffre_affaires",
-      "extrait": "The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-market effect of Integrated LNG’s and Integrated Power’s contracts of $218 million, (iii) plus the capital gains from the renewable project sales of ($6) million and (iv) plus the organic loan repayments…"
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925105118/tm2529941d1_ex99-12.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "Normalized gearing is between 15% and 16%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
@@ -8410,6 +8259,30 @@
       "raison": "marche",
       "metrique": "chiffre_affaires",
       "extrait": "The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-market effect of Integrated LNG’s and Integrated Power’s contracts of $218 million, (iii) plus the capital gains from the renewable project sales of ($6) million and (iv) plus the organic loan repayments…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-market effect of Integrated LNG’s and Integrated Power’s contracts of $218 million, (iii) plus the capital gains from the renewable project sales of ($6) million and (iv) plus the organic loan repayments…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 15-16%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
+      "raison": "trimestriel",
+      "metrique": "levier",
+      "extrait": "Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 15-16%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "Normalized gearing is between 15% and 16%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-1.htm",
@@ -8496,10 +8369,22 @@
       "extrait": "This is driven by 50% sales growth that is mainly coming from LNG projects in the United States and Qatar (Rio Grande LNG Train 1-4 in the United-States, NFE and NFS in Qatar), which are among the most competitive in the world."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925103965/tm2529545d1_ex99-2.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopolitical environment."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-12.htm",
       "raison": "climat/risque",
       "metrique": "croissance",
       "extrait": "The Board of Directors is pleased by the progress of multiple projects that will contribute to the Company’s overall energy production (oil, gas, electricity) growth objective of 4% per year through 2030, while reducing emissions from its operations."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-12.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopolitical environment."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-16.htm",
@@ -8580,6 +8465,12 @@
       "extrait": "The Board of Directors is pleased by the progress of multiple projects that will contribute to the Company’s overall energy production (oil, gas, electricity) growth objective of 4% per year through 2030, while reducing emissions from its operations."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925092850/tm2526657d1_ex99-1.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopolitical environment."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
       "raison": "trimestriel",
       "metrique": "marge",
@@ -8653,9 +8544,9 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "6 billion despite a 10 % decrease in oil price, notably thanks to accretive hydrocarbon production growth ."
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "The impact of the $ - € sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals . ( 17 ) In a 70 - 80 $ /b Brent environment ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
@@ -8666,12 +8557,18 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
       "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "6 billion despite a 10 % decrease in oil price, notably thanks to accretive hydrocarbon production growth ."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
+      "raison": "réalisé/passé",
       "metrique": "resultat_net",
       "extrait": "The Company posted adjusted net income of $ 3 ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Integrated Power posted adjusted net operating income and cash flow of close to $ 0 ."
     },
@@ -8680,6 +8577,12 @@
       "raison": "horizon court",
       "metrique": "marge",
       "extrait": "5 billion, reflecting improved refining margins (but still in the context of a globally weak environment) and utilization rate ."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "Normalized gearing ( 1 ) , which excludes seasonal effects of working capital and investment pace, is 15 % ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
@@ -8716,12 +8619,6 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 19.25% of Adani Green Energy Ltd’s gross capacity, 50% of Clearway Energy Group’s gross capacity and 49% of Casa dos Ventos’ gross capacity."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925072916/tm2521848d1_ex99-10.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "The impact of the $ - € sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals . ( 17 ) In a 70 - 80 $ /b Brent environment ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000141057825001493/tot-20250630xex99d1.htm",
@@ -8887,7 +8784,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925042862/tm2511808d4_ex99-10.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "In the context of weak refining margins together with declining petrochemical and biofuel margins in Europe, Downstream posted an adjusted net operating income of $0.5 billion, and a cash flow of $1.1 billion, below expectations due to operational performance at Donges and Port Arthur."
     },
@@ -8900,13 +8797,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925042862/tm2511808d4_ex99-10.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "levier",
       "extrait": "Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect of working capital), the Board of Directors has confirmed the distribution of the first interim dividend of €0.85/share for fiscal year 2025, an increase of 7.6% compared to 2024 and consistent with t…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465925042862/tm2511808d4_ex99-10.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "levier",
       "extrait": "Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect of working capital), the Board of Directors has confirmed the distribution of the first interim dividend of €0.85/share for fiscal year 2025, an increase of 7.6% compared to 2024 and consistent with t…"
     },
     {
@@ -9289,13 +9186,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924084523/tm2420095d1_ex99-13.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/879764/000110465924084523/tm2420095d1_ex99-13.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment."
     },
@@ -9416,14 +9313,14 @@
   ],
   "exclusions": [
     {
-      "id": "d230-c1",
+      "id": "d230-c2",
       "raison": "remplacé par une version plus récente",
-      "detail": "2026-02-11, d172-c1",
-      "metrique": "capex",
-      "extrait": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030."
+      "detail": "2026-11-02, d73-c1",
+      "metrique": "croissance",
+      "extrait": "Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 2 compared to 2024 at $70/b and $8/Mbtu."
     },
     {
-      "id": "d230-c2",
+      "id": "d230-c3",
       "raison": "remplacé par une version plus récente",
       "detail": "2026-11-02, d73-c1",
       "metrique": "croissance",
@@ -9449,24 +9346,17 @@
       "detail": "2026-11-02, d73-c1",
       "metrique": "croissance",
       "extrait": "Natural gas is indeed at the core of TotalEnergies’ transition strategy through an outstanding LNG growth (+50% over 2024-2030) and a gas-to-power integration supporting its profitable Integrated Power strategy to complement the intermittent renewables."
-    },
-    {
-      "id": "d57-c4",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2025-03-31, d38-c4",
-      "metrique": "resultat_net",
-      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share."
     }
   ],
   "stats": {
     "documents_lus": 468,
-    "candidats_trouves": 42,
-    "candidats_envoyes": 24,
-    "candidats_exclus": 359
+    "candidats_trouves": 40,
+    "candidats_envoyes": 19,
+    "candidats_exclus": 388
   },
   "notes": [
-    "6 objectif(s) remplacé(s) par une version plus récente."
+    "5 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 692219
+  "duree_ms": 572113
 }

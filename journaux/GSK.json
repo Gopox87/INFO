@@ -1,6 +1,6 @@
 {
   "symbole": "GSK",
-  "demarre_le": "2026-12-17T21:00:46.293Z",
+  "demarre_le": "2026-12-17T22:08:10.275Z",
   "documents": [
     {
       "type": "6-K",
@@ -17657,7 +17657,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 91971
+      "duree_ms": 96658
     },
     {
       "id": "d90-c1",
@@ -17696,6 +17696,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "cohérence valeur / écriture : écriture du texte « 40–null Md GBP » : unité M GBP corrigée en Md GBP",
           "verification_annee": {
             "ok": true,
             "raison": null,
@@ -17712,7 +17713,7 @@
         "metrique": "chiffre_affaires",
         "valeur_min": 40,
         "valeur_max": null,
-        "unite": "M",
+        "unite": "Md",
         "devise": "GBP",
         "annee_cible": 2031,
         "horizon": null
@@ -17725,7 +17726,7 @@
         "annee_cible": 2031
       },
       "groupe": null,
-      "duree_ms": 22753
+      "duree_ms": 22713
     },
     {
       "id": "d21-c2",
@@ -17764,11 +17765,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2029 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -17787,7 +17784,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 20550
+      "duree_ms": 20504
     },
     {
       "id": "d47-c2",
@@ -17826,6 +17823,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "cohérence valeur / écriture : écriture du texte « 2.4 Md GBP » : unité M GBP corrigée en Md GBP",
           "verification_annee": {
             "ok": true,
             "raison": null,
@@ -17842,7 +17840,7 @@
         "metrique": "reduction_couts",
         "valeur_min": 2.4,
         "valeur_max": 2.4,
-        "unite": "M",
+        "unite": "Md",
         "devise": "GBP",
         "annee_cible": 2029,
         "horizon": null
@@ -17855,7 +17853,7 @@
         "annee_cible": 2029
       },
       "groupe": null,
-      "duree_ms": 15584,
+      "duree_ms": 15452,
       "remplace_par": "2026-10-28, d21-c2",
       "statut_final": "exclu : remplacé par une version plus récente (2026-10-28, d21-c2)"
     },
@@ -17907,7 +17905,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 21367
+      "duree_ms": 21625
     },
     {
       "id": "d565-c2",
@@ -17946,11 +17944,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2031 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -17969,7 +17963,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17726,
+      "duree_ms": 18670,
       "remplace_par": "2026-06-09, d90-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-06-09, d90-c1)"
     }
@@ -18726,7 +18720,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
-      "raison": "année absente du texte",
+      "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "for HIV prevention, delivered sales of £439 million , growing"
     },
@@ -19602,7 +19596,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
+      "metrique": "capex",
+      "extrait": "A specific and dedicated environmental sustainability risk management plan was put in place in 2020. The risk management plan covers expectations that we are addressing our impact on the environment, and that the environment has increasing impacts on operational resilience, such as access to energy, water and the natural resources used in products, along with any anticipated cost increases from r…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
+      "raison": "sensibilite",
       "metrique": "capex",
       "extrait": "A specific and dedicated environmental sustainability risk management plan was put in place in 2020. The risk management plan covers expectations that we are addressing our impact on the environment, and that the environment has increasing impacts on operational resilience, such as access to energy, water and the natural resources used in products, along with any anticipated cost increases from r…"
     },
@@ -21559,11 +21559,11 @@
     "documents_lus": 1467,
     "candidats_trouves": 29,
     "candidats_envoyes": 6,
-    "candidats_exclus": 536
+    "candidats_exclus": 537
   },
   "notes": [
     "2 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 657754
+  "duree_ms": 689321
 }

@@ -1,6 +1,6 @@
 {
   "symbole": "PHG",
-  "demarre_le": "2026-12-17T21:00:33.329Z",
+  "demarre_le": "2026-12-17T22:08:30.115Z",
   "documents": [
     {
       "type": "6-K",
@@ -1034,24 +1034,22 @@
         "annee_cible": 2028,
         "horizon": null
       },
-      "decision": "rejete",
-      "raison": "non_verifie",
+      "decision": "valide",
+      "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "valeur_min=5",
-              "valeur_max=15"
-            ]
+            "ok": true,
+            "raison": null,
+            "manquants": []
           },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1059,10 +1057,18 @@
         }
       ],
       "ailleurs": [],
-      "apres": null,
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 28644
+      "duree_ms": 33649
     },
     {
       "id": "d11-c2",
@@ -1101,11 +1107,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1124,7 +1126,7 @@
       },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 28642
+      "duree_ms": 33648
     },
     {
       "id": "d11-c3",
@@ -1162,11 +1164,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1185,7 +1183,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17431
+      "duree_ms": 17150
     }
   ],
   "ecartes": [
@@ -1268,7 +1266,7 @@
   "exclus": [
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/a2026q2-philipsquarterlyen.htm",
-      "raison": "horizon court",
+      "raison": "sensibilite",
       "metrique": "croissance",
       "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
     },
@@ -1472,6 +1470,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution to address the root cause of chronic deep venous disease (DVD)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "remuneration",
       "metrique": "chiffre_affaires",
       "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long-Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impro…"
@@ -1575,12 +1579,6 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution to address the root cause of chronic deep venous disease (DVD)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
-      "raison": "horizon court",
       "metrique": "resultat_net",
       "extrait": "Furthermore, Philips’ aim when managing the net debt position is dividend stability and a pay-out ratio of 40% to 50% of Adjusted income from continuing operations attributable to shareholders (reconciliation to the most directly comparable IFRS measure, Net income, is provided at the end of this note)."
     },
@@ -1652,87 +1650,93 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "trimestriel",
-      "metrique": "ebit",
-      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "trimestriel",
-      "metrique": "ebit",
-      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "question/transcription",
-      "metrique": "ebit",
-      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "raison": "horizon court",
+      "raison": "sensibilite",
       "metrique": "croissance",
       "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
@@ -2140,6 +2144,12 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
       "raison": "question/transcription",
       "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
       "extrait": "MG(]>*GZY4JQBI)-:ZZZO7T^?GJ91IRA&T7H7=:\\3WNGQ-X :+3UF\\R:Q:0 M>2LP&\"P\"Y7=CY21R0 .PQWC>*O''QNU2V;5C)XJOH+*:VTZUOKL0JD4 **YM[G[-F *=-NM>\\/Q_8PLNG37,T\\,UQ*753;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W.\"P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,4"
     },
     {
@@ -2183,12 +2193,6 @@
       "raison": "question/transcription",
       "metrique": "ebit",
       "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
-      "raison": "métrique non liée",
-      "metrique": "ebit",
-      "extrait": "U9TY+FY49TW'FLD: HQ]3JW5W+!9V,LVV*U^]N:0 L .05_3G(., YE:-OG$:XW,W. .Y&G>-/*US%=3M*T8\\K]^Y 2M9V 7,WV2UUG1]'U!;?3X=5B=V03^?"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
@@ -2750,6 +2754,30 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "The condensed opening balance sheet of Vesper was as follows: Opening balance sheet in millions of EUR Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution to address the root cause of chronic deep venous disease (DVD)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "sensibilite",
+      "metrique": "roic",
+      "extrait": "ivestment of business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 14.7% 6.3% 10.3% 2021 2022 2023 Lives improved, in billions 1.67 1.81 1.88 Operational carbon footprint, in kilotonnes CO2-equivalent 519 438 418 Circular revenue 16.0% 18.1% 20.0% Waste to landfill…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "sensibilite",
+      "metrique": "roic",
+      "extrait": "ent of business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 14.7% 6.3% 10.3% 2021 2022 2023 Lives improved, in billions 1.67 1.81 1.88 Operational carbon footprint, in kilotonnes CO2-equivalent 519 438 418 Circular revenue 16.0% 18.1% 20.0% Waste to landfill 0.1% 0…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "sensibilite",
+      "metrique": "roic",
+      "extrait": "f business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 14.7% 6.3% 10.3% 2021 2022 2023 Lives improved, in billions 1.67 1.81 1.88 Operational carbon footprint, in kilotonnes CO2-equivalent 519 438 418 Circular revenue 16.0% 18.1% 20.0% Waste to landfill 0.1% 0.0% 0…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
       "metrique": "chiffre_affaires",
       "extrait": "Members of the Board of Management are eligible for grants of performance shares under the Long- Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a period of 3 years and based on certain criteria, including a 10% weighting for Sustainability Objectives, which Philips defines as the five other key performance indicators described above: Lives Impr…"
@@ -2928,9 +2956,9 @@
     "documents_lus": 84,
     "candidats_trouves": 8,
     "candidats_envoyes": 3,
-    "candidats_exclus": 276
+    "candidats_exclus": 281
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 108438
+  "duree_ms": 125783
 }

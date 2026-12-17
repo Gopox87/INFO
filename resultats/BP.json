@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "BP",
-  "genere_le": "2026-12-17T21:11:21Z",
+  "genere_le": "2026-12-17T22:15:39Z",
   "objectifs": [
     {
       "metrique": "capex",
@@ -17,36 +17,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm"
       },
       "extrait": "Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030."
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 10,
-      "valeur_max": 10,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-03-06",
-        "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm"
-      },
-      "extrait": "The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023)."
-    },
-    {
-      "metrique": "distributions",
-      "valeur_min": 30,
-      "valeur_max": 40,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2027,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2025-02-26",
-        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
-      },
-      "extrait": "$20bn divestments by 2027, including potential proceeds from Lightsource bp and strategic review of Castrol; reducing net debt, targeting $14-18bn by end 2027; resilient shareholder distributions, guidance of 30-40% of operating cash flow."
     },
     {
       "metrique": "capex",
@@ -79,9 +49,24 @@
       "extrait": "Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030."
     },
     {
+      "metrique": "cagr",
+      "valeur_min": 10,
+      "valeur_max": 10,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
+      },
+      "extrait": "Adjusted free cash flow: compound annual growth rate around 10% a year, 2025–2030."
+    },
+    {
       "metrique": "reduction_couts",
       "valeur_min": 6,
-      "valeur_max": 16,
+      "valeur_max": 6,
       "unite": "Md",
       "devise": "USD",
       "annee_cible": 2030,

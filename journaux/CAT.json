@@ -1,6 +1,6 @@
 {
   "symbole": "CAT",
-  "demarre_le": "2026-12-17T21:00:43.260Z",
+  "demarre_le": "2026-12-17T22:11:52.887Z",
   "documents": [
     {
       "type": "8-K",
@@ -1253,11 +1253,6 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1271,13 +1266,12 @@
         "valeur_max": 7,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "CAGR target"
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 53739,
-      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+      "duree_ms": 56560
     }
   ],
   "ecartes": [],
@@ -1331,15 +1325,7 @@
       "extrait": "Operating profit in the second quarter of 2026 included $392 million of expected International Emergency Economic Power Act (IEEPA) tariff recoveries."
     }
   ],
-  "exclusions": [
-    {
-      "id": "d10-c1",
-      "raison": "horizon court",
-      "detail": "année cible 2026 < 2028 (document 2026)",
-      "metrique": "cagr",
-      "extrait": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025."
-    }
-  ],
+  "exclusions": [],
   "stats": {
     "documents_lus": 101,
     "candidats_trouves": 1,
@@ -1348,5 +1334,5 @@
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 81584
+  "duree_ms": 90022
 }

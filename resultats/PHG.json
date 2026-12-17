@@ -1,8 +1,23 @@
 {
   "version": 1,
   "symbole": "PHG",
-  "genere_le": "2026-12-17T21:02:21Z",
+  "genere_le": "2026-12-17T22:10:35Z",
   "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm"
+      },
+      "extrait": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028"
+    },
     {
       "metrique": "marge_operationnelle",
       "valeur_min": 14,

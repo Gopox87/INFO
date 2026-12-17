@@ -1,6 +1,6 @@
 {
   "symbole": "MMM",
-  "demarre_le": "2026-12-17T21:20:54.310Z",
+  "demarre_le": "2026-12-17T22:07:49.804Z",
   "documents": [
     {
       "type": "8-K",
@@ -619,6 +619,18 @@
       "date": "2026-09-10",
       "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465926106710/tm2624999d1_ex5-1.htm",
       "nb_caracteres": 7069,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000268/0000066740-26-000268.txt",
+      "nb_caracteres": 57222,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1289,7 +1301,7 @@
   ],
   "candidats": [
     {
-      "id": "d74-c1",
+      "id": "d75-c1",
       "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/66740/000006674025000019/a22625-8xkexhibit.htm",
       "metrique": "marge_operationnelle",
@@ -1324,11 +1336,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2027 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1347,7 +1355,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 43912
+      "duree_ms": 49849
     }
   ],
   "ecartes": [],
@@ -1683,6 +1691,18 @@
       "extrait": "uch qualifications, except where the failure to so qualify or be in good standing would not result in a Material Adverse Effect; the only subsidiaries of the Company which meet the Revenue Target are 3M Japan Ltd, 3M International Trading (Shanghai) Co., Ltd., 3M Korea Co LTD, 3M Deutschland GMBH, 3M Canada Company, 3M do Brasil Limitada, 3M Mexico, 3M China Limited, 3M India Limited, 3M Taiwan L…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000268/0000066740-26-000268.txt",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the Base Rate, ranges from 0.00% to 0.125% per annum, in each case, determined by reference to the credit rating assigned to the Company’s senior, unsecured, non-credit enhanced long-term debt for borrowe…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000268/0000066740-26-000268.txt",
+      "raison": "financement",
+      "metrique": "marge",
+      "extrait": "The applicable margin for (i) advances bearing interest by reference to the Term SOFR or the EURIBO Rate ranges from 0.625% to 1.125% per annum and (ii) advances bearing interest by reference to the Base Rate, ranges from 0.00% to 0.125% per annum, in each case, determined by reference to the credit rating assigned to the Company’s senior, unsecured, non-credit enhanced long-term debt for borrowe…"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/66740/000006674026000242/q22026-8kerexx991.htm",
       "raison": "valeur de départ / ancien objectif",
       "metrique": "bpa",
@@ -1931,12 +1951,12 @@
   ],
   "exclusions": [],
   "stats": {
-    "documents_lus": 107,
+    "documents_lus": 108,
     "candidats_trouves": 1,
     "candidats_envoyes": 1,
-    "candidats_exclus": 96
+    "candidats_exclus": 98
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 192198
+  "duree_ms": 80132
 }

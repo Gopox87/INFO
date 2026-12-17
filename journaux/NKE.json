@@ -1,7 +1,19 @@
 {
   "symbole": "NKE",
-  "demarre_le": "2026-12-17T21:00:47.087Z",
+  "demarre_le": "2026-12-17T22:14:20.359Z",
   "documents": [
+    {
+      "type": "8-K",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/nke-20261217.htm",
+      "nb_caracteres": 2838,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
     {
       "type": "8-K",
       "date": "2026-11-19",
@@ -460,6 +472,18 @@
     },
     {
       "type": "PIECE",
+      "date": "2026-12-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "nb_caracteres": 23940,
+      "erreur": null,
+      "prioritaire": true,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 1
+    },
+    {
+      "type": "PIECE",
       "date": "2026-11-19",
       "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000212/0000320187-26-000212.txt",
       "nb_caracteres": 44730,
@@ -492,7 +516,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -917,12 +941,12 @@
   ],
   "candidats": [
     {
-      "id": "d41-c2",
+      "id": "d40-c1",
       "rang": 1,
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
       "metrique": "reduction_couts",
-      "extrait": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
-      "contexte_regles": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
+      "extrait": "In October 2026, NIKE announced Pace, which is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
+      "contexte_regles": "In October 2026, NIKE announced Pace, which is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030.",
       "score": 9,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -938,14 +962,14 @@
         "annee_cible": 2031,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030. NIKE expects to incur approximately $1.3 billion in pre-tax charges associated with implementing Pace, which includes $0.3 billion recognized in fiscal 2026 and $0.3 billion expected in fiscal 2027 for severance-related costs.",
-          "verdict": "corrige",
+          "contexte_envoye": "In October 2026, NIKE announced Pace, which is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030. NIKE expects to incur approximately $1.3 billion in pre-tax charges associated with implementing Pace, which includes $0.3 billion recognized in fiscal 2026 and $0.3 billion expected in fiscal 2027 for severance-related costs.",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -953,11 +977,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2031 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -974,19 +994,13 @@
         "annee_cible": 2031,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 2.5,
-        "valeur_max": 2.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2031
-      },
+      "avant": null,
       "groupe": null,
-      "duree_ms": 43756
+      "duree_ms": 57779
     },
     {
-      "id": "d41-c3",
-      "rang": 2,
+      "id": "d43-c3",
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
       "metrique": "marge_operationnelle",
       "extrait": "Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031.",
@@ -1021,11 +1035,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2031 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1044,11 +1054,11 @@
       },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 18178
+      "duree_ms": 19815
     },
     {
-      "id": "d41-c4",
-      "rang": 3,
+      "id": "d43-c4",
+      "rang": 4,
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
       "metrique": "bpa",
       "extrait": "Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.",
@@ -1083,11 +1093,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2031 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -1106,71 +1112,10 @@
       },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 18178
+      "duree_ms": 19814
     },
     {
-      "id": "d41-c13",
-      "rang": 4,
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
-      "contexte_regles": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
-      "score": 7,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1"
-      ],
-      "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2031,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 5,
-        "valeur_max": 5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2031,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 18416
-    },
-    {
-      "id": "d43-c2",
+      "id": "d45-c2",
       "rang": 7,
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
       "metrique": "reduction_couts",
@@ -1206,6 +1151,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "cohérence valeur / écriture : écriture du texte « 2.5 Md USD » : unité M USD corrigée en Md USD",
           "verification_annee": {
             "ok": true,
             "raison": null,
@@ -1235,12 +1181,27 @@
         "annee_cible": 2031
       },
       "groupe": null,
-      "duree_ms": 19225,
-      "statut_final": "exclu : remplacé par une version plus récente (2026-11-17, d41-c2)",
-      "remplace_par": "2026-11-17, d41-c2"
+      "duree_ms": 22032,
+      "statut_final": "exclu : remplacé par une version plus récente (2026-12-17, d40-c1)",
+      "remplace_par": "2026-12-17, d40-c1"
     }
   ],
   "ecartes": [
+    {
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 2.5,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
     {
       "rang": 5,
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/nke-20261001.htm",
@@ -1382,10 +1343,136 @@
       "extrait": "The Company is identifying opportunities to deliver up to $2 billion in cumulative cost savings over the next three years, which includes simplifying product assortment, increasing automation and use of technology, streamlining the organization, and leveraging scale to drive greater efficiency."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "bpa",
+      "extrait": "• Adjusted diluted earnings per share* to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "ajustement / composante",
+      "metrique": "bpa",
+      "extrait": "• Adjusted diluted earnings per share* to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "• Gross margin expanded 20 basis points to 40.8 percent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "• Revenues to decline in the high-single digit range."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "• Operating income to decline faster than revenue, resulting in an adjusted operating margin* of approximately 6 percent."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "• Shareholder returns of approximately $2.4 billion through dividends."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "THREE MONTHS ENDED | % | SIX MONTHS ENDED | % // Gross margin | 40.8% | 40.6% | 20 bps | 41.8% | 41.4% | 40 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "THREE MONTHS ENDED | % | SIX MONTHS ENDED | % // Gross margin | 40.8% | 40.6% | 20 bps | 41.8% | 41.4% | 40 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_brute",
+      "extrait": "THREE MONTHS ENDED | % | SIX MONTHS ENDED | % // Gross margin | 40.8% | 40.6% | 20 bps | 41.8% | 41.4% | 40 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Demand creation expense | 1,150 | 1,273 | -10 | % | 2,402 | 2,461 | -2 | % // % of revenues | 33.4% | 32.5% | 90 bps | 34.1% | 33.4% | 70 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Demand creation expense | 1,150 | 1,273 | -10 | % | 2,402 | 2,461 | -2 | % // % of revenues | 33.4% | 32.5% | 90 bps | 34.1% | 33.4% | 70 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Demand creation expense | 1,150 | 1,273 | -10 | % | 2,402 | 2,461 | -2 | % // % of revenues | 33.4% | 32.5% | 90 bps | 34.1% | 33.4% | 70 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "Operating income | 820 | 1,006 | -18 | % | 1,708 | 1,933 | -12 | % // Operating margin | 7.4% | 8.1% | -70 bps | 7.7% | 8.0% | -30 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "Operating income | 820 | 1,006 | -18 | % | 1,708 | 1,933 | -12 | % // Operating margin | 7.4% | 8.1% | -70 bps | 7.7% | 8.0% | -30 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "Operating income | 820 | 1,006 | -18 | % | 1,708 | 1,933 | -12 | % // Operating margin | 7.4% | 8.1% | -70 bps | 7.7% | 8.0% | -30 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
+      "extrait": "Operating income | 820 | 1,006 | -18 | % | 1,708 | 1,933 | -12 | % // Operating margin | 7.4% | 8.1% | -70 bps | 7.7% | 8.0% | -30 bps"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "Gross leverage ratio | 1.9x"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
       "raison": "part / proportion",
       "metrique": "croissance",
       "extrait": "Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "métrique non liée",
+      "metrique": "distributions",
+      "extrait": "Including fiscal 2027, the Company plans to return approximately $12 billion of cumulative capital to shareholders through dividends through the end of fiscal 2031, reinforcing its commitment to delivering shareholder returns while investing to restore sustainable growth."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "année absente du texte",
+      "metrique": "chiffre_affaires",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "année absente du texte",
+      "metrique": "croissance",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
+      "raison": "année absente du texte",
+      "metrique": "croissance",
+      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
@@ -1412,36 +1499,6 @@
       "extrait": "The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of approximately 6% and adjusted EPS of $1.15 to $1.35, which excludes approximately $0.15 per share of restructuring expenses related to Pace*** for fiscal 2027."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
-      "raison": "métrique non liée",
-      "metrique": "distributions",
-      "extrait": "Including fiscal 2027, the Company plans to return approximately $12 billion of cumulative capital to shareholders through dividends through the end of fiscal 2031, reinforcing its commitment to delivering shareholder returns while investing to restore sustainable growth."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
-      "raison": "métrique non liée",
-      "metrique": "reduction_couts",
-      "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026."
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
@@ -1458,6 +1515,12 @@
       "raison": "ajustement / composante",
       "metrique": "bpa",
       "extrait": "• Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
+      "raison": "échu",
+      "metrique": "reduction_couts",
+      "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm",
@@ -1492,22 +1555,22 @@
   ],
   "exclusions": [
     {
-      "id": "d43-c2",
+      "id": "d45-c2",
       "raison": "remplacé par une version plus récente",
-      "detail": "2026-11-17, d41-c2",
+      "detail": "2026-12-17, d40-c1",
       "metrique": "reduction_couts",
       "extrait": "NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, through fiscal 2031, in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026."
     }
   ],
   "stats": {
-    "documents_lus": 76,
+    "documents_lus": 78,
     "candidats_trouves": 7,
-    "candidats_envoyes": 5,
-    "candidats_exclus": 36
+    "candidats_envoyes": 4,
+    "candidats_exclus": 53
   },
   "notes": [
     "1 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 138265
+  "duree_ms": 141388
 }

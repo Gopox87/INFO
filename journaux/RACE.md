@@ -1,8 +1,8 @@
 # Journal RACE
 
-Démarré le 2026-12-17T21:20:54.480Z — durée 283343 ms
+Démarré le 2026-12-17T22:07:54.668Z — durée 381368 ms
 
-Documents lus : 383 sur 383 — candidats trouvés : 10 — envoyés au juge : 8
+Documents lus : 383 sur 383 — candidats trouvés : 11 — envoyés au juge : 9
 
 ## Documents trouvés (tous examinés) (383)
 
@@ -60,7 +60,7 @@ Documents lus : 383 sur 383 — candidats trouvés : 10 — envoyés au juge : 8
 - 6-K — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000029/fnvbb020326prcov.htm — 0 candidat(s)
 - 6-K — 2026-02-23 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000027/fnvbb230226prcov.htm — 0 candidat(s)
 - 6-K — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000025/fnv19226prarcov.htm — 0 candidat(s)
-- 20-F — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm — 0 candidat(s)
+- 20-F — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm — 1 candidat(s)
 - 6-K — 2026-02-19 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000023/fnv19226prdividendcov.htm — 0 candidat(s)
 - 6-K — 2026-02-17 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000020/fnvbb160226prcov.htm — 0 candidat(s)
 - 6-K — 2026-02-10 — https://www.sec.gov/Archives/edgar/data/1648416/000164841626000018/coverfnvfy2025resultspress.htm — 0 candidat(s)
@@ -390,11 +390,11 @@ Documents lus : 383 sur 383 — candidats trouvés : 10 — envoyés au juge : 8
 - PIECE — 2024-01-11 — https://www.sec.gov/Archives/edgar/data/1648416/000164841624000003/fnvbb11124prex.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/1648416/000164841623000216/fnvbb211223prex.htm — PRIORITAIRE — 0 candidat(s)
 
-## Candidats (8)
+## Candidats (9)
 
 ### d274-c1 — ebitda — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 26038 ms — jugé en groupe de 4
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 28778 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
@@ -403,7 +403,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 Valeurs candidates : 3.6 à … Md EUR — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -412,7 +412,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 ### d274-c2 — marge_ebitda — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 26037 ms — jugé en groupe de 4
+Verdict : **corrigé : 40 à … % — 2030 → 40 à … % — 2030** — élargissement jusqu’à l’étape 0 — 28776 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
@@ -421,7 +421,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 Valeurs candidates : 40 à … % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -430,7 +430,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 ### d274-c3 — fcf — score 9
 
-Verdict : **corrigé : 8 Md — 2030 → 8 Md EUR — 2030** — élargissement jusqu’à l’étape 0 — 26035 ms — jugé en groupe de 4
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 28776 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
@@ -439,7 +439,7 @@ Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~
 
 Valeurs candidates : 8 Md — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique]
 
 Contexte envoyé :
 ```
@@ -448,7 +448,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 ### d274-c4 — capex — score 9
 
-Verdict : **corrigé : 4.7 Md — 2030 → 4.7 Md EUR — 2030** — élargissement jusqu’à l’étape 0 — 26036 ms — jugé en groupe de 4
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 28776 ms — jugé en groupe de 4
 
 Extrait de l’algorithme :
 ```
@@ -457,7 +457,7 @@ Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~
 
 Valeurs candidates : 4.7 Md — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique]
 
 Contexte envoyé :
 ```
@@ -466,7 +466,7 @@ As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion,
 
 ### d265-c3 — chiffre_affaires — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17395 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21306 ms
 
 Extrait de l’algorithme :
 ```
@@ -484,7 +484,7 @@ Contexte envoyé :
 
 ### d274-c6 — ebit — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20107 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 21840 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -493,7 +493,7 @@ EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%,
 
 Valeurs candidates : 2.75 à … Md EUR — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -502,7 +502,7 @@ EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%,
 
 ### d274-c7 — marge — score 7
 
-Verdict : **corrigé : 30 à … % — 2030 → 30 à … % — 2030** — élargissement jusqu’à l’étape 0 — 20107 ms — jugé en groupe de 2
+Verdict : **corrigé : 30 à … % — 2030 → 30 à … % — 2030** — élargissement jusqu’à l’étape 0 — 21839 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -520,9 +520,9 @@ EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%,
 
 ### d274-c8 — resultat_net — score 7
 
-> écarté : exclu : année absente du texte (année cible 2027 = début d’une période (l’année cible est l’année de fin))
+> écarté : correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées
 
-Verdict : **corrigé : 40 % — 2031 → 3.5 M EUR — 2027** — élargissement jusqu’à l’étape 0 — 18872 ms
+Verdict : **corrigé : 40 % — 2031 → 3.5 Md EUR — 2031** — élargissement jusqu’à l’étape 0 — 19991 ms
 
 Extrait de l’algorithme :
 ```
@@ -531,11 +531,29 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 40 % — 2031
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 3.5 Md » : unité M EUR corrigée en Md EUR
 
 Contexte envoyé :
 ```
 • increase the dividend pay-out to 40% of adjusted net profit starting from the 2025 annual results, leading to a cumulated dividend distribution of Euro ~3.5 billion from 2027 to 2031, and
+```
+
+### d55-c5 — chiffre_affaires — score 8
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 30346 ms
+
+Extrait de l’algorithme :
+```
+Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028.
+```
+
+Valeurs candidates : 77 M EUR — 2027
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Deferred income primarily includes amounts received under maintenance and power warranty programs of €340,779 thousand at December 31, 2025 and €300,599 thousand at December 31, 2024, which are deferred and recognized as net revenues over the length of the maintenance program. Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028. Deferred income also includes amounts collected under various other agreements that are dependent upon the future performance of a service or other act of the Group, primarily for Formula 1 sponsorship agreements.
 ```
 
 <details>
@@ -547,7 +565,7 @@ Contexte envoyé :
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (103)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (102)</summary>
 
 - [marche] croissance — • The expected future cash flows include a normalized terminal period used to estimate the future results beyond the time period explicitly considered, which were calculated by using the specific medi
 - [marche] croissance — • The expected future cash flows include a normalized terminal period used to estimate the future results beyond the time period explicitly considered, which were calculated by using the specific medi
@@ -560,7 +578,6 @@ Contexte envoyé :
 - [métrique non liée] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €
 - [climat/risque] chiffre_affaires — The ZEV regulation requires manufacturers to increase their sales of zero emissions vehicles year on year, up to 100 percent of vehicles sold in the state by 2035.
 - [échu] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €
-- [échu] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €
 - [horizon court] chiffre_affaires — Deferred income primarily includes amounts received under maintenance and power warranty programs of €340,779 thousand at December 31, 2025 and €300,599 thousand at December 31, 2024, which are deferr
 - [horizon court] chiffre_affaires — Deferred income primarily includes amounts received under maintenance and power warranty programs of €340,779 thousand at December 31, 2025 and €300,599 thousand at December 31, 2024, which are deferr
 - [horizon court] resultat_net — We intend to pay 40 percent of our annual net profit by way of dividend in the coming years; however, the actual level of dividends will be subject to our earnings, cash balances, commitments, strateg
@@ -570,9 +587,9 @@ Contexte envoyé :
 - [remuneration] ebitda — (ii) EBITDA Target - 40 percent of the awards vest based on the achievement of an EBITDA target determined by comparing Adjusted EBITDA to the Adjusted EBITDA targets derived from the Group’s business
 - [remuneration] ebitda — (ii) EBITDA Target - 40 percent of the awards vest based on the achievement of an EBITDA target determined by comparing Adjusted EBITDA to the Adjusted EBITDA targets derived from the Group’s business
 - [métrique non liée] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €
+- [métrique non liée] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €
 - [échu] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €
 - [climat/risque] chiffre_affaires — The ZEV regulation requires manufacturers to increase their sales of zero emissions vehicles year on year, up to 100 percent of vehicles sold in the state by 2035.
-- [échu] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €
 - [échu] chiffre_affaires — Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €
 - [horizon court] chiffre_affaires — In 2024, the United States represented 25 percent of our shipments and 29 percent of our revenues from cars and spare parts.
 - [horizon court] chiffre_affaires — In 2024, the United States represented 25 percent of our shipments and 29 percent of our revenues from cars and spare parts.
@@ -596,19 +613,19 @@ Contexte envoyé :
 - [horizon court] resultat_net — We intend to pay 35 percent of our annual net profit by way of dividend in the coming years; however, the actual level of dividends will be subject to our earnings, cash balances, commitments, strateg
 - [remuneration] bpa — For the three and nine months ended September 30, 2026 and 2025, the weighted average number of shares for diluted earnings per share was increased to take into consideration the dilutive effects of t
 - [remuneration] ebitda — (ii) EBITDA Target - 40 percent of the 2026-2028 PSUs vest based on the achievement of an EBITDA target determined by comparing Adjusted EBITDA to the Adjusted EBITDA targets derived from the Group’s 
-- [métrique non liée] fcf — The share repurchases were made under the third tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets D
+- [réalisé/passé] fcf — The share repurchases were made under the third tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets D
 - [remuneration] bpa — For the three and six months ended June 30, 2026 and 2025, the weighted average number of shares for diluted earnings per share was increased to take into consideration the dilutive effects of the pot
 - [remuneration] ebitda — (ii) EBITDA Target - 40 percent of the 2026-2028 PSUs vest based on the achievement of an EBITDA target determined by comparing Adjusted EBITDA to the Adjusted EBITDA targets derived from the Group’s 
-- [métrique non liée] fcf — The share repurchases were made under the second tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets 
+- [réalisé/passé] fcf — The share repurchases were made under the second tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets 
 - [remuneration] bpa — For the three months ended March 31, 2026 and 2025, the weighted average number of shares for diluted earnings per share was increased to take into consideration the dilutive effects of the potential 
 - [remuneration] ebitda — (ii) EBITDA Target - 40 percent of the 2026-2028 PSUs vest based on the achievement of an EBITDA target determined by comparing Adjusted EBITDA to the Adjusted EBITDA targets derived from the Group’s 
 - [métrique non liée] distributions — At our Capital Markets Day held on October 9, 2025, we announced a new multi-year share repurchase program of approximately €3.5 billion expected to be executed from 2026 to 2030, as well as the incre
 - [valeur de départ / ancien objectif] distributions — At our Capital Markets Day held on October 9, 2025, we announced a new multi-year share repurchase program of approximately €3.5 billion expected to be executed from 2026 to 2030, as well as the incre
-- [métrique non liée] fcf — • Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Mark
-- [métrique non liée] fcf — • Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Mark
+- [valeur de départ / ancien objectif] fcf — • Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Mark
+- [valeur de départ / ancien objectif] fcf — • Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Mark
 - [horizon court] resultat_net — • Net profit of Euro 413 million and diluted EPS at Euro 2.33
 - [horizon court] bpa — • Net profit of Euro 413 million and diluted EPS at Euro 2.33
-- [métrique non liée] fcf — • On December 16, 2025, Ferrari N.V. announced the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 
+- [valeur de départ / ancien objectif] fcf — • On December 16, 2025, Ferrari N.V. announced the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 
 - [horizon court] chiffre_affaires — • 2026 guidance targeting Euro ~7.50 billion revenues and 39.0% EBITDA margin, supported by strong product mix
 - [horizon court] marge_ebitda — • 2026 guidance targeting Euro ~7.50 billion revenues and 39.0% EBITDA margin, supported by strong product mix
 - [remuneration] bpa — For the three and nine months ended September 30, 2025 and 2024, the weighted average number of shares for diluted earnings per share was increased to take into consideration the dilutive effects of t

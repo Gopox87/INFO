@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "TTE",
-  "genere_le": "2026-12-17T21:32:57Z",
+  "genere_le": "2026-12-17T22:18:21Z",
   "objectifs": [
     {
       "metrique": "croissance",
@@ -34,6 +34,21 @@
       "extrait": "This solid base allows TotalEnergies to set an ambition for 2-3% growth per year over the period 2030-2035 by leveraging its proven track record in exploration and accessing discovered resources."
     },
     {
+      "metrique": "reduction_couts",
+      "valeur_min": 7.5,
+      "valeur_max": 7.5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-17.htm"
+      },
+      "extrait": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030."
+    },
+    {
       "metrique": "fcf",
       "valeur_min": 10,
       "valeur_max": 10,
@@ -50,8 +65,8 @@
     },
     {
       "metrique": "capex",
-      "valeur_min": 1,
-      "valeur_max": 1,
+      "valeur_min": 14,
+      "valeur_max": 16,
       "unite": "Md",
       "devise": "USD",
       "annee_cible": 2030,
@@ -62,36 +77,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm"
       },
       "extrait": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh."
-    },
-    {
-      "metrique": "resultat_net",
-      "valeur_min": 0.2,
-      "valeur_max": 0.2,
-      "unite": "M",
-      "devise": "USD",
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-03-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm"
-      },
-      "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share."
-    },
-    {
-      "metrique": "resultat_net",
-      "valeur_min": 0.5,
-      "valeur_max": 0.5,
-      "unite": "Md",
-      "devise": "USD",
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-03-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm"
-      },
-      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share."
     }
   ]
 }

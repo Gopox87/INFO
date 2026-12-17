@@ -1,6 +1,6 @@
 {
   "symbole": "NOK",
-  "demarre_le": "2026-12-17T21:00:43.718Z",
+  "demarre_le": "2026-12-17T22:11:10.112Z",
   "documents": [
     {
       "type": "6-K",
@@ -552,7 +552,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 5
+      "nb_candidats": 4
     },
     {
       "type": "6-K",
@@ -2532,7 +2532,7 @@
       "tronque": false,
       "plafonne": true,
       "nb_caracteres_convertis": 4768141,
-      "nb_candidats": 5
+      "nb_candidats": 4
     },
     {
       "type": "PIECE",
@@ -3156,7 +3156,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "EX-99",
@@ -3648,7 +3648,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -4037,11 +4037,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4060,9 +4056,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 46787,
-      "remplace_par": "2026-01-29, d46-c6",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-01-29, d46-c6)"
+      "duree_ms": 56076
     },
     {
       "id": "d52-c3",
@@ -4101,11 +4095,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4124,7 +4114,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 15529
+      "duree_ms": 16645
     },
     {
       "id": "d263-c1",
@@ -4149,15 +4139,21 @@
         "horizon": null
       },
       "decision": "rejete",
-      "raison": "chiffre_historique",
+      "raison": "autre_metrique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "I’m proud of the work we have done in re-establishing Nokia’s competitiveness and technology leadership and in positioning the company for growth. It has been a privilege to lead Nokia and to have worked with one of the best teams in the industry. PEKKA LUNDMARK PRESIDENT AND CEO Business overview Corporate governance Board review Financial statements Other information 9 Letter from our President and CEO continued Nokia in 2024 Our customers We serve three customer segments: communications service providers, enterprises and licensees. Networks play an increasingly important role in the economy and in society. As a result, we serve a growing number of customers who provide critical services to end-users. We distinguish two primary customer segments that we serve with our hardware, software and services portfolio: communications services providers and enterprises, including enterprise verticals and webscalers. In addition, we license our intellectual property to industries that benefit from our fundamental innovations, primarily in the mobile devices, automotive, consumer electronics and IoT industries. Our analysis of the evolution of these segments is set out below. 1 Communications service providers (CSPs) The CSPs estimated total addressable market (TAM) declined 5% to EUR 86 billion from 2023 to 2024. A communications service provider offers telecommunications services such as voice and/or data services through fixed and/or mobile connectivity to consumers, enterprises, governments and other communications service providers. Nokia maintains a consolidated view of the Nokia total addressable market based on multiple external analyst reports, customer and key competitor reported and announced insights as well as Nokia internal insights. We estimate that in 2024, the CSPs estimated total addressable market (excluding Russia and Belarus) for Nokia was EUR 86 billion, having declined by 5%, excluding the impact of changes in foreign currency exchange rates from 2023 to 2024. This reduced spending was driven by the macro-environment, high interest rates and inventory ramp-down, although market dynamics started to improve in the second half of 2024. We expect it to grow moderately, at a 2% compound annual growth rate (CAGR) between 2024 and 2029 excluding the impact of changes in foreign currency exchange rates. We expect that fixed wireless access, fiber, IP routing and optical networks will grow faster than the overall CSP market, driven by the continuous demand for higher speed access technologies at homes and workplaces. We expect RAN investments to remain in line with the overall CSP market, as 5G adoption and expansion continues around the world. The 5G cycle will also yield growth in software, namely in 5G Core and in all software segments supporting 5G operability and monetization. CSPs have kept their capital expenditure intensity flat, but increased their earnings through automation, digitalization, shifts in channel mix, outsourcing and asset sales. We expect them to remain focused on the monetization of their connectivity strengths and on cost optimization. They are also considering divesting from passive infrastructure and transitioning towards network sharing models. In areas where the network is built for coverage, this might reduce demand for network vendor equipment. We have also seen the first examples of CSPs relying on webscalers to lead the transition to cloud-based operational and business models.",
           "verdict": "rejete",
-          "raison": "chiffre_historique",
+          "raison": "autre_metrique",
           "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : cagr doit être en % (unité reçue : M)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4168,73 +4164,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 54359
-    },
-    {
-      "id": "d304-c1",
-      "rang": 6,
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm",
-      "metrique": "ebit",
-      "extrait": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*.",
-      "contexte_regles": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 200,
-        "valeur_max": 200,
-        "unite": "M",
-        "devise": "EUR",
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "ebit",
-        "valeur_min": 200,
-        "valeur_max": 200,
-        "unite": "M",
-        "devise": "EUR",
-        "annee_cible": 2027,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 15508
+      "duree_ms": 55673
     },
     {
       "id": "d304-c2",
-      "rang": 7,
+      "rang": 6,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm",
       "metrique": "bpa",
       "extrait": "Expected to be accretive to Nokias comparable operating profit and EPS in year 1 and to deliver over 10% comparable EPS accretion in 2027*.",
@@ -4280,11 +4214,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 14742
+      "duree_ms": 16011
     },
     {
       "id": "d320-c1",
-      "rang": 8,
+      "rang": 7,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
       "metrique": "cagr",
       "extrait": "We expect it to only grow moderately, at a 1% compound annual growth rate (CAGR) between 2023 and 2028 excluding the impact of changes in foreign currency exchange rates.",
@@ -4324,11 +4258,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 52951
+      "duree_ms": 55207
     },
     {
       "id": "d200-c7",
-      "rang": 9,
+      "rang": 8,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
       "metrique": "chiffre_affaires",
       "extrait": "We have secured annual contracted recurring revenue of over EUR 800 million through 2030, providing a healthy foundation for future success.",
@@ -4362,11 +4296,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4385,11 +4315,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 73916
+      "duree_ms": 78350
     },
     {
       "id": "d52-c4",
-      "rang": 10,
+      "rang": 9,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm",
       "metrique": "marge_operationnelle",
       "extrait": "This is a separate long-term target for Nokia, not part of the group level financial outlook and replaces Nokia’s prior long-term targets to grow faster than the market, achieve a comparable operating margin of at least 13% and free cash flow conversion from comparable operating profit of 55% to 85%.",
@@ -4408,8 +4338,8 @@
         "annee_cible": null,
         "horizon": "long-term"
       },
-      "decision": "rejete",
-      "raison": "non_verifie",
+      "decision": "corrige",
+      "raison": null,
       "etape_max": 0,
       "etapes": [
         {
@@ -4419,12 +4349,14 @@
           "raison": "aucune",
           "erreur": null,
           "verification": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "valeur_min=2700000000",
-              "valeur_max=3200000000"
-            ]
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
           },
           "nb_avant": 0,
           "nb_apres": 0,
@@ -4433,14 +4365,29 @@
         }
       ],
       "ailleurs": [],
-      "apres": null,
-      "avant": null,
+      "apres": {
+        "metrique": "marge_operationnelle",
+        "valeur_min": 13,
+        "valeur_max": null,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 13,
+        "valeur_max": null,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null
+      },
       "groupe": 2,
-      "duree_ms": 18363
+      "duree_ms": 21382,
+      "statut_final": "exclu : année absente du texte (année cible 2028 absente du texte)"
     },
     {
       "id": "d52-c5",
-      "rang": 11,
+      "rang": 10,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm",
       "metrique": "ebit",
       "extrait": "This is a separate long-term target for Nokia, not part of the group level financial outlook and replaces Nokia’s prior long-term targets to grow faster than the market, achieve a comparable operating margin of at least 13% and free cash flow conversion from comparable operating profit of 55% to 85%.",
@@ -4479,11 +4426,11 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 18363
+      "duree_ms": 21381
     },
     {
       "id": "d52-c6",
-      "rang": 12,
+      "rang": 11,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm",
       "metrique": "marge_operationnelle",
       "extrait": "Infrastructure operating margin: 13% to 17% by 2028",
@@ -4517,11 +4464,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4540,11 +4483,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 14808
+      "duree_ms": 15494
     },
     {
       "id": "d52-c7",
-      "rang": 13,
+      "rang": 12,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm",
       "metrique": "marge_brute",
       "extrait": "Infrastructure gross margin: 48-50% by 2028",
@@ -4578,11 +4521,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4601,11 +4540,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 14182
+      "duree_ms": 15132
     },
     {
       "id": "d13-c5",
-      "rang": 18,
+      "rang": 17,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/tm2621179d1_6k.htm",
       "metrique": "reduction_couts",
       "extrait": "At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings.",
@@ -4640,11 +4579,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2026 ignorée : horizon pluriannuel « 2-3 years » conservé",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4654,12 +4589,12 @@
       "ailleurs": [],
       "apres": {
         "metrique": "reduction_couts",
-        "valeur_min": 200,
-        "valeur_max": 200,
+        "valeur_min": 350,
+        "valeur_max": 400,
         "unite": "M",
         "devise": "EUR",
-        "annee_cible": 2026,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "2-3 years"
       },
       "avant": {
         "valeur_min": 200,
@@ -4669,50 +4604,39 @@
         "annee_cible": null
       },
       "groupe": null,
-      "duree_ms": 20107,
-      "statut_final": "exclu : échu (année de fin 2026 <= année courante 2026)"
+      "duree_ms": 21473,
+      "statut_final": "correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées"
     },
     {
-      "id": "d46-c6",
-      "rang": 29,
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm",
-      "metrique": "ebit",
-      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028.",
-      "contexte_regles": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028.",
-      "score": 7,
+      "id": "d263-c20",
+      "rang": 19,
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "metrique": "chiffre_affaires",
+      "extrait": "Number of employees by contract type and country / region, 2024 Employees by country/region Asia-Pacific India Europe (w/o Finland) Finland LAT MEA NAM China Total Number of permanent employees 3 443 17 270 25 295 6 316 2 669 2 929 9 064 8 641 75 627 Number of temporary employees 78 514 1 423 400 80 41 223 48 2 807 Number of non-guaranteed hours employees 0 0 0 0 0 0 0 0 0 Number of employees 3 5…",
+      "contexte_regles": "17 270 25 295 6 316 2 669 2 929 9 064 8 641 75 627 Number of temporary employees 78 514 1 423 400 80 41 223 48 2 807 Number of non-guaranteed hours employees 0 0 0 0 0 0 0 0 0 Number of employees 3 521 17 784 26 718 6 716 2 749 2 970 9 287 8 689 78 434 Employee turnover, 2024 Employee turnover in reporting period 2024 2023 Total number of employees left the company 8 934 6 543 Turnover rate, % 12% 8% Number of non-employees, 2024 Number of non-employees 2024 Number of non-employees in own workforce 1 869 Employees at top management level, 2024 Employees at top management Number Share, % Female 597 17% Male 2816 83% Total 3 413 100% Business overview Corporate governance Board review Financial statements Other information 151 Social information continued Nokia in 2024 Employees by age",
+      "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1"
+        "expression d’horizon +2"
       ],
       "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028,
-        "horizon": null
+        "valeur_min": 12,
+        "valeur_max": 12,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "30–50 years"
       },
-      "decision": "valide",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "chiffre_historique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "Outlook Full Year 2026 Comparable operating profit(1),(2) EUR 2.0 billion to EUR 2.5 billion (1) Please refer to Alternative performance measures section in this report for a full explanation of how this term is defined. (2) Outlook is based on a EUR:USD rate of 1.18 for full year 2026. The outlook, underlying outlook assumptions and Nokia's long-term target and KPIs are forward-looking statements subject to a number of risks and uncertainties as described or referred to in the Risk Factors section later in this report. Along with Nokia's official outlook targets provided above, Nokia provides the below new additional assumptions that support the group level financial outlook for 2026. Full year 2026 Comment Q1 Seasonality Historic seasonality has seen a 24% q-o-q decline in Nokia's net sales excluding Nokia Technologies. Considering the above normal seasonality seen in Q4 2025, Nokia currently expects Q1 2026 net sales to decline somewhat more than normal seasonality with an operating margin only slightly higher than the prior year. Network Infrastructure net sales growth 6 - 8% Nokia expects net sales growth in Network Infrastructure in 2026 consistent with it's long-term target of 6-8% CAGR. Growth in combined IP and Optical Networks is expected to also be consistent with the long-term target to grow 10-12% in 2026. Comparable financial income and expenses Positive EUR 50 to 150 million Comparable income tax rate ~26-27% Nokia's effective tax rate remains sensitive to geographic mix. Considering the geographic mix expected in 2026, Nokia expects a slight increase in its effective tax rate. Cash outflows related to income taxes EUR 500 million Capital expenditures EUR 900 - 1 000 million Nokia expects higher capital expenditures in 2026 primarily related to investments in additional manufacturing capacity to support the growth outlook in Optical Networks. Nokia is also investing in real estate renewal projects impacting capex. Free cash flow conversion from comparable operating profit 55% to 75% FCF conversion will be influenced by customer payment timing, evolution of regional demand and capex timing. Recurring gross cost savings EUR 400 million Related to ongoing cost savings program and not including Infinera-related synergies. Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies. Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies. Long-term financial target and KPIs At its Capital Markets Day on 19 November 2025, Nokia introduced a new long-term financial target for the business separate to Nokia's official annual financial guidance described above. Full year 2028 Comparable operating profit(1),(2) EUR 2.7 billion to EUR 3.2 billion (1) Please refer to Alternative performance measures section in this report for a full explanation of how terms are defined. (2) Financial target is based on a EUR:USD rate of 1.17 which was the effective exchange rate at the time of Nokia's Capital Markets Day. Nokia also introduced a series of strategic KPIs which best illustrate the expected outcomes of Nokia’s strategy. These KPIs for the business are not part of the group level financial target. Net sales growth in Network Infrastructure Nokia targets 6-8% net sales CAGR during 2025-2028. This includes a 10-12% target for the combined Optical Networks and IP Networks. Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028. Free cash flow conversion Nokia targets to deliver free cash flow conversion from comparable operating profit of between 65% and 75%. 29 January 2026 3",
-          "verdict": "valide",
-          "raison": "aucune",
+          "contexte_envoye": "Number of employees by contract type and country / region, 2024 Employees by country/region Asia-Pacific India Europe (w/o Finland) Finland LAT MEA NAM China Total Number of permanent employees 3 443 17 270 25 295 6 316 2 669 2 929 9 064 8 641 75 627 Number of temporary employees 78 514 1 423 400 80 41 223 48 2 807 Number of non-guaranteed hours employees 0 0 0 0 0 0 0 0 0 Number of employees 3 521 17 784 26 718 6 716 2 749 2 970 9 287 8 689 78 434 Employee turnover, 2024 Employee turnover in reporting period 2024 2023 Total number of employees left the company 8 934 6 543 Turnover rate, % 12% 8% Number of non-employees, 2024 Number of non-employees 2024 Number of non-employees in own workforce 1 869 Employees at top management level, 2024 Employees at top management Number Share, % Female 597 17% Male 2816 83% Total 3 413 100% Business overview Corporate governance Board review Financial statements Other information 151 Social information continued Nokia in 2024 Employees by age group, 2024 Employees by age Number Share, % Under 30 years old 10 292 13% 30–50 years old 45 600 58% Over 50 years old 21 451 27% Unknown(1) 1 091 1% Total 78 434 100% (1) The age group of the remaining employees is unknown. Employees skills development, 2024 Employee gender Employees who participated in regular performance and career development reviews, % Employee 95% Female 23% Male 72% Training hours, 2024 Employee gender Average number of training hours per employee Employee 19 Female 17 Male 19 Other category(1) 16 (1) Non-binary, third gender and/or not disclosed. Employee category breakdown, 2024 Employee category Employees who participated in regular performance and career development reviews, % Average number of training hours per employee Employee 95% 19 People managers 8% 13 Individual contributors 87% 19 Gender pay gap and annual total remuneration, 2024 Remuneration metrics 2024 Gender pay gap between female and male employees, % 0.7% Annual total remuneration ratio 50.71 Based on the adjusted pay analysis, female employees earn 0.7% less than male employees accounting for any applied controls.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4720,22 +4644,14 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "ebit",
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028,
-        "horizon": null
-      },
+      "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 68960
+      "duree_ms": 60703
     },
     {
       "id": "d99-c1",
-      "rang": 32,
+      "rang": 30,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000092461325000008/nok-20241231.htm",
       "metrique": "chiffre_affaires",
       "extrait": "net sales of EUR 1 billion by 2028.",
@@ -4769,11 +4685,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4792,11 +4704,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 14028
+      "duree_ms": 14697
     },
     {
       "id": "d145-c14",
-      "rang": 35,
+      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924048737/tm2412173d1_6k.htm",
       "metrique": "chiffre_affaires",
       "extrait": "The business will now focus its resources on expanding in new growth areas with the next goal to increase our annual licensing net sales run-rate to EUR 1.4 to 1.5 billion in the mid-term.",
@@ -4848,7 +4760,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 22681,
+      "duree_ms": 25744,
       "remplace_par": "2025-03-13, d99-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2025-03-13, d99-c1)"
     }
@@ -4885,7 +4797,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 14,
+      "rang": 13,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/0001104659-25-113946.txt",
       "metrique": "marge_operationnelle",
       "valeurs": {
@@ -4900,7 +4812,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 15,
+      "rang": 14,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/0001104659-25-113946.txt",
       "metrique": "ebit",
       "valeurs": {
@@ -4915,7 +4827,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 16,
+      "rang": 15,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/0001104659-25-113946.txt",
       "metrique": "marge_operationnelle",
       "valeurs": {
@@ -4930,7 +4842,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 17,
+      "rang": 16,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/0001104659-25-113946.txt",
       "metrique": "marge_brute",
       "valeurs": {
@@ -4945,7 +4857,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 19,
+      "rang": 18,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/0001104659-26-086081.txt",
       "metrique": "reduction_couts",
       "valeurs": {
@@ -5095,7 +5007,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 30,
+      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
       "metrique": "ebit",
       "valeurs": {
@@ -5111,21 +5023,6 @@
     },
     {
       "rang": 31,
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
-      "metrique": "ebit",
-      "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 7,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925007448/tm254922d1_6k.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -5140,7 +5037,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 34,
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925007448/0001104659-25-007448.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -5155,7 +5052,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 36,
+      "rang": 34,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924048737/0001104659-24-048737.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -5170,7 +5067,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 37,
+      "rang": 35,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924006071/tm244001d1_6k.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -5185,7 +5082,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 38,
+      "rang": 36,
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924006071/0001104659-24-006071.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -6085,7 +5982,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/tm2621179d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "variation de guidance",
       "metrique": "ebit",
       "extrait": "However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit outlook by EUR 0.1 billion."
     },
@@ -6097,7 +5994,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/tm2621179d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion)."
     },
@@ -6637,6 +6534,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm",
+      "raison": "valeur de départ / ancien objectif",
+      "metrique": "ebit",
+      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm",
       "raison": "métrique non liée",
       "metrique": "ebit",
       "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028."
@@ -6655,13 +6558,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm",
-      "raison": "année absente du texte",
+      "raison": "effet d’une opération",
       "metrique": "reduction_couts",
       "extrait": "Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm",
-      "raison": "année absente du texte",
+      "raison": "effet d’une opération",
       "metrique": "reduction_couts",
       "extrait": "Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies."
     },
@@ -7351,7 +7254,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/tm2529343d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "variation de guidance",
       "metrique": "ebit",
       "extrait": "However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion."
     },
@@ -7369,7 +7272,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/tm2529343d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "(1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion)."
     },
@@ -7393,7 +7296,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/tm2529343d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
       "extrait": "Mobile Networks delivered 4% growth and we continue to see the market stabilize."
     },
@@ -8347,13 +8250,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/tm2521634d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1.9 billion to EUR 2.4 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/tm2521634d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1.9 billion to EUR 2.4 billion."
     },
@@ -8371,7 +8274,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/tm2521634d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from comparable operating profit unchanged at between 50% and 80%."
     },
@@ -9001,7 +8904,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925038218/tm2513093d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
       "extrait": "Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar and Telefónica."
     },
@@ -9097,7 +9000,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925018857/tm257943d1_6k.htm",
-      "raison": "échu",
+      "raison": "effet d’une opération",
       "metrique": "ebit",
       "extrait": "Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million of net comparable operating profit synergies from the deal by 2027 with the synergies ramping gradually over the three-year period."
     },
@@ -9895,7 +9798,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925007448/tm254922d1_6k.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion."
     },
@@ -10135,13 +10038,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924080645/tm2419758d1_6k.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "fcf",
       "extrait": "Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance EUR 5.5 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924080645/tm2419758d1_6k.htm",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "fcf",
       "extrait": "Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance EUR 5.5 billion."
     },
@@ -12319,7 +12222,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/0001104659-26-086081.txt",
-      "raison": "horizon court",
+      "raison": "variation de guidance",
       "metrique": "ebit",
       "extrait": "However, a change in the presentation of two businesses (Fixed Wireless Access CPE and Enterprise Campus Edge) which are now treated as discontinued operations revises the comparable operating profit outlook by EUR 0.1 billion."
     },
@@ -12331,7 +12234,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/0001104659-26-086081.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "As a result Nokia's comparable operating profit guidance range is now EUR 2.1 to 2.6 billion (was EUR 2.0 to 2.5 billion)."
     },
@@ -12436,6 +12339,42 @@
       "raison": "remuneration",
       "metrique": "ebit",
       "extrait": "In addition, he received compensation for the loss of forfeited awards on leaving his previous employer on a like-for-like basis. ▪ Justin Hotard’s 2025 short-term incentive (STI) was subject to a score of operating profit, cash release(2) , health & safety and diversity objectives and resulted in an overall STI payout of 129% of target opportunity."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm",
@@ -12823,6 +12762,42 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
       "raison": "remuneration",
       "metrique": "bpa",
       "extrait": "Item Action Amount Note Salary Paid monthly from 1 April 2025 EUR 1.4 m per annum, pro-rated for 2025 In line with Policy and Executive Agreement Short-term incentive 2025 Paid at actual for 2025 and prorated for period worked during the year EUR 1.7 m In line with Policy and STI plan rules Long-term incentive 2025 Performance share award vests in 2028 subject to relative TSR (50%), cumulative ea…"
@@ -12904,42 +12879,6 @@
       "raison": "climat/risque",
       "metrique": "bpa",
       "extrait": "These vest in 2028 subject to relative TSR (50%), cumulative earnings per share (40%) and GHG emission reduction (10%) and continued holding of the purchased shares Target EUR 5.6 m In line with Policy and same as arrangement provided to Pekka Lundmark, Justin Hotard was invited to participate in the eLTI co-investment arrangement."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "fcf",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "fcf",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "fcf",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit in Constant Currency(1) 70% Free Cash Flow(2) 30% Continued focus on profitability Achieve a strong cash position Delivering sustainable value – LTI 50% relative TSR, 40% cumulative reported EPS (adjusted for impairments and M&A), 10% GHG emission reduction (scope 1, 2 and 3) A more rounded and balanced approa…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
@@ -13321,6 +13260,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
+      "raison": "valeur de départ / ancien objectif",
+      "metrique": "ebit",
+      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
       "raison": "métrique non liée",
       "metrique": "ebit",
       "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028."
@@ -13339,13 +13284,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
-      "raison": "année absente du texte",
+      "raison": "effet d’une opération",
       "metrique": "reduction_couts",
       "extrait": "Restructuring and associated charges related to cost savings programs EUR 250 million Related to ongoing cost savings program and not including Infinera-related synergies."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/0001104659-26-007608.txt",
-      "raison": "année absente du texte",
+      "raison": "effet d’une opération",
       "metrique": "reduction_couts",
       "extrait": "Restructuring and associated cash outflows EUR 450 million Related to ongoing cost savings program and not including Infinera-related synergies."
     },
@@ -14035,7 +13980,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/0001104659-25-101680.txt",
-      "raison": "horizon court",
+      "raison": "variation de guidance",
       "metrique": "ebit",
       "extrait": "However, a change in venture fund reporting (refer to section Additional Topics below for further details) revises the operating profit outlook by EUR 0.1 billion."
     },
@@ -14053,7 +13998,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/0001104659-25-101680.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "(1) As a result Nokia's comparable operating profit guidance is revised to between EUR 1.7 and 2.2 billion (was between EUR 1.6 and 2.1 billion)."
     },
@@ -14077,7 +14022,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925101680/0001104659-25-101680.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
       "extrait": "Mobile Networks delivered 4% growth and we continue to see the market stabilize."
     },
@@ -15031,13 +14976,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/0001104659-25-070159.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1.9 billion to EUR 2.4 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/0001104659-25-070159.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "Considering these two headwinds, we decided it was prudent at this point to lower our comparable operating profit outlook to a range of EUR 1.6 billion to EUR 2.1 billion from the prior range of EUR 1.9 billion to EUR 2.4 billion."
     },
@@ -15055,7 +15000,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925070159/0001104659-25-070159.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "announced on 22 July 2025, full year 2025 comparable operating profit outlook revised to between EUR 1.6 and 2.1 billion (was between EUR 1.9 and 2.4 billion) with free cash flow conversion from comparable operating profit unchanged at between 50% and 80%."
     },
@@ -15727,6 +15672,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925038218/0001104659-25-038218.txt",
+      "raison": "question/transcription",
+      "metrique": "fcf",
+      "extrait": "MCV'W_$+C#N+K;OVU$] O(7Z>@@GRH#2]^!KO'WU.^K7_ .7?A/\\ Y4,_]ZS7 MJ0V=4=KHR4 Z3M)9:Y/74Y)5'.C--WLUGT+QSS.K/QMBL_(;[)^&MT M-' :I:#RUS?G$1%XQ;C>U6^Q/CU(HOLW4A]OZ*[0 MM';L>1L:\\^Y'FH_UKY/ @9%Q=:;V'7, P%M/_WZYJ&R3CL\\*M.CO'*^M[))VX-9LUJ5XNK*$IX4O*[) M#Q'SW(S+*9^&9;C[F(9M\";]94!QP.-26_JMI?UUO>MGQY!.CKU\\P\\Y'CR\\6G M&+#8G\\KS2[I+D2U,+#:4MC8]1Q9_%3M*O_J5;( W5!YMSAC7(_/O$=[Q-BY- MW&+ E(!.OF!WK7RJWK8-:O8J ];'W.];!…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925038218/0001104659-25-038218.txt",
       "raison": "horizon court",
       "metrique": "ebit",
       "extrait": "It was also impacted by a contract settlement charge with a net impact of EUR 120 million in Mobile Networks. ▪ Full year 2025 outlook unchanged with comparable operating profit of between EUR 1.9 billion and 2.4 billion and free cash flow conversion from comparable operating profit of between 50% and 80%."
@@ -15739,7 +15690,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925038218/0001104659-25-038218.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
       "extrait": "Cloud and Network Services delivered net sales growth of 8% and we continue to see strong demand in the market for our 5G Core offers with additional footprint won at AT&T, Boost Mobile, Ooredoo Qatar and Telefónica."
     },
@@ -15804,12 +15755,6 @@
       "extrait": "Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 546 757 23 (3) 4 444 of which to other segments — 1 — — 1 (3) — Gross profit/(loss) 587 688 215 757 (1) (35) 2 210 Gross margin % 40.8% 40.9% 39.4% 100.0% (4.3)% 49.7% Research and development expenses…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925038218/0001104659-25-038218.txt",
-      "raison": "horizon court",
-      "metrique": "marge_operationnelle",
-      "extrait": "Q1'24 Network Infrastructure(1) Mobile Networks Cloud and Network Services Nokia Technologies Group Common and Other Eliminations and unallocated EUR million items Nokia Group Net sales 1 439 1 682 546 757 23 (3) 4 444 of which to other segments — 1 — — 1 (3) — Gross profit/(loss) 587 688 215 757 (1) (35) 2 210 Gross margin % 40.8% 40.9% 39.4% 100.0% (4.3)% 49.7% Research and development expenses…"
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
@@ -15838,6 +15783,48 @@
       "raison": "remuneration",
       "metrique": "ebit",
       "extrait": "The 2024 comparable operating profit(1) outcome of EUR 2 619 million against the target of EUR 2 782 million resulted in a payout of 83% of target for this element."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
@@ -16058,56 +16045,92 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
       "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "TAXONOMY-NON-ELIGIBLE ACTIVITIES CapEx of Taxonomy-non-eligible activities (B) 391 62% Total (A+B) 628 100% Y - Yes, Taxonomy-eligible and Taxonomy-aligned activity with the relevant environmental objective;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "TAXONOMY-NON-ELIGIBLE ACTIVITIES CapEx of Taxonomy-non-eligible activities (B) 391 62% Total (A+B) 628 100% Y - Yes, Taxonomy-eligible and Taxonomy-aligned activity with the relevant environmental objective;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "horizon court",
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "réalisé/passé",
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "réalisé/passé",
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "échu",
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-1.pdf",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Sale of second-hand goods CE 5.4 18 0% N/EL N/EL N/EL N/EL EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 10 458 54% 0 % 0 % 0 % 0 % 54 % 0 % — — — — — — — 61 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 11 010 57% 0 % 0 % 0 % 0 % 57 % 0 % — — — — — — — 61 % — — B. TAXONOMY-NON-ELIGI…"
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
@@ -16137,41 +16160,11 @@
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
       "raison": "horizon court",
       "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925023588/tm259167d1_ex99-3.htm",
-      "raison": "échu",
-      "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Comparable Operating Profit 60%(1) Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & Safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Women in leadership 5% Women in workforce 5% Deliver on our focus on the continued health and safety of our employees Deliver on our commitmen…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925018857/0001104659-25-018857.txt",
-      "raison": "échu",
+      "raison": "effet d’une opération",
       "metrique": "ebit",
       "extrait": "Nokia announced at the time and reconfirms today that it expects the transaction to be accretive to Nokia comparable operating profit and EPS in 2025 and Nokia continues to target over EUR 200 million of net comparable operating profit synergies from the deal by 2027 with the synergies ramping gradually over the three-year period."
     },
@@ -16969,7 +16962,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465925007448/0001104659-25-007448.txt",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "ebit",
       "extrait": "This meant our full year comparable operating profit was EUR 2.6 billion, at the mid-point of our guidance of EUR 2.3 to 2.9 billion."
     },
@@ -17209,13 +17202,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924080645/0001104659-24-080645.txt",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "fcf",
       "extrait": "Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance EUR 5.5 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924080645/0001104659-24-080645.txt",
-      "raison": "trimestriel",
+      "raison": "sensibilite",
       "metrique": "fcf",
       "extrait": "Q2 reported EPS impacted by non-cash impairment charge of EUR 514 million related to Submarine Networks, presented as discontinued operation. ▪ Q2 free cash flow of EUR 0.4 billion, net cash balance EUR 5.5 billion."
     },
@@ -17677,6 +17670,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "The transaction is expected to be accretive to Nokias comparable EPS in the first year post close and to deliver over 10% comparable EPS accretion by 2027*, with a return on invested capital (RoIC) comfortably above Nokias weighted average cost of capital (WACC)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm",
+      "raison": "effet d’une opération",
+      "metrique": "ebit",
+      "extrait": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm",
       "raison": "année absente du texte",
       "metrique": "croissance",
       "extrait": "Nokia targets mid-single digit organic growth for the overall Network Infrastructure business and to improve its operating margin to mid-to-high teens level."
@@ -18109,6 +18114,54 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
       "raison": "marche",
       "metrique": "reduction_couts",
       "extrait": "The current plan envisages achieving gross cost savings of EUR 1 000 million within the 2024–2026 program although this remains subject to change depending on the evolution of end market demand."
@@ -18235,42 +18288,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "échu",
-      "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "échu",
-      "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "échu",
-      "metrique": "ebit",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "réalisé/passé",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
-      "raison": "échu",
-      "metrique": "bpa",
-      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "As a result, at the conclusion of the smartphone patent license renewal cycle, Nokia Technologies currently has an annual net sales run-rate (contracted recurring net sales) of approximately EUR 1.3 billion, excluding catch-up net sales."
@@ -18294,38 +18311,62 @@
       "extrait": "Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 13 506 61% 0 % 0 % 0 % 61 % 0 % 0 % — — — — — — — 0 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 13 506 61% 0 % 0 % 0 % 61 % 0 % 0 % — — — — — — — 0 % — — B. TAXONOMY-NON-ELIGIBL…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Sale of second-hand goods CE 5.4 30 0% N/EL N/EL N/EL EL N/EL N/EL — — — — — — — 0 % — — Turnover of Taxonomy-Eligible but not environmentally sustainable activities (not Taxonomy-aligned activities) (A.2) 13 506 61% 0 % 0 % 0 % 61 % 0 % 0 % — — — — — — — 0 % — — A. Turnover of Taxonomy-eligible activities (A.1+A.2) 13 506 61% 0 % 0 % 0 % 61 % 0 % 0 % — — — — — — — 0 % — — B. TAXONOMY-NON-ELIGIBL…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf",
+      "raison": "financement",
+      "metrique": "chiffre_affaires",
+      "extrait": "From a cash perspective, Nokia aims to maintain the balance of its cash and cash equivalents and interest-bearing financial investments less interest-bearing liabilities at 10-15% of annual net sales over time."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "échu",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "échu",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "échu",
+      "raison": "sensibilite",
       "metrique": "ebit",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "réalisé/passé",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "réalisé/passé",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
-      "raison": "échu",
+      "raison": "sensibilite",
+      "metrique": "bpa",
+      "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-3.htm",
+      "raison": "sensibilite",
       "metrique": "bpa",
       "extrait": "Delivering the next year’s step in the strategic plan – STI Operating Profit 60% Cash Release 20% Continued focus on profitability Achieve a strong cash position Health & safety 10% – Lost Time Injury Frequency Rate (with a fatality modifier) Diversity 10% Deliver on our focus on the continued health and safety of our employees Deliver on our commitment to become a more diverse employer Deliverin…"
     },
@@ -18740,18 +18781,11 @@
   ],
   "exclusions": [
     {
-      "id": "d13-c5",
-      "raison": "échu",
-      "detail": "année de fin 2026 <= année courante 2026",
-      "metrique": "reduction_couts",
-      "extrait": "At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings."
-    },
-    {
-      "id": "d52-c1",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2026-01-29, d46-c6",
-      "metrique": "ebit",
-      "extrait": "The company now targets to grow its annual comparable operating profit to a range of EUR 2.7 to 3.2 billion by 2028."
+      "id": "d52-c4",
+      "raison": "année absente du texte",
+      "detail": "année cible 2028 absente du texte",
+      "metrique": "marge_operationnelle",
+      "extrait": "This is a separate long-term target for Nokia, not part of the group level financial outlook and replaces Nokia’s prior long-term targets to grow faster than the market, achieve a comparable operating margin of at least 13% and free cash flow conversion from comparable operating profit of 55% to 85%."
     },
     {
       "id": "d145-c14",
@@ -18763,9 +18797,9 @@
   ],
   "stats": {
     "documents_lus": 333,
-    "candidats_trouves": 38,
-    "candidats_envoyes": 15,
-    "candidats_exclus": 2256
+    "candidats_trouves": 36,
+    "candidats_envoyes": 14,
+    "candidats_exclus": 2280
   },
   "notes": [
     "Limites de sécurité atteintes (6-K 2026-10-22 tm2628115d1_6k.htm) : 1 valeur(s) non notée(s), 0 exclusion(s) non listée(s).",
@@ -18786,8 +18820,8 @@
     "Texte plafonné (PIECE 2024-07-18 0001104659-24-080645.txt) : 5783337 -> 999988 caractères (début + passages d’objectifs conservés).",
     "Texte plafonné (PIECE 2024-04-18 0001104659-24-048737.txt) : 4664172 -> 999974 caractères (début + passages d’objectifs conservés).",
     "Texte plafonné (PIECE 2024-01-25 0001104659-24-006543.txt) : 5539592 -> 999894 caractères (début + passages d’objectifs conservés).",
-    "2 objectif(s) remplacé(s) par une version plus récente."
+    "1 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 571979
+  "duree_ms": 596693
 }

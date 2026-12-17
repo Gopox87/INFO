@@ -1,6 +1,6 @@
 # Journal GSK
 
-Démarré le 2026-12-17T21:00:46.293Z — durée 657754 ms
+Démarré le 2026-12-17T22:08:10.275Z — durée 689321 ms
 
 ## Notes
 
@@ -1482,7 +1482,7 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 29 — envoyés au juge :
 
 ### d696-c9 — croissance — score 9.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 91971 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 96658 ms
 
 Extrait de l’algorithme :
 ```
@@ -1501,7 +1501,7 @@ Transitional risk/ description GSK response Selected Scenario Potential financia
 
 ### d90-c1 — chiffre_affaires — score 9
 
-Verdict : **corrigé : 40 à … Md GBP — 2031 → 40 à … M GBP — 2031** — élargissement jusqu’à l’étape 0 — 22753 ms
+Verdict : **corrigé : 40 à … Md GBP — 2031 → 40 à … Md GBP — 2031** — élargissement jusqu’à l’étape 0 — 22713 ms
 
 Extrait de l’algorithme :
 ```
@@ -1510,7 +1510,7 @@ The acquisition is expected to contribute to revenue growth from 2027, be increm
 
 Valeurs candidates : 40 à … Md GBP — 2031
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 40–null Md GBP » : unité M GBP corrigée en Md GBP
 
 Contexte envoyé :
 ```
@@ -1519,7 +1519,7 @@ There is no change to GSK's 2026 full-year guidance range of 7-9% core operating
 
 ### d21-c2 — reduction_couts — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20550 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20504 ms
 
 Extrait de l’algorithme :
 ```
@@ -1528,7 +1528,7 @@ The Accelerate Growth programme is targeting £1.9 billion of annual savings, to
 
 Valeurs candidates : 1.9 Md GBP — 2029
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2029 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -1541,7 +1541,7 @@ The Accelerate Growth programme is targeting £1.9 billion of annual savings, to
 
 > remplacé par une version plus récente (2026-10-28, d21-c2)
 
-Verdict : **corrigé : 2.4 Md GBP — 2029 → 2.4 M GBP — 2029** — élargissement jusqu’à l’étape 0 — 15584 ms
+Verdict : **corrigé : 2.4 Md GBP — 2029 → 2.4 Md GBP — 2029** — élargissement jusqu’à l’étape 0 — 15452 ms
 
 Extrait de l’algorithme :
 ```
@@ -1550,7 +1550,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 2.4 Md GBP — 2029
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 2.4 Md GBP » : unité M GBP corrigée en Md GBP
 
 Contexte envoyé :
 ```
@@ -1559,7 +1559,7 @@ Contexte envoyé :
 
 ### d380-c3 — reduction_couts — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21367 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21625 ms
 
 Extrait de l’algorithme :
 ```
@@ -1581,7 +1581,7 @@ In June, GSK reaffirmed its support for Gavi, the Vaccine Alliance, with two maj
 
 > remplacé par une version plus récente (2026-06-09, d90-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17726 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18670 ms
 
 Extrait de l’algorithme :
 ```
@@ -1590,7 +1590,7 @@ By 2031, GSK now expects to achieve sales of more than £40 billion (previously 
 
 Valeurs candidates : 38 à … Md GBP — 2031
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2031 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -1627,7 +1627,7 @@ By 2031, GSK now expects to achieve sales of more than £40 billion (previously 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (536)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (537)</summary>
 
 - [métrique non liée] reduction_couts — The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.
 - [métrique non liée] reduction_couts — The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.
@@ -1696,7 +1696,7 @@ By 2031, GSK now expects to achieve sales of more than £40 billion (previously 
 - [année absente du texte] croissance — growth in 2025 with Cabenuva contributing 55%.
 - [année absente du texte] chiffre_affaires — the HIV portfolio with sales of £2,678 million growing 20% AER,
 - [année absente du texte] chiffre_affaires — the HIV portfolio with sales of £2,678 million growing 20% AER,
-- [année absente du texte] chiffre_affaires — for HIV prevention, delivered sales of £439 million , growing
+- [réalisé/passé] chiffre_affaires — for HIV prevention, delivered sales of £439 million , growing
 - [année absente du texte] chiffre_affaires — account for 30% of total HIV sales.
 - [année absente du texte] chiffre_affaires — 28% of Group Turnover
 - [réalisé/passé] chiffre_affaires — of 2025 global sales (2024: 56%).
@@ -1842,7 +1842,8 @@ By 2031, GSK now expects to achieve sales of more than £40 billion (previously 
 - [horizon court] bpa — Core Earnings per share is now expected to increase between 8 to 10 per cent at CER, reflecting higher operating profit and more favourable net finance costs.
 - [horizon court] croissance — The Group continues to expect high single digit to low double-digit growth for Vaccines, low double-digit growth for Specialty Medicines and a mid-single-digit decrease for General Medicines.
 - [horizon court] croissance — The Group continues to expect high single digit to low double-digit growth for Vaccines, low double-digit growth for Specialty Medicines and a mid-single-digit decrease for General Medicines.
-- [trimestriel] capex — A specific and dedicated environmental sustainability risk management plan was put in place in 2020. The risk management plan covers expectations that we are addressing our impact on the environment, 
+- [sensibilite] capex — A specific and dedicated environmental sustainability risk management plan was put in place in 2020. The risk management plan covers expectations that we are addressing our impact on the environment, 
+- [sensibilite] capex — A specific and dedicated environmental sustainability risk management plan was put in place in 2020. The risk management plan covers expectations that we are addressing our impact on the environment, 
 - [trimestriel] chiffre_affaires — Under the original agreements, Shionogi could also have requested GSK to acquire its shareholding in ViiV Healthcare in six-month windows commencing in 2017, 2020 and 2022. GSK had the unconditional r
 - [trimestriel] distributions — The charge of &pound;756 million represented an effective tax rate on Total results of 12.5% (2022: 12.6%) and reflected the different tax effects of the various Adjusting items. Tax on Adjusted profi
 - [trimestriel] croissance — The charge of &pound;756 million represented an effective tax rate on Total results of 12.5% (2022: 12.6%) and reflected the different tax effects of the various Adjusting items. Tax on Adjusted profi

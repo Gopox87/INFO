@@ -1,12 +1,12 @@
 # Journal TTE
 
-Démarré le 2026-12-17T21:21:25.477Z — durée 692219 ms
+Démarré le 2026-12-17T22:08:49.028Z — durée 572113 ms
 
 ## Notes
 
-- 6 objectif(s) remplacé(s) par une version plus récente.
+- 5 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 24
+Documents lus : 468 sur 468 — candidats trouvés : 40 — envoyés au juge : 19
 
 ## Documents trouvés (tous examinés) (468)
 
@@ -25,7 +25,7 @@ Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 2
 - 6-K — 2026-04-29 — https://www.sec.gov/Archives/edgar/data/879764/000110465926050750/tm2612944d1_6k.htm — 0 candidat(s)
 - 6-K — 2026-04-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465926038150/tm2610724d1_6k.htm — 0 candidat(s)
 - 6-K — 2026-03-30 — https://www.sec.gov/Archives/edgar/data/879764/000110465926036482/tm2610080d1_6k.htm — 0 candidat(s)
-- 20-F — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm — 0 candidat(s)
+- 20-F — 2026-03-27 — https://www.sec.gov/Archives/edgar/data/879764/000110465926035876/tot-20251231x20f.htm — 3 candidat(s)
 - 6-K — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926021800/tm267417d1_6k.htm — 0 candidat(s)
 - 6-K — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_6k.htm — 0 candidat(s)
 - 6-K — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926008840/tm264597d1_6k.htm — 0 candidat(s)
@@ -47,7 +47,7 @@ Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 2
 - 6-K — 2025-05-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465925042862/tm2511808d4_6k.htm — 0 candidat(s)
 - 6-K — 2025-04-30 — https://www.sec.gov/Archives/edgar/data/879764/000110465925042042/tm2511808d3_6k.htm — 0 candidat(s)
 - 6-K — 2025-04-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465925030131/tm2510112d1_6k.htm — 0 candidat(s)
-- 20-F — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm — 5 candidat(s)
+- 20-F — 2025-03-31 — https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm — 3 candidat(s)
 - 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/879764/000110465925019389/tm257427d1_6k.htm — 0 candidat(s)
 - 6-K — 2025-02-05 — https://www.sec.gov/Archives/edgar/data/879764/000110465925009436/tm254590d2_6k.htm — 0 candidat(s)
 - 6-K — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/879764/000110465925008326/tm254590d1_6k.htm — 0 candidat(s)
@@ -66,7 +66,7 @@ Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 2
 - 6-K — 2024-04-26 — https://www.sec.gov/Archives/edgar/data/879764/000110465924052322/tm2412491d3_6k.htm — 0 candidat(s)
 - 6-K — 2024-04-05 — https://www.sec.gov/Archives/edgar/data/879764/000110465924044238/tm2410274d5_6k.htm — 0 candidat(s)
 - 6-K — 2024-04-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465924041334/tm249735d1_6k.htm — 0 candidat(s)
-- 20-F — 2024-03-29 — https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm — 5 candidat(s)
+- 20-F — 2024-03-29 — https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm — 3 candidat(s)
 - 6-K — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465924029547/tm247252d1_6k.htm — 0 candidat(s)
 - 6-K — 2024-02-07 — https://www.sec.gov/Archives/edgar/data/879764/000110465924011422/tm245206d1_6k.htm — 0 candidat(s)
 - 6-K — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/879764/000110465924009052/tm244366d1_6k.htm — 0 candidat(s)
@@ -181,7 +181,7 @@ Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 2
 - EX-99 — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926021800/tm267417d1_ex99-6.htm — PRIORITAIRE — 0 candidat(s)
 - EX-99 — 2026-03-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926021800/tm267417d1_ex99-7.htm — PRIORITAIRE — 0 candidat(s)
 - EX-99 — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-1.htm — 0 candidat(s)
-- EX-99 — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm — 2 candidat(s)
+- EX-99 — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm — 1 candidat(s)
 - EX-99 — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-3.htm — 0 candidat(s)
 - EX-99 — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926008840/tm264597d1_ex99-1.htm — PRIORITAIRE — 0 candidat(s)
 - EX-99 — 2026-02-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465926008840/tm264597d1_ex99-2.htm — PRIORITAIRE — 0 candidat(s)
@@ -479,11 +479,11 @@ Documents lus : 468 sur 468 — candidats trouvés : 42 — envoyés au juge : 2
 - EX-99 — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465924000017/tm241280d1_ex99-17.htm — 0 candidat(s)
 - EX-99 — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/879764/000110465924000017/tm241280d1_ex99-2.htm — PRIORITAIRE — 0 candidat(s)
 
-## Candidats (24)
+## Candidats (19)
 
 ### d73-c1 — croissance — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 42074 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 47010 ms
 
 Extrait de l’algorithme :
 ```
@@ -492,7 +492,7 @@ This increase is in line with the shareholder returns policy approved by the Boa
 
 Valeurs candidates : 5 à … % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -501,7 +501,7 @@ This increase is in line with the shareholder returns policy approved by the Boa
 
 ### d91-c1 — croissance — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20171 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 21913 ms
 
 Extrait de l’algorithme :
 ```
@@ -510,20 +510,16 @@ This solid base allows TotalEnergies to set an ambition for 2-3% growth per year
 
 Valeurs candidates : 2 à 3 % — 2035
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2035 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 Oil & Gas, TotalEnergies already possesses a rich portfolio of organic projects (Namibia, Nigeria, Libya, Malaysia, Mozambique and Papua New Guinea) and a proven reserves life index of more than 12 years allowing the Company to maintain a production plateau of around 3 Mboe/d until 2035 . This solid base allows TotalEnergies to set an ambition for 2-3% growth per year over the period 2030-2035 by leveraging its proven track record in exploration and accessing discovered resources.
 ```
 
-### d230-c1 — capex — score 9
+### d230-c1 — reduction_couts — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2026-02-11, d172-c1)
-
-> remplacé par une version plus récente (2026-02-11, d172-c1)
-
-Verdict : **corrigé : 7.5 Md USD — 2030 → 7.5 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 22900 ms
+Verdict : **corrigé : 7.5 Md USD — 2030 → 7.5 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 23489 ms
 
 Extrait de l’algorithme :
 ```
@@ -532,7 +528,7 @@ While confirming its growth objectives, TotalEnergies announces a $7.5 billion s
 
 Valeurs candidates : 7.5 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 7.5 Md USD » : unité M USD corrigée en Md USD
 
 Contexte envoyé :
 ```
@@ -541,7 +537,7 @@ While confirming its growth objectives, TotalEnergies announces a $7.5 billion s
 
 ### d303-c1 — croissance — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20312 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20485 ms
 
 Extrait de l’algorithme :
 ```
@@ -550,7 +546,7 @@ Organic investments should amount to approximately $17 billion, focused on core 
 
 Valeurs candidates : 17 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : Md)
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : M)
 
 Contexte envoyé :
 ```
@@ -563,7 +559,7 @@ For 2025, TotalEnergies expects net investments of $17 to $17.5 billion, of whic
 
 > remplacé par une version plus récente (2026-11-02, d73-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20867 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 21492 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -572,7 +568,7 @@ Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 
 
 Valeurs candidates : 70 à … % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -581,7 +577,11 @@ Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 
 
 ### d230-c3 — croissance — score 8.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20868 ms — jugé en groupe de 2
+> écarté : exclu : remplacé par une version plus récente (2026-11-02, d73-c1)
+
+> remplacé par une version plus récente (2026-11-02, d73-c1)
+
+Verdict : **corrigé : 70 aucune USD — 2030 → 70 % — 2030** — élargissement jusqu’à l’étape 0 — 21493 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -590,7 +590,7 @@ Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 
 
 Valeurs candidates : 70 aucune USD — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : aucune)
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -603,7 +603,7 @@ Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 
 
 > remplacé par une version plus récente (2026-11-02, d73-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19007 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19526 ms
 
 Extrait de l’algorithme :
 ```
@@ -612,7 +612,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 20 % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -621,7 +621,7 @@ Contexte envoyé :
 
 ### d91-c6 — fcf — score 7
 
-Verdict : **corrigé : 10 Md USD — 2030 → 10 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 17525 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17871 ms
 
 Extrait de l’algorithme :
 ```
@@ -630,7 +630,7 @@ This growth of cash accretive new productions will translate into a strong free 
 
 Valeurs candidates : 10 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -639,7 +639,7 @@ This growth of cash accretive new productions will translate into a strong free 
 
 ### d91-c8 — croissance — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20785 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 22840 ms
 
 Extrait de l’algorithme :
 ```
@@ -657,7 +657,7 @@ electricity, TotalEnergies will aim to maintain its growth pace of net power gen
 
 ### d91-c9 — croissance — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16301 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16392 ms
 
 Extrait de l’algorithme :
 ```
@@ -666,7 +666,7 @@ To support this long-term growth, the Company is planning net investments betwee
 
 Valeurs candidates : 14 à 17 Md USD — 2032
 
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : Md)
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : croissance doit être en % (unité reçue : M)
 
 Contexte envoyé :
 ```
@@ -679,7 +679,7 @@ To support this long-term growth, the Company is planning net investments betwee
 
 > remplacé par une version plus récente (2026-11-02, d73-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20557 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20848 ms
 
 Extrait de l’algorithme :
 ```
@@ -688,7 +688,7 @@ TotalEnergies plans for +3% per year oil and gas growth between 2024 and 2030 th
 
 Valeurs candidates : 3 % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -701,7 +701,7 @@ TotalEnergies plans for +3% per year oil and gas growth between 2024 and 2030 th
 
 > remplacé par une version plus récente (2026-11-02, d73-c1)
 
-Verdict : **corrigé : 50 % — 2030 → 50 % — 2030** — élargissement jusqu’à l’étape 0 — 16712 ms
+Verdict : **corrigé : 50 % — 2030 → 50 % — 2030** — élargissement jusqu’à l’étape 0 — 16967 ms
 
 Extrait de l’algorithme :
 ```
@@ -719,7 +719,7 @@ Natural gas is indeed at the core of TotalEnergies’ transition strategy throug
 
 ### d230-c16 — croissance — score 5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19026 ms — jugé en groupe de 2
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19425 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -737,7 +737,7 @@ Thanks to the Company’s disciplined investment policy as well as anticipated f
 
 ### d230-c17 — distributions — score 5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19025 ms — jugé en groupe de 2
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 19425 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -755,7 +755,7 @@ Thanks to the Company’s disciplined investment policy as well as anticipated f
 
 ### d345-c5 — chiffre_affaires — score 5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 23706 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 23737 ms
 
 Extrait de l’algorithme :
 ```
@@ -771,29 +771,9 @@ Contexte envoyé :
 TotalEnergies advances its balanced and profitable transition strategy anchored on two pillars: Oil & Gas, notably LNG, and electricity, growing its global energy production (oil, gas, electricity, bioenergy) by 4% per year through 2030 while drastically lowering the emissions from its operations (-40% on Scope 1+2 net in 2030 vs 2015 and - 80% on methane in 2030 vs 2020). As a result of this transition strategy, the average carbon content of TotalEnergies energy sales will be 25% lower in 2030 vs 2015 .
 ```
 
-### d172-c1 — capex — score 9
-
-> écarté : correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées
-
-Verdict : **corrigé : 1 Md USD — 2030 → 14 à 16 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 20020 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.
-```
-
-Valeurs candidates : 1 Md USD — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.
-```
-
 ### d172-c2 — capex — score 9
 
-Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 20020 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19861 ms
 
 Extrait de l’algorithme :
 ```
@@ -802,114 +782,38 @@ Due to this accelerated inorganic growth within the Integrated Power segment, th
 
 Valeurs candidates : 14 à 16 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [carnet]
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.
 ```
 
-### d38-c3 — resultat_net — score 7.5
+### d16-c17 — chiffre_affaires — score 5
 
-Verdict : **corrigé : 0.2 aucune USD — 2030 → 0.2 M USD — 2030** — élargissement jusqu’à l’étape 0 — 18918 ms
-
-Extrait de l’algorithme :
-```
-Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
-```
-
-Valeurs candidates : 0.2 aucune USD — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
-```
-
-### d38-c4 — resultat_net — score 7.5
-
-Verdict : **corrigé : 0.5 Md USD — 2030 → 0.5 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 18006 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 13572 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
-Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
-Valeurs candidates : 0.5 Md USD — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.
-```
-
-### d57-c3 — resultat_net — score 7.5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18605 ms
-
-Extrait de l’algorithme :
-```
-Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
-```
-
-Valeurs candidates : 0.2 aucune USD — 2029
+Valeurs candidates : 30 % — 2030
 
 - étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
 
 Contexte envoyé :
 ```
-Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
-### d57-c4 — resultat_net — score 7.5
+### d16-c18 — chiffre_affaires — score 5
 
-> écarté : exclu : remplacé par une version plus récente (2025-03-31, d38-c4)
-
-> remplacé par une version plus récente (2025-03-31, d38-c4)
-
-Verdict : **corrigé : 0.8 Md USD — 2029 → 0.8 Md USD — 2029** — élargissement jusqu’à l’étape 0 — 17765 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 13573 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
-Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.
-```
-
-Valeurs candidates : 0.8 Md USD — 2029
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.
-```
-
-### d38-c16 — chiffre_affaires — score 5
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 14774 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
-```
-
-Valeurs candidates : 30 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
-```
-
-### d38-c17 — chiffre_affaires — score 5
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14773 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
 Valeurs candidates : 50 % — 2030
@@ -918,16 +822,16 @@ Valeurs candidates : 50 % — 2030
 
 Contexte envoyé :
 ```
-TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
-### d38-c18 — chiffre_affaires — score 5
+### d16-c19 — chiffre_affaires — score 5
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14773 ms — jugé en groupe de 3
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 13572 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
-The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
 Valeurs candidates : 20 % — 2030
@@ -936,35 +840,38 @@ Valeurs candidates : 20 % — 2030
 
 Contexte envoyé :
 ```
-TotalEnergies wants to rise to the dual challenge of meeting the energy needs of a growing world population while reducing global warming, and play an active role in the ongoing energy transition of the word. The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with carbon intensity (scope 1+2+3) decreasing by 25% compared to 2015.
+TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 2030, with the lifecycle carbon intensity of energy products sold decreasing by 25% compared to 2015.
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (18)</summary>
+<summary>Candidats écartés au pré-tri (21)</summary>
 
 - doublon d’un candidat mieux classé (rang 2) — croissance 5 à … % — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 8) — croissance 5 à … % — 2030 — score 7
 - doublon d’un candidat mieux classé (rang 18) — fcf 10 Md USD — 2030 — score 5
 - doublon d’un candidat mieux classé (rang 19) — distributions 40 à … % — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 22) — capex 7.5 Md USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 23) — croissance 17 Md USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 24) — croissance 50 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 25) — croissance 70 à … % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 26) — croissance 70 aucune USD — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 27) — chiffre_affaires 25 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 32) — croissance 3 % — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 33) — croissance 10 Md USD — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 34) — distributions 40 à … % — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 38) — fcf 10 Md USD — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 39) — distributions 40 à … % — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 40) — chiffre_affaires 30 % — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 41) — chiffre_affaires 50 % — 2030 — score 5
-- doublon d’un candidat mieux classé (rang 42) — chiffre_affaires 20 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 21) — reduction_couts 7.5 Md USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 22) — croissance 17 Md USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 23) — croissance 50 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 24) — croissance 70 à … % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 25) — croissance 70 aucune USD — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 26) — chiffre_affaires 25 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 27) — croissance 3 % — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 31) — croissance 10 Md USD — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 32) — distributions 40 à … % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 33) — chiffre_affaires 30 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 50 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 35) — chiffre_affaires 20 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 36) — fcf 10 Md USD — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 37) — distributions 40 à … % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 38) — chiffre_affaires 30 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 39) — chiffre_affaires 50 % — 2030 — score 5
+- doublon d’un candidat mieux classé (rang 40) — chiffre_affaires 20 % — 2030 — score 5
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (359)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (388)</summary>
 
 - [marche] croissance — Beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low before reaching a plateau, and the selected price scenario decreases linearly
 - [marche] croissance — Beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low before reaching a plateau, and the selected price scenario decreases linearly
@@ -974,34 +881,43 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [marche] croissance — Ø | Beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low before reaching a plateau, and the selected price scenario decreases line
 - [marche] croissance — Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries
 - [marche] croissance — Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries
+- [marche] croissance — Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries
+- [marche] croissance — Ø | In Europe and Asia, due to the rapid increase in LNG offer, prices should generally adjust downward until 2029/2030 in order to stimulate price-elastic demand, particularly in some Asian countries
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
-- [climat/risque] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
-- [climat/risque] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
-- [climat/risque] resultat_net — Ø | taking into account a CO 2 cost applied to future Scope 1 and 2 emissions of $200 /t, inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of $0.2 billion on ne
-- [climat/risque] resultat_net — Ø | taking into account a CO 2 cost applied to future scope 1 and 2 emissions of $200 /t inflated by 2% /year beyond 2031 for all assets would have an additional negative impact of approximately $0.8 
 - [horizon court] croissance — ● | The Company’s accretive growth expected for 2026 is largely outside the Middle East, meaning that the higher oil prices observed since the start of the crisis more than offset the loss of producti
 - [climat/risque] croissance — Fundamentals, however, remain unchanged: global demand is expected to grow by around 0.9 million barrels per day (IEA – January 2026), driven by activity in non ‑ OECD countries and by petrochemical d
 - [horizon court] croissance — For its first growth pillar, TotalEnergies expects to increase its oil and gas production by 3% in 2026, supported by the ramp ‑ up of projects started in 2025, the anticipated start ‑ ups in 2026 (no
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] croissance — For its second growth pillar, TotalEnergies plans to increase its electricity production by around 25% in 2026 to exceed 60 TWh, considering in particular the completion of the EPH acquisition, expect
-- [horizon court] distributions — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end ‑ 2026.
+- [horizon court] levier — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end ‑ 2026.
 - [horizon court] croissance — These new barrels support a 7% increase in cash flow at $60/b, higher than production growth.
 - [horizon court] marge — At the start of the year, refining margins are hovering around $5/b in a context of volatile crude prices.
 - [horizon court] ebit — Exposure resulting from these stakes is limited, as it represents 2.5% ($3.6 billion at December 31, 2025) of the Company’s capital employed and only $398 million of net operating income in 2025.
 - [horizon court] ebit — Exposure resulting from these stakes is limited, as it represents 2.5% ($3.6 billion at December 31, 2025) of the Company’s capital employed and only $398 million of net operating income in 2025.
 - [horizon court] ebit — Exposure resulting from these stakes is limited, as it represents 2.5% ($3.6 billion at December 31, 2025) of the Company’s capital employed and only $398 million of net operating income in 2025.
+- [métrique non liée] chiffre_affaires — TotalEnergies is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules b
 - [marche] croissance — beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low or even zero, and the selected price scenario decreases linearly to reach $50
 - [marche] croissance — beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low or even zero, and the selected price scenario decreases linearly to reach $50
 - [remuneration] distributions — for 25% of the shares, the Corporation will be ranked against its peers (ExxonMobil, Shell, BP and Chevron) based on the Total Shareholder Return (“TSR”) during the three vesting years (2024, 2025 and
 - [remuneration] fcf_par_action — for 25% of the shares, the Corporation will be ranked against its peers (ExxonMobil, Shell, BP and Chevron) based on the annual variation in net cash flow per share criterion expressed in dollars duri
 - [marche] croissance — Ø | beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low or even zero, and the selected price scenario decreases linearly to reach
 - [marche] croissance — Ø | beyond 2030, given technological developments, particularly in the transport sector, the growth in oil demand would be low or even zero, and the selected price scenario decreases linearly to reach
-- [métrique non liée] resultat_net — Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
-- [métrique non liée] resultat_net — Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies
+- [sensibilite] resultat_net — Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies
 - [horizon court] croissance — The Integrated Power segment is expected to expand in 2025 supported by electricity production growth greater than 20% to reach an annual net electricity generation of more than 50 TWh.
 - [horizon court] croissance — By combining hydrocarbon and electricity production growth, the Company expects to increase energy production by 5% in 2025.
 - [réalisé/passé] ebit — Exploration & Production generated adjusted net operating income of $10 billion, cash flow from operating activities of $17.4 billion and cash flow from operations excluding working capital (CFFO) of 
@@ -1017,19 +933,26 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [métrique non liée] chiffre_affaires — Exhibit 99.7 Long-term LNG sales in China: TotalEnergies will supply 1.25 million tons per year to CNOOC until 2034 (September 19, 2024).
 - [remuneration] distributions — For 25% of the shares, the Corporation will be ranked against its peers (ExxonMobil, Shell, BP and Chevron) based on the Total Shareholder Return (“TSR”) during the three vesting years (2023, 2024 and
 - [remuneration] fcf_par_action — For 25% of the shares, the Corporation will be ranked against its peers (ExxonMobil, Shell, BP and Chevron) based on the annual variation in net cash flow per share criterion expressed in dollars duri
-- [métrique non liée] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
-- [métrique non liée] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.2 on net income, TotalEnergies share.
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies
+- [sensibilite] resultat_net — Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies
 - [année absente du texte] roe — As for projects in renewable energies, they are evaluated on their ability to generate a return on equity higher than 10%.
 - [métrique non liée] chiffre_affaires — The Company is thus implementing its transition strategy aimed at ensuring the growth of its energy production to reach a sales mix of 30% oil, 50% gas and 20% electricity and low-carbon molecules by 
 - [climat/risque] chiffre_affaires — TotalEnergies’ ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain
 - [climat/risque] chiffre_affaires — TotalEnergies' ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain
+- [trimestriel] levier — In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for 
+- [trimestriel] levier — In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for 
+- [trimestriel] levier — In that framework, with a gearing ratio expected to be below 10% by end of 2026, the Board authorized share buybacks of $2.5 billion for the fourth quarter of 2026 and between $2 and $2.5 billion for 
 - [métrique non liée] croissance — growth from 2025 to 2030 at same price deck, equivalent to more than $4 per share
 - [climat/risque] croissance — +3% Oil & Gas production growth on average per year between 2025 and 2030, thanks to the production start-ups of the rich portfolio of low-cost, low-emission projects, all currently under execution.
 - [métrique non liée] fcf — Integrated Power will be free cash flow positive in 2027 (balanced in 2026) and will reach 12% ROACE by 2030.
 - [métrique non liée] fcf — This growth of cash accretive new productions will translate into a strong free cash flow increase of around $10 billion from 2025 to 2030 at same price deck, representing an increase of more than $4 
 - [métrique non liée] croissance — Confident in the Company’s ability to deliver production and free cash flow growth by 2030, the Board of Directors adopted on 27 th September 2026 a dividend policy to increase the dividend by more th
 - [année absente du texte] distributions — Furthermore, the Board confirms a shareholder return of at least 40% of cash flow while deleveraging the Company, with a gearing ratio lower than 10%.
-- [métrique non liée] distributions — Furthermore, the Board confirms a shareholder return of at least 40% of cash flow while deleveraging the Company, with a gearing ratio lower than 10%.
+- [année absente du texte] levier — Furthermore, the Board confirms a shareholder return of at least 40% of cash flow while deleveraging the Company, with a gearing ratio lower than 10%.
 - [climat/risque] croissance — energy production (oil, gas and electricity) growth per year through 2030 , while reducing emissions from its operations (50% reduction in Oil & Gas 2 Scope 1+2 emissions by 2030 versus 2015 and 80% r
 - [climat/risque] croissance — energy production (oil, gas and electricity) growth per year through 2030 , while reducing emissions from its operations (50% reduction in Oil & Gas 2 Scope 1+2 emissions by 2030 versus 2015 and 80% r
 - [climat/risque] chiffre_affaires — TotalEnergies’ ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain
@@ -1039,6 +962,8 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: « In a high-price environment related to the Middle East conflict, TotalEnergies is leveraging its integrated model and portfolio diversification to post adjust
 - [trimestriel] ebit — Integrated Power generated adjusted cash flow of $700 million, up strongly, by 25%, supported by the contribution, in line with expectations, of EPH assets since early May, net operating income is sta
 - [trimestriel] ebit — Integrated Power generated adjusted cash flow of $700 million, up strongly, by 25%, supported by the contribution, in line with expectations, of EPH assets since early May, net operating income is sta
+- [trimestriel] levier — The gearing ratio stood at 13.1% at the end of the quarter, an improvement of 2.4 percentage points, benefiting from a $3.3 billion reduction in net debt.
+- [trimestriel] levier — The gearing ratio stood at 13.1% at the end of the quarter, an improvement of 2.4 percentage points, benefiting from a $3.3 billion reduction in net debt.
 - [trimestriel] croissance — Excluding the impact of the conflict in the Middle East, third-quarter production is expected to grow in line with the guidance of 3% annual growth compared to 2025.
 - [trimestriel] resultat_net — Adjusting items to net income totaled -$0.6 billion in the second quarter, consisting mainly of -$0.4 billion in changes in inventories and fair value effects and restructuring charges.
 - [trimestriel] resultat_net — Adjusting items to net income totaled -$0.6 billion in the second quarter, consisting mainly of -$0.4 billion in changes in inventories and fair value effects and restructuring charges.
@@ -1056,6 +981,7 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [financement] chiffre_affaires — (partner share) and capital gain from renewable project sales – – ns 2,231 2,724 3,053 -27% Of which organic investments ( h ) 4,955 5,737 -14% 64 68 30 x2.1 Capitalized exploration 133 139 -4% 17 52 
 - [financement] chiffre_affaires — renewable project sales – – ns 2,231 2,724 3,053 -27% Of which organic investments ( h ) 4,955 5,737 -14% 64 68 30 x2.1 Capitalized exploration 133 139 -4% 17 52 42 -60% Increase in non-current loans 
 - [métrique non liée] croissance — Furthermore, the project has the potential to increase gas production to up to 1.5 billion cubic feet per day in the future, further supporting the UAE’s long-term gas growth strategy.
+- [sensibilite] ebit — The impact of the $-€ sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals. ** In a 60-70 $/b Brent environment.
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
 - [horizon court] croissance — Under a scenario of $60/b Brent, $10/MBtu TTF and $5/b ERM, the Company expects to generate cash flow above $26 billion, supported by accretive production growth, improved Downstream performance and g
@@ -1067,8 +993,7 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] croissance — For its second growth pillar, TotalEnergies plans to increase its electricity production by around 25% in 2026 to exceed 60 TWh, considering in particular the completion of the EPH acquisition, expect
-- [horizon court] distributions — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end-2026.
-- [horizon court] ebit — The impact of the $-€ sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals. ** In a 60-70 $/b Brent environment.
+- [horizon court] levier — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end-2026.
 - [horizon court] chiffre_affaires — Acquisitions – asset sales Completed acquisitions amounted to $3,923 million for full-year 2025, mainly related to to the acquisition of interests in 12 offshore blocks in Malaysia, as well as the com
 - [horizon court] chiffre_affaires — Acquisitions – asset sales Completed acquisitions amounted to $3,923 million for full-year 2025, mainly related to to the acquisition of interests in 12 offshore blocks in Malaysia, as well as the com
 - [horizon court] chiffre_affaires — Acquisitions – asset sales Completed acquisitions amounted to $3,923 million for full-year 2025, mainly related to to the acquisition of interests in 12 offshore blocks in Malaysia, as well as the com
@@ -1077,16 +1002,16 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [trimestriel] croissance — On the occasion, Patrick Pouyanné said: “Driven by a 4% year-on-year organic production growth, offsetting the impact on production of the current Middle East conflict, TotalEnergies reports adjusted 
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “Driven by a 4% year-on-year organic production growth, offsetting the impact on production of the current Middle East conflict, TotalEnergies reports adjusted 
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “Driven by a 4% year-on-year organic production growth, offsetting the impact on production of the current Middle East conflict, TotalEnergies reports adjusted 
-- [trimestriel] ebit — Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of t
-- [trimestriel] ebit — Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of t
+- [sensibilite] ebit — Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of t
+- [sensibilite] ebit — Exploration & Production delivered adjusted net operating income of $2.6 billion and cash flow of $4.6 billion, rising sharply quarter-to-quarter, fully reflecting the sensitivity to the increase of t
 - [trimestriel] ebit — Downstream delivered adjusted net operating income of $1.9 billion and cash flow of $2.1 billion for the quarter.
 - [trimestriel] ebit — Downstream delivered adjusted net operating income of $1.9 billion and cash flow of $2.1 billion for the quarter.
 - [trimestriel] distributions — Furthermore, the Board authorized the continuation of share buybacks up to $1.5 billion in the second quarter and confirmed the objective of a payout ratio above 40% over the year.” 2
 - [trimestriel] distributions — Furthermore, the Board authorized the continuation of share buybacks up to $1.5 billion in the second quarter and confirmed the objective of a payout ratio above 40% over the year.” 2
 - [trimestriel] croissance — Excluding the impact of the conflict in the Middle East, the production of the second quarter is expected to grow around 4% compared to the second quarter of 2025, in line with the first quarter growt
 - [horizon court] resultat_net — IFRS net income amounted to $5.8 billion.
-- [horizon court] ebit — Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion.
-- [horizon court] ebit — Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion.
+- [réalisé/passé] ebit — Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion.
+- [réalisé/passé] ebit — Integrated Power delivered adjusted net operating income of $0.5 billion and cash flow of $0.6 billion.
 - [horizon court] marge — Refining units recovered their full operational performance (utilization rate above 90%), capturing the exceptional margins in March.
 - [horizon court] chiffre_affaires — Sales from equity production* 4.1 3.9 +6% 4.0 +3% incl.
 - [horizon court] chiffre_affaires — Sales from equity production* 4.1 3.9 +6% 4.0 +3% incl.
@@ -1111,7 +1036,7 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] croissance — For its second growth pillar, TotalEnergies plans to increase its electricity production by around 25% in 2026 to exceed 60 TWh, considering in particular the completion of the EPH acquisition, expect
-- [horizon court] distributions — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end‑2026.
+- [horizon court] levier — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end‑2026.
 - [horizon court] resultat_net — IFRS net income amounted to $13.1 billion, down 17%.
 - [horizon court] resultat_net — IFRS net income amounted to $13.1 billion, down 17%.
 - [réalisé/passé] croissance — TotalEnergies continued to implement its balanced, disciplined growth strategy by investing $17.1 billion in 2025, including 37% for new Oil & Gas projects and around $3.5 billion in low‑carbon energi
@@ -1128,13 +1053,16 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] chiffre_affaires — This growth, combined with LNG sales of over 44 Mt in 2026, should offset the expected decline in LNG prices and enable the segment to generate, at $60/b (Brent) and $10/MBtu (TTF), cash flow equivale
 - [horizon court] croissance — For its second growth pillar, TotalEnergies plans to increase its electricity production by around 25% in 2026 to exceed 60 TWh, considering in particular the completion of the EPH acquisition, expect
-- [horizon court] distributions — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end - 2026.
+- [horizon court] levier — In this environment, the Company should maintain an attractive shareholder return while preserving the strength of its balance sheet, with a targeted gearing ratio of around 15% at end - 2026.
 - [horizon court] croissance — These new barrels support a 7% increase in cash flow at $60/b, higher than production growth.
 - [horizon court] marge — At the start of the year, refining margins are hovering around $5/b in a context of volatile crude prices.
+- [variation de guidance] capex — Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of 
 - [métrique non liée] capex — Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of 
 - [horizon court] capex — &middot; | TotalEnergies is expected to carry 50% of Galp’s capital expenditures for the exploration and appraisal
 - [climat/risque] chiffre_affaires — TotalEnergies’ ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain
 - [marché] croissance — The As Sufun project is part of Round 6 of the National Renewable Energy Program (NREP) overseen by the Ministry of Energy, aiming to reduce reliance on liquid fuels in electricity generation, in line
+- [trimestriel] levier — Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 
+- [trimestriel] levier — Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “Despite a $10/b drop in oil prices year-on-year, TotalEnergies posted adjusted net income at the same level as the third quarter 2024 at $4.0 billion and $7.1 
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “Despite a $10/b drop in oil prices year-on-year, TotalEnergies posted adjusted net income at the same level as the third quarter 2024 at $4.0 billion and $7.1 
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “Despite a $10/b drop in oil prices year-on-year, TotalEnergies posted adjusted net income at the same level as the third quarter 2024 at $4.0 billion and $7.1 
@@ -1153,11 +1081,15 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [horizon court] chiffre_affaires — 4.3 Integrated Power 4.3.1 Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 18.99% of Adani Green Energy Ltd’s g
 - [horizon court] chiffre_affaires — 4.3 Integrated Power 4.3.1 Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 18.99% of Adani Green Energy Ltd’s g
 - [horizon court] chiffre_affaires — Sales of petroleum products are down 8% year-on-year as a result of focusing the portfolio on higher margin activities.
+- [horizon court] levier — Normalized gearing is between 15% and 16%.
 - [marche] chiffre_affaires — The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-marke
 - [marche] chiffre_affaires — The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-marke
 - [marche] chiffre_affaires — The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-marke
 - [marche] chiffre_affaires — The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-marke
 - [marche] chiffre_affaires — The difference of $312 million between IFRS and replacement cost method corresponds to the following adjustments: (i) the pre-tax inventory valuation effect of $55 million, (ii) plus the mark-to-marke
+- [trimestriel] levier — Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 
+- [trimestriel] levier — Given forecasted divestments net of acquisitions of $1.5 billion in the fourth quarter 2025 and an anticipated positive contribution from working capital, gearing at the end of 2025 is expected to be 
+- [horizon court] levier — Normalized gearing is between 15% and 16%.
 - [horizon court] ebit — $284 million in net operating income from the sale of a 45% operated interest in two unconventional oil and gas blocks, located in the Vaca Muerta area, in Argentina for the Exploration & Production s
 - [horizon court] ebit — $284 million in net operating income from the sale of a 45% operated interest in two unconventional oil and gas blocks, located in the Vaca Muerta area, in Argentina for the Exploration & Production s
 - [marché] croissance — The As Sufun project is part of Round 6 of the National Renewable Energy Program (NREP) overseen by the Ministry of Energy, aiming to reduce reliance on liquid fuels in electricity generation, in line
@@ -1172,7 +1104,9 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [ajustement / composante] capex — The Company is expected to remain focused on high margin Upstream projects and stay selective on low-carbon Capex, which is expected to represent -'$4 billion per year, including $3 to 4 billion per y
 - [métrique non liée] croissance — TotalEnergies plans for +3% per year oil and gas growth between 2024 and 2030 thanks to the start-up of accretive projects from its rich portfolio, 95% of 2030 production being either already running 
 - [année absente du texte] croissance — This is driven by 50% sales growth that is mainly coming from LNG projects in the United States and Qatar (Rio Grande LNG Train 1-4 in the United-States, NFE and NFS in Qatar), which are among the mos
+- [horizon court] levier — The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopol
 - [climat/risque] croissance — The Board of Directors is pleased by the progress of multiple projects that will contribute to the Company’s overall energy production (oil, gas, electricity) growth objective of 4% per year through 2
+- [horizon court] levier — The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopol
 - [climat/risque] chiffre_affaires — TotalEnergies’ ambition is to increase the share of natural gas in its sales mix to close to 50% by 2030, to reduce carbon emissions and eliminate methane emissions associated with the gas value chain
 - [métrique non liée] croissance — Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 2 compared to 2024 at $70/b and $8/Mbtu.
 - [échu] capex — The Company reduces its net Capex guidance to ~ $16 billion in 2026 and $15-17 billion per year during 2027-2030 , down $1 billion per year compared to previous guidance.
@@ -1186,6 +1120,7 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [ajustement / composante] capex — The Company will remain focused on high margin Upstream projects and stay selective on low-carbon Capex, which will represent -' $4 billion per year, including $3 to 4 billion per year for the Integra
 - [horizon court] croissance — TotalEnergies confirms its 4% per year energy growth objective
 - [climat/risque] croissance — The Board of Directors is pleased by the progress of multiple projects that will contribute to the Company’s overall energy production (oil, gas, electricity) growth objective of 4% per year through 2
+- [horizon court] levier — The Board of Directors also confirmed the priority given to preserving a strong balance sheet and retaining maneuverability by maintaining a gearing ratio below 20% in an uncertain economic and geopol
 - [trimestriel] marge — timating petroleum industry value chain (Scope 3 ) greenhouse gas emissions guidelines, under which reporting of emissions from fuel purchased for 1H25 vs 1H24 1H24 1H25 2Q25 1Q25 vs 2Q24 1Q25 2Q25 - 
 - [trimestriel] marge — y value chain (Scope 3 ) greenhouse gas emissions guidelines, under which reporting of emissions from fuel purchased for 1H25 vs 1H24 1H24 1H25 2Q25 1Q25 vs 2Q24 1Q25 2Q25 - 15% 84.1 71.9 Brent ($/b) 
 - [trimestriel] marge — ) greenhouse gas emissions guidelines, under which reporting of emissions from fuel purchased for 1H25 vs 1H24 1H24 1H25 2Q25 1Q25 vs 2Q24 1Q25 2Q25 - 15% 84.1 71.9 Brent ($/b) 75.7 - 10% 85.0 67.9 +6
@@ -1198,18 +1133,19 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [trimestriel] croissance — Hydrocarbon production in the third quarter of 2025 is expected to increase by over 3 % compared to the third quarter of 2024 , which is in line with the Company's annual objective of over 3 % product
 - [trimestriel] resultat_net — 6 billion for the quarter, resulting in first half adjusted net income of $ 7 .
 - [trimestriel] resultat_net — 6 billion for the quarter, resulting in first half adjusted net income of $ 7 .
+- [sensibilite] ebit — The impact of the $ - € sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals . ( 17 ) In a 70 - 80 $ /b Brent environment .
 - [horizon court] croissance — 6 billion despite a 10 % decrease in oil price, notably thanks to accretive hydrocarbon production growth .
 - [horizon court] croissance — 6 billion despite a 10 % decrease in oil price, notably thanks to accretive hydrocarbon production growth .
-- [horizon court] resultat_net — The Company posted adjusted net income of $ 3 .
-- [horizon court] ebit — Integrated Power posted adjusted net operating income and cash flow of close to $ 0 .
+- [réalisé/passé] resultat_net — The Company posted adjusted net income of $ 3 .
+- [réalisé/passé] ebit — Integrated Power posted adjusted net operating income and cash flow of close to $ 0 .
 - [horizon court] marge — 5 billion, reflecting improved refining margins (but still in the context of a globally weak environment) and utilization rate .
+- [horizon court] levier — Normalized gearing ( 1 ) , which excludes seasonal effects of working capital and investment pace, is 15 % .
 - [horizon court] croissance — Comforted by the Company’s ability to reach its 2025 underlying growth objective while maintaining a strong balance sheet, the Board of Directors has confirmed the distribution of the second interim d
 - [horizon court] croissance — Comforted by the Company’s ability to reach its 2025 underlying growth objective while maintaining a strong balance sheet, the Board of Directors has confirmed the distribution of the second interim d
 - [climat/risque] chiffre_affaires — In CO 2 equivalent terms, nitrous oxide (N 2 O) represents less than 1 % of the Company's Scope 1 + 2 emissions . ( 12 ) Scope 1 + 2 GHG emissions are defined as the sum of direct emissions of GHG fro
 - [horizon court] chiffre_affaires — Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 19.25% of Adani Green Energy Ltd’s gross capacity, 50% of Clear
 - [horizon court] chiffre_affaires — Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 19.25% of Adani Green Energy Ltd’s gross capacity, 50% of Clear
 - [horizon court] chiffre_affaires — Productions, capacities, clients and sales * Solar, wind, hydroelectric and gas flexible capacities. ** End of period data. *** Includes 19.25% of Adani Green Energy Ltd’s gross capacity, 50% of Clear
-- [horizon court] ebit — The impact of the $ - € sensitivity on adjusted net operating income is essentially attributable to Refining & Chemicals . ( 17 ) In a 70 - 80 $ /b Brent environment .
 - [trimestriel] ebit — In the second quarter of 2025, Integrated Power adjusted net operating income was $574 million, cash flow from operating activities was $799 million and cash flow from operations excluding working cap
 - [trimestriel] ebit — In the second quarter of 2025, Integrated Power adjusted net operating income was $574 million, cash flow from operating activities was $799 million and cash flow from operations excluding working cap
 - [trimestriel] ebit — In the second quarter of 2025, Integrated Power adjusted net operating income was $574 million, cash flow from operating activities was $799 million and cash flow from operations excluding working cap
@@ -1237,10 +1173,10 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [trimestriel] ebit — During the first quarter, Integrated Power generated adjusted net operating income of more than $500 million and cash flow of $600 million, in line with annual Company guidance.
 - [trimestriel] ebit — During the first quarter, Integrated Power generated adjusted net operating income of more than $500 million and cash flow of $600 million, in line with annual Company guidance.
 - [horizon court] marge — Consequently, oil prices remain volatile between $60 and $70/b and refining and petrochemical margins are expected to remain weak.
+- [réalisé/passé] ebit — In the context of weak refining margins together with declining petrochemical and biofuel margins in Europe, Downstream posted an adjusted net operating income of $0.5 billion, and a cash flow of $1.1
 - [horizon court] ebit — In the context of weak refining margins together with declining petrochemical and biofuel margins in Europe, Downstream posted an adjusted net operating income of $0.5 billion, and a cash flow of $1.1
-- [horizon court] ebit — In the context of weak refining margins together with declining petrochemical and biofuel margins in Europe, Downstream posted an adjusted net operating income of $0.5 billion, and a cash flow of $1.1
-- [horizon court] croissance — Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect o
-- [horizon court] croissance — Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect o
+- [horizon court] levier — Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect o
+- [horizon court] levier — Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect o
 - [horizon court] croissance — Confident in the Company’s ability to reach its 2025 underlying growth objective and taking into account the strength of its balance sheet (normalized gearing(1) of 11% excluding the seasonal effect o
 - [horizon court] chiffre_affaires — Sales from equity production* 4.0 3.8 +4% 4.2 -4% incl.
 - [horizon court] chiffre_affaires — Sales from equity production* 4.0 3.8 +4% 4.2 -4% incl.
@@ -1304,8 +1240,8 @@ TotalEnergies wants to rise to the dual challenge of meeting the energy needs of
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “TotalEnergies generated robust financial results in the second quarter, with adjusted net income of $4.7 billion and cash flow of $7.8 billion resulting in fir
 - [trimestriel] resultat_net — On the occasion, Patrick Pouyanné said: “TotalEnergies generated robust financial results in the second quarter, with adjusted net income of $4.7 billion and cash flow of $7.8 billion resulting in fir
 - [trimestriel] ebit — Integrated LNG posted adjusted net operating income and cash flow of $1.2 billion this quarter, reflecting the average LNG price.
-- [horizon court] ebit — Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment.
-- [horizon court] ebit — Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment.
+- [réalisé/passé] ebit — Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment.
+- [réalisé/passé] ebit — Exploration & Production posted $2.7 billion of adjusted net operating income and $4.4 billion of cash flow, in line with the evolution of the oil and gas price environment.
 - [horizon court] resultat_net — ontribution of equity affiliates to adjusted net income 1,257 1,741 -28% 40.4% 37.8% 37.3% Effective tax rate (3) 39.0% 39.7% 4,672 5,112 4,956 -6% Adjusted net income (TotalEnergies share) (1) 9,784 
 - [horizon court] bpa — affiliates to adjusted net income 1,257 1,741 -28% 40.4% 37.8% 37.3% Effective tax rate (3) 39.0% 39.7% 4,672 5,112 4,956 -6% Adjusted net income (TotalEnergies share) (1) 9,784 11,497 -15% 1.98 2.14 
 - [horizon court] bpa — ffective tax rate (3) 39.0% 39.7% 4,672 5,112 4,956 -6% Adjusted net income (TotalEnergies share) (1) 9,784 11,497 -15% 1.98 2.14 1.99 -1% Adjusted fully-diluted earnings per share (dollars) (4) 4.14 

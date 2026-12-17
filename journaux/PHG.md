@@ -1,6 +1,6 @@
 # Journal PHG
 
-Démarré le 2026-12-17T21:00:33.329Z — durée 108438 ms
+Démarré le 2026-12-17T22:08:30.115Z — durée 125783 ms
 
 Documents lus : 84 sur 84 — candidats trouvés : 8 — envoyés au juge : 3
 
@@ -95,7 +95,7 @@ Documents lus : 84 sur 84 — candidats trouvés : 8 — envoyés au juge : 3
 
 ### d11-c1 — croissance — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 28644 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 33649 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -104,7 +104,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 4 à 6 % — 2028
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=5, valeur_max=15
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -113,7 +113,7 @@ Contexte envoyé :
 
 ### d11-c2 — marge_operationnelle — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 28642 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 33648 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -122,7 +122,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 14 à 16 % — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -131,7 +131,7 @@ Contexte envoyé :
 
 ### d11-c3 — reduction_couts — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17431 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17150 ms
 
 Extrait de l’algorithme :
 ```
@@ -140,7 +140,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 1.5 Md EUR — 2028
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2028 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -159,9 +159,9 @@ Contexte envoyé :
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (276)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (281)</summary>
 
-- [horizon court] croissance — Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies.
+- [sensibilite] croissance — Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies.
 - [métrique non liée] ebit — the lives of 2.5 billion and 400 million, respectively, by 2030.
 - [métrique non liée] ebit — the lives of 2.5 billion and 400 million, respectively, by 2030.
 - [horizon court] marge_operationnelle — • Adjusted EBITA margin: 11.3%-11.8%, now expected toward the upper end of the range
@@ -195,6 +195,7 @@ Contexte envoyé :
 - [remuneration] resultat_net — Overall, this resulted in an LTI Plan EPS of EUR 0.26 based on adjusted net income from continuing operations, leading to a realization of 0% of target.
 - [remuneration] distributions — 40% weighting: Relative Total Shareholder Return (‘TSR’)
 - [remuneration] bpa — 40% weighting: Adjusted Earnings per Share growth * ) (‘EPS’)
+- [sensibilite] chiffre_affaires — Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution t
 - [remuneration] chiffre_affaires — Members of the Board of Management are eligible for grants of performance shares under the Long-Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a pe
 - [remuneration] chiffre_affaires — Philips currently intends to propose a 2024 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a
 - [remuneration] croissance — Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Comparable Sales Growth 1 ) | 30% | 0.0% | 1.
@@ -212,7 +213,6 @@ Contexte envoyé :
 - [horizon court] chiffre_affaires — Circularity | Targeted circular revenue in year 3 2 ) | 15.0% – 20.1% | 20.0% | Within target range // Targeted waste to landfill in year 3 3 ) | 3.5% – 0.1% | 0.0% | Better than target range
 - [horizon court] chiffre_affaires — Circularity | Targeted circular revenue in year 3 2 ) | 15.0% – 20.1% | 20.0% | Within target range // Targeted closing the loop in year 3 4 ) | 20.0% – 28.5% | 20.5% | Within target range
 - [financement] capex — Specific finance topics, capital spending and the company’s debt financing strategy (including the issuance of bonds through the Euro Medium Term Note (EMTN) program to repay the EUR 500 million Term 
-- [horizon court] chiffre_affaires — Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected from the combination of Philips’ peripheral vascular portfolio and Vesper's venous stenting solution t
 - [horizon court] resultat_net — Furthermore, Philips’ aim when managing the net debt position is dividend stability and a pay-out ratio of 40% to 50% of Adjusted income from continuing operations attributable to shareholders (reconc
 - [trimestriel] reduction_couts — In Q4, operating model productivity savings amounted to EUR 149 million.
 - [horizon court] croissance — The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decre
@@ -225,6 +225,7 @@ Contexte envoyé :
 - [trimestriel] ebit — L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y"MGT>:LKJB:KJIO'&D,?EJ)WDED\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O
 - [question/transcription] ebit — M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\KKW@588%=H:*ECBIXOV MXE]\,/=+W-YD]VN;[_F[F2;]60Z885),=M "3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[
 - [question/transcription] ebit — M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\KKW@588%=H:*ECBIXOV MXE]\,/=+W-YD]VN;[_F[F2;]60Z885),=M "3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[
+- [sensibilite] croissance — Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies.
 - [trimestriel] ebit — L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y"MGT>:LKJB:KJIO'&D,?EJ)WDED\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O
 - [trimestriel] ebit — L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y"MGT>:LKJB:KJIO'&D,?EJ)WDED\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
@@ -238,7 +239,7 @@ Contexte envoyé :
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
-- [horizon court] croissance — Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies.
+- [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — MG(]>*GZY4JQBI)-:ZZZO7T^?GJ91IRA&T7H7=:\3WNGQ-X :+3UF\R:Q:0 M>2LP&"P"Y7=CY21R0 .PQWC>*O''QNU2V;5C)XJOH+*:VTZUOKL0JD4 **YM[G[-F *=-NM>\/Q_8PLNG37,T\,UQ*753;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\A2BK61Y?%K=
 - [question/transcription] ebit — ;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W."P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,45P"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O"N@ M^$O "_V'XAU6?4/#
 - [question/transcription] ebit — M,45P"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O"N@ M^$O "_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\3OV>_#7@[ MX*Z'KU_XCT-_$":M_95W'H]R\CP$.QN1)"T"EA"BA >-+E41+R0)8EX[=&
@@ -306,6 +307,7 @@ Contexte envoyé :
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
+- [question/transcription] ebit — X"J> 6( =2VY M 7&95"K@_.Q;@Y]#T"X37HKI=&N8=7A\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&
 - [question/transcription] ebit — MG(]>*GZY4JQBI)-:ZZZO7T^?GJ91IRA&T7H7=:\3WNGQ-X :+3UF\R:Q:0 M>2LP&"P"Y7=CY21R0 .PQWC>*O''QNU2V;5C)XJOH+*:VTZUOKL0JD4 **YM[G[-F *=-NM>\/Q_8PLNG37,T\,UQ*753;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\A2BK61Y?%K=
 - [question/transcription] ebit — ;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W."P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,45P"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O"N@ M^$O "_V'XAU6?4/#
 - [question/transcription] ebit — M,45P"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O"N@ M^$O "_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\3OV>_#7@[ MX*Z'KU_XCT-_$":M_95W'H]R\CP$.QN1)"T"EA"BA >-+E41+R0)8EX[=&
@@ -314,7 +316,6 @@ Contexte envoyé :
 - [question/transcription] ebit — FX7N]S]/O!7QV\/V?@V"\\ !]0\0:Q&]I>W>I>(9%U)-/FN-\-H M;9CEA%DMF/ -I'P;\)M-\7:\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\A5MV65 MD0IEK>6?:)9)&$0D6281L "_BYX*^-_P 0]/N/#W@G2]-\76NQ+[Q5H]V(+G2HU7RF2UB="S1JK@L3 MM4DL
 - [question/transcription] ebit — FX7N]S]/O!7QV\/V?@V"\\ !]0\0:Q&]I>W>I>(9%U)-/FN-\-H M;9CEA%DMF/ -I'P;\)M-\7:\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\A5MV65 MD0IEK>6?:)9)&$0D6281L "_BYX*^-_P 0]/N/#W@G2]-\76NQ+[Q5H]V(+G2HU7RF2UB="S1JK@L3 MM4DL
 - [question/transcription] ebit — FX7N]S]/O!7QV\/V?@V"\\ !]0\0:Q&]I>W>I>(9%U)-/FN-\-H M;9CEA%DMF/ -I'P;\)M-\7:\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\A5MV65 MD0IEK>6?:)9)&$0D6281L "_BYX*^-_P 0]/N/#W@G2]-\76NQ+[Q5H]V(+G2HU7RF2UB="S1JK@L3 MM4DL
-- [métrique non liée] ebit — U9TY+FY49TW'FLD: HQ]3JW5W+!9V,LVV*U^]N:0 L .05_3G(., YE:-OG$:XW,W. .Y&G>-/*US%=3M*T8\K]^Y 2M9V 7,WV2UUG1]'U!;?3X=5B=V03^?
 - [trimestriel] ebit — L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y"MGT>:LKJB:KJIO'&D,?EJ)WDED\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O
 - [trimestriel] ebit — L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y"MGT>:LKJB:KJIO'&D,?EJ)WDED\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O
 - [horizon court] chiffre_affaires — • Group sales EUR 4.1 billion, reflecting a 2% decline in comparable sales growth mainly due to China; slightly ahead of company outlook due to Personal Health growth and royalty phasing
@@ -408,6 +409,10 @@ Contexte envoyé :
 - [marche] chiffre_affaires — The vesting level is determined based on the following scheme: Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environ
 - [marche] chiffre_affaires — The vesting level is determined based on the following scheme: Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environ
 - [trimestriel] capex — In each meeting the Head of Internal Audit also presented the audit schedule for the upcoming quarter. • Specific finance topics, capital spending and the company’s debt financing strategy (including 
+- [sensibilite] chiffre_affaires — The condensed opening balance sheet of Vesper was as follows: Opening balance sheet in millions of EUR Goodwill recognized in the amount of EUR 177 million mainly represents revenue synergies expected
+- [sensibilite] roic — ivestment of business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 
+- [sensibilite] roic — ent of business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 14.7% 
+- [sensibilite] roic — f business 76 (35) Income taxes 103 113 73 Tax effects of other adjustments (33) (45) (56) Organic return 1,437 707 1,204 Average Net operating capital 9,750 11,260 11,681 Organic ROIC (%) 14.7% 6.3% 
 - [remuneration] chiffre_affaires — Members of the Board of Management are eligible for grants of performance shares under the Long- Term Incentive (LTI) Plan, and the vesting of the performance shares is subject to performance over a p
 - [remuneration] chiffre_affaires — Philips currently intends to propose a 2024 Remuneration Policy for the Board of Management which would, among other things, provide for the vesting of performance shares subject to performance over a
 - [métrique non liée] chiffre_affaires — • Philips’ Environmental, Social and Governance (ESG) approach, comprising an update on progress made with respect to the 2025 ESG key programs and sustainability commitments and aims (including circu

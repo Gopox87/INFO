@@ -1,6 +1,6 @@
 {
   "symbole": "DEO",
-  "demarre_le": "2026-12-17T21:21:49.029Z",
+  "demarre_le": "2026-12-17T22:07:42.955Z",
   "documents": [
     {
       "type": "6-K",
@@ -168,7 +168,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -432,7 +432,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -516,7 +516,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -612,7 +612,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -900,7 +900,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -984,7 +984,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -1212,7 +1212,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 7
     },
     {
       "type": "PIECE",
@@ -1452,7 +1452,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "PIECE",
@@ -1620,7 +1620,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -1944,7 +1944,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -2028,7 +2028,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "PIECE",
@@ -2081,10 +2081,393 @@
   ],
   "candidats": [
     {
-      "id": "d101-c11",
+      "id": "d101-c1",
       "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "metrique": "capex",
+      "metrique": "cagr",
+      "extrait": "Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth.",
+      "contexte_regles": "Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1,
+        "valeur_max": 3,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "An attractive investment case Spirits including RTDs and premium beer are resilient categories with significant growth potential. Diageo will win share by using our full portfolio of brands in competitive category strategies, with a strong focus on customer partnerships. Combined with a much more competitive and efficient operating framework, a clear financial plan to improve growth, cash generation and shareholder value creation, we believe Diageo represents an attractive investment case. 1. Spirits including RTDs and premium beer are resilient categories with significant growth potential We are positive on the outlook for spirits including RTDs, and we see long term growth potential. We firmly believe that we can grow both volume and value share. This will be supported by leveraging the strength of our brands and recruiting LPA+ consumers through a more focused RTD strategy. Our global footprint will ensure that we benefit from both developed and emerging market growth; with growth in the earlier years expected to offset performance in North America. In premium beer, we continue to see significant growth potential for Guinness. We are investing in Guinness to help sustain its double-digit growth. We have clear plans to both add capacity over the coming years and extend brand reach through a combination of business models; to support and capture Guinness and Guinness 0.0 growth potential. 2. Category strategy to serve more consumers across more occasions While the business will continue to focus on premiumisation, a key growth driver over the last decade, we are being more active across our broader portfolio. Implementation of a category strategy across the business will allow us to serve more consumers across more occasions. While some of this will involve price repositioning across the portfolio, it will also include additional formats such as smaller packs and RTD expressions. Results to date have demonstrated that this can increase both gross profit dollars and market share. Successful execution of this strategy will also enable us to better serve our customers, particularly in the off-trade, strengthening Diageo’s ability to become a category champion across categories and ultimately growing revenue for both our customers and our business. The category strategy work will take longer in North America, where a significant turnaround is required and where the three-tier system adds complexity. However, early success in Latin America and Caribbean already demonstrates the potential of this approach to drive outperformance. 3. Operating framework creating a more agile, more competitive Diageo We have made significant progress redesigning our operating framework to become more competitive. We are investing $1.2 billion in a 2-year restructuring plan, $1.1 billion in the new operating framework and $100 million in the supply chain. $752 million of this has been charged in fiscal 26, but the cash will flow out in fiscal 27 (the balance will be committed and spent in fiscal 27). By 1 September 2026, we will have implemented 90% of planned restructuring changes. More consistent organisational structures across five regions and 23 markets, a significant reduction in duplication at the centre, and implementation of end-to-end supply chain management will create a more focused business. This will enable us to be more agile as the market evolves and more focused on drivers of value creation and returns; with clear accountability across the business on each division's contribution to this. This plan will save c.$1 billion, with $850 million coming from the operating framework and c.$150 million from the supply chain. We will invest these savings back to advance innovation, selectively improve competitiveness and to protect underlying profitability. 4. Turnaround plan for North America, while growth continues in the rest of the world We have shared clear financial plans for the next 3 years, as the turnaround progresses and with detail on planned assumptions for the North America business, our largest market, where the need for a turnaround is pronounced. Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth. Excluding North America, the rest of our business is expected to deliver net sales growth of 3-5%. Eps is expected to grow ahead of operating profit growth over this period. Our North America assumptions are clear with improved share trends across the period with share stabilisation from the second year and a return to share growth in fiscal 29. 5. Clear capital allocation priorities and significantly increased financial flexibility from fiscal 28 Cash remains a critical focus and our commitment to deliver remains key and well on track. We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take. This assumes completion of the EABL and RCB disposals as expected as well as the higher capex spend as we invest in Guinness. Delivery on our financial guidance will result in significantly increased financial flexibility from fiscal 28. Our capital allocation priorities are clear and unchanged, with the priority for the coming years an organic turnaround. (1) Leverage ratio is calculated using adjusted net debt which is the equivalent to adjusted net borrowings (net borrowings plus post- employment benefit liabilities before tax). Strategic report Governance report Financial statements Additional information 14 Diageo Annual Report 2026 Investment case",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : cagr doit être en % (unité reçue : x)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 57081
+    },
+    {
+      "id": "d101-c2",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "cagr",
+      "extrait": "Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth.",
+      "contexte_regles": "Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "pas_un_objectif",
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "An attractive investment case Spirits including RTDs and premium beer are resilient categories with significant growth potential. Diageo will win share by using our full portfolio of brands in competitive category strategies, with a strong focus on customer partnerships. Combined with a much more competitive and efficient operating framework, a clear financial plan to improve growth, cash generation and shareholder value creation, we believe Diageo represents an attractive investment case. 1. Spirits including RTDs and premium beer are resilient categories with significant growth potential We are positive on the outlook for spirits including RTDs, and we see long term growth potential. We firmly believe that we can grow both volume and value share. This will be supported by leveraging the strength of our brands and recruiting LPA+ consumers through a more focused RTD strategy. Our global footprint will ensure that we benefit from both developed and emerging market growth; with growth in the earlier years expected to offset performance in North America. In premium beer, we continue to see significant growth potential for Guinness. We are investing in Guinness to help sustain its double-digit growth. We have clear plans to both add capacity over the coming years and extend brand reach through a combination of business models; to support and capture Guinness and Guinness 0.0 growth potential. 2. Category strategy to serve more consumers across more occasions While the business will continue to focus on premiumisation, a key growth driver over the last decade, we are being more active across our broader portfolio. Implementation of a category strategy across the business will allow us to serve more consumers across more occasions. While some of this will involve price repositioning across the portfolio, it will also include additional formats such as smaller packs and RTD expressions. Results to date have demonstrated that this can increase both gross profit dollars and market share. Successful execution of this strategy will also enable us to better serve our customers, particularly in the off-trade, strengthening Diageo’s ability to become a category champion across categories and ultimately growing revenue for both our customers and our business. The category strategy work will take longer in North America, where a significant turnaround is required and where the three-tier system adds complexity. However, early success in Latin America and Caribbean already demonstrates the potential of this approach to drive outperformance. 3. Operating framework creating a more agile, more competitive Diageo We have made significant progress redesigning our operating framework to become more competitive. We are investing $1.2 billion in a 2-year restructuring plan, $1.1 billion in the new operating framework and $100 million in the supply chain. $752 million of this has been charged in fiscal 26, but the cash will flow out in fiscal 27 (the balance will be committed and spent in fiscal 27). By 1 September 2026, we will have implemented 90% of planned restructuring changes. More consistent organisational structures across five regions and 23 markets, a significant reduction in duplication at the centre, and implementation of end-to-end supply chain management will create a more focused business. This will enable us to be more agile as the market evolves and more focused on drivers of value creation and returns; with clear accountability across the business on each division's contribution to this. This plan will save c.$1 billion, with $850 million coming from the operating framework and c.$150 million from the supply chain. We will invest these savings back to advance innovation, selectively improve competitiveness and to protect underlying profitability. 4. Turnaround plan for North America, while growth continues in the rest of the world We have shared clear financial plans for the next 3 years, as the turnaround progresses and with detail on planned assumptions for the North America business, our largest market, where the need for a turnaround is pronounced. Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth. Excluding North America, the rest of our business is expected to deliver net sales growth of 3-5%. Eps is expected to grow ahead of operating profit growth over this period. Our North America assumptions are clear with improved share trends across the period with share stabilisation from the second year and a return to share growth in fiscal 29. 5. Clear capital allocation priorities and significantly increased financial flexibility from fiscal 28 Cash remains a critical focus and our commitment to deliver remains key and well on track. We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take. This assumes completion of the EABL and RCB disposals as expected as well as the higher capex spend as we invest in Guinness. Delivery on our financial guidance will result in significantly increased financial flexibility from fiscal 28. Our capital allocation priorities are clear and unchanged, with the priority for the coming years an organic turnaround. (1) Leverage ratio is calculated using adjusted net debt which is the equivalent to adjusted net borrowings (net borrowings plus post- employment benefit liabilities before tax). Strategic report Governance report Financial statements Additional information 14 Diageo Annual Report 2026 Investment case",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2029"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "Understanding market dynamics We continue to believe in the long-term growth potential of spirits, including RTDs, and premium beer. The outlook is being shaped by three factors: demographics, consumer wallets and consumer behaviours. While near-term pressures remain, particularly on wallets, consumers continue to engage with our categories. Demographics Demographics remain a long-term tailwind for spirits. Population growth expands the legal purchasing age consumer base, while spirits continue to engage consumers across a broad range of ages. Compared with alcohol overall, spirits spending is sustained across a broader span of adulthood, making the category well positioned as populations age.(1) Legal purchasing age Gen-Z consumers are also engaging strongly with spirits and RTDs, with penetration above the general population across a range of markets.(2) Consumer wallets Consumer wallets are the most significant near- term pressure, particularly in developed markets where income growth has lagged inflation and discretionary spending has come under pressure. This is increasingly affecting middle- income consumers as well as lower-income households. With wallets under pressure, consumers are looking for ways to stay in the category and continue to consume premium brands, including through smaller formats and RTDs. In many emerging markets, the picture is a tailwind, with stronger income growth, economic development and an expanding middle class supporting category participation and premiumisation. Consumer behaviours Three behavioural trends are shaping the category: evolving social behaviours and alcohol's role within them, convenience, and GLP-1s. While consumers report moderating their alcohol consumption, this is a nuanced behaviour driven by both health and financial considerations, and often involves continuing to participate in the category through lower- strength products, smaller formats and RTDs. Convenience remains a persistent behavioural trend supporting RTD growth, while current evidence suggests GLP-1s have a lower impact on spirits than on beer and wine.(3) 1-3% Expected global value growth in spirits, including RTDs over the next three years(4) 1-3% Expected global value growth in premium beer over the next three years(5) Strategic report Governance report Financial statements Additional information 13 Diageo Annual Report 2026 Market dynamics (1) US Bureau of Labor Statistics, 2024: US Annual HH spend on spirits at home, by age of primary householder, indexed vs US average spend, 2024 (2) BGS Kantar F26, Claimed spirits/RTD penetration of TBA drinkers, Index of LPA-29 vs market average; spirits exclude baijiu (3) Numerator L12M spend decline delta, GLP-1 users vs non-users (ppt), average of 4 waves of analysis via Numerator - Wave 1 (Jan ’25), Wave 2 (Apr ’25), Wave 3 (Oct ’25), Wave 4 (Jan ’26) (4) Internal projections (5) Internal projections\n\nAn attractive investment case Spirits including RTDs and premium beer are resilient categories with significant growth potential. Diageo will win share by using our full portfolio of brands in competitive category strategies, with a strong focus on customer partnerships. Combined with a much more competitive and efficient operating framework, a clear financial plan to improve growth, cash generation and shareholder value creation, we believe Diageo represents an attractive investment case. 1. Spirits including RTDs and premium beer are resilient categories with significant growth potential We are positive on the outlook for spirits including RTDs, and we see long term growth potential. We firmly believe that we can grow both volume and value share. This will be supported by leveraging the strength of our brands and recruiting LPA+ consumers through a more focused RTD strategy. Our global footprint will ensure that we benefit from both developed and emerging market growth; with growth in the earlier years expected to offset performance in North America. In premium beer, we continue to see significant growth potential for Guinness. We are investing in Guinness to help sustain its double-digit growth. We have clear plans to both add capacity over the coming years and extend brand reach through a combination of business models; to support and capture Guinness and Guinness 0.0 growth potential. 2. Category strategy to serve more consumers across more occasions While the business will continue to focus on premiumisation, a key growth driver over the last decade, we are being more active across our broader portfolio. Implementation of a category strategy across the business will allow us to serve more consumers across more occasions. While some of this will involve price repositioning across the portfolio, it will also include additional formats such as smaller packs and RTD expressions. Results to date have demonstrated that this can increase both gross profit dollars and market share. Successful execution of this strategy will also enable us to better serve our customers, particularly in the off-trade, strengthening Diageo’s ability to become a category champion across categories and ultimately growing revenue for both our customers and our business. The category strategy work will take longer in North America, where a significant turnaround is required and where the three-tier system adds complexity. However, early success in Latin America and Caribbean already demonstrates the potential of this approach to drive outperformance. 3. Operating framework creating a more agile, more competitive Diageo We have made significant progress redesigning our operating framework to become more competitive. We are investing $1.2 billion in a 2-year restructuring plan, $1.1 billion in the new operating framework and $100 million in the supply chain. $752 million of this has been charged in fiscal 26, but the cash will flow out in fiscal 27 (the balance will be committed and spent in fiscal 27). By 1 September 2026, we will have implemented 90% of planned restructuring changes. More consistent organisational structures across five regions and 23 markets, a significant reduction in duplication at the centre, and implementation of end-to-end supply chain management will create a more focused business. This will enable us to be more agile as the market evolves and more focused on drivers of value creation and returns; with clear accountability across the business on each division's contribution to this. This plan will save c.$1 billion, with $850 million coming from the operating framework and c.$150 million from the supply chain. We will invest these savings back to advance innovation, selectively improve competitiveness and to protect underlying profitability. 4. Turnaround plan for North America, while growth continues in the rest of the world We have shared clear financial plans for the next 3 years, as the turnaround progresses and with detail on planned assumptions for the North America business, our largest market, where the need for a turnaround is pronounced. Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth. Excluding North America, the rest of our business is expected to deliver net sales growth of 3-5%. Eps is expected to grow ahead of operating profit growth over this period. Our North America assumptions are clear with improved share trends across the period with share stabilisation from the second year and a return to share growth in fiscal 29. 5. Clear capital allocation priorities and significantly increased financial flexibility from fiscal 28 Cash remains a critical focus and our commitment to deliver remains key and well on track. We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take. This assumes completion of the EABL and RCB disposals as expected as well as the higher capex spend as we invest in Guinness. Delivery on our financial guidance will result in significantly increased financial flexibility from fiscal 28. Our capital allocation priorities are clear and unchanged, with the priority for the coming years an organic turnaround. (1) Leverage ratio is calculated using adjusted net debt which is the equivalent to adjusted net borrowings (net borrowings plus post- employment benefit liabilities before tax). Strategic report Governance report Financial statements Additional information 14 Diageo Annual Report 2026 Investment case",
+          "verdict": "rejete",
+          "raison": "pas_un_objectif",
+          "erreur": null,
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 196456
+    },
+    {
+      "id": "d101-c10",
+      "rang": 22,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "levier",
+      "extrait": "We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take.",
+      "contexte_regles": "We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take.",
+      "score": 8,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "An attractive investment case Spirits including RTDs and premium beer are resilient categories with significant growth potential. Diageo will win share by using our full portfolio of brands in competitive category strategies, with a strong focus on customer partnerships. Combined with a much more competitive and efficient operating framework, a clear financial plan to improve growth, cash generation and shareholder value creation, we believe Diageo represents an attractive investment case. 1. Spirits including RTDs and premium beer are resilient categories with significant growth potential We are positive on the outlook for spirits including RTDs, and we see long term growth potential. We firmly believe that we can grow both volume and value share. This will be supported by leveraging the strength of our brands and recruiting LPA+ consumers through a more focused RTD strategy. Our global footprint will ensure that we benefit from both developed and emerging market growth; with growth in the earlier years expected to offset performance in North America. In premium beer, we continue to see significant growth potential for Guinness. We are investing in Guinness to help sustain its double-digit growth. We have clear plans to both add capacity over the coming years and extend brand reach through a combination of business models; to support and capture Guinness and Guinness 0.0 growth potential. 2. Category strategy to serve more consumers across more occasions While the business will continue to focus on premiumisation, a key growth driver over the last decade, we are being more active across our broader portfolio. Implementation of a category strategy across the business will allow us to serve more consumers across more occasions. While some of this will involve price repositioning across the portfolio, it will also include additional formats such as smaller packs and RTD expressions. Results to date have demonstrated that this can increase both gross profit dollars and market share. Successful execution of this strategy will also enable us to better serve our customers, particularly in the off-trade, strengthening Diageo’s ability to become a category champion across categories and ultimately growing revenue for both our customers and our business. The category strategy work will take longer in North America, where a significant turnaround is required and where the three-tier system adds complexity. However, early success in Latin America and Caribbean already demonstrates the potential of this approach to drive outperformance. 3. Operating framework creating a more agile, more competitive Diageo We have made significant progress redesigning our operating framework to become more competitive. We are investing $1.2 billion in a 2-year restructuring plan, $1.1 billion in the new operating framework and $100 million in the supply chain. $752 million of this has been charged in fiscal 26, but the cash will flow out in fiscal 27 (the balance will be committed and spent in fiscal 27). By 1 September 2026, we will have implemented 90% of planned restructuring changes. More consistent organisational structures across five regions and 23 markets, a significant reduction in duplication at the centre, and implementation of end-to-end supply chain management will create a more focused business. This will enable us to be more agile as the market evolves and more focused on drivers of value creation and returns; with clear accountability across the business on each division's contribution to this. This plan will save c.$1 billion, with $850 million coming from the operating framework and c.$150 million from the supply chain. We will invest these savings back to advance innovation, selectively improve competitiveness and to protect underlying profitability. 4. Turnaround plan for North America, while growth continues in the rest of the world We have shared clear financial plans for the next 3 years, as the turnaround progresses and with detail on planned assumptions for the North America business, our largest market, where the need for a turnaround is pronounced. Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal 29 is expected to be accompanied by a CAGR of mid-single-digit organic operating profit growth. Excluding North America, the rest of our business is expected to deliver net sales growth of 3-5%. Eps is expected to grow ahead of operating profit growth over this period. Our North America assumptions are clear with improved share trends across the period with share stabilisation from the second year and a return to share growth in fiscal 29. 5. Clear capital allocation priorities and significantly increased financial flexibility from fiscal 28 Cash remains a critical focus and our commitment to deliver remains key and well on track. We now expect to be at the mid-point of our target leverage range (2.5-3x net debt(1)/ EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal 29 absent any actions that the Board may decide to take. This assumes completion of the EABL and RCB disposals as expected as well as the higher capex spend as we invest in Guinness. Delivery on our financial guidance will result in significantly increased financial flexibility from fiscal 28. Our capital allocation priorities are clear and unchanged, with the priority for the coming years an organic turnaround. (1) Leverage ratio is calculated using adjusted net debt which is the equivalent to adjusted net borrowings (net borrowings plus post- employment benefit liabilities before tax). Strategic report Governance report Financial statements Additional information 14 Diageo Annual Report 2026 Investment case",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 57079
+    },
+    {
+      "id": "d101-c3",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "croissance",
+      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "contexte_regles": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 1,
+        "valeur_max": 3,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Chief Financial Officer's introduction Reported net sales growth (3.0)% Reported operating profit growth (27.2)% Reported operating profit margin 16.1% Net cash from operating activities $4,392m Return on closing net assets 15.1% Basic earnings per share 78.1c Total shareholder return (14)% Organic net sales growth(1) (2.0)% Organic operating profit growth(1) 2.0% Organic operating profit margin(1) 29.4% Free cash flow(1) $3,211m Return on average invested capital(1) 13.4% Earnings per share before exceptional items(1) 165.3c Fiscal 26 was a mixed year, with good momentum in Europe, Latin America and Caribbean, and Africa, but challenges in North America and Asia Pacific, particularly in US Spirits and Chinese white spirits. Organic net sales declined 2.0%, while organic operating profit increased 2.0% with organic operating margin up 116bps, mainly due to cost savings, partly offset by adverse mix and tariffs. EPS before exceptional items increased 0.7% to 165.3 cents. Reported operating profit declined 27.2%, with organic operating profit growth offset by exceptional impairment and restructuring charges as we took action to reshape the business and implement our new operating framework. Our strong focus on cash resulted in free cash flow of $3.2 billion, $463 million higher than fiscal 25, driven by more disciplined investment in capex and maturing stock and lower tax payments. We closed the year with lower net debt of $20.5 billion and our leverage ratio at 3.1x, down from 3.4x at the end of fiscal 25. We have recommended a full-year dividend of 50 cents per share, equating to a 30% dividend payout ratio, in line with our 30–50% dividend payout policy. I am pleased that we delivered $540 million, or c.85% of the Accelerate programme, in fiscal 26. The savings came from a focus on driving efficiency and effectiveness from A&P investment, supply and overheads. Separately, since year end, we have also successfully completed our migration to SAP S/4HANA, providing a stronger foundation for our data and processes. The implementation of the new operating framework is already well progressed and includes bringing together our Digital & Technology and Global Business Operations functions to drive simpler, more efficient end-to- end processes. In total, we expect c.$1 billion of savings from the new operating framework and supply chain changes over the next three years. These savings will allow us to invest without reducing operating profit. For fiscal 27, we are guiding for broadly flat organic net sales growth with low to mid-single-digit organic operating profit growth and free cash flow of c.$2 billion after exceptionals. We expect leverage to end fiscal 27 around the mid-point of our 2.5–3.0x target range, assuming successful completion of the EABL and Royal Challengers Bengaluru transactions. Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs. Growth is critically important, and we are focused on sustainable and profitable growth. This is an organic turnaround, supported by a clear and disciplined capital allocation policy. I am confident that disciplined execution will strengthen Diageo's competitiveness, improve cash generation and create sustainable value for shareholders. Strategic report Governance report Financial statements Additional information 20 Diageo Annual Report 2026 Summary financial review (1) Organic net sales growth, organic operating profit growth, organic operating profit margin, earnings per share before exceptional items, free cash flow and return on average invested capital are non-GAAP measures. See definitions and reconciliation on non-GAAP measures to GAAP measures on pages 206-212.",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : croissance doit être en % (unité reçue : M)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 34237
+    },
+    {
+      "id": "d101-c4",
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "fcf",
+      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "contexte_regles": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 8,
+        "valeur_max": 8,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "pas_un_objectif",
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Chief Financial Officer's introduction Reported net sales growth (3.0)% Reported operating profit growth (27.2)% Reported operating profit margin 16.1% Net cash from operating activities $4,392m Return on closing net assets 15.1% Basic earnings per share 78.1c Total shareholder return (14)% Organic net sales growth(1) (2.0)% Organic operating profit growth(1) 2.0% Organic operating profit margin(1) 29.4% Free cash flow(1) $3,211m Return on average invested capital(1) 13.4% Earnings per share before exceptional items(1) 165.3c Fiscal 26 was a mixed year, with good momentum in Europe, Latin America and Caribbean, and Africa, but challenges in North America and Asia Pacific, particularly in US Spirits and Chinese white spirits. Organic net sales declined 2.0%, while organic operating profit increased 2.0% with organic operating margin up 116bps, mainly due to cost savings, partly offset by adverse mix and tariffs. EPS before exceptional items increased 0.7% to 165.3 cents. Reported operating profit declined 27.2%, with organic operating profit growth offset by exceptional impairment and restructuring charges as we took action to reshape the business and implement our new operating framework. Our strong focus on cash resulted in free cash flow of $3.2 billion, $463 million higher than fiscal 25, driven by more disciplined investment in capex and maturing stock and lower tax payments. We closed the year with lower net debt of $20.5 billion and our leverage ratio at 3.1x, down from 3.4x at the end of fiscal 25. We have recommended a full-year dividend of 50 cents per share, equating to a 30% dividend payout ratio, in line with our 30–50% dividend payout policy. I am pleased that we delivered $540 million, or c.85% of the Accelerate programme, in fiscal 26. The savings came from a focus on driving efficiency and effectiveness from A&P investment, supply and overheads. Separately, since year end, we have also successfully completed our migration to SAP S/4HANA, providing a stronger foundation for our data and processes. The implementation of the new operating framework is already well progressed and includes bringing together our Digital & Technology and Global Business Operations functions to drive simpler, more efficient end-to- end processes. In total, we expect c.$1 billion of savings from the new operating framework and supply chain changes over the next three years. These savings will allow us to invest without reducing operating profit. For fiscal 27, we are guiding for broadly flat organic net sales growth with low to mid-single-digit organic operating profit growth and free cash flow of c.$2 billion after exceptionals. We expect leverage to end fiscal 27 around the mid-point of our 2.5–3.0x target range, assuming successful completion of the EABL and Royal Challengers Bengaluru transactions. Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs. Growth is critically important, and we are focused on sustainable and profitable growth. This is an organic turnaround, supported by a clear and disciplined capital allocation policy. I am confident that disciplined execution will strengthen Diageo's competitiveness, improve cash generation and create sustainable value for shareholders. Strategic report Governance report Financial statements Additional information 20 Diageo Annual Report 2026 Summary financial review (1) Organic net sales growth, organic operating profit growth, organic operating profit margin, earnings per share before exceptional items, free cash flow and return on average invested capital are non-GAAP measures. See definitions and reconciliation on non-GAAP measures to GAAP measures on pages 206-212.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "année du juge 2029 ignorée : candidat validé tel quel",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "Non-financial performance Water efficiency(1) Change vs baseline year (14.9)% (14.9)% (17.0)% (13.4)% (10.3)% (11.0)% 2026 2025 2024 2023 2022 Target 30% reduction versus 2020 baseline year by 2030. Definition Percentage change in the water efficiency index across the company compared to fiscal 20 baseline. Why we measure Our water efficiency programme is critical to addressing water security, particularly in water- stressed areas. In addition to preserving our licence to operate, minimising water use within our own operations underpins our commitment to delivering long-term value by future-proofing our business against the impacts of a changing climate. It also helps to ensure this precious resource can continue to be shared with the communities we live and work amongst. Performance By the end of fiscal 26, our water efficiency across the company improved by 14.9% compared to our fiscal 20 baseline, although this year there was a reduction in efficiency compared to the previous year due to changes in our production profile. We implemented various water efficiency and recovery initiatives, including a new water recovery plant in Mexico and efficiency improvements at our distilleries in Scotland and North America. Read more on pages 52-53. Water replenishment Percentage of sites in water-stressed areas where we replenish more water than we use 100% (2025:84%) Replenish more water than we use for operations in water-stressed areas by 2026. Percentage of sites in water-stressed areas where we replenish more water than we use. Our business will always require water use, so in water-stressed areas we are aiming to replenish more water than we use in our own sites by 2026. We do this mostly through nature based solutions, that restore and regenerate freshwater ecosystems, and investing to empower communities through the provision of clean drinking water, sanitation, and hygiene. We integrate these efforts with our regenerative agriculture, smallholder farmer and other programmes with the aim to contribute to a positive impact for climate, nature, and people. In fiscal 26 we are delighted that we have achieved our target, and we are now replenishing more water than we use at all our sites located in water-stressed areas. Read more on pages 52-53 Scope 1 and 2 greenhouse gas emissions(1) Change vs baseline year (25.7)% (25.7)% (20.9)% (15.7)% (4.9)% 0% 2026 2025 2024 2023 2022 50% reduction versus 2022 baseline year by 2030. Percentage change in absolute direct and indirect greenhouse gas emissions (market/net based) compared to fiscal 22 baseline. Mitigating our impact on climate change is a business imperative. Reporting on our efforts to reduce Scope 1 and 2 greenhouse gas emissions demonstrates our commitment to reducing our contribution to global warming and helps build credibility and trust. This is an important area for our business and external stakeholders, supporting our commitment to consistent value creation by future-proofing our business. Our Scope 1 and 2 greenhouse gas emissions reduced in total by 25.7% from our fiscal 22 baseline. The main drivers contributing to the lower emissions this year are the changes to production, energy efficiency improvements at our breweries and packaging sites in our biggest energy consuming markets and the fact that we have continued to optimise our bioenergy usage at key sites. Read more on pages 53-55. (1) In accordance with Diageo’s environmental reporting methodologies and, where relevant, WRI/WBCSD GHG Protocol; data for the baseline year and for the intervening period up to the end of last financial year has been recalculated where relevant. Strategic report Governance report Financial statements Additional information 19 Diageo Annual Report 2026\n\nChief Financial Officer's introduction Reported net sales growth (3.0)% Reported operating profit growth (27.2)% Reported operating profit margin 16.1% Net cash from operating activities $4,392m Return on closing net assets 15.1% Basic earnings per share 78.1c Total shareholder return (14)% Organic net sales growth(1) (2.0)% Organic operating profit growth(1) 2.0% Organic operating profit margin(1) 29.4% Free cash flow(1) $3,211m Return on average invested capital(1) 13.4% Earnings per share before exceptional items(1) 165.3c Fiscal 26 was a mixed year, with good momentum in Europe, Latin America and Caribbean, and Africa, but challenges in North America and Asia Pacific, particularly in US Spirits and Chinese white spirits. Organic net sales declined 2.0%, while organic operating profit increased 2.0% with organic operating margin up 116bps, mainly due to cost savings, partly offset by adverse mix and tariffs. EPS before exceptional items increased 0.7% to 165.3 cents. Reported operating profit declined 27.2%, with organic operating profit growth offset by exceptional impairment and restructuring charges as we took action to reshape the business and implement our new operating framework. Our strong focus on cash resulted in free cash flow of $3.2 billion, $463 million higher than fiscal 25, driven by more disciplined investment in capex and maturing stock and lower tax payments. We closed the year with lower net debt of $20.5 billion and our leverage ratio at 3.1x, down from 3.4x at the end of fiscal 25. We have recommended a full-year dividend of 50 cents per share, equating to a 30% dividend payout ratio, in line with our 30–50% dividend payout policy. I am pleased that we delivered $540 million, or c.85% of the Accelerate programme, in fiscal 26. The savings came from a focus on driving efficiency and effectiveness from A&P investment, supply and overheads. Separately, since year end, we have also successfully completed our migration to SAP S/4HANA, providing a stronger foundation for our data and processes. The implementation of the new operating framework is already well progressed and includes bringing together our Digital & Technology and Global Business Operations functions to drive simpler, more efficient end-to- end processes. In total, we expect c.$1 billion of savings from the new operating framework and supply chain changes over the next three years. These savings will allow us to invest without reducing operating profit. For fiscal 27, we are guiding for broadly flat organic net sales growth with low to mid-single-digit organic operating profit growth and free cash flow of c.$2 billion after exceptionals. We expect leverage to end fiscal 27 around the mid-point of our 2.5–3.0x target range, assuming successful completion of the EABL and Royal Challengers Bengaluru transactions. Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs. Growth is critically important, and we are focused on sustainable and profitable growth. This is an organic turnaround, supported by a clear and disciplined capital allocation policy. I am confident that disciplined execution will strengthen Diageo's competitiveness, improve cash generation and create sustainable value for shareholders. Strategic report Governance report Financial statements Additional information 20 Diageo Annual Report 2026 Summary financial review (1) Organic net sales growth, organic operating profit growth, organic operating profit margin, earnings per share before exceptional items, free cash flow and return on average invested capital are non-GAAP measures. See definitions and reconciliation on non-GAAP measures to GAAP measures on pages 206-212.",
+          "verdict": "rejete",
+          "raison": "pas_un_objectif",
+          "erreur": null,
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 177427
+    },
+    {
+      "id": "d101-c5",
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "fcf",
+      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "contexte_regles": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 850,
+        "valeur_max": 850,
+        "unite": "M",
+        "devise": "USD",
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "carnet",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Chief Financial Officer's introduction Reported net sales growth (3.0)% Reported operating profit growth (27.2)% Reported operating profit margin 16.1% Net cash from operating activities $4,392m Return on closing net assets 15.1% Basic earnings per share 78.1c Total shareholder return (14)% Organic net sales growth(1) (2.0)% Organic operating profit growth(1) 2.0% Organic operating profit margin(1) 29.4% Free cash flow(1) $3,211m Return on average invested capital(1) 13.4% Earnings per share before exceptional items(1) 165.3c Fiscal 26 was a mixed year, with good momentum in Europe, Latin America and Caribbean, and Africa, but challenges in North America and Asia Pacific, particularly in US Spirits and Chinese white spirits. Organic net sales declined 2.0%, while organic operating profit increased 2.0% with organic operating margin up 116bps, mainly due to cost savings, partly offset by adverse mix and tariffs. EPS before exceptional items increased 0.7% to 165.3 cents. Reported operating profit declined 27.2%, with organic operating profit growth offset by exceptional impairment and restructuring charges as we took action to reshape the business and implement our new operating framework. Our strong focus on cash resulted in free cash flow of $3.2 billion, $463 million higher than fiscal 25, driven by more disciplined investment in capex and maturing stock and lower tax payments. We closed the year with lower net debt of $20.5 billion and our leverage ratio at 3.1x, down from 3.4x at the end of fiscal 25. We have recommended a full-year dividend of 50 cents per share, equating to a 30% dividend payout ratio, in line with our 30–50% dividend payout policy. I am pleased that we delivered $540 million, or c.85% of the Accelerate programme, in fiscal 26. The savings came from a focus on driving efficiency and effectiveness from A&P investment, supply and overheads. Separately, since year end, we have also successfully completed our migration to SAP S/4HANA, providing a stronger foundation for our data and processes. The implementation of the new operating framework is already well progressed and includes bringing together our Digital & Technology and Global Business Operations functions to drive simpler, more efficient end-to- end processes. In total, we expect c.$1 billion of savings from the new operating framework and supply chain changes over the next three years. These savings will allow us to invest without reducing operating profit. For fiscal 27, we are guiding for broadly flat organic net sales growth with low to mid-single-digit organic operating profit growth and free cash flow of c.$2 billion after exceptionals. We expect leverage to end fiscal 27 around the mid-point of our 2.5–3.0x target range, assuming successful completion of the EABL and Royal Challengers Bengaluru transactions. Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs. Growth is critically important, and we are focused on sustainable and profitable growth. This is an organic turnaround, supported by a clear and disciplined capital allocation policy. I am confident that disciplined execution will strengthen Diageo's competitiveness, improve cash generation and create sustainable value for shareholders. Strategic report Governance report Financial statements Additional information 20 Diageo Annual Report 2026 Summary financial review (1) Organic net sales growth, organic operating profit growth, organic operating profit margin, earnings per share before exceptional items, free cash flow and return on average invested capital are non-GAAP measures. See definitions and reconciliation on non-GAAP measures to GAAP measures on pages 206-212.",
+          "verdict": "rejete",
+          "raison": "carnet",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 3,
+      "duree_ms": 34236
+    },
+    {
+      "id": "d36-c1",
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "metrique": "levier",
+      "extrait": "We remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28.",
+      "contexte_regles": "We remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "autre_metrique",
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "We remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28. This will be supported by appropriate and selective disposals over the coming years, with plans progressing well.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "année du juge 2028 ignorée : candidat validé tel quel",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "●\n\nWe remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28. This will be supported by appropriate and selective disposals over the coming years, with plans progressing well.",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "incohérence métrique/unité : levier doit être un multiple (x) ou un % (unité reçue : M)",
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 35067
+    },
+    {
+      "id": "d101-c15",
+      "rang": 8,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "metrique": "fcf",
       "extrait": "After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years.",
       "contexte_regles": "After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years.",
       "score": 7,
@@ -2094,21 +2477,21 @@
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 3.75,
-        "valeur_max": 3.75,
+        "valeur_min": 8,
+        "valeur_max": 8,
         "unite": "Md",
         "devise": "USD",
         "annee_cible": null,
         "horizon": "over 3 years"
       },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 1,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "Strategic choices: people, purpose, performance Since January, we have undertaken a thorough listening programme with thousands of our employees, including leadership conversations, colleague feedback, focus groups and open-ended input from across the organisation. That work helped us define not just what needed to change but also created a new purpose for the company. This was built around a simple idea: crafting iconic drinks chosen for life’s moments. This reflects what makes Diageo special. We craft drinks, not just liquids. We build brands that are chosen by name. And we play a role in moments that matter to people. Alongside this purpose, we have begun to reset the behaviours we need to deliver the strategy. Culture is not separate from strategy. It is shaped by the purpose we pursue, the behaviours we reward, and the way we organise ourselves. The new Diageo behaviours are: One Team, Competitiveness, and Decisiveness. Our strategic focus is clear. Diageo will compete across a full price and format ladder in spirits, including RTDs, in premium beer through Guinness, and across the on-trade to ensure consistent global visibility. For Diageo to win, we have deliberately designed the business to build and extract the benefits of Diageo’s scale, capability and portfolio. We have also done significant work on the operating model. We have created five regions and 23 country or cluster organisation, to produce clearer accountabilities between global, regional and market teams. This will allow us to gain advantage from our scale, while preserving the local insight and execution that matter most to consumers and customers. During the year, the Board took action to create the financial flexibility needed to support the turnaround. We have to strengthen the balance sheet and reduce leverage, while continuing to invest in the areas that will make Diageo more competitive. These are not separate choices. A stronger balance sheet gives us greater flexibility and optionality; targeted investment in the right areas is what will rebuild growth, cash generation and long-term shareholder value. After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years. In 2026 we have reduced leverage to 3.1x, with the expected sale of EABL and the completion of the Royal Challenges Bengaluru cricket team (both expected to close in H2 calendar 2026) we expect to see leverage be around 2.75x in fiscal 27. We will prioritise investment where it improves competitiveness, strengthens our brands, builds the capabilities we need, and has a clear path to value creation. Leadership changes Within the Executive Committee, John O’Keeffe moved to become CEO & President of Diageo North America, Dayalan Nayager became President of a newly combined EMEA region, Sujay Wasan was appointed as President, APAC, and Natalie Bickford as Chief People Officer. I would also like to thank Louise Prashad, Hina Nagarajan and Sally Grimes for their service to Diageo and for the important contributions they made to the business. Looking to the future I am encouraged by the strength of our brands, the passion of our people, and the quality of our craft, but there is hard work ahead. I want to thank our colleagues around the world for their commitment through a year of change. I also want to thank the Executive Committee, the Board and our Chair for their support and challenge as we shape the next phase of Diageo. Sir Dave Lewis Chief Executive Strategic report Governance report Financial statements Additional information 7 Diageo Annual Report 2026",
-          "verdict": "valide",
+          "verdict": "contexte_insuffisant",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -2116,29 +2499,40 @@
             "raison": null,
             "manquants": []
           },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2029"
+            ]
+          },
           "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "Between January and April, the Executive team and I looked back to objectively analyse how we were performing. We did this through the lens of four key stakeholders (shareholders, customers, colleagues and our supply partners). This resulted in the revised strategy we recommended to the Board in April. When we look at the evolutions of our markets, three factors are really important. Demographics and the size of the Legal Drinking Age population, consumer economics and specifically disposable income and consumer attitudes and behaviours. The biggest pressure we see today is economic, with consumers being more selective about their discretionary spending. Moderation and low and no alcohol remain important trends that we stay close to and we continue to watch GLP-1s carefully. Yet, early data indicates that the impact is lower on spirits when compared to beer and wine. The shape of the spirits sector is also evolving. Premiumisation remains integral to our strategy but this is now more nuanced. We need to keep growing premium and luxury where the opportunity exists, whilst also utilising the full price and format ladder of our brand portfolio. That means better price-pack architecture, more relevant propositions, and formats that meet consumers where they are. The growth in ready-to-drink (RTD) cocktails is also interesting in this regard. We should not treat RTDs as separate from spirits. Consumers come to many RTD occasions with similar motivations to spirits occasions, and RTDs are increasingly important to how consumers engage with our brands, they are portable, consistent and represent good value for money vs an on- premise purchase. We created this space with Smirnoff Ice 25 years ago, but we lost focus. We are now aligning RTDs with our spirits brands and reassessing the opportunity. This is why we are changing the way we define the market we compete in. Going forward, our focus is on winning in total spirits, including RTDs, and on Guinness in premium beer. At our interim results in February, I outlined that customers are a critical part of the case for change. Diageo has too often relied on the strength of its brands without prioritising its customer partnership, category management, service and execution. That has to change. Our ambition is to help grow our customers’ categories and to gain from that growth – winning together. We also need to think differently about suppliers. We will have clearer expectations, stronger partnerships, more collaborative innovation and better end-to-end processes so that our suppliers can help us build a more resilient, more agile and more competitive Diageo. We have also listened very closely to our colleagues. They want a clearer, simpler, and more efficient Diageo. This has informed the new operating framework, the rewiring of the business, and the work we are doing on purpose and behaviours. As an Executive team we are confident that these changes will create stronger total shareholder returns and will allow us to look at the choices we make, the capital we deploy, and the returns these generate. Over the next two years, we will invest $1.2 billion in restructuring to generate $1 billion in annual savings. We will invest this back to advance innovation, our overall competitiveness and to protect underlying profitability.\n\nStrategic choices: people, purpose, performance Since January, we have undertaken a thorough listening programme with thousands of our employees, including leadership conversations, colleague feedback, focus groups and open-ended input from across the organisation. That work helped us define not just what needed to change but also created a new purpose for the company. This was built around a simple idea: crafting iconic drinks chosen for life’s moments. This reflects what makes Diageo special. We craft drinks, not just liquids. We build brands that are chosen by name. And we play a role in moments that matter to people. Alongside this purpose, we have begun to reset the behaviours we need to deliver the strategy. Culture is not separate from strategy. It is shaped by the purpose we pursue, the behaviours we reward, and the way we organise ourselves. The new Diageo behaviours are: One Team, Competitiveness, and Decisiveness. Our strategic focus is clear. Diageo will compete across a full price and format ladder in spirits, including RTDs, in premium beer through Guinness, and across the on-trade to ensure consistent global visibility. For Diageo to win, we have deliberately designed the business to build and extract the benefits of Diageo’s scale, capability and portfolio. We have also done significant work on the operating model. We have created five regions and 23 country or cluster organisation, to produce clearer accountabilities between global, regional and market teams. This will allow us to gain advantage from our scale, while preserving the local insight and execution that matter most to consumers and customers. During the year, the Board took action to create the financial flexibility needed to support the turnaround. We have to strengthen the balance sheet and reduce leverage, while continuing to invest in the areas that will make Diageo more competitive. These are not separate choices. A stronger balance sheet gives us greater flexibility and optionality; targeted investment in the right areas is what will rebuild growth, cash generation and long-term shareholder value. After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years. In 2026 we have reduced leverage to 3.1x, with the expected sale of EABL and the completion of the Royal Challenges Bengaluru cricket team (both expected to close in H2 calendar 2026) we expect to see leverage be around 2.75x in fiscal 27. We will prioritise investment where it improves competitiveness, strengthens our brands, builds the capabilities we need, and has a clear path to value creation. Leadership changes Within the Executive Committee, John O’Keeffe moved to become CEO & President of Diageo North America, Dayalan Nayager became President of a newly combined EMEA region, Sujay Wasan was appointed as President, APAC, and Natalie Bickford as Chief People Officer. I would also like to thank Louise Prashad, Hina Nagarajan and Sally Grimes for their service to Diageo and for the important contributions they made to the business. Looking to the future I am encouraged by the strength of our brands, the passion of our people, and the quality of our craft, but there is hard work ahead. I want to thank our colleagues around the world for their commitment through a year of change. I also want to thank the Executive Committee, the Board and our Chair for their support and challenge as we shape the next phase of Diageo. Sir Dave Lewis Chief Executive Strategic report Governance report Financial statements Additional information 7 Diageo Annual Report 2026",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 1,
           "nb_apres": 0,
           "titres": false,
           "notes": false
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "capex",
-        "valeur_min": 3.75,
-        "valeur_max": 3.75,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "over 3 years"
-      },
+      "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 91020
+      "duree_ms": 182525
     },
     {
-      "id": "d36-c1",
-      "rang": 2,
+      "id": "d36-c3",
+      "rang": 9,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
       "metrique": "reduction_couts",
       "extrait": "Our Accelerate programme to create a more agile operating model is progressing well, cost savings guidance of c.$625m over the next 3 years fully on track.",
@@ -2190,11 +2584,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 20003
+      "duree_ms": 17604
     },
     {
-      "id": "d17-c1",
-      "rang": 4,
+      "id": "d17-c3",
+      "rang": 11,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/a6093p.htm",
       "metrique": "fcf",
       "extrait": "Cumulative free cash flow of c.$8 billion over the 3 years after c.$850 million exceptional cash costs, mainly relating to the operating framework changes.",
@@ -2212,7 +2606,7 @@
         "annee_cible": null,
         "horizon": "over the 3 years"
       },
-      "decision": "incertain",
+      "decision": "corrige",
       "raison": null,
       "etape_max": 3,
       "etapes": [
@@ -2227,6 +2621,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "verification_annee": {
             "ok": false,
             "raison": "non_verifie",
@@ -2234,7 +2629,6 @@
               "annee=2029"
             ]
           },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -2251,6 +2645,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "verification_annee": {
             "ok": false,
             "raison": "non_verifie",
@@ -2258,7 +2653,6 @@
               "annee=2029"
             ]
           },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "nb_avant": 1,
           "nb_apres": 0,
           "titres": false,
@@ -2275,6 +2669,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "verification_annee": {
             "ok": false,
             "raison": "non_verifie",
@@ -2282,7 +2677,6 @@
               "annee=2029"
             ]
           },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "nb_avant": 1,
           "nb_apres": 1,
           "titres": false,
@@ -2299,6 +2693,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "verification_annee": {
             "ok": false,
             "raison": "non_verifie",
@@ -2306,7 +2701,6 @@
               "annee=2029"
             ]
           },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
           "nb_avant": 3,
           "nb_apres": 1,
           "titres": true,
@@ -2319,16 +2713,162 @@
           "verdict": null
         }
       ],
+      "ailleurs": [
+        {
+          "zone": "c1",
+          "bloc": 32,
+          "score": 8,
+          "etape": 3,
+          "contexte_envoye": "SECURITIES EXCHANGE ACT OF 1934\n\n●\n\nAttractive EPS growth ahead of organic operating profit growth, on a currency neutral basis.\n\n●\n\nCumulative free cash flow of c.$8 billion over the 3 years after c.$850 million exceptional cash costs, mainly relating to the operating framework changes.\n\nSir Dave Lewis, Chief Executive Officer, said:\n\n●\n\nWe expect to end fiscal 27 around the mid-point of our target leverage range (2.5 - 3.0x net debt/EBITDA), assuming successful completion of the EABL and Royal Challengers Bengaluru transactions.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "cohérence valeur / écriture : écriture du texte « 8 Md USD » : unité M USD corrigée en Md USD ; année du juge 2027 ignorée : horizon pluriannuel « over the 3 years » conservé"
+        }
+      ],
+      "apres": {
+        "metrique": "fcf",
+        "valeur_min": 8,
+        "valeur_max": 8,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "over the 3 years"
+      },
+      "avant": {
+        "valeur_min": 8,
+        "valeur_max": 8,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "groupe": null,
+      "duree_ms": 76696
+    },
+    {
+      "id": "d82-c1",
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "metrique": "reduction_couts",
+      "extrait": "At our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27.",
+      "contexte_regles": "At our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 2,
+        "valeur_max": 2,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 3,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "At our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27. We plan to deliver this accelerated productivity commitment across cost of goods, marketing spend and overheads. This acceleration will be supported by investments, including our supply chain agility programme, which was announced in July 2022. We expect benefits from our supply chain agility programme to increase from fiscal 25 and accelerate in the following years.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2027"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "At the end of fiscal 24, we will complete a three-year period over which we committed to deliver $1.5 billion of productivity benefits and we expect to exceed this target.\n\nAt our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27. We plan to deliver this accelerated productivity commitment across cost of goods, marketing spend and overheads. This acceleration will be supported by investments, including our supply chain agility programme, which was announced in July 2022. We expect benefits from our supply chain agility programme to increase from fiscal 25 and accelerate in the following years.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2027"
+            ]
+          },
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 2,
+          "contexte_envoye": "At the end of fiscal 24, we will complete a three-year period over which we committed to deliver $1.5 billion of productivity benefits and we expect to exceed this target.\n\nAt our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27. We plan to deliver this accelerated productivity commitment across cost of goods, marketing spend and overheads. This acceleration will be supported by investments, including our supply chain agility programme, which was announced in July 2022. We expect benefits from our supply chain agility programme to increase from fiscal 25 and accelerate in the following years.\n\nCapital expenditure and free cash flow",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2027"
+            ]
+          },
+          "nb_avant": 1,
+          "nb_apres": 1,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 3,
+          "contexte_envoye": "SECURITIES EXCHANGE ACT OF 1934\n\nWe expect the effective interest rate to reduce slightly for the full year from the first half of fiscal 24 which was reported at 4.4%, given current market conditions.\n\nProductivity\n\nAt the end of fiscal 24, we will complete a three-year period over which we committed to deliver $1.5 billion of productivity benefits and we expect to exceed this target.\n\nAt our Capital Markets Event in November 2023, we announced a new productivity commitment to deliver $2.0 billion of productivity savings over the three years, from fiscal 25 to fiscal 27. We plan to deliver this accelerated productivity commitment across cost of goods, marketing spend and overheads. This acceleration will be supported by investments, including our supply chain agility programme, which was announced in July 2022. We expect benefits from our supply chain agility programme to increase from fiscal 25 and accelerate in the following years.\n\nCapital expenditure and free cash flow",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 3,
+          "nb_apres": 1,
+          "titres": true,
+          "notes": false
+        }
+      ],
       "ailleurs": [],
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 68294,
-      "statut_final": "incertain non publié : score 5 < 7 (journal seulement)"
+      "duree_ms": 80122
     },
     {
-      "id": "d82-c1",
-      "rang": 6,
+      "id": "d82-c2",
+      "rang": 19,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
       "metrique": "croissance",
       "extrait": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%.",
@@ -2349,35 +2889,11 @@
       },
       "decision": "valide",
       "raison": null,
-      "etape_max": 1,
+      "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%. We expect to deliver sustainable organic operating profit growth broadly in line with organic net sales growth as we increase marketing investment and navigate continued cost inflation in the near term. In the long term, we expect to deliver organic operating profit growth ahead of organic net sales growth.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2024"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "We believe in the fundamental strength of our business and expect our advantaged portfolio to benefit from international spirits continuing to gain share of Total Beverage Alcohol and premiumisation trends, combined with continued investment in marketing and innovation. Our portfolio is well-positioned across categories, price points and regions. We will use our deep understanding of consumers to quickly adapt to changes in trends and behaviours, while investing in marketing and innovation and leveraging our revenue growth management capabilities, including balancing strategic pricing actions with individual market share growth objectives.\n\nAs discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%. We expect to deliver sustainable organic operating profit growth broadly in line with organic net sales growth as we increase marketing investment and navigate continued cost inflation in the near term. In the long term, we expect to deliver organic operating profit growth ahead of organic net sales growth.",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -2386,7 +2902,7 @@
             "raison": null,
             "manquants": []
           },
-          "nb_avant": 1,
+          "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
           "notes": false
@@ -2404,115 +2920,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 45353
+      "duree_ms": 19490
     },
     {
-      "id": "d75-c1",
-      "rang": 8,
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/a0893n.htm",
-      "metrique": "reduction_couts",
-      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme.",
-      "contexte_regles": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme.",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "long term"
-      },
-      "decision": "rejete",
-      "raison": "non_verifie",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Lavanya Chandrashekar joined Diageo in 2018 as Chief Financial Officer North America and was appointed Chief Financial Officer of Diageo plc in July 2021. Lavanya has been key to the delivery of a 10.5% net sales value CAGR and has been instrumental in accelerating Diageo's productivity agenda. Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme. Lavanya has also put in place Diageo's £500 million supply agility programme which will help deliver the company's $2.0 billion productivity target from fiscal 25 to fiscal 27.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "valeur_min=1500",
-              "valeur_max=1500"
-            ]
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 25116
-    },
-    {
-      "id": "d75-c2",
-      "rang": 9,
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/a0893n.htm",
-      "metrique": "capex",
-      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme.",
-      "contexte_regles": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme.",
-      "score": 6.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": 40,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long term"
-      },
-      "decision": "rejete",
-      "raison": "non_verifie",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Lavanya Chandrashekar joined Diageo in 2018 as Chief Financial Officer North America and was appointed Chief Financial Officer of Diageo plc in July 2021. Lavanya has been key to the delivery of a 10.5% net sales value CAGR and has been instrumental in accelerating Diageo's productivity agenda. Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme. Lavanya has also put in place Diageo's £500 million supply agility programme which will help deliver the company's $2.0 billion productivity target from fiscal 25 to fiscal 27.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "valeur_min=2000",
-              "valeur_max=2000"
-            ]
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 25115
-    },
-    {
-      "id": "d70-c3",
-      "rang": 12,
+      "id": "d70-c4",
+      "rang": 21,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000029/deo-20240630.htm",
       "metrique": "cagr",
       "extrait": "TBA has grown at 4.4% CAGR in the 10 years through to 2023, and international",
@@ -2545,11 +2957,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2023 ignorée : horizon pluriannuel « in the 10 years » conservé",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -2563,8 +2971,8 @@
         "valeur_max": 4.4,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2023,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "in the 10 years"
       },
       "avant": {
         "valeur_min": 4.4,
@@ -2574,13 +2982,27 @@
         "annee_cible": null
       },
       "groupe": null,
-      "duree_ms": 20156,
-      "statut_final": "exclu : échu (année de fin 2023 <= année courante 2026)"
+      "duree_ms": 18245
     }
   ],
   "ecartes": [
     {
-      "rang": 3,
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "metrique": "levier",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 10,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
       "metrique": "reduction_couts",
       "valeurs": {
@@ -2595,7 +3017,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 5,
+      "rang": 12,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/0001654954-26-007324.txt",
       "metrique": "fcf",
       "valeurs": {
@@ -2610,7 +3032,82 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 7,
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
+      "metrique": "levier",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
+      "metrique": "levier",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
+      "metrique": "levier",
+      "valeurs": {
+        "valeur_min": 2.5,
+        "valeur_max": 3,
+        "unite": "x",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "metrique": "reduction_couts",
+      "valeurs": {
+        "valeur_min": 2,
+        "valeur_max": 2,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 18,
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "metrique": "fcf",
+      "valeurs": {
+        "valeur_min": 8,
+        "valeur_max": 8,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": "over 3 years"
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 20,
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -2623,41 +3120,53 @@
       },
       "score": 7,
       "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 10,
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/0001654954-24-005482.txt",
-      "metrique": "reduction_couts",
-      "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "long term"
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 11,
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/0001654954-24-005482.txt",
-      "metrique": "capex",
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": 40,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "long term"
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
     }
   ],
   "exclus": [
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "North America organic net sales expected to decline mid-single-digit assuming the market is down c.3% with improving share performance compared to fiscal 26."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "Leverage - expect to end fiscal 27 around the mid-point of target leverage range (2.5 - 3.0x net debt/adjusted EBITDA) assuming successful completion of the EABL and Royal Challengers Bengaluru transactions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/a8687b.htm",
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "EABL added 11.6% to Corporate organic growth and 0.8% to group organic net sales."
@@ -2667,36 +3176,60 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "EABL added 11.6% to Corporate organic growth and 0.8% to group organic net sales."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Does not include corporate net sales of $ 162 million (2025 – $ 135 million)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Does not include corporate net sales of $ 162 million (2025 – $ 135 million)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "$151 million ), operating profit of $nil (2025 – $45 million ;"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "$151 million ), operating profit of $nil (2025 – $45 million ;"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
       "raison": "horizon court",
       "metrique": "cagr",
       "extrait": "Our commitment to a low-single-digit CAGR in net sales from fiscal 27 to fiscal"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "close in H2 calendar 2026) we expect to see leverage be around 2.75x in fiscal"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "ebitda",
+      "extrait": "(2.5-3x net debt (1) /EBITDA) in fiscal 27, and to be at c.2x by the end of fiscal"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "H2 2026 and is expected to reduce net debt to adjusted EBITDA by 0.25x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Does not include corporate net sales of $ 162 million (2025 – $ 135 million)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Does not include corporate net sales of $ 162 million (2025 – $ 135 million)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "$151 million ), operating profit of $nil (2025 – $45 million ;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "$151 million ), operating profit of $nil (2025 – $45 million ;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "we have reduced leverage to 3.1x, with the expected sale of EABL and the"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
@@ -2730,7 +3263,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057529/deo-20260630.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "reduction_couts",
       "extrait": "Cost savings from the programme over-delivered on guidance with $540 million"
     },
@@ -2748,9 +3281,57 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/a6093p.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We expect to end fiscal 27 around the mid-point of our target leverage range (2.5 - 3.0x net debt/EBITDA), assuming successful completion of the EABL and Royal Challengers Bengaluru transactions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/a6093p.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Broadly flat organic net sales growth, with North America organic net sales down mid-single-digit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/a6093p.htm",
       "raison": "métrique non liée",
       "metrique": "fcf",
       "extrait": "Cumulative free cash flow of c.$8 billion over the 3 years after c.$850 million exceptional cash costs, mainly relating to the operating framework changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/a1300d.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/a1300d.htm",
+      "raison": "réalisé/passé",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/a1300d.htm",
+      "raison": "ajustement / composante",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/a1300d.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Strong growth in Europe, LAC and Africa, all up at least high-single-digit, offset by weakness in North America."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Organic net sales we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
+      "raison": "horizon court",
+      "metrique": "ebitda",
+      "extrait": "costs of $2.3 billion imply a 17x EBITDA multiple."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
@@ -2773,32 +3354,8 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Organic net sales we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
-      "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "Organic operating profit growth we now expect this to be flat to up low-single-digit."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/deo-20251231.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "Free cash flow - we continue to expect free cash flow of $3 billion (fiscal 25: $2.7 billion)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
@@ -2809,14 +3366,14 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
       "raison": "horizon court",
-      "metrique": "ebitda",
-      "extrait": "In December 2025, Diageo announced an agreement to sell its shareholding in East African Breweries plc and its shareholding in the Kenyan spirits business, to Asahi Group Holdings, Ltd. Estimated net proceeds after tax and transaction costs of $2.3 billion imply a 17x EBITDA multiple."
+      "metrique": "fcf",
+      "extrait": "We have reiterated free cash flow guidance of $3 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
-      "raison": "horizon court",
+      "raison": "réalisé/passé",
       "metrique": "fcf",
-      "extrait": "We have reiterated free cash flow guidance of $3 billion."
+      "extrait": "Free cash flow - we continue to expect free cash flow of $3 billion (fiscal 25: $2.7 billion)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
@@ -2827,38 +3384,68 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
       "raison": "horizon court",
+      "metrique": "ebitda",
+      "extrait": "In December 2025, Diageo announced an agreement to sell its shareholding in East African Breweries plc and its shareholding in the Kenyan spirits business, to Asahi Group Holdings, Ltd. Estimated net proceeds after tax and transaction costs of $2.3 billion imply a 17x EBITDA multiple."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
+      "raison": "horizon court",
+      "metrique": "ebitda",
+      "extrait": "In December 2025, Diageo announced an agreement to sell its shareholding in East African Breweries plc and its shareholding in the Kenyan spirits business, to Asahi Group Holdings, Ltd. Estimated net proceeds after tax and transaction costs of $2.3 billion imply a 17x EBITDA multiple."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
+      "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "Organic operating profit growth we now expect this to be flat to up low-single-digit."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425014035/a8411l.htm",
       "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426001518/a2530u.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "Free cash flow - we continue to expect free cash flow of $3 billion (fiscal 25: $2.7 billion)."
+      "metrique": "levier",
+      "extrait": "We remain committed to returning the Group to well within our target leverage ratio range of 2.5 - 3.0x through disposals of non-strategic, non-core assets, alongside delivering positive operating leverage, and tighter capital discipline."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
-      "raison": "horizon court",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "échu",
       "metrique": "fcf",
       "extrait": "We remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Organic operating profit growth is expected to be low to mid-single digit, including the impacts of Chinese white spirits and a weaker US consumer environment in the organic net sales guidance."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
@@ -2877,6 +3464,30 @@
       "raison": "horizon court",
       "metrique": "fcf",
       "extrait": "Free cash flow - we expect c.$3 billion (fiscal 25: $2.7 billion)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - we expect c.$3 billion (fiscal 25: $2.7 billion)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Organic operating profit growth is expected to be low to mid-single digit, including the impacts of Chinese white spirits and a weaker US consumer environment in the organic net sales guidance."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "From fiscal 26, we aim to sustainably deliver c.$3 billion in free cash flow per annum, with further increases expected as business performance"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "We expect this to be supported by positive operating leverage from fiscal 26, reduced capital expenditure (down from around 7.7% of net"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
@@ -2899,44 +3510,32 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
       "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "From fiscal 26, we aim to sustainably deliver c.$3 billion in free cash flow per annum, with further increases expected as business performance"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000021/deo-20250630.htm",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "We expect this to be supported by positive operating leverage from fiscal 26, reduced capital expenditure (down from around 7.7% of net"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
-      "raison": "horizon court",
-      "metrique": "ebitda",
-      "extrait": "● Net debt as at 30 June 2025 was $21.9 billion, with a leverage ratio of 3.4x net debt to adjusted EBITDA, (5) in line with the guidance range of 3.3-3.5x."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "● In fiscal 26, expect organic sales growth to be similar to fiscal 25 and organic operating profit growth to be mid-single-digit, including the impact of tariffs as at this time."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "As such, I am pleased to announce that we are increasing our cost savings target by c.$125 million, to c.$625 million over the next three years."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "As such, I am pleased to announce that we are increasing our cost savings target by c.$125 million, to c.$625 million over the next three years."
+      "metrique": "levier",
+      "extrait": "within the leverage target range of 2.5-3.0x net debt to adjusted"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
       "raison": "horizon court",
       "metrique": "fcf",
       "extrait": "We are also committed to strengthening our balance sheet and expect to deliver c.$3 billion free cash flow in fiscal 26, increasing financial flexibility whilst continuing to invest for longer term growth."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "variation de guidance",
+      "metrique": "reduction_couts",
+      "extrait": "As such, I am pleased to announce that we are increasing our cost savings target by c.$125 million, to c.$625 million over the next three years."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "As such, I am pleased to announce that we are increasing our cost savings target by c.$125 million, to c.$625 million over the next three years."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "● In fiscal 26, expect organic sales growth to be similar to fiscal 25 and organic operating profit growth to be mid-single-digit, including the impact of tariffs as at this time."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
@@ -2957,10 +3556,52 @@
       "extrait": "Free cash flow expected to be c.$3 billion (fiscal 25: $2.7 billion)."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Free cash flow expected to be c.$3 billion (fiscal 25: $2.7 billion)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "réalisé/passé",
+      "metrique": "levier",
+      "extrait": "● Net debt as at 30 June 2025 was $21.9 billion, with a leverage ratio of 3.4x net debt to adjusted EBITDA, (5) in line with the guidance range of 3.3-3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "● Net debt as at 30 June 2025 was $21.9 billion, with a leverage ratio of 3.4x net debt to adjusted EBITDA, (5) in line with the guidance range of 3.3-3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "● Net debt as at 30 June 2025 was $21.9 billion, with a leverage ratio of 3.4x net debt to adjusted EBITDA, (5) in line with the guidance range of 3.3-3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "We delivered 1.7% organic net sales growth reflecting the strength of our portfolio and our diversified footprint."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425008951/a9310t.htm",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Organic operating profit growth expected to be mid-single-digit, skewed to the second half, and will be supported by cost savings from the Accelerate programme."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
       "raison": "horizon court",
       "metrique": "fcf",
       "extrait": "We expect to sustainably deliver c. $3bn free cash flow per annum from fiscal 26, increasing as performance improves."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
+      "raison": "année absente du texte",
+      "metrique": "reduction_couts",
+      "extrait": "This is supported by a c.$500m cost savings programme, which will enable both reinvestment in future growth and improved operating leverage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
@@ -2969,6 +3610,30 @@
       "extrait": "In fiscal 25, as guided previously, we expect capital expenditure for the full year to be towards the upper end of the previously guided range of $1.3-1.5bn."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We continue to expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5 to 3.0x (net debt to EBITDA), and now expect this to be in the range of 3.3 to 3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We continue to expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5 to 3.0x (net debt to EBITDA), and now expect this to be in the range of 3.3 to 3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/a1316j.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "We also expect to deliver c.$3bn free cash flow from the Accelerate programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000007/deo-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5-3.0x (net debt to EBITDA), and"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000029/deo-20240630.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
@@ -2979,6 +3644,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Does not include corporate net sales of $ 123 million (2022– $ 104 million )."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000029/deo-20240630.htm",
+      "raison": "réalisé/passé",
+      "metrique": "levier",
+      "extrait": "Our leverage ratio was 3.0x as of 30 June 2024, and we remain committed to our leverage ratio and"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000029/deo-20240630.htm",
@@ -2987,10 +3658,94 @@
       "extrait": "• operating profit (% growth) (26.67% weighting): stretching profit targets drive operational efficiency and influence the level of"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424009609/a2929y.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "- Leverage ratio of 3.0x as at 30 June 2024, Diageo remains committed to its target leverage ratio of 2.5x - 3.0x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424009609/a2929y.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "- Leverage ratio of 3.0x as at 30 June 2024, Diageo remains committed to its target leverage ratio of 2.5x - 3.0x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424009609/a2929y.htm",
+      "raison": "réalisé/passé",
+      "metrique": "reduction_couts",
+      "extrait": "We have taken actions to manage the inventory issues in LAC; we have strengthened our consumer insights and redeployed resources towards the best growth opportunities; we have stepped up our route-to-market across several markets, including our most significant transformation in at least a decade in our US Spirits organisation; we have delivered record productivity savings of nearly $700 million;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424009609/a2929y.htm",
+      "raison": "réalisé/passé",
+      "metrique": "fcf",
+      "extrait": "We have taken actions to manage the inventory issues in LAC; we have strengthened our consumer insights and redeployed resources towards the best growth opportunities; we have stepped up our route-to-market across several markets, including our most significant transformation in at least a decade in our US Spirits organisation; we have delivered record productivity savings of nearly $700 million;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/a0893n.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Lavanya has been key to the delivery of a 10.5% net sales value CAGR and has been instrumental in accelerating Diageo's productivity agenda."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/a0893n.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/a0893n.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second half of fiscal 24, compared to the second half of fiscal 23."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second half of fiscal 24, compared to the second half of fiscal 23."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "réalisé/passé",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "In December 2021, the OECD released a framework for Pillar Two Model Rules which will introduce a global minimum corporate tax rate of 15% applicable to multinational enterprise groups with global revenue over €750 million."
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
@@ -3000,6 +3755,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In December 2021, the OECD released a framework for Pillar Two Model Rules which will introduce a global minimum corporate tax rate of 15% applicable to multinational enterprise groups with global revenue over €750 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000006/deo-20231231.htm",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
@@ -3017,10 +3778,46 @@
       "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000006/deo-20231231.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "marche",
+      "metrique": "chiffre_affaires",
+      "extrait": "North America organic net sales expected to decline mid-single-digit assuming the market is down c.3% with improving share performance compared to fiscal 26."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
       "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
+      "metrique": "levier",
+      "extrait": "Leverage - expect to end fiscal 27 around the mid-point of target leverage range (2.5 - 3.0x net debt/adjusted EBITDA) assuming successful completion of the EABL and Royal Challengers Bengaluru transactions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 31 October 2026, including $1=£0.74 and $1=€0.89, for fiscal 27, would result in c.$100m adverse impact on net sales and a c.$25 million adverse impact on operating profit."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426009530/0001654954-26-009530.txt",
@@ -3336,6 +4133,30 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "A decrease of 1.0x in the EBITDA multiple would result in an impairment charge of $312 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "A decrease of 1.0x in the EBITDA multiple would result in an impairment charge of $312 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "Similarly, a 10% decrease in EBITDA would also result in an impairment charge of $388 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "Similarly, a 10% decrease in EBITDA would also result in an impairment charge of $388 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
       "raison": "marche",
       "metrique": "croissance",
       "extrait": "As a result, the definition of 'Organic movements' includes price growth in markets deemed to be hyperinflationary economies, up to a maximum of 2% per month while also being on a constant currency basis."
@@ -3360,6 +4181,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "fcf",
+      "extrait": "In addition, in line with guidance, fiscal 26 free cash flow includes a one-off working capital adverse impact of c. $100 million mainly related to inventory build ahead of the implementation of the group's S/4HANA ERP system."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
       "raison": "remuneration",
       "metrique": "croissance",
       "extrait": "Annual incentive (for the period 1 July 2025 to 30 June 2026) Threshold Target Maximum Threshold Target Maximum 0.3% 1.2% 2.1% 2.0% 7.0% 10.0% Net sales growth Operating profit growth Threshold Target Maximum $4,650m $5,150m $5,350m Adjusted operating cash flow * Payout as a % of maximum bonus Long-term incentives (for the period 1 July 2023 to 30 June 2026) Organic net sales growth Cumulative fr…"
@@ -3969,6 +4796,36 @@
       "raison": "remuneration",
       "metrique": "croissance",
       "extrait": "Payout opportunity (% maximum) 25% 50% 100% Net sales value (% growth)(2) 26.67% 0.3% 1.2% 2.1% (2.0%) — Operating profit (% growth)(2) 26.67% 2.0% 7.0% 10.0% 2.0% 6.7% Adjusted operating cash flow(3)(7) 26.67% $4,650m $5,150m $5,350m $4,785m 8.5% Full year performance for 1 July 2025 - 30 June 2026 80.00% 15.2% Group financial measures(1) Measure Weighting (% of maximum AIP opportunity) Threshol…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "For this calculation, net borrowings are adjusted by post-employment benefit liabilities before tax of $387 million (2025 – $409 million) whilst adjusted EBITDA of $6,650 million (2025 – $6,645 million) comprises operating profit excluding exceptional operating items and depreciation, amortisation and impairment and includes share of after-tax results of associates and joint ventures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "For this calculation, net borrowings are adjusted by post-employment benefit liabilities before tax of $387 million (2025 – $409 million) whilst adjusted EBITDA of $6,650 million (2025 – $6,645 million) comprises operating profit excluding exceptional operating items and depreciation, amortisation and impairment and includes share of after-tax results of associates and joint ventures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "For this calculation, net borrowings are adjusted by post-employment benefit liabilities before tax of $387 million (2025 – $409 million) whilst adjusted EBITDA of $6,650 million (2025 – $6,645 million) comprises operating profit excluding exceptional operating items and depreciation, amortisation and impairment and includes share of after-tax results of associates and joint ventures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "sensibilite",
+      "metrique": "ebitda",
+      "extrait": "For this calculation, net borrowings are adjusted by post-employment benefit liabilities before tax of $387 million (2025 – $409 million) whilst adjusted EBITDA of $6,650 million (2025 – $6,645 million) comprises operating profit excluding exceptional operating items and depreciation, amortisation and impairment and includes share of after-tax results of associates and joint ventures."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "année absente du texte",
+      "metrique": "croissance",
+      "extrait": "Excluding North America, the rest of our business is expected to deliver net sales growth of 3-5%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
@@ -3979,26 +4836,14 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs."
+      "metrique": "levier",
+      "extrait": "In 2026 we have reduced leverage to 3.1x, with the expected sale of EABL and the completion of the Royal Challenges Bengaluru cricket team (both expected to close in H2 calendar 2026) we expect to see leverage be around 2.75x in fiscal 27."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
       "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "Over fiscal 27 to fiscal 29, we expect low-single-digit organic net sales growth and mid- single-digit organic operating profit growth on a CAGR basis, EPS growth ahead of organic operating profit growth on an FX-neutral basis, and cumulative free cash flow of c.$8 billion after c.$850 million of exceptional cash costs."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "In addition, in line with guidance, fiscal 26 free cash flow includes a one-off working capital adverse impact of c. $100 million mainly related to inventory build ahead of the implementation of the group's S/4HANA ERP system."
+      "metrique": "levier",
+      "extrait": "In 2026 we have reduced leverage to 3.1x, with the expected sale of EABL and the completion of the Royal Challenges Bengaluru cricket team (both expected to close in H2 calendar 2026) we expect to see leverage be around 2.75x in fiscal 27."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
@@ -4011,18 +4856,6 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "For fiscal 27, measures are net sales growth and operating profit growth, 80% in total and weighted equally, with the remaining 20% on individual business objectives."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "10.0% Free cash flow Deliver $3 billion FCF in fiscal 26 through working capital efficiencies, productivity savings, efficient deployment of capital and targeted disposals."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "10.0% Free cash flow Deliver $3 billion FCF in fiscal 26 through working capital efficiencies, productivity savings, efficient deployment of capital and targeted disposals."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
@@ -4032,43 +4865,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "métrique non liée",
+      "raison": "ajustement / composante",
       "metrique": "capex",
       "extrait": "After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
       "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "6.7% As Chief Financial Officer (pro-rata for the period January 2026 to June 2026) 16.7% Free cash flow Deliver $3 billion FCF in fiscal 26 through working capital efficiencies, productivity savings, efficient deployment of capital and targeted disposals."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "6.7% As Chief Financial Officer (pro-rata for the period January 2026 to June 2026) 16.7% Free cash flow Deliver $3 billion FCF in fiscal 26 through working capital efficiencies, productivity savings, efficient deployment of capital and targeted disposals."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "Calculations for the return on average invested capital for the years ended 30 June 2026 and 30 June 2025 are set out in the table below: Operating profit 3,156 4,335 Exceptional operating items 2,527 1,369 Profit before exceptional operating items attributable to non-controlling interests (227) (207) Tax at the tax rate before exceptional items of 24.3% (2025 – 24.9%) (1,381) (1,420) Share of af…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "ebit",
-      "extrait": "Calculations for the return on average invested capital for the years ended 30 June 2026 and 30 June 2025 are set out in the table below: Operating profit 3,156 4,335 Exceptional operating items 2,527 1,369 Profit before exceptional operating items attributable to non-controlling interests (227) (207) Tax at the tax rate before exceptional items of 24.3% (2025 – 24.9%) (1,381) (1,420) Share of af…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "Eps before exceptional items movement(1) 1% &aacute;"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
-      "raison": "horizon court",
       "metrique": "ebit",
       "extrait": "For fiscal 27, we are guiding for broadly flat organic net sales growth with low to mid-single-digit organic operating profit growth and free cash flow of c.$2 billion after exceptionals."
     },
@@ -4080,15 +4883,75 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "réalisé/passé",
+      "metrique": "reduction_couts",
+      "extrait": "Accelerate Cost savings from the programme over-delivered on guidance with $540 million Accelerate savings secured through fiscal 26."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "The sale of EABL remains on track to complete in calendar H2 2026 and is expected to reduce net debt to adjusted EBITDA by 0.25x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "10.0% Free cash flow Deliver $3 billion FCF in fiscal 26 through working capital efficiencies, productivity savings, efficient deployment of capital and targeted disposals."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/0001654954-26-007324.txt",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We expect to end fiscal 27 around the mid-point of our target leverage range (2.5 - 3.0x net debt/EBITDA), assuming successful completion of the EABL and Royal Challengers Bengaluru transactions."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/0001654954-26-007324.txt",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "Does not include corporate net sales of $162 million (2025 – $135 million)."
+      "extrait": "Broadly flat organic net sales growth, with North America organic net sales down mid-single-digit."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426007324/0001654954-26-007324.txt",
       "raison": "métrique non liée",
       "metrique": "fcf",
       "extrait": "Cumulative free cash flow of c.$8 billion over the 3 years after c.$850 million exceptional cash costs, mainly relating to the operating framework changes."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/0001654954-26-004389.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/0001654954-26-004389.txt",
+      "raison": "réalisé/passé",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/0001654954-26-004389.txt",
+      "raison": "ajustement / composante",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - $3 billion (fiscal 25: $2.7 billion), including exceptional items related to Accelerate but excluding c.$100 million one-off impact for inventory build at year end to cover implementation of the SAP S/4 HANA ERP system in early fiscal 27."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495426004389/0001654954-26-004389.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Strong growth in Europe, LAC and Africa, all up at least high-single-digit, offset by weakness in North America."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Organic net sales we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
+      "raison": "horizon court",
+      "metrique": "ebitda",
+      "extrait": "costs of $2.3 billion imply a 17x EBITDA multiple."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
@@ -4111,44 +4974,56 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "Organic net sales we have updated guidance for fiscal 26 and now expect organic net sales down 2-3% given further weakness"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
-      "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "Organic operating profit growth we now expect this to be flat to up low-single-digit."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425014035/0001654954-25-014035.txt",
       "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "Capital expenditure - we expect capex at the lower end of the range of $1.2-1.3 billion (fiscal 25: $1.5 billion)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540326000010/0000835403-26-000010.txt",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "Free cash flow - we continue to expect free cash flow of $3 billion (fiscal 25: $2.7 billion)."
+      "metrique": "levier",
+      "extrait": "We remain committed to returning the Group to well within our target leverage ratio range of 2.5 - 3.0x through disposals of non-strategic, non-core assets, alongside delivering positive operating leverage, and tighter capital discipline."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
-      "raison": "horizon court",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "sensibilite",
+      "metrique": "chiffre_affaires",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "sensibilite",
+      "metrique": "ebit",
+      "extrait": "However, using the hedged rates already in place and for other exposures the spot exchange rates at 30 September 2025, including $1=£0.74 and $1=€0.85, for fiscal 26, would result in a positive impact on net sales of approximately $200 million and a positive impact of approximately $50 million on operating profit."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "échu",
       "metrique": "fcf",
       "extrait": "We remain committed to delivering c.$3bn free cash flow in fiscal 26 and returning to well within our target leverage ratio range of 2.5 - 3.0x no later than fiscal 28."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
-      "raison": "horizon court",
-      "metrique": "croissance",
-      "extrait": "Organic operating profit growth is expected to be low to mid-single digit, including the impacts of Chinese white spirits and a weaker US consumer environment in the organic net sales guidance."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
@@ -4169,10 +5044,28 @@
       "extrait": "Free cash flow - we expect c.$3 billion (fiscal 25: $2.7 billion)."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "Free cash flow - we expect c.$3 billion (fiscal 25: $2.7 billion)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/0001654954-25-012619.txt",
+      "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Organic operating profit growth is expected to be low to mid-single digit, including the impacts of Chinese white spirits and a weaker US consumer environment in the organic net sales guidance."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
       "raison": "horizon court",
       "metrique": "fcf",
       "extrait": "We expect to sustainably deliver c. $3bn free cash flow per annum from fiscal 26, increasing as performance improves."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
+      "raison": "année absente du texte",
+      "metrique": "reduction_couts",
+      "extrait": "This is supported by a c.$500m cost savings programme, which will enable both reinvestment in future growth and improved operating leverage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
@@ -4181,10 +5074,94 @@
       "extrait": "In fiscal 25, as guided previously, we expect capital expenditure for the full year to be towards the upper end of the previously guided range of $1.3-1.5bn."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We continue to expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5 to 3.0x (net debt to EBITDA), and now expect this to be in the range of 3.3 to 3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We continue to expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5 to 3.0x (net debt to EBITDA), and now expect this to be in the range of 3.3 to 3.5x."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495425005834/0001654954-25-005834.txt",
+      "raison": "horizon court",
+      "metrique": "fcf",
+      "extrait": "We also expect to deliver c.$3bn free cash flow from the Accelerate programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540325000007/0000835403-25-000007.txt",
+      "raison": "horizon court",
+      "metrique": "levier",
+      "extrait": "We expect leverage at the end of fiscal 25 to remain above the target leverage range of 2.5-3.0x (net debt to EBITDA), and"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/0001654954-24-005482.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "Lavanya has been key to the delivery of a 10.5% net sales value CAGR and has been instrumental in accelerating Diageo's productivity agenda."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/0001654954-24-005482.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424005482/0001654954-24-005482.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "Under Lavanya's leadership, the business is on track to exceed its $1.5 billion three-year productivity savings target by the end of fiscal 24, and has increased long term investment in capital expenditure and maturing stock by 40%+, while creating value for shareholders by growing dividends and continuing its return of capital programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second half of fiscal 24, compared to the second half of fiscal 23."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "réalisé/passé",
+      "metrique": "chiffre_affaires",
+      "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second half of fiscal 24, compared to the second half of fiscal 23."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "réalisé/passé",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "In December 2021, the OECD released a framework for Pillar Two Model Rules which will introduce a global minimum corporate tax rate of 15% applicable to multinational enterprise groups with global revenue over €750 million."
+      "extrait": "However, using the first half experienced foreign exchange impact and spot exchange rates of $1=£0.79 and $1=€0.90 as at 31 December 2023 for the second half and applying them to a representative income statement profile, for operating profit we would see a positive exchange impact of approximately $210 million and a negative impact on net sales of approximately $90 million."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
@@ -4194,6 +5171,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/0001654954-24-001045.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "In December 2021, the OECD released a framework for Pillar Two Model Rules which will introduce a global minimum corporate tax rate of 15% applicable to multinational enterprise groups with global revenue over €750 million."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000006/0000835403-24-000006.txt",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
@@ -4209,33 +5192,19 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "As a result, we expect organic net sales in LAC to decline between the range of -10% to -20% in the second"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000006/0000835403-24-000006.txt",
-      "raison": "horizon court",
-      "metrique": "capex",
-      "extrait": "In fiscal 24, we continue to expect capital expenditure for the full year to be in the range of $1.3-1.5 billion."
     }
   ],
-  "exclusions": [
-    {
-      "id": "d70-c3",
-      "raison": "échu",
-      "detail": "année de fin 2023 <= année courante 2026",
-      "metrique": "cagr",
-      "extrait": "TBA has grown at 4.4% CAGR in the 10 years through to 2023, and international"
-    }
-  ],
+  "exclusions": [],
   "stats": {
     "documents_lus": 173,
-    "candidats_trouves": 12,
-    "candidats_envoyes": 7,
-    "candidats_exclus": 260
+    "candidats_trouves": 22,
+    "candidats_envoyes": 13,
+    "candidats_exclus": 345
   },
   "notes": [
     "Texte plafonné (PIECE 2025-08-14 0000835403-25-000017.txt) : 11321557 -> 999981 caractères (début + passages d’objectifs conservés).",
     "Texte plafonné (PIECE 2024-08-01 0000835403-24-000027.txt) : 11837385 -> 999943 caractères (début + passages d’objectifs conservés)."
   ],
   "interruption": null,
-  "duree_ms": 393496
+  "duree_ms": 1055876
 }

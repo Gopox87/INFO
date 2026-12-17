@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "RACE",
-  "genere_le": "2026-12-17T21:25:37Z",
+  "genere_le": "2026-12-17T22:14:16Z",
   "objectifs": [
     {
       "metrique": "ebitda",
@@ -34,36 +34,6 @@
       "extrait": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%."
     },
     {
-      "metrique": "fcf",
-      "valeur_min": 8,
-      "valeur_max": 8,
-      "unite": "Md",
-      "devise": "EUR",
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2025-10-09",
-        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
-      },
-      "extrait": "Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes."
-    },
-    {
-      "metrique": "capex",
-      "valeur_min": 4.7,
-      "valeur_max": 4.7,
-      "unite": "Md",
-      "devise": "EUR",
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "autre",
-        "date": "2025-10-09",
-        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
-      },
-      "extrait": "Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes."
-    },
-    {
       "metrique": "ebit",
       "valeur_min": 2.75,
       "valeur_max": null,
@@ -92,6 +62,21 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
       },
       "extrait": "EBIT to reach at least Euro 2.75 billion in 2030, with a margin of at least 30%, driven by the strong product mix, including limited-edition models, the enriched product range as well as personalizations."
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur_min": 40,
+      "valeur_max": 40,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2025-10-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000096/fnv_cmd2025xfinancialpart.htm"
+      },
+      "extrait": "• increase the dividend pay-out to 40% of adjusted net profit starting from the 2025 annual results, leading to a cumulated dividend distribution of Euro ~3.5 billion from 2027 to 2031, and"
     }
   ]
 }

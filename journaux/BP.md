@@ -1,12 +1,12 @@
 # Journal BP
 
-Démarré le 2026-12-17T21:00:43.510Z — durée 637763 ms
+Démarré le 2026-12-17T22:07:46.037Z — durée 473527 ms
 
 ## Notes
 
-- 5 objectif(s) remplacé(s) par une version plus récente.
+- 4 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 343 sur 343 — candidats trouvés : 42 — envoyés au juge : 20
+Documents lus : 343 sur 343 — candidats trouvés : 36 — envoyés au juge : 16
 
 ## Documents trouvés (tous examinés) (343)
 
@@ -107,11 +107,11 @@ Documents lus : 343 sur 343 — candidats trouvés : 42 — envoyés au juge : 2
 - 6-K — 2025-03-17 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002850/a9690a.htm — 0 candidat(s)
 - 6-K — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002348/a5405z.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002328/a6411z.htm — 0 candidat(s)
-- 20-F — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm — PRIORITAIRE — 3 candidat(s)
+- 20-F — 2025-03-06 — https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002309/a5208z.htm — 0 candidat(s)
 - 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002194/febbatch.htm — 0 candidat(s)
 - 6-K — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002185/a0796z.htm — 0 candidat(s)
-- 6-K — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm — PRIORITAIRE — 7 candidat(s)
+- 6-K — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm — PRIORITAIRE — 6 candidat(s)
 - 6-K — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001297/a5932w.htm — 0 candidat(s)
 - 6-K — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/313807/000031380725000004/a31122024bp6kq4.htm — 0 candidat(s)
 - 6-K — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001070/janbatch.htm — 0 candidat(s)
@@ -163,7 +163,7 @@ Documents lus : 343 sur 343 — candidats trouvés : 42 — envoyés au juge : 2
 - 6-K — 2024-03-12 — https://www.sec.gov/Archives/edgar/data/313807/000165495424002959/a4129g.htm — 0 candidat(s)
 - 6-K — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/313807/000165495424002855/bpplc6kfiling-1602g.htm — 0 candidat(s)
 - 6-K — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/313807/000165495424002853/bpplc6kfiling-1598g.htm — 0 candidat(s)
-- 20-F — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm — PRIORITAIRE — 2 candidat(s)
+- 20-F — 2024-03-08 — https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm — PRIORITAIRE — 1 candidat(s)
 - 6-K — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/313807/000165495424002485/batchfiling-februarybp.htm — 0 candidat(s)
 - 6-K — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/313807/000119312524055285/d788601d6k.htm — 0 candidat(s)
 - 6-K — 2024-03-01 — https://www.sec.gov/Archives/edgar/data/313807/000165495424002454/a0362f.htm — 0 candidat(s)
@@ -279,7 +279,7 @@ Documents lus : 343 sur 343 — candidats trouvés : 42 — envoyés au juge : 2
 - PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002309/0001654954-25-002309.txt — 0 candidat(s)
 - PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002194/0001654954-25-002194.txt — 0 candidat(s)
 - PIECE — 2025-03-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425002185/0001654954-25-002185.txt — 0 candidat(s)
-- PIECE — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt — PRIORITAIRE — 7 candidat(s)
+- PIECE — 2025-02-26 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt — PRIORITAIRE — 6 candidat(s)
 - PIECE — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001297/0001654954-25-001297.txt — 0 candidat(s)
 - PIECE — 2025-02-11 — https://www.sec.gov/Archives/edgar/data/313807/000031380725000004/0000313807-25-000004.txt — 0 candidat(s)
 - PIECE — 2025-02-03 — https://www.sec.gov/Archives/edgar/data/313807/000165495425001070/0001654954-25-001070.txt — 0 candidat(s)
@@ -354,13 +354,13 @@ Documents lus : 343 sur 343 — candidats trouvés : 42 — envoyés au juge : 2
 - PIECE — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/313807/000165495424000037/0001654954-24-000037.txt — 0 candidat(s)
 - PIECE — 2024-01-02 — https://www.sec.gov/Archives/edgar/data/313807/000165495424000011/0001654954-24-000011.txt — 0 candidat(s)
 
-## Candidats (20)
+## Candidats (16)
 
 ### d1-c1 — capex — score 9
 
 > écarté : correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées
 
-Verdict : **corrigé : 14 à 15 Md USD — 2030 → 13 à 15 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 43990 ms
+Verdict : **corrigé : 14 à 15 Md USD — 2030 → 13 à 15 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 51753 ms
 
 Extrait de l’algorithme :
 ```
@@ -376,27 +376,13 @@ Contexte envoyé :
 Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030.
 ```
 
-### d98-c1 — cagr — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19401 ms
-
-Extrait de l’algorithme :
-```
-The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023).
-```
-
-Valeurs candidates : 10 % — 2030
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-a 2023 excludes the acquisition of TravelCenters of America. The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023).
-```
-
 ### d102-c3 — distributions — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 23397 ms
+> écarté : exclu : remplacé par une version plus récente (2026-12-15, d2-c7)
+
+> remplacé par une version plus récente (2026-12-15, d2-c7)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 21897 ms
 
 Extrait de l’algorithme :
 ```
@@ -405,7 +391,7 @@ $20bn divestments by 2027, including potential proceeds from Lightsource bp and 
 
 Valeurs candidates : 30 à 40 % — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -418,7 +404,7 @@ Contexte envoyé :
 
 > remplacé par une version plus récente (2026-12-15, d1-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20766 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19415 ms
 
 Extrait de l’algorithme :
 ```
@@ -427,7 +413,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 13 à 15 Md USD — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -436,11 +422,11 @@ Contexte envoyé :
 
 ### d102-c6 — reduction_couts — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2026-12-15, d2-c8)
+> écarté : exclu : remplacé par une version plus récente (2026-12-15, d2-c10)
 
-> remplacé par une version plus récente (2026-12-15, d2-c8)
+> remplacé par une version plus récente (2026-12-15, d2-c10)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18412 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16671 ms
 
 Extrait de l’algorithme :
 ```
@@ -449,7 +435,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 4 à 5 Md USD — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -460,7 +446,7 @@ Contexte envoyé :
 
 > écarté : exclu : scénario (autre borne présentée comme objectif : d102-c6)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18765 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16520 ms
 
 Extrait de l’algorithme :
 ```
@@ -469,46 +455,23 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 1.5 Md USD — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 ● Structural cost reductions of ~$1.5bn expected to be safely delivered by end 2027.
 ```
 
-### d154-c14 — capex — score 9
-
-> écarté : exclu : remplacé par une version plus récente (2026-12-15, d1-c1)
-
-> remplacé par une version plus récente (2026-12-15, d1-c1)
-
-Verdict : **corrigé : 16 Md USD — 2030 → 14 à 18 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 62193 ms
-
-Extrait de l’algorithme :
-```
-In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.
-```
-
-Valeurs candidates : 16 Md USD — 2030
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-63bp Annual Report and Form 20-F 2023 Strategic report See glossary on page 373 Having considered both geographic factors and the ability of climate models to adequately represent future trends in physical climate parameters, we seek to take the uncertainties concerning climate-related physical risk into account in our approach to design and operating criteria for existing assets and new major projects . Where appropriate, we have updated our metocean design criteria to include consideration of both forward-looking and historic models, including climate and synthetic models, in an attempt to mitigate both models and extrapolation uncertainty. The particular models chosen will depend in part on geographic location. See Risk Management, page 58, for how we manage these uncertainties. As a step in seeking to improve the resilience of our operations to the physical changes that might result from climate change that we have described above, we have undertaken screening of present-day and future potential physical risk exposure for selected key assets and identified those sites with potential for heightened exposure to physical risks in order to prioritize these for further site-based assessment. As part of this prioritized approach, in 2023 we completed a detailed site-based study at our Castell&oacute;n refinery in Spain, which found that the weather hazard contributing the most to risks at site is intense summer storms. Taking account of the results of the study, the Castell&oac
-[… tronqué dans le journal …]
-```
-
 ### d2-c3 — bpa — score 8.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20808 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21922 ms
 
 Extrait de l’algorithme :
 ```
 Increased performance, cost and investment discipline will support expected compound annual growth in earnings per share of greater than 10% from 2025 to 2030 at BP’s price assumptions, alongside growing cash flow, returns and distributions to shareholders.
 ```
 
-Valeurs candidates : 10 % — 2030
+Valeurs candidates : 10 à … % — 2030
 
 - étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)
 
@@ -519,7 +482,7 @@ BP will be a more resilient integrated oil and gas company through strengthening
 
 ### d154-c18 — ebitda — score 8.5
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 65911 ms
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 70796 ms
 
 Extrait de l’algorithme :
 ```
@@ -536,9 +499,9 @@ Contexte envoyé :
 [… tronqué dans le journal …]
 ```
 
-### d2-c5 — capex — score 7
+### d2-c7 — capex — score 7
 
-Verdict : **corrigé : 12 Md USD — sans date → 12 Md USD — through the cycle** — élargissement jusqu’à l’étape 0 — 24743 ms
+Verdict : **corrigé : 12 Md USD — sans date → 12 Md USD — through the cycle** — élargissement jusqu’à l’étape 0 — 23510 ms
 
 Extrait de l’algorithme :
 ```
@@ -547,16 +510,16 @@ BP’s new capital allocation framework commits to a dividend with an expected a
 
 Valeurs candidates : 12 Md USD — through the cycle
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : écriture du texte « 12 Md USD » : unité M USD corrigée en Md USD
 
 Contexte envoyé :
 ```
 BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle. BP expects to restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%. At BP’s price assumptions, there is capacity for up to $2 billion per year of additional share buybacks, with further upside at higher prices. Those price assumptions also mean that the company expects to be within the target adjusted gearing range at the end of 2027 or earlier in a higher price and refining margin environment.
 ```
 
-### d2-c6 — croissance_bpa — score 7
+### d2-c8 — croissance_bpa — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17709 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 15806 ms
 
 Extrait de l’algorithme :
 ```
@@ -565,16 +528,34 @@ Adjusted earnings per share: compound annual growth rate above 10% a year, 2025�
 
 Valeurs candidates : 10 à … % — 2030
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030.
 ```
 
-### d2-c8 — reduction_couts — score 7
+### d2-c9 — cagr — score 7
 
-Verdict : **corrigé : 6 Md USD — 2030 → 6 à 16 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 16408 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16727 ms
+
+Extrait de l’algorithme :
+```
+Adjusted free cash flow: compound annual growth rate around 10% a year, 2025–2030.
+```
+
+Valeurs candidates : 10 % — 2030
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2030 ignorée : candidat validé tel quel
+
+Contexte envoyé :
+```
+Adjusted free cash flow: compound annual growth rate around 10% a year, 2025–2030.
+```
+
+### d2-c10 — reduction_couts — score 7
+
+Verdict : **corrigé : 6 Md USD — 2030 → 6 Md USD — 2030** — élargissement jusqu’à l’étape 0 — 14046 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -583,16 +564,16 @@ Underlying operating expenditure: around $6 billion lower than 2025 to around $1
 
 Valeurs candidates : 6 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok — cohérence valeur / écriture : valeurs corrigées (6, 16) absentes du texte comme valeur écrite : valeurs du candidat conservées
 
 Contexte envoyé :
 ```
 Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.
 ```
 
-### d2-c9 — charges_exploitation — score 7
+### d2-c11 — charges_exploitation — score 7
 
-Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 16407 ms — jugé en groupe de 2
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 14046 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -601,7 +582,7 @@ Underlying operating expenditure: around $6 billion lower than 2025 to around $1
 
 Valeurs candidates : 16 Md USD — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [carnet]
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique]
 
 Contexte envoyé :
 ```
@@ -610,7 +591,7 @@ Underlying operating expenditure: around $6 billion lower than 2025 to around $1
 
 ### d46-c5 — ebitda — score 7
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17295 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 17082 ms
 
 Extrait de l’algorithme :
 ```
@@ -626,49 +607,11 @@ Contexte envoyé :
 over 70% of our 2030 adjusted EBITDA «
 ```
 
-### d98-c2 — chiffre_affaires — score 7
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16001 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
-```
-
-Valeurs candidates : 8 % — 2040
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
-```
-
-### d98-c4 — chiffre_affaires — score 7
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 16001 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
-```
-
-Valeurs candidates : 20 % — 2050
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
-```
-
 ### d102-c9 — cagr — score 7
 
-> écarté : exclu : remplacé par une version plus récente (2025-03-06, d98-c1)
+> écarté : exclu : doublon (identique à d20-c1 (2026-08-04))
 
-> remplacé par une version plus récente (2025-03-06, d98-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 19093 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17055 ms
 
 Extrait de l’algorithme :
 ```
@@ -677,40 +620,18 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 20 à … % — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
 ● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027.
 ```
 
-### d102-c11 — cagr — score 7
-
-> écarté : exclu : remplacé par une version plus récente (2025-03-06, d98-c1)
-
-> remplacé par une version plus récente (2025-03-06, d98-c1)
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17856 ms
-
-Extrait de l’algorithme :
-```
-● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027.
-```
-
-Valeurs candidates : 20 % — 2027
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027. 6
-```
-
-### d102-c12 — reduction_couts — score 7
+### d102-c11 — reduction_couts — score 7
 
 > écarté : exclu : scénario (autre borne présentée comme objectif : d102-c6)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18576 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16313 ms
 
 Extrait de l’algorithme :
 ```
@@ -719,7 +640,7 @@ Extrait de l’algorithme :
 
 Valeurs candidates : 0.5 à … Md USD — 2027
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2027 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -728,18 +649,20 @@ Contexte envoyé :
 
 ### d20-c1 — cagr — score 7
 
-> écarté : exclu : horizon court (année cible 2024 < 2028 (document 2026))
+> écarté : exclu : remplacé par une version plus récente (2026-12-15, d2-c8)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22375 ms
+> remplacé par une version plus récente (2026-12-15, d2-c8)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20122 ms
 
 Extrait de l’algorithme :
 ```
 CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.
 ```
 
-Valeurs candidates : 20 % — target for adjusted free cash flow compound annual growth
+Valeurs candidates : 20 à … % — target for adjusted free cash flow compound annual growth
 
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok — année du juge 2024 ignorée : candidat validé tel quel
 
 Contexte envoyé :
 ```
@@ -747,35 +670,33 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (22)</summary>
+<summary>Candidats écartés au pré-tri (20)</summary>
 
 - doublon d’un candidat mieux classé (rang 2) — capex 14 à 15 Md USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 8) — distributions 30 à 40 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 9) — capex 13 à 15 Md USD — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 10) — reduction_couts 4 à 5 Md USD — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 11) — reduction_couts 1.5 Md USD — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 14) — bpa 10 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 18) — cagr 10 % — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 21) — capex 12 Md USD — through the cycle — score 7
-- doublon d’un candidat mieux classé (rang 22) — croissance_bpa 10 à … % — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 23) — cagr 10 % — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 24) — reduction_couts 6 Md USD — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 25) — charges_exploitation 16 Md USD — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 32) — cagr 20 à … % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 33) — cagr 20 % — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 34) — reduction_couts 0.5 à … Md USD — 2027 — score 7
-- doublon d’un candidat mieux classé (rang 35) — cagr 20 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 36) — cagr 20 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 37) — cagr 20 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 38) — cagr 20 % — 2027 — score 9
-- doublon d’un candidat mieux classé (rang 40) — cagr 20 % — target for adjusted free cash flow compound annual growth — score 7
-- doublon d’un candidat mieux classé (rang 41) — cagr 20 % — target for adjusted free cash flow compound annual growth — score 7
-- doublon d’un candidat mieux classé (rang 42) — cagr 20 % — target for adjusted free cash flow compound annual growth — score 7
+- doublon d’un candidat mieux classé (rang 7) — distributions 30 à 40 % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 8) — capex 13 à 15 Md USD — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 9) — reduction_couts 4 à 5 Md USD — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 10) — reduction_couts 1.5 Md USD — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 12) — bpa 10 à … % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 19) — capex 12 Md USD — through the cycle — score 7
+- doublon d’un candidat mieux classé (rang 20) — croissance_bpa 10 à … % — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 21) — cagr 10 % — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 22) — reduction_couts 6 Md USD — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 23) — charges_exploitation 16 Md USD — 2030 — score 7
+- doublon d’un candidat mieux classé (rang 27) — cagr 20 à … % — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 28) — reduction_couts 0.5 à … Md USD — 2027 — score 7
+- doublon d’un candidat mieux classé (rang 29) — cagr 20 à … % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 30) — cagr 20 à … % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 31) — cagr 20 à … % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 32) — cagr 20 à … % — 2027 — score 9
+- doublon d’un candidat mieux classé (rang 34) — cagr 20 à … % — target for adjusted free cash flow compound annual growth — score 7
+- doublon d’un candidat mieux classé (rang 35) — cagr 20 à … % — target for adjusted free cash flow compound annual growth — score 7
+- doublon d’un candidat mieux classé (rang 36) — cagr 20 à … % — target for adjusted free cash flow compound annual growth — score 7
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (349)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (362)</summary>
 
 - [métrique non liée] capex — Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030.
 - [horizon court] croissance_bpa — Adjusted EPS growth of more than 10% for 2025–2027 at $70/bbl Brent (2025 real).
@@ -784,6 +705,8 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [ajustement / composante] capex — Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.
 - [marché] cagr — Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online
 - [métrique non liée] cagr — Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online
+- [horizon court] levier — BP expects to restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%.
+- [horizon court] levier — BP expects to restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%.
 - [métrique non liée] capex — BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.
 - [ajustement / composante] reduction_couts — Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.
 - [métrique non liée] capex — Over the plan period of 2027 to 2030, at $50 a barrel Brent and excluding divestment proceeds, BP’s portfolio can generate cash flows that cover its financing costs, sustaining capital expenditure and
@@ -791,19 +714,19 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [métrique non liée] croissance — Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027.
 - [horizon court] capex — bp continues to expect capital expenditure to be $13.5-14.0 billion.
 - [horizon court] capex — • bp continues to expect capital expenditure to be $13.5-14.0 billion.
-- [horizon court] marge — ◦ products - stronger realized refining margins in the range of +$1.9 to 2.1 billion.
+- [réalisé/passé] marge — ◦ products - stronger realized refining margins in the range of +$1.9 to 2.1 billion.
 - [métrique non liée] cagr — CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-20
 - [horizon court] capex — • bp now expects capital expenditure to be $13.5-14.0 billion reflecting decision to delay asset farm downs and capture better value.
 - [métrique non liée] cagr — CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-20
 - [horizon court] capex — ● bp now expects capital expenditure to be $13.5-14.0 billion reflecting decision to delay asset farm downs and capture better value.
-- [horizon court] marge — ◦ products - stronger realized refining margins in the range of +$1.2 to 1.4 billion.
+- [réalisé/passé] marge — ◦ products - stronger realized refining margins in the range of +$1.2 to 1.4 billion.
 - [horizon court] reduction_couts — On transaction completion, our structural cost reduction* target will increase by $1 billion to $6.5-7.5 billion by 2027.
 - [horizon court] reduction_couts — On transaction completion, our structural cost reduction* target will increase by $1 billion to $6.5-7.5 billion by 2027.
 - [horizon court] capex — ● bp continues to expect capital expenditure to be $13-13.5 billion and now evenly weighted through the year.
 - [horizon court] capex — • bp continues to expect capital expenditure to be $13-13.5 billion and now evenly weighted through the year.
 - [trimestriel] reduction_couts — As published at bp's 4Q25 results on 10 February 2026, reflecting the Castrol divestment, bp's structural cost reduction target was increased by around $1.5 billion to $5.5 to 6.5 billion by 2027 agai
 - [trimestriel] reduction_couts — As published at bp's 4Q25 results on 10 February 2026, reflecting the Castrol divestment, bp's structural cost reduction target was increased by around $1.5 billion to $5.5 to 6.5 billion by 2027 agai
-- [horizon court] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
+- [variation de guidance] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
 - [horizon court] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
 - [horizon court] reduction_couts — bp is now targeting $6.5 to $7.5 billion of structural cost reductions by 2027, reflecting the expected savings of around $1 billion of underlying operating expenditure associated with Gelsenkirchen.
 - [horizon court] reduction_couts — bp is now targeting $6.5 to $7.5 billion of structural cost reductions by 2027, reflecting the expected savings of around $1 billion of underlying operating expenditure associated with Gelsenkirchen.
@@ -858,7 +781,10 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [horizon court] distributions — When added to the resilient dividend, we expect total shareholder distributions of 30-40% of operating cash flow*, over time.
 - [échu] capex — We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027.
 - [échu] capex — We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027.
-- [métrique non liée] chiffre_affaires — increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
+- [sensibilite] chiffre_affaires — increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
+- [sensibilite] chiffre_affaires — increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
+- [sensibilite] chiffre_affaires — increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to
+- [valeur de départ / ancien objectif] cagr — The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023).
 - [métrique non liée] chiffre_affaires — comprise 6.3% and 2.4% of net and total assets respectively, 0.1% of sales
 - [métrique non liée] chiffre_affaires — comprise 6.3% and 2.4% of net and total assets respectively, 0.1% of sales
 - [année absente du texte] chiffre_affaires — comprise 6.3% and 2.4% of net and total assets respectively, 0.1% of sales
@@ -882,7 +808,7 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [trimestriel] reduction_couts — p's update on its medium-term plans; expectations regarding shareholders returns; expectations regarding bp's convenience businesses; bp's financial guidance, including previous guidance for at least 
 - [horizon court] capex — bp continues to expect capital expenditure* for 2024 to be around $16 billion.
 - [trimestriel] marge — Other items: Net debt at the end of the quarter is now expected to be higher, driven primarily by the impact of weaker realized refining margins and by the rephasing of around $1 billion of divestment
-- [horizon court] marge — products - weaker realized refining margins in the range of $0.4 - 0.6 billion and the oil trading result is expected to be weak.
+- [réalisé/passé] marge — products - weaker realized refining margins in the range of $0.4 - 0.6 billion and the oil trading result is expected to be weak.
 - [horizon court] capex — For 2024 and 2025 we expect capital expenditure of around $16 billion per annum.
 - [horizon court] capex — bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half.
 - [horizon court] capex — For 2024 and 2025 we expect capital expenditure of around $16 billion per annum.
@@ -953,6 +879,11 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [remuneration] cagr — For awards under the 2023-25 plans performance conditions are measured 15% on our aim 1 net zero ambition, 20% on TSR relative to the comparator companies over three years, 20% ROACE averaged over the
 - [remuneration] cagr — For awards under the 2023-25 plans performance conditions are measured 15% on our aim 1 net zero ambition, 20% on TSR relative to the comparator companies over three years, 20% ROACE averaged over the
 - [remuneration] cagr — For awards under the 2023-25 plans performance conditions are measured 15% on our aim 1 net zero ambition, 20% on TSR relative to the comparator companies over three years, 20% ROACE averaged over the
+- [sensibilite] chiffre_affaires — Management tested the impact of changes in net revenue cash flows in value-in-use impairment testing under the following sensitivity analyses: an increase in net revenues of 8% in all years up to 2040
+- [sensibilite] chiffre_affaires — Management tested the impact of changes in net revenue cash flows in value-in-use impairment testing under the following sensitivity analyses: an increase in net revenues of 8% in all years up to 2040
+- [sensibilite] chiffre_affaires — Management tested the impact of changes in net revenue cash flows in value-in-use impairment testing under the following sensitivity analyses: an increase in net revenues of 8% in all years up to 2040
+- [sensibilite] chiffre_affaires — Management tested the impact of changes in net revenue cash flows in value-in-use impairment testing under the following sensitivity analyses: an increase in net revenues of 8% in all years up to 2040
+- [sensibilite] chiffre_affaires — Management tested the impact of changes in net revenue cash flows in value-in-use impairment testing under the following sensitivity analyses: an increase in net revenues of 8% in all years up to 2040
 - [trimestriel] capex — Our disciplined financial frame to 2025 7.270&cent; per ordinary share for 4Q23 Resilient $40/bbl cash balance pointa &#8216;A&#8217; range credit metrics through cycle ~$16bn 2024-25 p.a. capital exp
 - [trimestriel] capex — Our disciplined financial frame to 2025 7.270&cent; per ordinary share for 4Q23 Resilient $40/bbl cash balance pointa &#8216;A&#8217; range credit metrics through cycle ~$16bn 2024-25 p.a. capital exp
 - [trimestriel] capex — Our disciplined financial frame to 2025 7.270&cent; per ordinary share for 4Q23 Resilient $40/bbl cash balance pointa &#8216;A&#8217; range credit metrics through cycle ~$16bn 2024-25 p.a. capital exp
@@ -1002,11 +933,12 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [climat/risque] croissance — Aim Measure/coverage 2023 performance 2025 target 2030 aim 2050, or sooner, aim 1 Net zero operations Scope 1 and 2 41%a 20%a 50%a Net zero 2 Net zero production Scope 3 13%a 10-15%a 20-30%a Net zero 
 - [climat/risque] croissance — Aim Measure/coverage 2023 performance 2025 target 2030 aim 2050, or sooner, aim 1 Net zero operations Scope 1 and 2 41%a 20%a 50%a Net zero 2 Net zero production Scope 3 13%a 10-15%a 20-30%a Net zero 
 - [climat/risque] croissance — Aim Measure/coverage 2023 performance 2025 target 2030 aim 2050, or sooner, aim 1 Net zero operations Scope 1 and 2 41%a 20%a 50%a Net zero 2 Net zero production Scope 3 13%a 10-15%a 20-30%a Net zero 
+- [année absente du texte] capex — In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.
 - [métrique non liée] capex — In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.
 - [année absente du texte] croissance — Low carbon activity investment In 2023 low carbon activity investment , a subset of our total aim 5 transition growth investment, accounted for 67% of our total aim&nbsp;5&nbsp;investment (80% in 2022
 - [réalisé/passé] croissance — Low carbon activity investment In 2023 low carbon activity investment , a subset of our total aim 5 transition growth investment, accounted for 67% of our total aim&nbsp;5&nbsp;investment (80% in 2022
-- [métrique non liée] ebitda — The maximum potential scale of downside impact on our 2030 expected group adjusted EBITDA (across the 1.5&deg;C, well-below 2&deg;C and BAU scenarios) from our other natural gas businesses was &lt;6%,
-- [métrique non liée] ebitda — The maximum potential scale of downside impact on our 2030 expected group adjusted EBITDA (across the 1.5&deg;C, well-below 2&deg;C and BAU scenarios) from our other natural gas businesses was &lt;6%,
+- [réalisé/passé] ebitda — The maximum potential scale of downside impact on our 2030 expected group adjusted EBITDA (across the 1.5&deg;C, well-below 2&deg;C and BAU scenarios) from our other natural gas businesses was &lt;6%,
+- [réalisé/passé] ebitda — The maximum potential scale of downside impact on our 2030 expected group adjusted EBITDA (across the 1.5&deg;C, well-below 2&deg;C and BAU scenarios) from our other natural gas businesses was &lt;6%,
 - [trimestriel] marge_brute — • In convenience and mobility, bp continued to progress its convenience strategy, delivering a record convenience gross margin* for a fourth quarter, bringing full year to 9% (a)(b) excluding TravelCe
 - [trimestriel] marge — • In convenience and mobility, bp continued to progress its convenience strategy, delivering a record convenience gross margin* for a fourth quarter, bringing full year to 9% (a)(b) excluding TravelCe
 - [horizon court] capex — For 2024 and 2025 we expect capital expenditure of around $16 billion per annum, in line with our medium term target of $14-18 billion.
@@ -1024,6 +956,8 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [ajustement / composante] capex — Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.
 - [marché] cagr — Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online
 - [métrique non liée] cagr — Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online
+- [horizon court] levier — BP expects to restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%.
+- [horizon court] levier — BP expects to restart share buybacks at a minimum of $2 billion per year when adjusted gearing is within its target range of 15-25%.
 - [métrique non liée] capex — BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.
 - [ajustement / composante] reduction_couts — Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.
 - [métrique non liée] capex — Over the plan period of 2027 to 2030, at $50 a barrel Brent and excluding divestment proceeds, BP’s portfolio can generate cash flows that cover its financing costs, sustaining capital expenditure and
@@ -1031,19 +965,19 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [métrique non liée] croissance — Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027.
 - [horizon court] capex — bp continues to expect capital expenditure to be $13.5-14.0 billion.
 - [horizon court] capex — • bp continues to expect capital expenditure to be $13.5-14.0 billion.
-- [horizon court] marge — ◦ products - stronger realized refining margins in the range of +$1.9 to 2.1 billion.
+- [réalisé/passé] marge — ◦ products - stronger realized refining margins in the range of +$1.9 to 2.1 billion.
 - [métrique non liée] cagr — CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-20
 - [horizon court] capex — • bp now expects capital expenditure to be $13.5-14.0 billion reflecting decision to delay asset farm downs and capture better value.
 - [métrique non liée] cagr — CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-20
 - [horizon court] capex — ● bp now expects capital expenditure to be $13.5-14.0 billion reflecting decision to delay asset farm downs and capture better value.
-- [horizon court] marge — ◦ products - stronger realized refining margins in the range of +$1.2 to 1.4 billion.
+- [réalisé/passé] marge — ◦ products - stronger realized refining margins in the range of +$1.2 to 1.4 billion.
 - [horizon court] reduction_couts — On transaction completion, our structural cost reduction* target will increase by $1 billion to $6.5-7.5 billion by 2027.
 - [horizon court] reduction_couts — On transaction completion, our structural cost reduction* target will increase by $1 billion to $6.5-7.5 billion by 2027.
 - [horizon court] capex — ● bp continues to expect capital expenditure to be $13-13.5 billion and now evenly weighted through the year.
 - [horizon court] capex — • bp continues to expect capital expenditure to be $13-13.5 billion and now evenly weighted through the year.
 - [trimestriel] reduction_couts — As published at bp's 4Q25 results on 10 February 2026, reflecting the Castrol divestment, bp's structural cost reduction target was increased by around $1.5 billion to $5.5 to 6.5 billion by 2027 agai
 - [trimestriel] reduction_couts — As published at bp's 4Q25 results on 10 February 2026, reflecting the Castrol divestment, bp's structural cost reduction target was increased by around $1.5 billion to $5.5 to 6.5 billion by 2027 agai
-- [horizon court] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
+- [variation de guidance] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
 - [horizon court] reduction_couts — Increases bp's structural cost reduction target by around $1 billion to $6.5 to $7.5 billion by 2027.
 - [horizon court] reduction_couts — bp is now targeting $6.5 to $7.5 billion of structural cost reductions by 2027, reflecting the expected savings of around $1 billion of underlying operating expenditure associated with Gelsenkirchen.
 - [horizon court] reduction_couts — bp is now targeting $6.5 to $7.5 billion of structural cost reductions by 2027, reflecting the expected savings of around $1 billion of underlying operating expenditure associated with Gelsenkirchen.
@@ -1099,7 +1033,7 @@ CMU Cash Flow and ROACE Targets are the following targets first announced by bp 
 - [trimestriel] reduction_couts — p's update on its medium-term plans; expectations regarding shareholders returns; expectations regarding bp's convenience businesses; bp's financial guidance, including previous guidance for at least 
 - [horizon court] capex — bp continues to expect capital expenditure* for 2024 to be around $16 billion.
 - [trimestriel] marge — Other items: Net debt at the end of the quarter is now expected to be higher, driven primarily by the impact of weaker realized refining margins and by the rephasing of around $1 billion of divestment
-- [horizon court] marge — products - weaker realized refining margins in the range of $0.4 - 0.6 billion and the oil trading result is expected to be weak.
+- [réalisé/passé] marge — products - weaker realized refining margins in the range of $0.4 - 0.6 billion and the oil trading result is expected to be weak.
 - [horizon court] capex — For 2024 and 2025 we expect capital expenditure of around $16 billion per annum.
 - [horizon court] capex — bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half.
 - [horizon court] capex — For 2024 and 2025 we expect capital expenditure of around $16 billion per annum.

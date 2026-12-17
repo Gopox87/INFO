@@ -1,6 +1,6 @@
 {
   "symbole": "RACE",
-  "demarre_le": "2026-12-17T21:20:54.480Z",
+  "demarre_le": "2026-12-17T22:07:54.668Z",
   "documents": [
     {
       "type": "6-K",
@@ -660,7 +660,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -4637,11 +4637,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4660,7 +4656,7 @@
       },
       "avant": null,
       "groupe": 4,
-      "duree_ms": 26038
+      "duree_ms": 28778
     },
     {
       "id": "d274-c2",
@@ -4684,14 +4680,14 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "valide",
+      "decision": "corrige",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%. Such strong profitability translates into a remarkable industrial free cash flow generation and an improved cash conversion at above 50%. Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes.",
-          "verdict": "valide",
+          "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -4720,9 +4716,15 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "avant": null,
+      "avant": {
+        "valeur_min": 40,
+        "valeur_max": null,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030
+      },
       "groupe": 4,
-      "duree_ms": 26037
+      "duree_ms": 28776
     },
     {
       "id": "d274-c3",
@@ -4746,26 +4748,16 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "corrige",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "autre_metrique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%. Such strong profitability translates into a remarkable industrial free cash flow generation and an improved cash conversion at above 50%. Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes.",
-          "verdict": "corrige",
-          "raison": "aucune",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4773,24 +4765,10 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "fcf",
-        "valeur_min": 8,
-        "valeur_max": 8,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 8,
-        "valeur_max": 8,
-        "unite": "Md",
-        "devise": null,
-        "annee_cible": 2030
-      },
+      "apres": null,
+      "avant": null,
       "groupe": 4,
-      "duree_ms": 26035
+      "duree_ms": 28776
     },
     {
       "id": "d274-c4",
@@ -4814,26 +4792,16 @@
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "corrige",
-      "raison": null,
+      "decision": "rejete",
+      "raison": "autre_metrique",
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "As a result, in 2030 the Company targets an EBITDA of at least Euro 3.6 billion, with an EBITDA margin of at least 40%. Such strong profitability translates into a remarkable industrial free cash flow generation and an improved cash conversion at above 50%. Indeed, Ferrari aims to generate a cumulated industrial free cash flow of Euro ~8.0 billion over the 2026-2030 period, mostly sustained by the growing profitability, partially offset by cumulated capital expenditures of Euro ~4.7 billion and other operating changes.",
-          "verdict": "corrige",
-          "raison": "aucune",
+          "verdict": "rejete",
+          "raison": "autre_metrique",
           "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4841,24 +4809,10 @@
         }
       ],
       "ailleurs": [],
-      "apres": {
-        "metrique": "capex",
-        "valeur_min": 4.7,
-        "valeur_max": 4.7,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 4.7,
-        "valeur_max": 4.7,
-        "unite": "Md",
-        "devise": null,
-        "annee_cible": 2030
-      },
+      "apres": null,
+      "avant": null,
       "groupe": 4,
-      "duree_ms": 26036
+      "duree_ms": 28776
     },
     {
       "id": "d265-c3",
@@ -4907,7 +4861,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 17395
+      "duree_ms": 21306
     },
     {
       "id": "d274-c6",
@@ -4945,11 +4899,7 @@
             "raison": null,
             "manquants": []
           },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
+          "note": "année du juge 2030 ignorée : candidat validé tel quel",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -4968,7 +4918,7 @@
       },
       "avant": null,
       "groupe": 2,
-      "duree_ms": 20107
+      "duree_ms": 21840
     },
     {
       "id": "d274-c7",
@@ -5035,7 +4985,7 @@
         "annee_cible": 2030
       },
       "groupe": 2,
-      "duree_ms": 20107
+      "duree_ms": 21839
     },
     {
       "id": "d274-c8",
@@ -5073,6 +5023,7 @@
             "raison": null,
             "manquants": []
           },
+          "note": "cohérence valeur / écriture : écriture du texte « 3.5 Md » : unité M EUR corrigée en Md EUR",
           "verification_annee": {
             "ok": true,
             "raison": null,
@@ -5089,9 +5040,9 @@
         "metrique": "resultat_net",
         "valeur_min": 3.5,
         "valeur_max": 3.5,
-        "unite": "M",
+        "unite": "Md",
         "devise": "EUR",
-        "annee_cible": 2027,
+        "annee_cible": 2031,
         "horizon": null
       },
       "avant": {
@@ -5102,8 +5053,51 @@
         "annee_cible": 2031
       },
       "groupe": null,
-      "duree_ms": 18872,
-      "statut_final": "exclu : année absente du texte (année cible 2027 = début d’une période (l’année cible est l’année de fin))"
+      "duree_ms": 19991,
+      "statut_final": "correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées"
+    },
+    {
+      "id": "d55-c5",
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028.",
+      "contexte_regles": "Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028.",
+      "score": 8,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 77,
+        "valeur_max": 77,
+        "unite": "M",
+        "devise": "EUR",
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Deferred income primarily includes amounts received under maintenance and power warranty programs of €340,779 thousand at December 31, 2025 and €300,599 thousand at December 31, 2024, which are deferred and recognized as net revenues over the length of the maintenance program. Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028. Deferred income also includes amounts collected under various other agreements that are dependent upon the future performance of a service or other act of the Group, primarily for Formula 1 sponsorship agreements.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 30346
     }
   ],
   "ecartes": [
@@ -5207,12 +5201,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm",
-      "raison": "échu",
-      "metrique": "chiffre_affaires",
-      "extrait": "Of the total liability related to maintenance and power warranty programs at December 31, 2025, the Group expects to recognize in net revenues approximately €96 million in 2026, €77 million in 2027, €56 million in 2028 and €112 million in periods subsequent to 2028."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Deferred income primarily includes amounts received under maintenance and power warranty programs of €340,779 thousand at December 31, 2025 and €300,599 thousand at December 31, 2024, which are deferred and recognized as net revenues over the length of the maintenance program."
@@ -5267,6 +5255,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000027/race-20241231.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €52 million in 2027 and €109 million in periods subsequent to 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000027/race-20241231.htm",
       "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €52 million in 2027 and €109 million in periods subsequent to 2027."
@@ -5276,12 +5270,6 @@
       "raison": "climat/risque",
       "metrique": "chiffre_affaires",
       "extrait": "The ZEV regulation requires manufacturers to increase their sales of zero emissions vehicles year on year, up to 100 percent of vehicles sold in the state by 2035."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000027/race-20241231.htm",
-      "raison": "échu",
-      "metrique": "chiffre_affaires",
-      "extrait": "Of the total liability related to maintenance and power warranty programs at December 31, 2024, the Group expects to recognize in net revenues approximately €71 million in 2025, €69 million in 2026, €52 million in 2027 and €109 million in periods subsequent to 2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841625000027/race-20241231.htm",
@@ -5423,7 +5411,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000141/fnvq32026results.htm",
-      "raison": "métrique non liée",
+      "raison": "réalisé/passé",
       "metrique": "fcf",
       "extrait": "The share repurchases were made under the third tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets Day held in October 2025."
     },
@@ -5441,7 +5429,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000106/fnvq22026results.htm",
-      "raison": "métrique non liée",
+      "raison": "réalisé/passé",
       "metrique": "fcf",
       "extrait": "The share repurchases were made under the second tranche of the multi-year share buyback program of approximately €3.5 billion expected to be executed by 2030, as announced during the Capital Markets Day held in October 2025."
     },
@@ -5471,13 +5459,13 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000062/fnvq12026results.htm",
-      "raison": "métrique non liée",
+      "raison": "valeur de départ / ancien objectif",
       "metrique": "fcf",
       "extrait": "• Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Markets Day, on April 10, 2026, Ferrari announced the second tranche for an amount of up to Euro 250 million, which started on April 13, 2026, and is expected to be completed no later than August 28, 202…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000062/fnvq12026results.htm",
-      "raison": "métrique non liée",
+      "raison": "valeur de départ / ancien objectif",
       "metrique": "fcf",
       "extrait": "• Following the completion of the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Markets Day, on April 10, 2026, Ferrari announced the second tranche for an amount of up to Euro 250 million, which started on April 13, 2026, and is expected to be completed no later than August 28, 202…"
     },
@@ -5495,7 +5483,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000018/fnvfy2025results.htm",
-      "raison": "métrique non liée",
+      "raison": "valeur de départ / ancien objectif",
       "metrique": "fcf",
       "extrait": "• On December 16, 2025, Ferrari N.V. announced the first tranche of the new multi-year share buyback program of approximately Euro 3.5 billion expected to be executed by 2030, as announced during the 2025 Capital Markets Day."
     },
@@ -5758,22 +5746,14 @@
       "extrait": "15 For the three months ended March 31, 2024 and 2023 the weighted average number of common shares for diluted earnings per share was increased to take into consideration the theoretical effect of the potential common shares that would be issued for outstanding share-based awards granted by the Group (assuming 100 percent of the target awards vested)"
     }
   ],
-  "exclusions": [
-    {
-      "id": "d274-c8",
-      "raison": "année absente du texte",
-      "detail": "année cible 2027 = début d’une période (l’année cible est l’année de fin)",
-      "metrique": "resultat_net",
-      "extrait": "• increase the dividend pay-out to 40% of adjusted net profit starting from the 2025 annual results, leading to a cumulated dividend distribution of Euro ~3.5 billion from 2027 to 2031, and"
-    }
-  ],
+  "exclusions": [],
   "stats": {
     "documents_lus": 383,
-    "candidats_trouves": 10,
-    "candidats_envoyes": 8,
-    "candidats_exclus": 103
+    "candidats_trouves": 11,
+    "candidats_envoyes": 9,
+    "candidats_exclus": 102
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 283343
+  "duree_ms": 381368
 }
