@@ -1,8 +1,8 @@
 # Journal CAT
 
-Démarré le 2026-12-17T20:18:32.835Z — durée 36636 ms
+Démarré le 2026-12-17T21:00:43.260Z — durée 81584 ms
 
-Documents lus : 101 sur 101 — candidats trouvés : 0 — envoyés au juge : 0
+Documents lus : 101 sur 101 — candidats trouvés : 1 — envoyés au juge : 1
 
 ## Documents trouvés (tous examinés) (101)
 
@@ -15,7 +15,7 @@ Documents lus : 101 sur 101 — candidats trouvés : 0 — envoyés au juge : 0
 - 8-K — 2026-04-13 — https://www.sec.gov/Archives/edgar/data/18230/000110465926042621/tm2611571d2_8k.htm — PRIORITAIRE — 0 candidat(s)
 - 8-K — 2026-04-10 — https://www.sec.gov/Archives/edgar/data/18230/000110465926042062/tm2611571d1_8k.htm — PRIORITAIRE — 0 candidat(s)
 - 8-K — 2026-03-26 — https://www.sec.gov/Archives/edgar/data/18230/000001823026000013/cat-20260326.htm — PRIORITAIRE — 0 candidat(s)
-- 10-K — 2026-02-13 — https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm — PRIORITAIRE — 0 candidat(s)
+- 10-K — 2026-02-13 — https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm — PRIORITAIRE — 1 candidat(s)
 - 8-K — 2026-01-29 — https://www.sec.gov/Archives/edgar/data/18230/000001823026000003/cat-20260129.htm — PRIORITAIRE — 0 candidat(s)
 - 8-K — 2026-01-06 — https://www.sec.gov/Archives/edgar/data/18230/000110465926001346/tm261912d1_8k.htm — PRIORITAIRE — 0 candidat(s)
 - 8-K — 2025-10-29 — https://www.sec.gov/Archives/edgar/data/18230/000001823025000043/cat-20251029.htm — PRIORITAIRE — 0 candidat(s)
@@ -108,7 +108,27 @@ Documents lus : 101 sur 101 — candidats trouvés : 0 — envoyés au juge : 0
 - EX-99 — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/18230/000001823024000005/ex992toformxretailstatisti.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-02-05 — https://www.sec.gov/Archives/edgar/data/18230/000001823024000005/cat_exx991x4qx2023xearning.htm — PRIORITAIRE — 0 candidat(s)
 
-## Candidats (0)
+## Candidats (1)
+
+### d10-c1 — cagr — score 6.5
+
+> écarté : exclu : horizon court (année cible 2026 < 2028 (document 2026))
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 53739 ms
+
+Extrait de l’algorithme :
+```
+For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.
+```
+
+Valeurs candidates : 5 à 7 % — CAGR target
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025. The strong backlog coupled with healthy end markets supports our expectations for sales volume growth in all three primary segments, as well as favorable price realization of about 2 percent of sales and revenues. We expect machine dealer inventory to increase in 2026 and offset the $500 million decrease in 2025. Services revenues are also expected to grow in 2026 as compared to 2025.
+```
 
 <details>
 <summary>Candidats exclus avant le juge : hors sujet (8)</summary>
@@ -116,11 +136,11 @@ Documents lus : 101 sur 101 — candidats trouvés : 0 — envoyés au juge : 0
 - [carnet] chiffre_affaires — The strong backlog coupled with healthy end markets supports our expectations for sales volume growth in all three primary segments, as well as favorable price realization of about 2 percent of sales 
 - [horizon court] capex — In 2026, we expect restructuring costs of approximately $300 million to $350 million and capital expenditures of around $3.5 billion.
 - [horizon court] capex — In 2026, we expect restructuring costs of approximately $300 million to $350 million and capital expenditures of around $3.5 billion.
-- [horizon court] cagr — For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.
 - [horizon court] capex — In 2025, we expect restructuring costs of approximately $150 million to $200 million and expect capital expenditures of about $2.5 billion.
 - [horizon court] capex — In 2025, we expect restructuring costs of approximately $150 million to $200 million and expect capital expenditures of about $2.5 billion.
 - [horizon court] capex — In 2024, we expect restructuring costs to be between $300 million and $450 million and expect capital expenditures to be in the range of $2.0 billion to $2.5 billion.
 - [horizon court] capex — In 2024, we expect restructuring costs to be between $300 million and $450 million and expect capital expenditures to be in the range of $2.0 billion to $2.5 billion.
+- [trimestriel] ebit — Operating profit in the second quarter of 2026 included $392 million of expected International Emergency Economic Power Act (IEEPA) tariff recoveries.
 
 </details>
 

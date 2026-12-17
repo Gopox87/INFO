@@ -1,16 +1,16 @@
 # Résumé des extractions
 
 - Entreprises traitées : 30
-- Documents lus : 8178
-- Candidats trouvés : 525 — envoyés au juge : 215
-- Candidats examinés : 215
-- Validés : 71
-- Corrigés : 57
-- Rejetés : 87 (taux de rejet 40.5 %)
+- Documents lus : 8181
+- Candidats trouvés : 468 — envoyés au juge : 189
+- Candidats examinés : 189
+- Validés : 64
+- Corrigés : 48
+- Rejetés : 77 (taux de rejet 40.7 %)
 - Incertains / non confirmés : 0
-- Candidats ayant eu au moins un « contexte insuffisant » : 2 (0.9 %)
+- Candidats ayant eu au moins un « contexte insuffisant » : 0 (0.0 %)
 - Échecs du juge (délai) : 0 — non jugés (interrompus) : 0 — entreprises interrompues : 0
-- Élargissement moyen par candidat : 0.02 étape(s) sur 4
+- Élargissement moyen par candidat : 0.00 étape(s) sur 4
 
 | Entreprise | Candidats | Validés | Corrigés | Rejetés | Incertains |
 |---|---|---|---|---|---|
@@ -18,25 +18,25 @@
 | AMD | 5 | 0 | 4 | 1 | 0 |
 | ASML | 18 | 5 | 7 | 6 | 0 |
 | AZN | 12 | 3 | 1 | 8 | 0 |
-| BP | 24 | 11 | 6 | 7 | 0 |
-| CAT | 0 | 0 | 0 | 0 | 0 |
+| BP | 20 | 10 | 4 | 6 | 0 |
+| CAT | 1 | 1 | 0 | 0 | 0 |
 | DTG | 0 | 0 | 0 | 0 | 0 |
 | GOOGL | 0 | 0 | 0 | 0 | 0 |
-| GSK | 10 | 4 | 2 | 4 | 0 |
+| GSK | 6 | 2 | 2 | 2 | 0 |
 | HEXA-B | 0 | 0 | 0 | 0 | 0 |
-| HSBC | 13 | 6 | 4 | 3 | 0 |
+| HSBC | 12 | 7 | 2 | 3 | 0 |
 | IDR | 0 | 0 | 0 | 0 | 0 |
 | INTC | 0 | 0 | 0 | 0 | 0 |
-| KO | 3 | 2 | 0 | 1 | 0 |
+| KO | 0 | 0 | 0 | 0 | 0 |
 | MRK | 8 | 3 | 1 | 4 | 0 |
 | MSFT | 0 | 0 | 0 | 0 | 0 |
 | NESN | 0 | 0 | 0 | 0 | 0 |
-| NKE | 7 | 4 | 3 | 0 | 0 |
-| NOK | 26 | 12 | 4 | 10 | 0 |
+| NKE | 5 | 3 | 2 | 0 | 0 |
+| NOK | 15 | 9 | 1 | 5 | 0 |
 | NVO | 1 | 0 | 0 | 1 | 0 |
 | NVS | 21 | 3 | 6 | 12 | 0 |
-| PEP | 1 | 0 | 0 | 1 | 0 |
-| PHG | 4 | 2 | 1 | 1 | 0 |
+| PEP | 0 | 0 | 0 | 0 | 0 |
+| PHG | 3 | 2 | 0 | 1 | 0 |
 | RHM | 0 | 0 | 0 | 0 | 0 |
 | SAP | 3 | 1 | 0 | 2 | 0 |
 | SHEL | 34 | 6 | 11 | 17 | 0 |
@@ -49,23 +49,27 @@
 
 | Raison | Nombre |
 |---|---|
-| trimestriel | 2767 |
-| horizon court | 2572 |
-| rémunération | 1432 |
-| marché | 396 |
-| métrique non liée | 370 |
+| trimestriel | 2780 |
+| horizon court | 2625 |
+| rémunération | 1442 |
+| marché | 397 |
 | financement | 344 |
-| réalisé/passé | 308 |
-| année absente du texte | 133 |
-| climat/risque | 103 |
-| remplacé par une version plus récente | 36 |
+| métrique non liée | 322 |
+| réalisé/passé | 310 |
+| échu | 127 |
+| année absente du texte | 119 |
+| climat/risque | 104 |
+| question/transcription | 76 |
 | carnet de commandes | 35 |
-| question/transcription | 26 |
-| valeur de départ / ancien objectif | 17 |
+| remplacé par une version plus récente | 30 |
+| valeur de départ / ancien objectif | 19 |
 | engagement contractuel | 10 |
 | effet d’une opération | 8 |
-| scénario | 4 |
-| valeur absente du texte | 2 |
+| ajustement / composante | 6 |
+| scénario | 3 |
+| part / proportion | 2 |
 | doublon | 1 |
-| **Total** | **8564** |
+| non financier | 1 |
+| valeur absente du texte | 1 |
+| **Total** | **8762** |
 

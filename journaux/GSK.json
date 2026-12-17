@@ -1,6 +1,6 @@
 {
   "symbole": "GSK",
-  "demarre_le": "2026-12-17T20:18:31.534Z",
+  "demarre_le": "2026-12-17T21:00:46.293Z",
   "documents": [
     {
       "type": "6-K",
@@ -186,7 +186,7 @@
       "type": "6-K",
       "date": "2026-11-17",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009909/a5197d.htm",
-      "nb_caracteres": 5602,
+      "nb_caracteres": 5601,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -558,7 +558,7 @@
       "type": "6-K",
       "date": "2026-09-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/d331501d6k.htm",
-      "nb_caracteres": 168463,
+      "nb_caracteres": 168462,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -642,7 +642,7 @@
       "type": "6-K",
       "date": "2026-08-18",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426007718/a1253r.htm",
-      "nb_caracteres": 5601,
+      "nb_caracteres": 5600,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -726,13 +726,13 @@
       "type": "6-K",
       "date": "2026-07-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
-      "nb_caracteres": 186781,
+      "nb_caracteres": 186779,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -1662,7 +1662,7 @@
       "type": "6-K",
       "date": "2026-04-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426003334/a5397z.htm",
-      "nb_caracteres": 13282,
+      "nb_caracteres": 13281,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2154,7 +2154,7 @@
       "type": "20-F",
       "date": "2026-03-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
-      "nb_caracteres": 1170093,
+      "nb_caracteres": 1166129,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -2670,7 +2670,7 @@
       "type": "6-K",
       "date": "2026-02-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
-      "nb_caracteres": 176139,
+      "nb_caracteres": 176138,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2970,7 +2970,7 @@
       "type": "6-K",
       "date": "2025-12-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425013887/a4035l.htm",
-      "nb_caracteres": 9587,
+      "nb_caracteres": 9586,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -3318,7 +3318,7 @@
       "type": "6-K",
       "date": "2025-11-18",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425013187/a0424i.htm",
-      "nb_caracteres": 4534,
+      "nb_caracteres": 4533,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -3570,7 +3570,7 @@
       "type": "6-K",
       "date": "2025-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
-      "nb_caracteres": 169981,
+      "nb_caracteres": 169980,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -3618,7 +3618,7 @@
       "type": "6-K",
       "date": "2025-10-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012176/a6592e.htm",
-      "nb_caracteres": 16170,
+      "nb_caracteres": 16169,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4326,7 +4326,7 @@
       "type": "6-K",
       "date": "2025-08-19",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425009804/a9087v.htm",
-      "nb_caracteres": 4255,
+      "nb_caracteres": 4254,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4362,7 +4362,7 @@
       "type": "6-K",
       "date": "2025-08-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425009682/a4241v.htm",
-      "nb_caracteres": 194659,
+      "nb_caracteres": 194658,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4554,7 +4554,7 @@
       "type": "6-K",
       "date": "2025-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "nb_caracteres": 197673,
+      "nb_caracteres": 197672,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -5490,7 +5490,7 @@
       "type": "6-K",
       "date": "2025-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425005921/a4298j.htm",
-      "nb_caracteres": 4249,
+      "nb_caracteres": 4248,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -5814,7 +5814,7 @@
       "type": "6-K",
       "date": "2025-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
-      "nb_caracteres": 145595,
+      "nb_caracteres": 145593,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -6486,7 +6486,7 @@
       "type": "20-F",
       "date": "2025-03-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139925000007/gsk-20241231.htm",
-      "nb_caracteres": 1226808,
+      "nb_caracteres": 1222692,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -6510,7 +6510,7 @@
       "type": "6-K",
       "date": "2025-03-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425002180/a0169z.htm",
-      "nb_caracteres": 16320,
+      "nb_caracteres": 16317,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -6582,7 +6582,7 @@
       "type": "6-K",
       "date": "2025-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001934/a5870y.htm",
-      "nb_caracteres": 6310,
+      "nb_caracteres": 6309,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -6798,7 +6798,7 @@
       "type": "6-K",
       "date": "2025-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425000834/a8491u.htm",
-      "nb_caracteres": 16127,
+      "nb_caracteres": 16124,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -6810,7 +6810,7 @@
       "type": "6-K",
       "date": "2025-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425000831/a8408u-gskemaacceptstwosu.htm",
-      "nb_caracteres": 15136,
+      "nb_caracteres": 15134,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7050,7 +7050,7 @@
       "type": "6-K",
       "date": "2024-12-09",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424015264/a2364p.htm",
-      "nb_caracteres": 11115,
+      "nb_caracteres": 11114,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7242,7 +7242,7 @@
       "type": "6-K",
       "date": "2024-10-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/a1209k-originalv1edgarver.htm",
-      "nb_caracteres": 172055,
+      "nb_caracteres": 172053,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7314,7 +7314,7 @@
       "type": "6-K",
       "date": "2024-10-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012917/a9616h.htm",
-      "nb_caracteres": 11289,
+      "nb_caracteres": 11288,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7362,7 +7362,7 @@
       "type": "6-K",
       "date": "2024-10-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012771/a3654h.htm",
-      "nb_caracteres": 11698,
+      "nb_caracteres": 11694,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7398,7 +7398,7 @@
       "type": "6-K",
       "date": "2024-09-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012186/a2998f.htm",
-      "nb_caracteres": 7953,
+      "nb_caracteres": 7951,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7974,7 +7974,7 @@
       "type": "6-K",
       "date": "2024-05-21",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424006706/a1901p.htm",
-      "nb_caracteres": 10983,
+      "nb_caracteres": 10981,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7986,7 +7986,7 @@
       "type": "6-K",
       "date": "2024-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424006651/gsk.htm",
-      "nb_caracteres": 8448,
+      "nb_caracteres": 8447,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -8346,7 +8346,7 @@
       "type": "20-F",
       "date": "2024-03-05",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "nb_caracteres": 1228953,
+      "nb_caracteres": 1224877,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -8418,7 +8418,7 @@
       "type": "6-K",
       "date": "2024-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424002179/a4840e.htm",
-      "nb_caracteres": 4269,
+      "nb_caracteres": 4268,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -8430,7 +8430,7 @@
       "type": "6-K",
       "date": "2024-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424002160/a3316e.htm",
-      "nb_caracteres": 9230,
+      "nb_caracteres": 9228,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -8658,13 +8658,13 @@
       "type": "6-K",
       "date": "2024-01-31",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "nb_caracteres": 169533,
+      "nb_caracteres": 169532,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -8994,7 +8994,7 @@
       "type": "PIECE",
       "date": "2026-11-17",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009909/0001654954-26-009909.txt",
-      "nb_caracteres": 6675,
+      "nb_caracteres": 6674,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -9378,7 +9378,7 @@
       "type": "PIECE",
       "date": "2026-09-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/0001193125-26-384439.txt",
-      "nb_caracteres": 172805,
+      "nb_caracteres": 172804,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -9462,7 +9462,7 @@
       "type": "PIECE",
       "date": "2026-08-18",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426007718/0001654954-26-007718.txt",
-      "nb_caracteres": 6674,
+      "nb_caracteres": 6673,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -9546,13 +9546,13 @@
       "type": "PIECE",
       "date": "2026-07-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
-      "nb_caracteres": 187854,
+      "nb_caracteres": 187852,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -10482,7 +10482,7 @@
       "type": "PIECE",
       "date": "2026-04-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426003334/0001654954-26-003334.txt",
-      "nb_caracteres": 14354,
+      "nb_caracteres": 14353,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -11478,7 +11478,7 @@
       "type": "PIECE",
       "date": "2026-02-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
-      "nb_caracteres": 177211,
+      "nb_caracteres": 177210,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -11778,7 +11778,7 @@
       "type": "PIECE",
       "date": "2025-12-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425013887/0001654954-25-013887.txt",
-      "nb_caracteres": 10632,
+      "nb_caracteres": 10631,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -12126,7 +12126,7 @@
       "type": "PIECE",
       "date": "2025-11-18",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425013187/0001654954-25-013187.txt",
-      "nb_caracteres": 5579,
+      "nb_caracteres": 5578,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -12378,7 +12378,7 @@
       "type": "PIECE",
       "date": "2025-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
-      "nb_caracteres": 171026,
+      "nb_caracteres": 171025,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -12426,7 +12426,7 @@
       "type": "PIECE",
       "date": "2025-10-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012176/0001654954-25-012176.txt",
-      "nb_caracteres": 17215,
+      "nb_caracteres": 17214,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -13134,7 +13134,7 @@
       "type": "PIECE",
       "date": "2025-08-19",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425009804/0001654954-25-009804.txt",
-      "nb_caracteres": 5238,
+      "nb_caracteres": 5237,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -13170,7 +13170,7 @@
       "type": "PIECE",
       "date": "2025-08-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425009682/0001654954-25-009682.txt",
-      "nb_caracteres": 195642,
+      "nb_caracteres": 195641,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -13362,7 +13362,7 @@
       "type": "PIECE",
       "date": "2025-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "nb_caracteres": 198656,
+      "nb_caracteres": 198655,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -14298,7 +14298,7 @@
       "type": "PIECE",
       "date": "2025-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425005921/0001654954-25-005921.txt",
-      "nb_caracteres": 5231,
+      "nb_caracteres": 5230,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -14622,7 +14622,7 @@
       "type": "PIECE",
       "date": "2025-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
-      "nb_caracteres": 146577,
+      "nb_caracteres": 146575,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -15318,7 +15318,7 @@
       "type": "PIECE",
       "date": "2025-03-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425002180/0001654954-25-002180.txt",
-      "nb_caracteres": 17309,
+      "nb_caracteres": 17306,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -15390,7 +15390,7 @@
       "type": "PIECE",
       "date": "2025-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001934/0001654954-25-001934.txt",
-      "nb_caracteres": 7299,
+      "nb_caracteres": 7298,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -15606,7 +15606,7 @@
       "type": "PIECE",
       "date": "2025-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425000834/0001654954-25-000834.txt",
-      "nb_caracteres": 17116,
+      "nb_caracteres": 17113,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -15618,7 +15618,7 @@
       "type": "PIECE",
       "date": "2025-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425000831/0001654954-25-000831.txt",
-      "nb_caracteres": 16125,
+      "nb_caracteres": 16123,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -15858,7 +15858,7 @@
       "type": "PIECE",
       "date": "2024-12-09",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424015264/0001654954-24-015264.txt",
-      "nb_caracteres": 12105,
+      "nb_caracteres": 12104,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16050,7 +16050,7 @@
       "type": "PIECE",
       "date": "2024-10-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/0001654954-24-013477.txt",
-      "nb_caracteres": 173045,
+      "nb_caracteres": 173043,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16122,7 +16122,7 @@
       "type": "PIECE",
       "date": "2024-10-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012917/0001654954-24-012917.txt",
-      "nb_caracteres": 12279,
+      "nb_caracteres": 12278,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16170,7 +16170,7 @@
       "type": "PIECE",
       "date": "2024-10-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012771/0001654954-24-012771.txt",
-      "nb_caracteres": 12688,
+      "nb_caracteres": 12684,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16206,7 +16206,7 @@
       "type": "PIECE",
       "date": "2024-09-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424012186/0001654954-24-012186.txt",
-      "nb_caracteres": 8943,
+      "nb_caracteres": 8941,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16782,7 +16782,7 @@
       "type": "PIECE",
       "date": "2024-05-21",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424006706/0001654954-24-006706.txt",
-      "nb_caracteres": 11994,
+      "nb_caracteres": 11992,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -16794,7 +16794,7 @@
       "type": "PIECE",
       "date": "2024-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424006651/0001654954-24-006651.txt",
-      "nb_caracteres": 9459,
+      "nb_caracteres": 9458,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -17214,7 +17214,7 @@
       "type": "PIECE",
       "date": "2024-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424002179/0001654954-24-002179.txt",
-      "nb_caracteres": 5280,
+      "nb_caracteres": 5279,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -17226,7 +17226,7 @@
       "type": "PIECE",
       "date": "2024-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424002160/0001654954-24-002160.txt",
-      "nb_caracteres": 10241,
+      "nb_caracteres": 10239,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -17454,13 +17454,13 @@
       "type": "PIECE",
       "date": "2024-01-31",
       "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "nb_caracteres": 170544,
+      "nb_caracteres": 170543,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -17657,7 +17657,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 91868
+      "duree_ms": 91971
     },
     {
       "id": "d90-c1",
@@ -17678,7 +17678,7 @@
         "valeur_max": null,
         "unite": "Md",
         "devise": "GBP",
-        "annee_cible": 2030,
+        "annee_cible": 2031,
         "horizon": null
       },
       "decision": "corrige",
@@ -17712,7 +17712,7 @@
         "metrique": "chiffre_affaires",
         "valeur_min": 40,
         "valeur_max": null,
-        "unite": "Md",
+        "unite": "M",
         "devise": "GBP",
         "annee_cible": 2031,
         "horizon": null
@@ -17722,72 +17722,10 @@
         "valeur_max": null,
         "unite": "Md",
         "devise": "GBP",
-        "annee_cible": 2030
+        "annee_cible": 2031
       },
       "groupe": null,
-      "duree_ms": 22943
-    },
-    {
-      "id": "d21-c1",
-      "rang": 4,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "● On track for 2031 sales outlook of more than £40 billion",
-      "contexte_regles": "● On track for 2031 sales outlook of more than £40 billion",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "GBP",
-        "annee_cible": 2031,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "● On track for 2031 sales outlook of more than £40 billion",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 40,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "GBP",
-        "annee_cible": 2031,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 12229
+      "duree_ms": 22753
     },
     {
       "id": "d21-c2",
@@ -17849,7 +17787,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 20522
+      "duree_ms": 20550
     },
     {
       "id": "d47-c2",
@@ -17917,7 +17855,7 @@
         "annee_cible": 2029
       },
       "groupe": null,
-      "duree_ms": 15588,
+      "duree_ms": 15584,
       "remplace_par": "2026-10-28, d21-c2",
       "statut_final": "exclu : remplacé par une version plus récente (2026-10-28, d21-c2)"
     },
@@ -17969,7 +17907,7 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 21485
+      "duree_ms": 21367
     },
     {
       "id": "d565-c2",
@@ -18031,173 +17969,9 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17677,
+      "duree_ms": 17726,
       "remplace_par": "2026-06-09, d90-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-06-09, d90-c1)"
-    },
-    {
-      "id": "d722-c1",
-      "rang": 28,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.",
-      "contexte_regles": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": null,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "In 2021, GSK set out outlooks and ambitions to shareholders, including for a “step-change” in performance. These followed a significant transformation in GSK’s structure, strategy, capital allocation and culture. Since then, GSK has made significant progress, to deliver consecutive quarters of sales and earnings growth, and invest in new Vaccines and Specialty Medicines, to reshape, strengthen and advance its R&D portfolio, post the demerger of Consumer Healthcare. With this progress made, GSK has today announced upgraded outlooks, from those previously given, for the period 2021-2026 and for 2031. For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis. This compares to previous outlooks of more than 5% and more than 10% respectively. Adjusted operating profit margin in 2026 is now expected to be more than 31%.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 24658
-    },
-    {
-      "id": "d722-c5",
-      "rang": 32,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-      "contexte_regles": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": 7,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 11789
-    },
-    {
-      "id": "d722-c6",
-      "rang": 33,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "metrique": "cagr",
-      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-      "contexte_regles": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-      "score": 8.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 11,
-        "valeur_max": 11,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "cagr",
-        "valeur_min": 11,
-        "valeur_max": 11,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 11788
     }
   ],
   "ecartes": [
@@ -18210,7 +17984,22 @@
         "valeur_max": null,
         "unite": "Md",
         "devise": "GBP",
-        "annee_cible": 2030,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
+      "metrique": "chiffre_affaires",
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": null,
+        "unite": "Md",
+        "devise": "GBP",
+        "annee_cible": 2031,
         "horizon": null
       },
       "score": 9,
@@ -18502,7 +18291,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 29,
+      "rang": 28,
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -18517,22 +18306,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 30,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": null,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 31,
+      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -18544,66 +18318,6 @@
         "horizon": null
       },
       "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 34,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 7,
-        "valeur_max": 7,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 35,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "metrique": "cagr",
-      "valeurs": {
-        "valeur_min": 11,
-        "valeur_max": 11,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 8.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 36,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "GBP",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 7,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 37,
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 40,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "GBP",
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 7,
       "motif": "doublon d’un candidat mieux classé"
     }
   ],
@@ -18665,6 +18379,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
       "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7% to 9%, at the upper half of the range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
+      "raison": "horizon court",
       "metrique": "bpa",
       "extrait": "Core earnings per share is expected to increase between 7% to 9%, at the lower half of the range"
     },
@@ -18679,12 +18399,6 @@
       "raison": "financement",
       "metrique": "bpa",
       "extrait": "Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm",
@@ -18707,13 +18421,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/d331501d6k.htm",
       "raison": "horizon court",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/d331501d6k.htm",
       "raison": "réalisé/passé",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
@@ -18749,13 +18463,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
       "raison": "horizon court",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
       "raison": "réalisé/passé",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
@@ -18772,27 +18486,27 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range."
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to grow at the upper half of the range between 7 to 9 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm",
@@ -18821,7 +18535,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426005800/a5507h.htm",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth."
     },
     {
@@ -18869,8 +18583,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth of between 7% to 9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7 to 9 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
@@ -18886,15 +18612,15 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue with ongoing productivity initiatives and take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/a2755c.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent."
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426002008/a8361v.htm",
@@ -19055,7 +18781,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
+      "metrique": "ebit",
       "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent."
     },
     {
@@ -19079,8 +18805,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth of between 7% to 9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7 to 9 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
@@ -19093,6 +18831,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "expected decline of a low single-digit per cent to stable in turnover"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/a5979rv2.htm",
@@ -19156,6 +18900,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is now expected to grow between 9 to 11 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
       "raison": "financement",
       "metrique": "bpa",
       "extrait": "Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback programme and now broadly stable interest charges partly offset by a higher tax rate which is expected to rise up to around 17.5%."
@@ -19206,7 +18962,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%."
+      "extrait": "The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, and General Medicines to be broadly stable."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/a1902f-gskoriginaledgar.htm",
@@ -19223,13 +18979,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
       "raison": "trimestriel",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
       "raison": "trimestriel",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income."
     },
     {
@@ -19252,57 +19008,69 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is now expected to grow towards the top end of the range of between 6 to 8 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
       "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
+      "raison": "horizon court",
       "metrique": "bpa",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+      "extrait": "Core earnings per share is expected to increase towards the top end of the range between 6% to 8%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
+      "extrait": "The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, and General Medicines to be broadly stable."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/a0713t-gskplc2ndquarterre.htm",
@@ -19343,8 +19111,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth 6% to 8%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 6 to 8 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
@@ -19369,12 +19149,6 @@
       "raison": "financement",
       "metrique": "croissance",
       "extrait": "Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/a7053g-59446108resubmissi.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139925000007/gsk-20241231.htm",
@@ -19421,7 +19195,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme"
     },
     {
@@ -19433,7 +19207,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
       "raison": "horizon court",
-      "metrique": "cagr",
+      "metrique": "ebit",
       "extrait": "GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis."
     },
     {
@@ -19445,8 +19219,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
       "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Core operating profit growth of between 6% to 8%;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 6 to 8 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
@@ -19499,12 +19285,6 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm",
-      "raison": "horizon court",
       "metrique": "bpa",
       "extrait": "The Core earnings per share guidance assumes that we will implement our £2 billion share buyback programme over the next 18 months."
     },
@@ -19513,6 +19293,12 @@
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
       "extrait": "Jemperli sales continued to grow strongly with sales of £130 million delivered in the quarter."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/a1209k-originalv1edgarver.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to grow between 11 to 13 per cent at CER."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/a1209k-originalv1edgarver.htm",
@@ -19541,7 +19327,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/a1209k-originalv1edgarver.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12%."
     },
     {
@@ -19595,7 +19381,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/a1209k-originalv1edgarver.htm",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent."
     },
     {
@@ -19643,43 +19429,49 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "bpa",
+      "extrait": "Core Earnings per share is expected to increase between 10 to 12 per cent (previously 8 to 10 per cent)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent)."
+      "extrait": "Core operating profit growth of 11% to 13% (previously 9% to 11%);"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "Core operating profit growth of 11% to 13% (previously 9% to 11%);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
+      "raison": "horizon court",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12% (previously 8% to 10%)"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/a4712y.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12% (previously 8% to 10%)"
     },
     {
@@ -19745,13 +19537,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
@@ -19763,25 +19555,25 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent)."
+      "metrique": "croissance",
+      "extrait": "Core operating profit growth of 9% to 11% (previously 7% to 10%);"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "Core operating profit growth of 9% to 11% (previously 7% to 10%);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
+      "raison": "horizon court",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 8% to 10% (previously 6% to 9%)"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/a6992m.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 8% to 10% (previously 6% to 9%)"
     },
     {
@@ -20320,31 +20112,37 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
+      "raison": "climat/risque",
+      "metrique": "croissance",
+      "extrait": "Transitional risk/ description GSK response Selected Scenario Potential financial impact/ timeframe Metrics Targets Future regulatory policy responses to address climate change could lead to the imposition of carbon taxes by countries where we manufacture and source goods from third parties. We are managing this risk by reducing our value chain carbon emissions in line with our transition plan de…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
+      "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 infants born each year receive at least one GSK vaccine. Our vaccines portfolio targets infectious diseases at every stage of life, helping to protect people from RSV, meningitis, shingles, flu, polio…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
+      "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 infants born each year receive at least one GSK vaccine. Our vaccines portfolio targets infectious diseases at every stage of life, helping to protect people from RSV, meningitis, shingles, flu, polio…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
+      "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 infants born each year receive at least one GSK vaccine. Our vaccines portfolio targets infectious diseases at every stage of life, helping to protect people from RSV, meningitis, shingles, flu, polio…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
+      "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 infants born each year receive at least one GSK vaccine. Our vaccines portfolio targets infectious diseases at every stage of life, helping to protect people from RSV, meningitis, shingles, flu, polio…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
+      "raison": "échu",
       "metrique": "chiffre_affaires",
       "extrait": "Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 infants born each year receive at least one GSK vaccine. Our vaccines portfolio targets infectious diseases at every stage of life, helping to protect people from RSV, meningitis, shingles, flu, polio…"
     },
@@ -20379,12 +20177,6 @@
       "extrait": "2023 Strategic and operational measures The Committee received and considered a performance assessment report for each Executive Director showing the extent of their achievement against the individual personal strategic and operational measures agreed by the Committee for them to support the delivery of our strategic commitments during 2023. As with the financial elements of the Annual Bonus, the…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000113139924000007/gsk-20231231.htm",
-      "raison": "métrique non liée",
-      "metrique": "croissance",
-      "extrait": "Our strategy for growth Our portfolio of Specialty Medicines focuses on four therapeutic areas: infectious diseases, HIV, respiratory/ immunology and oncology. We are reinforcing our strength and leadership in infectious diseases, respiratory and HIV, and building our emerging capabilities in oncology to drive growth. 34% of sales come from Specialty Medicines, which we expect to provide durable…"
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001576/a8661c.htm",
       "raison": "remuneration",
       "metrique": "croissance",
@@ -20392,15 +20184,33 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "raison": "métrique non liée",
-      "metrique": "cagr",
+      "raison": "échu",
+      "metrique": "chiffre_affaires",
       "extrait": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "raison": "métrique non liée",
+      "raison": "échu",
+      "metrique": "ebit",
+      "extrait": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
+      "raison": "échu",
       "metrique": "marge_operationnelle",
       "extrait": "Adjusted operating profit margin in 2026 is now expected to be more than 31%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
+      "raison": "échu",
+      "metrique": "chiffre_affaires",
+      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
+      "raison": "échu",
+      "metrique": "ebit",
+      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
@@ -20417,7 +20227,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from the beginning of 2024."
     },
     {
@@ -20429,13 +20239,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent."
+      "metrique": "croissance",
+      "extrait": "Adjusted operating growth of between 7 to 10%;"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of between 6 to 9%"
     },
     {
@@ -20449,6 +20259,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 5 to 7 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Adjusted operating profit is expected to increase between 7 to 10 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
@@ -20467,12 +20283,6 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "expected decrease of mid-single-digit per cent in turnover"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges of £0.7 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm",
@@ -20543,6 +20353,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/0001654954-26-009181.txt",
       "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7% to 9%, at the upper half of the range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/0001654954-26-009181.txt",
+      "raison": "horizon court",
       "metrique": "bpa",
       "extrait": "Core earnings per share is expected to increase between 7% to 9%, at the lower half of the range"
     },
@@ -20557,12 +20373,6 @@
       "raison": "financement",
       "metrique": "bpa",
       "extrait": "Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/0001654954-26-009181.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/0001654954-26-009181.txt",
@@ -20585,13 +20395,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/0001193125-26-384439.txt",
       "raison": "horizon court",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/0001193125-26-384439.txt",
       "raison": "réalisé/passé",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
@@ -20627,13 +20437,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
       "raison": "horizon court",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
       "raison": "réalisé/passé",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (YTD 2025: £22 million) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, and the divestment of linerixibat."
     },
     {
@@ -20650,27 +20460,27 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
-      "raison": "financement",
-      "metrique": "bpa",
-      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range."
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to grow at the upper half of the range between 7 to 9 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
+      "raison": "financement",
+      "metrique": "bpa",
+      "extrait": "Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of the Nuvalent acquisition, and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt",
@@ -20699,7 +20509,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426005800/0001654954-26-005800.txt",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth."
     },
     {
@@ -20747,8 +20557,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth of between 7% to 9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7 to 9 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
@@ -20764,15 +20586,15 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue with ongoing productivity initiatives and take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426004051/0001654954-26-004051.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent."
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit from the share buyback programme."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426002008/0001654954-26-002008.txt",
@@ -20813,7 +20635,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
+      "metrique": "ebit",
       "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent."
     },
     {
@@ -20837,8 +20659,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth of between 7% to 9%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 7 to 9 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
@@ -20851,6 +20685,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "expected decline of a low single-digit per cent to stable in turnover"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426000892/0001654954-26-000892.txt",
@@ -20914,6 +20754,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is now expected to grow between 9 to 11 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
       "raison": "financement",
       "metrique": "bpa",
       "extrait": "Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback programme and now broadly stable interest charges partly offset by a higher tax rate which is expected to rise up to around 17.5%."
@@ -20964,7 +20816,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%."
+      "extrait": "The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, and General Medicines to be broadly stable."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425012307/0001654954-25-012307.txt",
@@ -20981,13 +20833,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
       "raison": "trimestriel",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
       "raison": "trimestriel",
-      "metrique": "resultat_net",
+      "metrique": "ebit",
       "extrait": "Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income."
     },
     {
@@ -21010,57 +20862,69 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is now expected to grow towards the top end of the range of between 6 to 8 per cent at CER."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
       "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "reduction_couts",
+      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
+      "metrique": "chiffre_affaires",
+      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
+      "raison": "horizon court",
       "metrique": "bpa",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "financement",
-      "metrique": "croissance",
-      "extrait": "Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is expected to rise to around 17.5% and higher interest charges, offset by the expected benefit of up to 1% from the share buyback programme."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion."
+      "extrait": "Core earnings per share is expected to increase towards the top end of the range between 6% to 8%."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%."
+      "extrait": "The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, and General Medicines to be broadly stable."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425008641/0001654954-25-008641.txt",
@@ -21101,8 +20965,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
       "raison": "horizon court",
+      "metrique": "croissance_bpa",
+      "extrait": "Core EPS growth 6% to 8%"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 6 to 8 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
@@ -21129,12 +21005,6 @@
       "extrait": "Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise to around 17.5%, offset by the expected benefit of up to 1% from the share buyback programme."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425004827/0001654954-25-004827.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent."
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
       "raison": "horizon court",
       "metrique": "marge_operationnelle",
@@ -21143,7 +21013,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme"
     },
     {
@@ -21155,7 +21025,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
       "raison": "horizon court",
-      "metrique": "cagr",
+      "metrique": "ebit",
       "extrait": "GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis."
     },
     {
@@ -21167,8 +21037,20 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
       "raison": "horizon court",
+      "metrique": "croissance",
+      "extrait": "Core operating profit growth of between 6% to 8%;"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 3 to 5 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to increase between 6 to 8 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
@@ -21217,12 +21099,6 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges of £0.7 billion."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/0001654954-25-001166.txt",
@@ -21235,6 +21111,12 @@
       "raison": "trimestriel",
       "metrique": "chiffre_affaires",
       "extrait": "Jemperli sales continued to grow strongly with sales of £130 million delivered in the quarter."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/0001654954-24-013477.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core operating profit is expected to grow between 11 to 13 per cent at CER."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/0001654954-24-013477.txt",
@@ -21263,7 +21145,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/0001654954-24-013477.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12%."
     },
     {
@@ -21317,7 +21199,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424013477/0001654954-24-013477.txt",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent."
     },
     {
@@ -21365,43 +21247,49 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
       "raison": "horizon court",
-      "metrique": "bpa",
+      "metrique": "ebit",
       "extrait": "Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "bpa",
+      "extrait": "Core Earnings per share is expected to increase between 10 to 12 per cent (previously 8 to 10 per cent)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent)."
+      "extrait": "Core operating profit growth of 11% to 13% (previously 9% to 11%);"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "Core operating profit growth of 11% to 13% (previously 9% to 11%);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
+      "raison": "horizon court",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12% (previously 8% to 10%)"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424009683/0001654954-24-009683.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 10% to 12% (previously 8% to 10%)"
     },
     {
@@ -21467,13 +21355,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of the majority of Gardasil royalties effective from the beginning of 2024."
     },
     {
@@ -21485,25 +21373,25 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent)."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
-      "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent)."
+      "metrique": "croissance",
+      "extrait": "Core operating profit growth of 9% to 11% (previously 7% to 10%);"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "Core operating profit growth of 9% to 11% (previously 7% to 10%);"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
+      "raison": "horizon court",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 8% to 10% (previously 6% to 9%)"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424005385/0001654954-24-005385.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Core EPS growth of 8% to 10% (previously 6% to 9%)"
     },
     {
@@ -21538,15 +21426,33 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "raison": "métrique non liée",
-      "metrique": "cagr",
+      "raison": "échu",
+      "metrique": "chiffre_affaires",
       "extrait": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "raison": "métrique non liée",
+      "raison": "échu",
+      "metrique": "ebit",
+      "extrait": "For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
+      "raison": "échu",
       "metrique": "marge_operationnelle",
       "extrait": "Adjusted operating profit margin in 2026 is now expected to be more than 31%."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
+      "raison": "échu",
+      "metrique": "chiffre_affaires",
+      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
+      "raison": "échu",
+      "metrique": "ebit",
+      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
@@ -21563,7 +21469,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "ebit",
       "extrait": "Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from the beginning of 2024."
     },
     {
@@ -21575,13 +21481,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
       "raison": "horizon court",
-      "metrique": "chiffre_affaires",
-      "extrait": "GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent."
+      "metrique": "croissance",
+      "extrait": "Adjusted operating growth of between 7 to 10%;"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of between 6 to 9%"
     },
     {
@@ -21595,6 +21501,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "Turnover is expected to increase between 5 to 7 per cent"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "Adjusted operating profit is expected to increase between 7 to 10 per cent"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
@@ -21613,12 +21525,6 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "expected decrease of mid-single-digit per cent in turnover"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
-      "raison": "horizon court",
-      "metrique": "reduction_couts",
-      "extrait": "The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges of £0.7 billion."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt",
@@ -21651,13 +21557,13 @@
   ],
   "stats": {
     "documents_lus": 1467,
-    "candidats_trouves": 37,
-    "candidats_envoyes": 10,
-    "candidats_exclus": 504
+    "candidats_trouves": 29,
+    "candidats_envoyes": 6,
+    "candidats_exclus": 536
   },
   "notes": [
     "2 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 945044
+  "duree_ms": 657754
 }

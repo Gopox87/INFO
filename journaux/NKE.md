@@ -1,12 +1,12 @@
 # Journal NKE
 
-Démarré le 2026-12-17T20:18:33.445Z — durée 190263 ms
+Démarré le 2026-12-17T21:00:47.087Z — durée 138265 ms
 
 ## Notes
 
 - 1 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 76 sur 76 — candidats trouvés : 9 — envoyés au juge : 7
+Documents lus : 76 sur 76 — candidats trouvés : 7 — envoyés au juge : 5
 
 ## Documents trouvés (tous examinés) (76)
 
@@ -50,7 +50,7 @@ Documents lus : 76 sur 76 — candidats trouvés : 9 — envoyés au juge : 7
 - 8-K — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/nke-20231221.htm — 0 candidat(s)
 - PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000212/0000320187-26-000212.txt — 0 candidat(s)
 - PIECE — 2026-11-19 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000211/0000320187-26-000211.txt — 0 candidat(s)
-- PIECE — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm — PRIORITAIRE — 6 candidat(s)
+- PIECE — 2026-11-17 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000207/q2fy27exhibit991investorday.htm — PRIORITAIRE — 4 candidat(s)
 - PIECE — 2026-11-09 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000197/0000320187-26-000197.txt — 0 candidat(s)
 - PIECE — 2026-10-01 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000184/q1fy27exhibit991er.htm — 2 candidat(s)
 - PIECE — 2026-09-16 — https://www.sec.gov/Archives/edgar/data/320187/000032018726000170/a091626pressrelease.htm — 0 candidat(s)
@@ -87,29 +87,11 @@ Documents lus : 76 sur 76 — candidats trouvés : 9 — envoyés au juge : 7
 - PIECE — 2024-03-11 — https://www.sec.gov/Archives/edgar/data/320187/000032018724000009/nike-364xdaycreditagreemen.htm — 0 candidat(s)
 - PIECE — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/320187/000032018723000054/q2fy24exhibit991er.htm — 0 candidat(s)
 
-## Candidats (7)
-
-### d41-c1 — croissance — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 45417 ms
-
-Extrait de l’algorithme :
-```
-Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.
-```
-
-Valeurs candidates : 90 à … % — 2031
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-Within this portfolio, NIKE, Inc. will focus on the Performance Sports and Sportswear opportunities with the greatest potential for long-term growth. This includes five priority Performance Sports — Running, Training, Global Football, Basketball and Outdoor — and Sportswear, which encompasses Nike Sportswear, Jordan and Converse. Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.
-```
+## Candidats (5)
 
 ### d41-c2 — reduction_couts — score 9
 
-Verdict : **corrigé : 2.5 Md USD — 2031 → 2.5 Md USD — 2031** — élargissement jusqu’à l’étape 0 — 23536 ms
+Verdict : **corrigé : 2.5 Md USD — 2031 → 2.5 Md USD — 2031** — élargissement jusqu’à l’étape 0 — 43756 ms
 
 Extrait de l’algorithme :
 ```
@@ -125,27 +107,9 @@ Contexte envoyé :
 Pace is expected to drive approximately $2.5 billion of annualized run-rate savings by fiscal 2031 with benefits beginning in fiscal 2027 and ramping up in fiscal 2029 and fiscal 2030. NIKE expects to incur approximately $1.3 billion in pre-tax charges associated with implementing Pace, which includes $0.3 billion recognized in fiscal 2026 and $0.3 billion expected in fiscal 2027 for severance-related costs.
 ```
 
-### d41-c3 — bpa — score 9
+### d41-c3 — marge_operationnelle — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22514 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.
-```
-
-Valeurs candidates : 3 à 3.5 aucune USD — 2031
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031. Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.
-```
-
-### d41-c4 — marge_operationnelle — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22513 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18178 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -161,9 +125,27 @@ Contexte envoyé :
 Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031. Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.
 ```
 
+### d41-c4 — bpa — score 9
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18178 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.
+```
+
+Valeurs candidates : 3 à 3.5 aucune USD — 2031
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+Higher-quality revenue, gross margin expansion and productivity improvements are expected to drive operating margins of 12-14% by the end of fiscal 2031. Together, these drivers are expected to deliver adjusted EPS of $3.00 to $3.50 by the end of fiscal 2031.
+```
+
 ### d41-c13 — chiffre_affaires — score 7
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 16652 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 18416 ms
 
 Extrait de l’algorithme :
 ```
@@ -179,31 +161,13 @@ Contexte envoyé :
 • Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031
 ```
 
-### d41-c14 — marge_operationnelle — score 6
-
-Verdict : **corrigé : 12 à 14 % — 2027 → 12 à 14 % — 2027** — élargissement jusqu’à l’étape 0 — 16652 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031
-```
-
-Valeurs candidates : 12 à 14 % — 2027
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
-
-Contexte envoyé :
-```
-• Establishes 2031 financial framework targeting approximately $5 billion in incremental revenue growth, with fiscal 2027 as the base, and operating margins** of 12-14% and adjusted EPS (1) of $3.00 to $3.50 by the end of fiscal 2031
-```
-
 ### d43-c2 — reduction_couts — score 9
 
 > écarté : exclu : remplacé par une version plus récente (2026-11-17, d41-c2)
 
 > remplacé par une version plus récente (2026-11-17, d41-c2)
 
-Verdict : **corrigé : 1 Md USD — 2031 → 2.5 Md USD — 2031** — élargissement jusqu’à l’étape 0 — 22649 ms
+Verdict : **corrigé : 1 Md USD — 2031 → 2.5 Md USD — 2031** — élargissement jusqu’à l’étape 0 — 19225 ms
 
 Extrait de l’algorithme :
 ```
@@ -222,15 +186,15 @@ NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings th
 <details>
 <summary>Candidats écartés au pré-tri (2)</summary>
 
+- doublon d’un candidat mieux classé (rang 5) — reduction_couts 2.5 Md USD — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 6) — reduction_couts 2.5 Md USD — 2031 — score 9
-- doublon d’un candidat mieux classé (rang 7) — reduction_couts 2.5 Md USD — 2031 — score 9
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (38)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (36)</summary>
 
-- [horizon court] resultat_net — As of May 31, 2026, approximately $ 149 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be recl
+- [horizon court] resultat_net — As of May 31, 2026, approximately $149 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be recla
 - [horizon court] marge — (50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%
 - [horizon court] marge — (50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%
 - [horizon court] marge — (50) | (107) | (161) // Net income margin | 6.7% | 7.0% | 11.1%
@@ -241,20 +205,18 @@ NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings th
 - [horizon court] roic — ROIC | 18.7% | 20.2%
 - [remuneration] marge_operationnelle — The amount of the Performance Cash Award that will actually vest will range from 100% to 200% of the target value based on achievement of Adjusted Operating Margin Growth targets (the growth rate of f
 - [horizon court] chiffre_affaires — As of May 31, 2025, we had approximately $260 million in estimated future income tax obligations payable within 12 months related to expected resolution with the Internal Revenue Service of certain U.
-- [horizon court] resultat_net — As of May 31, 2025, approximately $ 24 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be recla
+- [horizon court] resultat_net — As of May 31, 2025, approximately $24 million of deferred net losses (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be reclas
 - [horizon court] roic — RETURN ON INVESTED CAPITAL | 20.2% | 34.9%
 - [horizon court] roic — RETURN ON INVESTED CAPITAL | 20.2% | 34.9%
-- [financement] marge — The applicable margin for Term SOFR loans will range from 0.3575% to 0.690% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed mone
-- [financement] marge — The applicable margin for Term SOFR loans will range from 0.345% to 0.680% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed money
-- [horizon court] resultat_net — As of May 31, 2024, approximately $ 231 million of deferred net gains (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be recla
+- [horizon court] resultat_net — As of May 31, 2024, approximately $231 million of deferred net gains (net of tax) on both outstanding and matured derivatives in Accumulated other comprehensive income (loss) are expected to be reclas
 - [horizon court] roic — RETURN ON INVESTED CAPITAL | 34.9% | 31.5%
 - [horizon court] roic — RETURN ON INVESTED CAPITAL | 34.9% | 31.5%
-- [financement] marge — The applicable margin for Term SOFR loans will range from 0.3575% to 0.690% based on the public ratings of the Company’s long-term, senior unsecured, non-credit enhanced indebtedness for borrowed mone
 - [horizon court] reduction_couts — The Company is identifying opportunities to deliver up to $2 billion in cumulative cost savings over the next three years, which includes simplifying product assortment, increasing automation and use 
+- [part / proportion] croissance — Together with resources focused on 23 priority countries, these dimensions are expected to drive more than 90% of NIKE, Inc.'s revenue growth through fiscal 2031.
 - [horizon court] chiffre_affaires — The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of ap
 - [horizon court] marge_operationnelle — The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of ap
 - [horizon court] bpa — The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of ap
-- [horizon court] bpa — The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of ap
+- [ajustement / composante] bpa — The Company continues to expect fiscal 2027 revenue to decline in the high-single digit range and operating income** to decline faster than revenue, resulting in an adjusted operating margin (2) of ap
 - [métrique non liée] distributions — Including fiscal 2027, the Company plans to return approximately $12 billion of cumulative capital to shareholders through dividends through the end of fiscal 2031, reinforcing its commitment to deliv
 - [horizon court] croissance — Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1
 - [horizon court] chiffre_affaires — Performance Sports are expected to be the primary engine of growth, contributing approximately $4 billion of the incremental $5 billion of revenue growth, with Sportswear contributing approximately $1
@@ -262,7 +224,7 @@ NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings th
 - [métrique non liée] reduction_couts — NIKE expects Pace to deliver approximately $2.5 billion in cumulative savings through fiscal 2031, with approximately $1.0 billion of pre-tax charges, primarily consisting of employee-related costs, t
 - [horizon court] chiffre_affaires — • Revenues are expected to decline high-single digits in fiscal 2027 .
 - [horizon court] bpa — • Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.
-- [horizon court] bpa — • Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.
+- [ajustement / composante] bpa — • Adjusted Diluted earnings per share** is expected to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027.
 - [horizon court] marge_brute — • Gross margin expanded 60 basis points to 42.8 percent
 - [horizon court] bpa — THREE MONTHS ENDED | NINE MONTHS ENDED // DILUTED EARNINGS PER SHARE (GAAP): | $0.77 | $2.74
 - [horizon court] bpa — THREE MONTHS ENDED | NINE MONTHS ENDED // DILUTED EARNINGS PER SHARE (GAAP): | $0.77 | $2.74

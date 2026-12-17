@@ -1,8 +1,8 @@
 # Journal PEP
 
-Démarré le 2026-12-17T20:18:23.109Z — durée 83578 ms
+Démarré le 2026-12-17T21:00:28.166Z — durée 30429 ms
 
-Documents lus : 112 sur 112 — candidats trouvés : 1 — envoyés au juge : 1
+Documents lus : 112 sur 112 — candidats trouvés : 0 — envoyés au juge : 0
 
 ## Documents trouvés (tous examinés) (112)
 
@@ -63,7 +63,7 @@ Documents lus : 112 sur 112 — candidats trouvés : 1 — envoyés au juge : 1
 - PIECE — 2026-02-11 — https://www.sec.gov/Archives/edgar/data/77476/000110465926013379/tm265086d1_ex5-2.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-02-03 — https://www.sec.gov/Archives/edgar/data/77476/000007747626000009/q420258-kxexhibit991.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-12-15 — https://www.sec.gov/Archives/edgar/data/77476/000007747625000062/0000077476-25-000062.txt — PRIORITAIRE — 0 candidat(s)
-- PIECE — 2025-12-08 — https://www.sec.gov/Archives/edgar/data/77476/000007747625000059/exhibit991-pepsicopressrel.htm — PRIORITAIRE — 1 candidat(s)
+- PIECE — 2025-12-08 — https://www.sec.gov/Archives/edgar/data/77476/000007747625000059/exhibit991-pepsicopressrel.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-10-09 — https://www.sec.gov/Archives/edgar/data/77476/000007747625000055/q320258-kxexhibit991.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-07-28 — https://www.sec.gov/Archives/edgar/data/77476/000110465925071182/tm2516509d4_ex1-1.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-07-28 — https://www.sec.gov/Archives/edgar/data/77476/000110465925071182/tm2516509d4_ex4-1.htm — PRIORITAIRE — 0 candidat(s)
@@ -119,48 +119,31 @@ Documents lus : 112 sur 112 — candidats trouvés : 1 — envoyés au juge : 1
 - PIECE — 2024-02-09 — https://www.sec.gov/Archives/edgar/data/77476/000007747624000010/q420238-kxexhibit991.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-01-18 — https://www.sec.gov/Archives/edgar/data/77476/000007747624000003/0000077476-24-000003.txt — PRIORITAIRE — 0 candidat(s)
 
-## Candidats (1)
-
-### d58-c5 — fcf — score 8
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 49329 ms
-
-Extrait de l’algorithme :
-```
-We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 percent in fiscal 2027.
-```
-
-Valeurs candidates : 80 à … % — 2026
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : fcf doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 percent in fiscal 2027. Subject to Board approval, we expect to increase annual cash returns to shareholders (which includes cash dividends and share repurchases) in 2026 and 2027.
-```
+## Candidats (0)
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (62)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (63)</summary>
 
-- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $ 100 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into
-- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $ 45 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into 
-- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net losses of $ 112 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity int
+- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $100 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into 
+- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $45 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into n
+- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net losses of $112 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into
 - [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
-- [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
 - [horizon court] distributions — Therefore, we are affirming fiscal 2026 financial guidance and expected cash returns to shareholders – including the previously announced 4 percent increase in the annualized dividend per share beginn
 - [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
-- [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, which includes the anticipated impa
 - [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent exc
-- [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent exc
-- [horizon court] croissance — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent exc
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent exc
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply net revenue growth within a range of 4 to 6 percent and core EPS growth of approximately 5 to 7 percent in fiscal 2026, or approximately 7 to 9 percent exc
 - [horizon court] croissance — As a result, we expect full-year 2026 organic revenue growth to range between 2 and 4 percent and expect to deliver the high end of that range during the second half of 2026.
 - [horizon court] bpa — As a result of the factors mentioned above, we expect core EPS to increase approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax
 - [horizon court] bpa — As a result of the factors mentioned above, we expect core EPS to increase approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax
 - [horizon court] capex — • Invest in the business, with capital spending expected to be below 5 percent of net revenue in 2026;
-- [métrique non liée] fcf — We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 
-- [métrique non liée] fcf — We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 
-- [horizon court] croissance — The assumptions and the guidance above imply core EPS growth of approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax regulation
-- [horizon court] croissance — The assumptions and the guidance above imply core EPS growth of approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax regulation
+- [échu] fcf — We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 
+- [échu] fcf — We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 
+- [échu] fcf — We also expect a free cash flow conversion ratio of at least 80 percent in 2026 (which includes a final tax payment of nearly $1 billion related to the Tax Cuts and Jobs Act of 2017), and at least 90 
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply core EPS growth of approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax regulation
+- [horizon court] croissance_bpa — The assumptions and the guidance above imply core EPS growth of approximately 5 to 7 percent in fiscal 2026 – or approximately 7 to 9 percent when excluding the impact of global minimum tax regulation
 - [horizon court] croissance — The ranges above imply net revenue growth within a range of 4 to 6 percent in fiscal 2026.
 - [horizon court] bpa — The assumptions and the guidance above imply a 0.5 percent decline in core EPS in 2025 compared to 2024 core EPS of $8.16.
 - [horizon court] bpa — The assumptions and the guidance above imply a 0.5 percent decline in core EPS in 2025 compared to 2024 core EPS of $8.16.
@@ -171,7 +154,7 @@ We also expect a free cash flow conversion ratio of at least 80 percent in 2026 
 - [horizon court] bpa — This assumption and the guidance above implies a 1.5 percent decline in core EPS in 2025 (previously a 3 percent decline in core EPS) compared to 2024 core EPS of $8.16.
 - [horizon court] bpa — This assumption and the guidance above implies a 1.5 percent decline in core EPS in 2025 (previously a 3 percent decline in core EPS) compared to 2024 core EPS of $8.16.
 - [horizon court] bpa — This assumption and the guidance above implies a 1.5 percent decline in core EPS in 2025 (previously a 3 percent decline in core EPS) compared to 2024 core EPS of $8.16.
-- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $ 45 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into 
+- [horizon court] resultat_net — Based on current market conditions, we expect to reclassify net gains of $45 million related to our cash flow hedges from accumulated other comprehensive loss within common shareholders’ equity into n
 - [horizon court] croissance — In this context, for 2025, we continue to expect low-single-digit organic revenue growth but now expect core constant currency EPS to be approximately even with the prior year (previously expected mid
 - [horizon court] croissance — In this context, for 2025, we continue to expect low-single-digit organic revenue growth but now expect core constant currency EPS to be approximately even with the prior year (previously expected mid
 - [horizon court] bpa — This assumption and the guidance above implies a 3 percent decline in core EPS in 2025 (previously a low-single-digit core EPS increase) compared to 2024 core EPS of $8.16.
@@ -179,7 +162,7 @@ We also expect a free cash flow conversion ratio of at least 80 percent in 2026 
 - [horizon court] bpa — This assumption and the guidance above implies a 3 percent decline in core EPS in 2025 (previously a low-single-digit core EPS increase) compared to 2024 core EPS of $8.16.
 - [horizon court] croissance — Given expected higher supply chain costs related to tariffs, elevated macroeconomic volatility, and a subdued consumer backdrop, we now expect our core constant currency EPS to be approximately even w
 - [horizon court] croissance — Therefore, we expect to deliver low-single-digit organic revenue growth and mid-single-digit core constant currency EPS growth in 2025.
-- [horizon court] croissance — Therefore, we expect to deliver low-single-digit organic revenue growth and mid-single-digit core constant currency EPS growth in 2025.
+- [horizon court] bpa — Therefore, we expect to deliver low-single-digit organic revenue growth and mid-single-digit core constant currency EPS growth in 2025.
 - [horizon court] bpa — This assumption and the guidance above imply a low-single-digit increase to core EPS in 2025 compared to 2024 core EPS of $8.16.
 - [horizon court] bpa — This assumption and the guidance above imply a low-single-digit increase to core EPS in 2025 compared to 2024 core EPS of $8.16.
 - [trimestriel] chiffre_affaires — Given our performance to date and our outlook for the fourth quarter, we now expect to deliver a low-single-digit increase in organic revenue (previously approximately 4 percent organic revenue growth
@@ -195,12 +178,12 @@ We also expect a free cash flow conversion ratio of at least 80 percent in 2026 
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] croissance — As a result, we continue to expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth in 2024.
-- [horizon court] croissance — As a result, we continue to expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth in 2024.
+- [horizon court] bpa — As a result, we continue to expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth in 2024.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] croissance — For 2024, we now expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth.
-- [horizon court] croissance — For 2024, we now expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth.
+- [horizon court] bpa — For 2024, we now expect to deliver at least 4 percent organic revenue growth and at least 8 percent core constant currency EPS growth.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.
 - [horizon court] bpa — This assumption and the guidance above imply 2024 core EPS of at least $8.15, a 7 percent increase compared to 2023 core EPS of $7.62.

@@ -1,6 +1,6 @@
 {
   "symbole": "CAT",
-  "demarre_le": "2026-12-17T20:18:32.835Z",
+  "demarre_le": "2026-12-17T21:00:43.260Z",
   "documents": [
     {
       "type": "8-K",
@@ -114,13 +114,13 @@
       "type": "10-K",
       "date": "2026-02-13",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
-      "nb_caracteres": 449016,
+      "nb_caracteres": 447831,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "8-K",
@@ -258,7 +258,7 @@
       "type": "10-K",
       "date": "2025-02-14",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000008/cat-20241231.htm",
-      "nb_caracteres": 448443,
+      "nb_caracteres": 447201,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -366,7 +366,7 @@
       "type": "10-K",
       "date": "2024-02-16",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000009/cat-20231231.htm",
-      "nb_caracteres": 444518,
+      "nb_caracteres": 443231,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -390,7 +390,7 @@
       "type": "EX-99",
       "date": "2026-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm",
-      "nb_caracteres": 58019,
+      "nb_caracteres": 58017,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -438,7 +438,7 @@
       "type": "PIECE",
       "date": "2026-09-01",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104197/tm2624321d1_ex10-10.htm",
-      "nb_caracteres": 28081,
+      "nb_caracteres": 28080,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -546,7 +546,7 @@
       "type": "EX-99",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000040/ex991toformcat2q2026earnin.htm",
-      "nb_caracteres": 58250,
+      "nb_caracteres": 58248,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -582,7 +582,7 @@
       "type": "EX-99",
       "date": "2026-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000017/ex991toformcat1q2026earnin.htm",
-      "nb_caracteres": 52473,
+      "nb_caracteres": 52471,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -630,7 +630,7 @@
       "type": "PIECE",
       "date": "2026-03-26",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000013/cat-20260326_d2.htm",
-      "nb_caracteres": 23492,
+      "nb_caracteres": 23096,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -714,7 +714,7 @@
       "type": "EX-99",
       "date": "2025-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000043/ex991toformcat3q2025earnin.htm",
-      "nb_caracteres": 59706,
+      "nb_caracteres": 59704,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -762,7 +762,7 @@
       "type": "PIECE",
       "date": "2025-09-03",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925087011/tm2524597d2_ex10-11.htm",
-      "nb_caracteres": 30165,
+      "nb_caracteres": 30164,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -822,7 +822,7 @@
       "type": "PIECE",
       "date": "2025-09-03",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925087011/tm2524597d2_ex10-5.htm",
-      "nb_caracteres": 545625,
+      "nb_caracteres": 545624,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -870,7 +870,7 @@
       "type": "EX-99",
       "date": "2025-08-05",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000037/ex991toformcat2q2025earnin.htm",
-      "nb_caracteres": 58557,
+      "nb_caracteres": 58555,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -954,7 +954,7 @@
       "type": "EX-99",
       "date": "2025-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000013/ex991toformcat1q2025earnin.htm",
-      "nb_caracteres": 53935,
+      "nb_caracteres": 53933,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1026,7 +1026,7 @@
       "type": "EX-99",
       "date": "2024-10-30",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000050/ex991toformcat3q2024earnin.htm",
-      "nb_caracteres": 58009,
+      "nb_caracteres": 58007,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1122,7 +1122,7 @@
       "type": "EX-99",
       "date": "2024-08-06",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000042/ex991toformcat2q2024earnin.htm",
-      "nb_caracteres": 59728,
+      "nb_caracteres": 59726,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1158,7 +1158,7 @@
       "type": "EX-99",
       "date": "2024-04-25",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000016/ex991toformcat1q2024earnin.htm",
-      "nb_caracteres": 53601,
+      "nb_caracteres": 53590,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1182,7 +1182,7 @@
       "type": "PIECE",
       "date": "2024-04-03",
       "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823024000012/0000018230-24-000012.txt",
-      "nb_caracteres": 60869,
+      "nb_caracteres": 60836,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1215,7 +1215,71 @@
       "nb_candidats": 0
     }
   ],
-  "candidats": [],
+  "candidats": [
+    {
+      "id": "d10-c1",
+      "rang": 1,
+      "document": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+      "metrique": "cagr",
+      "extrait": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.",
+      "contexte_regles": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.",
+      "score": 6.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "CAGR target"
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025. The strong backlog coupled with healthy end markets supports our expectations for sales volume growth in all three primary segments, as well as favorable price realization of about 2 percent of sales and revenues. We expect machine dealer inventory to increase in 2026 and offset the $500 million decrease in 2025. Services revenues are also expected to grow in 2026 as compared to 2025.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 5,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 53739,
+      "statut_final": "exclu : horizon court (année cible 2026 < 2028 (document 2026))"
+    }
+  ],
   "ecartes": [],
   "exclus": [
     {
@@ -1237,12 +1301,6 @@
       "extrait": "In 2026, we expect restructuring costs of approximately $300 million to $350 million and capital expenditures of around $3.5 billion."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
-      "raison": "horizon court",
-      "metrique": "cagr",
-      "extrait": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025."
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/18230/000001823025000008/cat-20241231.htm",
       "raison": "horizon court",
       "metrique": "capex",
@@ -1265,16 +1323,30 @@
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "In 2024, we expect restructuring costs to be between $300 million and $450 million and expect capital expenditures to be in the range of $2.0 billion to $2.5 billion."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000040/ex991toformcat2q2026earnin.htm",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "Operating profit in the second quarter of 2026 included $392 million of expected International Emergency Economic Power Act (IEEPA) tariff recoveries."
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "id": "d10-c1",
+      "raison": "horizon court",
+      "detail": "année cible 2026 < 2028 (document 2026)",
+      "metrique": "cagr",
+      "extrait": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025."
+    }
+  ],
   "stats": {
     "documents_lus": 101,
-    "candidats_trouves": 0,
-    "candidats_envoyes": 0,
+    "candidats_trouves": 1,
+    "candidats_envoyes": 1,
     "candidats_exclus": 8
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 36636
+  "duree_ms": 81584
 }

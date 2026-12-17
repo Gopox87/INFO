@@ -1,13 +1,13 @@
 {
   "version": 1,
   "symbole": "GSK",
-  "genere_le": "2026-12-17T20:34:16Z",
+  "genere_le": "2026-12-17T21:11:44Z",
   "objectifs": [
     {
       "metrique": "chiffre_affaires",
       "valeur_min": 40,
       "valeur_max": null,
-      "unite": "Md",
+      "unite": "M",
       "devise": "GBP",
       "annee_cible": 2031,
       "statut": "confirme",
@@ -32,21 +32,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm"
       },
       "extrait": "The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs."
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 11,
-      "valeur_max": 11,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm"
-      },
-      "extrait": "2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR"
     }
   ]
 }

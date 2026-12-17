@@ -1,6 +1,6 @@
 # Journal INTC
 
-Démarré le 2026-12-17T20:18:08.956Z — durée 30584 ms
+Démarré le 2026-12-17T21:00:27.892Z — durée 32418 ms
 
 Documents lus : 127 sur 127 — candidats trouvés : 0 — envoyés au juge : 0
 

@@ -1,12 +1,12 @@
 {
   "symbole": "PHG",
-  "demarre_le": "2026-12-17T20:18:24.833Z",
+  "demarre_le": "2026-12-17T21:00:33.329Z",
   "documents": [
     {
       "type": "6-K",
       "date": "2026-11-03",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/a2026q3-philipsquarterlyen.htm",
-      "nb_caracteres": 50627,
+      "nb_caracteres": 50626,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -18,7 +18,7 @@
       "type": "6-K",
       "date": "2026-07-28",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/a2026q2-philipsquarterlyen.htm",
-      "nb_caracteres": 84573,
+      "nb_caracteres": 84568,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -54,7 +54,7 @@
       "type": "6-K",
       "date": "2026-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/a2026q1-philipsquarterlyen.htm",
-      "nb_caracteres": 45050,
+      "nb_caracteres": 45049,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -90,13 +90,13 @@
       "type": "20-F",
       "date": "2026-02-19",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
-      "nb_caracteres": 796872,
+      "nb_caracteres": 794706,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -126,19 +126,19 @@
       "type": "6-K",
       "date": "2026-02-10",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
-      "nb_caracteres": 68944,
+      "nb_caracteres": 68943,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
       "date": "2025-11-04",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/a2025q3-philipsquarterlyen.htm",
-      "nb_caracteres": 48605,
+      "nb_caracteres": 48603,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -150,7 +150,7 @@
       "type": "6-K",
       "date": "2025-07-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/a20250729q2-philipsquarter.htm",
-      "nb_caracteres": 84347,
+      "nb_caracteres": 84343,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -210,7 +210,7 @@
       "type": "6-K",
       "date": "2025-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/a6kfiling2025q1-philipsqua.htm",
-      "nb_caracteres": 44078,
+      "nb_caracteres": 44077,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -246,7 +246,7 @@
       "type": "20-F",
       "date": "2025-02-21",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000009/phg-20241231.htm",
-      "nb_caracteres": 869817,
+      "nb_caracteres": 867728,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -258,7 +258,7 @@
       "type": "6-K",
       "date": "2025-02-19",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/a2024q4-philipsquarterlyen.htm",
-      "nb_caracteres": 70907,
+      "nb_caracteres": 70906,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -270,7 +270,7 @@
       "type": "6-K",
       "date": "2025-02-19",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/a2024q4-philipsquarterlyen.htm",
-      "nb_caracteres": 68439,
+      "nb_caracteres": 68437,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -474,7 +474,7 @@
       "type": "20-F",
       "date": "2024-02-20",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
-      "nb_caracteres": 990740,
+      "nb_caracteres": 988581,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -510,7 +510,7 @@
       "type": "PIECE",
       "date": "2026-11-03",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
-      "nb_caracteres": 607748,
+      "nb_caracteres": 607555,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -522,7 +522,7 @@
       "type": "PIECE",
       "date": "2026-07-28",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
-      "nb_caracteres": 1472355,
+      "nb_caracteres": 1471448,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -546,7 +546,7 @@
       "type": "PIECE",
       "date": "2026-05-08",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026032599/0001628280-26-032599.txt",
-      "nb_caracteres": 13478,
+      "nb_caracteres": 13447,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -558,7 +558,7 @@
       "type": "PIECE",
       "date": "2026-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
-      "nb_caracteres": 602170,
+      "nb_caracteres": 601977,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -570,7 +570,7 @@
       "type": "PIECE",
       "date": "2026-03-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026021906/0001628280-26-021906.txt",
-      "nb_caracteres": 13007,
+      "nb_caracteres": 12976,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -612,7 +612,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -630,19 +630,19 @@
       "type": "PIECE",
       "date": "2026-02-10",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
-      "nb_caracteres": 626064,
+      "nb_caracteres": 625871,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
       "date": "2025-11-04",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
-      "nb_caracteres": 605672,
+      "nb_caracteres": 605478,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -654,7 +654,7 @@
       "type": "PIECE",
       "date": "2025-07-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
-      "nb_caracteres": 1472075,
+      "nb_caracteres": 1471169,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -678,7 +678,7 @@
       "type": "PIECE",
       "date": "2025-06-04",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000023/0000313216-25-000023.txt",
-      "nb_caracteres": 39730,
+      "nb_caracteres": 39699,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -690,7 +690,7 @@
       "type": "PIECE",
       "date": "2025-05-16",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000021/0000313216-25-000021.txt",
-      "nb_caracteres": 44530,
+      "nb_caracteres": 44499,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -714,7 +714,7 @@
       "type": "PIECE",
       "date": "2025-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
-      "nb_caracteres": 601148,
+      "nb_caracteres": 600955,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -726,7 +726,7 @@
       "type": "PIECE",
       "date": "2025-03-24",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000014/0000313216-25-000014.txt",
-      "nb_caracteres": 17644,
+      "nb_caracteres": 17613,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -762,7 +762,7 @@
       "type": "PIECE",
       "date": "2025-02-19",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
-      "nb_caracteres": 627988,
+      "nb_caracteres": 627795,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -774,7 +774,7 @@
       "type": "PIECE",
       "date": "2025-02-19",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/0000313216-25-000004.txt",
-      "nb_caracteres": 73090,
+      "nb_caracteres": 73088,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -798,7 +798,7 @@
       "type": "PIECE",
       "date": "2024-10-28",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
-      "nb_caracteres": 110526,
+      "nb_caracteres": 110500,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -810,7 +810,7 @@
       "type": "PIECE",
       "date": "2024-09-03",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000017/0000313216-24-000017.txt",
-      "nb_caracteres": 125911,
+      "nb_caracteres": 125814,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -822,7 +822,7 @@
       "type": "PIECE",
       "date": "2024-08-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000016/0000313216-24-000016.txt",
-      "nb_caracteres": 125829,
+      "nb_caracteres": 125732,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -834,7 +834,7 @@
       "type": "PIECE",
       "date": "2024-08-23",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000015/0000313216-24-000015.txt",
-      "nb_caracteres": 125948,
+      "nb_caracteres": 125851,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -846,7 +846,7 @@
       "type": "PIECE",
       "date": "2024-08-05",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000014/0000313216-24-000014.txt",
-      "nb_caracteres": 127081,
+      "nb_caracteres": 126984,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -858,7 +858,7 @@
       "type": "PIECE",
       "date": "2024-07-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
-      "nb_caracteres": 287675,
+      "nb_caracteres": 287592,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -870,7 +870,7 @@
       "type": "PIECE",
       "date": "2024-06-20",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000012/0000313216-24-000012.txt",
-      "nb_caracteres": 126458,
+      "nb_caracteres": 126361,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -882,7 +882,7 @@
       "type": "PIECE",
       "date": "2024-05-24",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000011/0000313216-24-000011.txt",
-      "nb_caracteres": 131177,
+      "nb_caracteres": 131080,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -894,7 +894,7 @@
       "type": "PIECE",
       "date": "2024-05-15",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000010/0000313216-24-000010.txt",
-      "nb_caracteres": 126371,
+      "nb_caracteres": 126274,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -906,7 +906,7 @@
       "type": "PIECE",
       "date": "2024-05-08",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000009/0000313216-24-000009.txt",
-      "nb_caracteres": 129346,
+      "nb_caracteres": 129249,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -918,7 +918,7 @@
       "type": "PIECE",
       "date": "2024-04-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
-      "nb_caracteres": 109040,
+      "nb_caracteres": 109014,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -930,7 +930,7 @@
       "type": "PIECE",
       "date": "2024-03-22",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000007/0000313216-24-000007.txt",
-      "nb_caracteres": 127497,
+      "nb_caracteres": 127400,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -942,7 +942,7 @@
       "type": "PIECE",
       "date": "2024-02-28",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000006/0000313216-24-000006.txt",
-      "nb_caracteres": 130295,
+      "nb_caracteres": 130198,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -960,7 +960,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -978,7 +978,7 @@
       "type": "PIECE",
       "date": "2024-02-20",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000004/0000313216-24-000004.txt",
-      "nb_caracteres": 128974,
+      "nb_caracteres": 128877,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -990,7 +990,7 @@
       "type": "PIECE",
       "date": "2024-01-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
-      "nb_caracteres": 150157,
+      "nb_caracteres": 150131,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1002,7 +1002,7 @@
       "type": "PIECE",
       "date": "2023-12-20",
       "url": "https://www.sec.gov/Archives/edgar/data/313216/000031321623000020/0000313216-23-000020.txt",
-      "nb_caracteres": 126544,
+      "nb_caracteres": 126447,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1013,120 +1013,8 @@
   ],
   "candidats": [
     {
-      "id": "d51-c2",
-      "rang": 1,
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
-      "metrique": "reduction_couts",
-      "extrait": "Free cash flow: EUR 1.3-1.5 billion Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs.",
-      "contexte_regles": "Free cash flow: EUR Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Factors impacting performance The factors below are believed to have had a significant impact on Philips’ performance during the year. Macro-economic landscape Global economic growth slowed down slightly in 2025, with global real GDP rising by 3.2% compared to 3.3% in 2024. North America led with robust growth, while China faced challenges from subdued consumer sentiment. Europe and other growth markets performed steadily. Innovation Philips’ growth was driven by new product launches and Personal Health acceleration. We prioritized patient- and people-driven innovation at scale, leveraging AI to enhance product offerings. Investments in technology facilitated ongoing productivity improvements to reduce operating costs. Operating model In 2025, Philips completed our three-year plan, having created a simplified operating model to increase agility and structurally lower the cost base by giving end-to-end accountability to the Business Units. Workforce-related restructuring charges were EUR 124 million in 2025 and EUR 106 million in 2024 and were focused on optimization of enterprise Functions and on reduction of non-core activities. Supply chain resilience Philips has taken action to boost supply chain resilience, including sourcing products in the market in which they are being sold and improving component and material availability. These efforts enhanced agility and minimized the impact of tariffs and trade disruptions. In August 2025, Philips announced the investment of USD 150 million to expand US manufacturing and R&D. Geopolitical environment The Russia-Ukraine war and Middle East tensions continued to place strain on supply chains and fuel inflation. Philips’ operations in Russia and Ukraine are minimal, focused on essential healthcare deliveries. In Israel, activities center on manufacturing and R&D in Diagnosis & Treatment and Connected Care. Outlook For 2026, Philips expects: • Comparable sales growth: 3%-4.5% • Adjusted EBITA margin: 12.5%-13.0% • Free cash flow: EUR 1.3-1.5 billion Furthermore, Philips plans to drive profitable growth to deliver sustainable value and aims to deliver the following mid-term targets for 2026-2028: • Comparable sales growth at mid-single-digits CAGR • Adjusted EBITA margin at mid-teens in 2028 • Free cash flow of EUR 4.5-5.0 billion cumulatively over the period • EUR 1.5 billion of productivity savings in the period 2026-2028 Within the context of an uncertain macro-environment, Philips' 2026 outlook and mid-term targets include currently known tariffs. They exclude ongoing Respironics-related proceedings, including the investigation by the US Department of Justice. On January 15, 2026, Philips completed the acquisition of SpectraWAVE, Inc., a US-based innovator in Enhanced Vascular Imaging (EVI) of coronary arteries, angiography-based physiology assessments, and the use of AI in medical imaging. The acquisition forms part of Philips’ Diagnosis & Treatment segment and complements its intravascular imaging and physiology portfolio. * Non-IFRS financial measure. For the definition and reconciliation of the most directly comparable IFRS measure, refer to Reconciliation of non-IFRS information. ______ 2025 at a glance Our management Strategy Financial performance Environmental, Social and Governance Supervisory Board Group financial statements Company financial statements Sustainability statement Further information 28",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "reduction_couts",
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
-        "annee_cible": 2028
-      },
-      "groupe": null,
-      "duree_ms": 79710
-    },
-    {
-      "id": "d51-c9",
-      "rang": 2,
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…",
-      "contexte_regles": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy efficiency (ESRS E1) We will design all new product introductions in line with our EcoDesign requirements by 2025, with ‘EcoHeroes’ accounting for 25% of hardware revenues.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 25,
-        "valeur_max": 25,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "chiffre_historique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Tracking our ESG program In the table below, we provide a condensed overview of our metrics and targets linked to our 2020-2025 ESG commitments, with reference to the topical ESRS. These topics are discussed in greater detail in the corresponding notes to the sustainability statement, where we also provide further context to the metrics and targets that we use. We track the effectiveness of our policies and actions through quarterly performance reviews with our Businesses, Functions and Regions and with the Board of Management. For more information refer to ESG governance. Our metrics are aligned, where necessary, to the relevant ESRS definitions. If any underlying measurement methodology has been changed or updated, this is addressed in the relevant note. Legend Value chain p&cent;q Upstream p&cent;q Own operations p&cent;q Downstream 2025 target achieved Environmental We act responsibly towards our planet in line with UN SDGs 12 and 13. Climate change I XI Climate change (ESRS E1) We will maintain carbon neutrality and use 75% renewable energy in our operations by 2025. We have set ambitious targets to reduce CO₂ emissions in our entire value chain in line with a 1.5 &deg;C global warming scenario (based on Science Based Targets). Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy efficiency (ESRS E1) We will design all new product introductions in line with our EcoDesign requirements by 2025, with ‘EcoHeroes’ accounting for 25% of hardware revenues. EcoDesigned NPIs p&cent;q % N/A 100% 100% 100% II Circular Economy (ESRS E5) We will generate 25% of our revenue from products, services and solutions contributing to circularity, and offer responsible take-back on all professional medical equipment by 2025. EcoHero revenues p&cent;q % hardware revenues N/A 21.9% 27.6% 25% Circular revenues p&cent;q % total revenues 14.6% 24.4% 27.9% 25% Closing the Loop p&cent;q Systems or pieces of equipment Achieved for large medical equipment Extend to small medical equipment Extend to small medical equipment II Waste management (ESRS E5) We will embed circular practices at our sites and put zero waste to landfill by 2025. Circular Materials Management p&cent;q % 90% 94% 95% 95% Zero waste to Landfill as a percentage of total regular waste &sup2; p&cent;q % 2.6% 0.0% 0.0% less than 0.5% Note/Section Material topics Commitment Metric Value chain Unit 2020 Baseline 2024 2025 2025 Target &sup1; ______ 2025 at a glance Our management Strategy Financial performance Environmental, Social and Governance Supervisory Board Group financial statements Company financial statements Sustainability statement Further information 169",
-          "verdict": "rejete",
-          "raison": "chiffre_historique",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 62079
-    },
-    {
       "id": "d11-c1",
-      "rang": 3,
+      "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
       "metrique": "croissance",
       "extrait": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
@@ -1141,6 +1029,58 @@
       "valeurs": {
         "valeur_min": 4,
         "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "non_verifie",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=5",
+              "valeur_max=15"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": 2,
+      "duree_ms": 28644
+    },
+    {
+      "id": "d11-c2",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "metrique": "marge_operationnelle",
+      "extrait": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "contexte_regles": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
@@ -1174,38 +1114,37 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "croissance",
-        "valeur_min": 4,
-        "valeur_max": 6,
+        "metrique": "marge_operationnelle",
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "%",
         "devise": null,
         "annee_cible": 2028,
         "horizon": null
       },
       "avant": null,
-      "groupe": null,
-      "duree_ms": 15296
+      "groupe": 2,
+      "duree_ms": 28642
     },
     {
-      "id": "d80-c2",
+      "id": "d11-c3",
       "rang": 5,
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
-      "metrique": "croissance",
-      "extrait": "Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period.",
-      "contexte_regles": "Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period.",
-      "score": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "metrique": "reduction_couts",
+      "extrait": "• EUR 1.5 billion of productivity savings in the period 2026-2028",
+      "contexte_regles": "• EUR 1.5 billion of productivity savings in the period 2026-2028",
+      "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
         "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
+        "horizon >= 2 ans +1"
       ],
       "valeurs": {
-        "valeur_min": 6,
-        "valeur_max": 6,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
         "horizon": null
       },
       "decision": "valide",
@@ -1214,7 +1153,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "As a result of impact assessments of our value chain, we have identified the material topics, determined their relative impact in the value chain (supply chain, our own operations, and use-phase of our products) and reported for each topic on the relevant parts of the value chain. More details are provided in the relevant sections in the ESG statements. Philips has not used the option to omit a specific piece of information corresponding to intellectual property, know-how or the results of innovation. Philips also did not use the exemption from disclosure of subsidiaries provided for in articles 19a (3) and 29a (3) of Directive 2013/34/EU. The consolidated selected financial information in this ESG statements section has been derived from the Group financial statements, which are based on IFRS. Lives improved by the Philips Foundation have been consolidated. Comparability and completeness12.1.6 We used expert opinions, estimates, and proxies for some parts of the Key Performance Indicator calculations. There is therefore an inherent uncertainty in our calculations, e.g. Lives Improved, Environmental Profit & Loss account, Scope 3 carbon emissions, and Social Impact calculations. The figures reported are Philips’ best estimate. As our insight increases, or higher-quality sources become available, we may enhance the methodology in the future. We have excluded data from the former Domestic Appliances business from the ESG information wherever possible. In a limited number of cases, for example for road logistics emissions, we have used proxies for previous years. If Domestic Appliances information was not available for past years, and could therefore not be excluded, we have indicated this in the respective section. The EEI and GBP results have not been restated. In 2020, Philips made changes to the EP&L use-case scenario, the energy mix of the use- phase of its products, and added the full Sleep & Respiratory Care portfolio to the EP&L scope. For more information, refer to Environmental performance, starting on page 46 and our methodology document. In 2019, Philips re-aligned its Lives Improved target with the UN 2030 Sustainable Development Agenda following the completion of its portfolio transformation. Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period. In order to report on our corporate Scope 2 emissions, Philips follows the Scope 2 Greenhouse Gas Reporting Guidance. This guidance requires that companies operating in liberalized electricity markets, where renewable energy certificates (also referred to as “contractual instruments” and “energy attribute certificates) such as Guarantees of Origin (GO), RECs, etc. are available, shall report two Scope 2 totals based on the following methods: the location-based method and the market-based method. In short, the location- Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 235 based method total can only be reduced by decreasing the activity data (or electricity consumption) since the grid average emission factor is largely outside of corporate control and more controlled by governments and utilities.",
+          "contexte_envoye": "• EUR 1.5 billion of productivity savings in the period 2026-2028",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -1236,22 +1175,22 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "croissance",
-        "valeur_min": 6,
-        "valeur_max": 6,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
+        "metrique": "reduction_couts",
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "Md",
+        "devise": "EUR",
+        "annee_cible": 2028,
         "horizon": null
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 54096
+      "duree_ms": 17431
     }
   ],
   "ecartes": [
     {
-      "rang": 4,
+      "rang": 3,
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -1266,8 +1205,23 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "metrique": "marge_operationnelle",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
       "rang": 6,
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm",
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
       "metrique": "reduction_couts",
       "valeurs": {
         "valeur_min": 1.5,
@@ -1282,13 +1236,13 @@
     },
     {
       "rang": 7,
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
-      "metrique": "reduction_couts",
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
+      "metrique": "marge_operationnelle",
       "valeurs": {
-        "valeur_min": 1.5,
-        "valeur_max": 1.5,
-        "unite": "Md",
-        "devise": "EUR",
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
         "annee_cible": 2028,
         "horizon": null
       },
@@ -1319,9 +1273,21 @@
       "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
+      "raison": "métrique non liée",
+      "metrique": "ebit",
+      "extrait": "the lives of 2.5 billion and 400 million, respectively, by 2030."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm",
+      "raison": "métrique non liée",
+      "metrique": "ebit",
+      "extrait": "the lives of 2.5 billion and 400 million, respectively, by 2030."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/a2025q3-philipsquarterlyen.htm",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "• Adjusted EBITA margin: 11.3%-11.8%, now expected toward the upper end of the range"
     },
     {
@@ -1399,7 +1365,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/phg-20240930.htm",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
     },
     {
@@ -1429,7 +1395,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/phg-20240630.htm",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
     },
     {
@@ -1453,7 +1419,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/phg-20240331.htm",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
     },
     {
@@ -1467,6 +1433,18 @@
       "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "Philips generated 2023 sales of EUR 18.2 billion and employs approximately 69,700 employees with sales and services in more than 100 countries."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "ebit",
+      "extrait": "Second, to account for the upward effect on Adjusted EBITA resulting from excluding the financial impact connected with the proposed Respironics consent decree, the Supervisory Board also lowered the payout from 180% to 175% of target for this metric (corresponding to an Adjusted EBITA performance of 10.5% which excludes the financial impact referred to)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "ebit",
+      "extrait": "Second, to account for the upward effect on Adjusted EBITA resulting from excluding the financial impact connected with the proposed Respironics consent decree, the Supervisory Board also lowered the payout from 180% to 175% of target for this metric (corresponding to an Adjusted EBITA performance of 10.5% which excludes the financial impact referred to)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
@@ -1519,13 +1497,13 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Adjusted EBITA margin 1 ) | 30% | 7.5% | 9.0% | 11.0% | 10.6% | 175.0% | 52.5%"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Financial performance metric | Weighting as % of target Annual Incentive | Assessment of performance | Weighted pay-out as % of target Annual Incentive // Adjusted EBITA margin 1 ) | 30% | 7.5% | 9.0% | 11.0% | 10.6% | 175.0% | 52.5%"
     },
     {
@@ -1568,13 +1546,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15 % applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
+      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15% applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
-      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15 % applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
+      "extrait": "In December 2021, the OECD released model rules to introduce a global minimum corporate income tax rate of 15% applicable to multinational enterprise groups with global revenue over EUR 750 million (“Pillar Two”)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
@@ -1604,7 +1582,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000003/phg-20231231.htm",
       "raison": "horizon court",
       "metrique": "resultat_net",
-      "extrait": "Furthermore, Philips’ aim when managing the net debt position is dividend stability and a pay-out ratio of 40 % to 50 % of Adjusted income from continuing operations attributable to shareholders (reconciliation to the most directly comparable IFRS measure, Net income, is provided at the end of this note)."
+      "extrait": "Furthermore, Philips’ aim when managing the net debt position is dividend stability and a pay-out ratio of 40% to 50% of Adjusted income from continuing operations attributable to shareholders (reconciliation to the most directly comparable IFRS measure, Net income, is provided at the end of this note)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
@@ -1616,6 +1594,12 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
       "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
     },
     {
@@ -1639,14 +1623,188 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/phg-20231231.htm",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026069119/0001628280-26-069119.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "Goodwill recognized in the amount of EUR 169 million mainly represents the value of the Company’s future expected growth, including future customers and workforce synergies."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "MG(]>*GZY4JQBI)-:ZZZO7T^?GJ91IRA&T7H7=:\\3WNGQ-X :+3UF\\R:Q:0 M>2LP&\"P\"Y7=CY21R0 .PQWC>*O''QNU2V;5C)XJOH+*:VTZUOKL0JD4 **YM[G[-F *=-NM>\\/Q_8PLNG37,T\\,UQ*753;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W.\"P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,4"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": ";H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W.\"P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,45P\"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O\"N@ M^$O \"_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\\3OV>_#7@[ MX*Z'KU_XCT-_$\":M_95W'H]R\\CP$.QN1)\"T\"EA\"BA >-+E41+R0)8EX[=&9%\"O(%$@\"LV=Q( M]&K0IQO*,'+[K+YK_@?F CZ M_P!?U^IU?Q0U;Q+\\/=>U?X7^(?$MQXC6TU!+Z^FDN3=6SWB6VQ/*#X…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M,45P\"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O\"N@ M^$O \"_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\\3OV>_#7@[ MX*Z'KU_XCT-_$\":M_95W'H]R\\CP$.QN1)\"T\"EA\"BA >-+E41+R0)8EX[=&9%\"O(%$@\"LV=Q( M]&K0IQO*,'+[K+YK_@?F CZ M_P!?U^IU?Q0U;Q+\\/=>U?X7^(?$MQXC6TU!+Z^FDN3=6SWB6VQ/*#X\\MDW%\" M1G)49'R 5PN@Z?-XI\\3Z;X>MV58[B4_OH;9KB3H&)4*,Y51G / MO&WPT\\6_%>#QA_94,\\ W\"2*/F MR&% +9_#]PNGS^(M7…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026049913/0001628280-26-049913.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026030945/0001628280-26-030945.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/a20260219pressrelease_an.htm",
@@ -1663,7 +1821,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "ebit",
       "extrait": "Annual Incentive Financial element (70% weighting): For the year 2026, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 20% weighting: Adjusted EBITA* margin"
     },
     {
@@ -1770,6 +1928,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "part / proportion",
+      "metrique": "chiffre_affaires",
+      "extrait": "Net operational carbon footprint p&cent;q kilotonnes CO2- e 0 0 0 0 Renewable energy in our operations p&cent;q % of energy from renewable sources 72% 80% 80% 75% Scope 1 & 2 emissions p&cent;q kilotonnes CO2- e 35 20 20 34 Scope 3 emissions p&cent;q kilotonnes CO2- e 7,360 4,328 4,103 4,269 (2030 target) % of suppliers committed to Science Based Targets p&cent;q % N/A 48% 52% 50% I II Energy eff…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
       "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
@@ -1835,10 +1999,208 @@
       "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026009469/philipsfullannualreport2.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "Philips Group Other key performance indicators Lives improved, in billions 2.0 2.0 1.9 Operational carbon footprint, in kilotonnes CO₂-equivalent 372 424 418 Circular revenues 27.9% 24.4% 20.0% Waste to landfill 0.0% 0.0% 0.0% Closing the loop 19.1% 19.5% 20.5% Comparable order intake 6% 1% (6%) 2025 2024 2023 Lives improved We aimed to improve the lives of 2 billion people a year by 2025, includ…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/0001628280-26-006653.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "• Adjusted EBITA margin: 11.3%-11.8%, now expected toward the upper end of the range"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000162828025048592/0001628280-25-048592.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "X\"J> 6( =2VY M 7&95\"K@_.Q;@Y]#T\"X37HKI=&N8=7A\\1S!9M4OMH+>6N' M#LC*L>8UC50%PS*P)YRWRA\\)#8:U>2K+HNVXU.XL?M$=M)/-)*%$BRB,QJ=@ M>0*VZ,X^91T) ]+TK6E\\,Q7F@_V?=:NUPI_XEMBTSQR_9T:4,F[8S%F5V QE M1L&,H%'GU 2%6&1W#>N.:^+KOX@>*_&WC\">WM]/O- M,UJ.WCM(=UZ?+=@IVR;CA=C>7EV+% 7?2#YO(C#G ;/W]V>X;(('6J$^I:W!!+N\\1ZUYC*?\\ F*3= F_M7U*Q',K MQU7J I#OW2NZ>6\\\"%P\\9)5^?X>A.XD\\G/T5;>.K+QI+>?8(+ M.^L62.*UN-K@*6$H!8L@9@Q1E\"L O:…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "MG(]>*GZY4JQBI)-:ZZZO7T^?GJ91IRA&T7H7=:\\3WNGQ-X :+3UF\\R:Q:0 M>2LP&\"P\"Y7=CY21R0 .PQWC>*O''QNU2V;5C)XJOH+*:VTZUOKL0JD4 **YM[G[-F *=-NM>\\/Q_8PLNG37,T\\,UQ*753;H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W.\"P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,4"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": ";H-A##;EB'VJA969P#@F';O MRQ>CWU_X?\\A2BK61Y?%K=[:V%S:Z?!)]GG02.JL0ORKR^W.\"P&>3R,MZFM'X M;L;G6V=YUMI)+>X1/M,45P\"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O\"N@ M^$O \"_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\\3OV>_#7@[ MX*Z'KU_XCT-_$\":M_95W'H]R\\CP$.QN1)\"T\"EA\"BA >-+E41+R0)8EX[=&9%\"O(%$@\"LV=Q( M]&K0IQO*,'+[K+YK_@?F CZ M_P!?U^IU?Q0U;Q+\\/=>U?X7^(?$MQXC6TU!+Z^FDN3=6SWB6VQ/*#X…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M,45P\"_E,4&V1T5=S#'F;LIG >>M?4O[%WPSTN^^,US.US9WFGWG_$JL;>^6SO;F MX-RB@- &O\"N@ M^$O \"_V'XAU6?4/#6M1Q0OJUZIMUS;&5)25AC&Y@IY!R6(((&Q\\3OV>_#7@[ MX*Z'KU_XCT-_$\":M_95W'H]R\\CP$.QN1)\"T\"EA\"BA >-+E41+R0)8EX[=&9%\"O(%$@\"LV=Q( M]&K0IQO*,'+[K+YK_@?F CZ M_P!?U^IU?Q0U;Q+\\/=>U?X7^(?$MQXC6TU!+Z^FDN3=6SWB6VQ/*#X\\MDW%\" M1G)49'R 5PN@Z?-XI\\3Z;X>MV58[B4_OH;9KB3H&)4*,Y51G / MO&WPT\\6_%>#QA_94,\\ W\"2*/F MR&% +9_#]PNGS^(M7…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "FX7N]S]/O!7QV\\/V?@V\"\\\\ !]0\\0:Q&]I>W>I>(9%U)-/FN-\\-H M;9CEA%DMF/ -I'P;\\)M-\\7:\\K:S!XA_X1#PSI]]/KMQ-]OFLK:T &U\\A5MV65 MD0IEK>6?:)9)&$0D6281L \"_BYX*^-_P 0]/N/#W@G2]-\\76NQ+[Q5H]V(+G2HU7RF2UB=\"S1JK@L3 MM4DLH#\\&O+/'GCC0=7\\::K:ZC8V+^,-%M9XU\\1?$6:6[2X1 D +V0LSB\\>= M5PJ;0JD-*GS,-J$;37OWBK3?B3^TA# ET].EDDK+J9SFZEXO M7Y;^IX[X2\\&_&\"/Q)K7BWPKHND^'/$5G#!I5QX?TVT,%V6E2,!T0,P221&W, MVY0 S#C.!G^#]?\\ B[\\;(I_A1I>E:?…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000029/0000313216-25-000029.txt",
+      "raison": "métrique non liée",
+      "metrique": "ebit",
+      "extrait": "U9TY+FY49TW'FLD: HQ]3JW5W+!9V,LVV*U^]N:0 L .05_3G(., YE:-OG$:XW,W. .Y&G>-/*US%=3M*T8\\K]^Y 2M9V 7,WV2UUG1]'U!;?3X=5B=V03^?"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
@@ -1859,6 +2221,18 @@
       "extrait": "• Philips’ outlook for comparable sales growth remains unchanged at 1%-3%"
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000017/0000313216-25-000017.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
       "raison": "remuneration",
       "metrique": "croissance",
@@ -1867,7 +2241,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000012/a2024-philipsannualrepor.htm",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "ebit",
       "extrait": "Annual Incentive Financial element (70% weighting): For the year 2025, the following financial performance metrics are selected to ensure alignment with the key (strategic) priorities in the year: • 20% weighting: Adjusted EBITA* margin"
     },
     {
@@ -2034,6 +2408,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "trimestriel",
+      "metrique": "ebit",
+      "extrait": "L#2!1(T( MJLE*(RX07*VO87]GEORQRU:%C: D175]=DZJ6NR5;5Y\"MGT>:LKJB:KJIO'&D,?EJ)WDED\\ ]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?N MO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[ MW[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO M=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W M[KW7O?NO=>]^Z]T_T&Z]T8NF2BQFY,_CJ.,NT=)09C(T=-&TC%Y&2\"GJ(XE+ MNQ)(')-S[13;;MUS(9;…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
@@ -2043,6 +2429,18 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "Philips is raising its productivity savings target for the 2023-2025 period from EUR 2 billion to EUR 2.5 billion, driven by cost efficiencies and further simplification of its operating model, with EUR 800 million to be delivered in 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000007/0000313216-25-000007.txt",
+      "raison": "question/transcription",
+      "metrique": "ebit",
+      "extrait": "M9R5R9O7/>_6FP;)!JF .49'=.Z*N&-,[OS>%53P1YG=N?D5Y?\\KKW@588%=H:*ECBIXOV MXE]\\,/=+W-YD]VN;[_F[F2;]60Z885),=M \"3'!&,=JU)9J!I'+2-W,>NH'( M_)6S ]^Z M]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O M?NO=?__7W^/?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW M7O?NO=>]^Z]U[W[KW7O?NO=>]^Z]U[W[KW1#?Y@?P)ZR^>O3=5L7=*TFW>Q- MO)59+JGL^.@2JRNS,](L9EI*G08JC([1S_@2')T&L+(@2:/34P02)-/L?[U\\ MP^RO- \\…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321625000004/0000313216-25-000004.txt",
@@ -2059,7 +2457,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000018/0000313216-24-000018.txt",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Adjusted EBITA margin is expected to be around 11.5%, the upper end of the range, with free cashflow around EUR 0.9 billion, at the lower end of the range."
     },
     {
@@ -2089,7 +2487,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000013/0000313216-24-000013.txt",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth, an Adjusted EBITA margin of 11-11.5%, and free cash flow of EUR 0.9-1.1 billion."
     },
     {
@@ -2113,7 +2511,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000008/0000313216-24-000008.txt",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "For the full year 2024, Philips continues to expect 3-5% comparable sales growth and an Adjusted EBITA margin of 11-11.5%."
     },
     {
@@ -2167,43 +2565,37 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "remuneration",
-      "metrique": "marge",
-      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
-      "raison": "remuneration",
-      "metrique": "fcf",
+      "metrique": "marge_operationnelle",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
     },
     {
@@ -2241,6 +2633,24 @@
       "raison": "remuneration",
       "metrique": "fcf",
       "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "fcf",
+      "extrait": "Contents 1 Message from the CEO 2 Board of Management and Executive Committee 3 Strategy and Businesses 4 Financial performance 5 Environmental, Social and Governance 6 Risk management 7 Supervisory Board 8 Supervisory Board report 9 Corporate governance 10 Group financial statements 11 Company financial statements 12 ESG statements 13 Further information 115 Financial performance metric Weightin…"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "ebit",
+      "extrait": "Second, to account for the upward effect on Adjusted EBITA resulting from excluding the financial impact connected with the proposed Respironics consent decree, the Supervisory Board also lowered the payout from 180% to 175% of target for this metric (corresponding to an Adjusted EBITA performance of 10.5% which excludes the financial impact referred to)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "remuneration",
+      "metrique": "ebit",
+      "extrait": "Second, to account for the upward effect on Adjusted EBITA resulting from excluding the financial impact connected with the proposed Respironics consent decree, the Supervisory Board also lowered the payout from 180% to 175% of target for this metric (corresponding to an Adjusted EBITA performance of 10.5% which excludes the financial impact referred to)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
@@ -2358,6 +2768,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "non financier",
+      "metrique": "croissance",
+      "extrait": "Philips targets an ambitious, average annual Lives Improved growth rate of around 6% for the 2019–2030 period."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "valeur de départ / ancien objectif",
       "metrique": "chiffre_affaires",
       "extrait": "For example: • We aim to increase circular revenues from 15% of sales in 2020 to 25% of sales by 2025 Delivering on our plan With our global reach, market leadership positions, deep clinical and technological insights, and patient- and people-focused innovation, we believe Philips is well positioned to help deliver real change across healthcare."
@@ -2372,6 +2788,12 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth*), low-teens Adjusted EBITA*) margin, and EUR 1.4-1.6 billion free cash flow*) now takes the proposed Respironics consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
+      "raison": "horizon court",
+      "metrique": "ebit",
       "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth*), low-teens Adjusted EBITA*) margin, and EUR 1.4-1.6 billion free cash flow*) now takes the proposed Respironics consent decree into account and remains unchanged."
     },
     {
@@ -2459,12 +2881,6 @@
       "extrait": "rcentage of total regular waste 2.6% less than 0.5% 0.0% Net operational carbon footprint 0 KTonnes 0 KTonnes 0 KTonnes % of suppliers committed to Science Based Targets 50% 46% Social Lives Improved 1.53 billion 2 billion 1.88 billion Lives improved in underserved communities 127 million 300 million 221 million Females in leadership positions 27% 35% 31% Total Recordable Case (TRC) rate 0.24 0.2…"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000005/philipsar2023.pdf",
-      "raison": "horizon court",
-      "metrique": "fcf",
-      "extrait": "The free cash flow*) from Philips' businesses is expected to amount to EUR 0.8-1 billion."
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
       "raison": "trimestriel",
       "metrique": "reduction_couts",
@@ -2474,6 +2890,12 @@
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
       "raison": "horizon court",
       "metrique": "croissance",
+      "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
+      "raison": "horizon court",
+      "metrique": "marge_operationnelle",
       "extrait": "The previously stated 2023-2025 Group financial outlook of mid-single-digit comparable sales growth, low-teens Adjusted EBITA margin, and EUR 1.4-1.6 billion free cash flow now takes the consent decree into account and remains unchanged."
     },
     {
@@ -2497,7 +2919,7 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313216/000031321624000001/0000313216-24-000001.txt",
       "raison": "horizon court",
-      "metrique": "marge",
+      "metrique": "marge_operationnelle",
       "extrait": "Philips expects to deliver 3-5% comparable sales growth and Adjusted EBITA margin of 11-11.5% in 2024"
     }
   ],
@@ -2505,10 +2927,10 @@
   "stats": {
     "documents_lus": 84,
     "candidats_trouves": 8,
-    "candidats_envoyes": 4,
-    "candidats_exclus": 198
+    "candidats_envoyes": 3,
+    "candidats_exclus": 276
   },
   "notes": [],
   "interruption": null,
-  "duree_ms": 264768
+  "duree_ms": 108438
 }

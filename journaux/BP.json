@@ -1,6 +1,6 @@
 {
   "symbole": "BP",
-  "demarre_le": "2026-12-17T20:18:25.603Z",
+  "demarre_le": "2026-12-17T21:00:43.510Z",
   "documents": [
     {
       "type": "6-K",
@@ -12,7 +12,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 3
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -150,7 +150,7 @@
       "type": "6-K",
       "date": "2026-10-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/a30092026bp6kq3.htm",
-      "nb_caracteres": 131544,
+      "nb_caracteres": 131543,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -234,13 +234,13 @@
       "type": "6-K",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
-      "nb_caracteres": 146805,
+      "nb_caracteres": 146499,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -252,13 +252,13 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
       "date": "2026-08-03",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007185/a0666p.htm",
-      "nb_caracteres": 2176,
+      "nb_caracteres": 2175,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -330,7 +330,7 @@
       "type": "6-K",
       "date": "2026-07-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426006407/a6409k.htm",
-      "nb_caracteres": 2170,
+      "nb_caracteres": 2169,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -354,7 +354,7 @@
       "type": "6-K",
       "date": "2026-06-08",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426005775/a4257h.htm",
-      "nb_caracteres": 36077,
+      "nb_caracteres": 36075,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -366,7 +366,7 @@
       "type": "6-K",
       "date": "2026-06-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426005581/a5034g.htm",
-      "nb_caracteres": 2169,
+      "nb_caracteres": 2168,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -402,7 +402,7 @@
       "type": "6-K",
       "date": "2026-05-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426004232/a7969c.htm",
-      "nb_caracteres": 2168,
+      "nb_caracteres": 2167,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -486,7 +486,7 @@
       "type": "6-K",
       "date": "2026-04-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426003168/a1196z.htm",
-      "nb_caracteres": 2174,
+      "nb_caracteres": 2173,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -546,7 +546,7 @@
       "type": "20-F",
       "date": "2026-03-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
-      "nb_caracteres": 1455087,
+      "nb_caracteres": 1451815,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -558,7 +558,7 @@
       "type": "6-K",
       "date": "2026-03-02",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426001724/a9660u.htm",
-      "nb_caracteres": 2177,
+      "nb_caracteres": 2176,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -594,7 +594,7 @@
       "type": "6-K",
       "date": "2026-02-10",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000002/a31122025bp6kq4.htm",
-      "nb_caracteres": 143814,
+      "nb_caracteres": 143813,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -606,7 +606,7 @@
       "type": "6-K",
       "date": "2026-02-02",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426000821/a3468r.htm",
-      "nb_caracteres": 2185,
+      "nb_caracteres": 2184,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -678,7 +678,7 @@
       "type": "6-K",
       "date": "2025-12-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425014315/a8066m.htm",
-      "nb_caracteres": 9935,
+      "nb_caracteres": 9934,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -846,7 +846,7 @@
       "type": "6-K",
       "date": "2025-08-05",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/bp-20250630.htm",
-      "nb_caracteres": 151357,
+      "nb_caracteres": 151030,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1068,7 +1068,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -1170,7 +1170,7 @@
       "type": "20-F",
       "date": "2025-03-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm",
-      "nb_caracteres": 1392393,
+      "nb_caracteres": 1389142,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1224,7 +1224,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 8
+      "nb_candidats": 7
     },
     {
       "type": "6-K",
@@ -1578,7 +1578,7 @@
       "type": "6-K",
       "date": "2024-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495424009584/a2890y.htm",
-      "nb_caracteres": 139476,
+      "nb_caracteres": 139475,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1590,7 +1590,7 @@
       "type": "6-K",
       "date": "2024-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm",
-      "nb_caracteres": 141959,
+      "nb_caracteres": 141610,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1704,7 +1704,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -1716,7 +1716,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -1842,13 +1842,13 @@
       "type": "20-F",
       "date": "2024-03-08",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm",
-      "nb_caracteres": 1471040,
+      "nb_caracteres": 1468043,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -1914,7 +1914,7 @@
       "type": "6-K",
       "date": "2024-02-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000003/a31122023bp6kq4.htm",
-      "nb_caracteres": 156776,
+      "nb_caracteres": 156772,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1926,7 +1926,7 @@
       "type": "6-K",
       "date": "2024-02-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495424001335/a0937c.htm",
-      "nb_caracteres": 150706,
+      "nb_caracteres": 150702,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2040,7 +2040,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 3
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -2190,7 +2190,7 @@
       "type": "PIECE",
       "date": "2026-10-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000018/0000313807-26-000018.txt",
-      "nb_caracteres": 132554,
+      "nb_caracteres": 132553,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2274,13 +2274,13 @@
       "type": "PIECE",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "nb_caracteres": 1308237,
+      "nb_caracteres": 970446,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -2292,13 +2292,13 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
       "date": "2026-08-03",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007185/0001654954-26-007185.txt",
-      "nb_caracteres": 3186,
+      "nb_caracteres": 3185,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2370,7 +2370,7 @@
       "type": "PIECE",
       "date": "2026-07-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426006407/0001654954-26-006407.txt",
-      "nb_caracteres": 3180,
+      "nb_caracteres": 3179,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2394,7 +2394,7 @@
       "type": "PIECE",
       "date": "2026-06-08",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426005775/0001654954-26-005775.txt",
-      "nb_caracteres": 40348,
+      "nb_caracteres": 40346,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2406,7 +2406,7 @@
       "type": "PIECE",
       "date": "2026-06-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426005581/0001654954-26-005581.txt",
-      "nb_caracteres": 3179,
+      "nb_caracteres": 3178,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2442,7 +2442,7 @@
       "type": "PIECE",
       "date": "2026-05-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426004232/0001654954-26-004232.txt",
-      "nb_caracteres": 3177,
+      "nb_caracteres": 3176,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2526,7 +2526,7 @@
       "type": "PIECE",
       "date": "2026-04-01",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426003168/0001654954-26-003168.txt",
-      "nb_caracteres": 3183,
+      "nb_caracteres": 3182,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2586,7 +2586,7 @@
       "type": "PIECE",
       "date": "2026-03-02",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426001724/0001654954-26-001724.txt",
-      "nb_caracteres": 3186,
+      "nb_caracteres": 3185,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2622,7 +2622,7 @@
       "type": "PIECE",
       "date": "2026-02-10",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000002/0000313807-26-000002.txt",
-      "nb_caracteres": 144823,
+      "nb_caracteres": 144822,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2634,7 +2634,7 @@
       "type": "PIECE",
       "date": "2026-02-02",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426000821/0001654954-26-000821.txt",
-      "nb_caracteres": 3194,
+      "nb_caracteres": 3193,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2706,7 +2706,7 @@
       "type": "PIECE",
       "date": "2025-12-29",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425014315/0001654954-25-014315.txt",
-      "nb_caracteres": 10945,
+      "nb_caracteres": 10944,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -2874,13 +2874,13 @@
       "type": "PIECE",
       "date": "2025-08-05",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "nb_caracteres": 1245564,
+      "nb_caracteres": 901962,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -3096,7 +3096,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -3240,7 +3240,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 8
+      "nb_candidats": 7
     },
     {
       "type": "PIECE",
@@ -3618,7 +3618,7 @@
       "type": "PIECE",
       "date": "2024-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495424009584/0001654954-24-009584.txt",
-      "nb_caracteres": 140493,
+      "nb_caracteres": 140492,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -3630,7 +3630,7 @@
       "type": "PIECE",
       "date": "2024-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "nb_caracteres": 1249242,
+      "nb_caracteres": 907364,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -3756,7 +3756,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -3768,7 +3768,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -3990,7 +3990,7 @@
       "type": "PIECE",
       "date": "2024-02-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000003/0000313807-24-000003.txt",
-      "nb_caracteres": 157792,
+      "nb_caracteres": 157788,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4002,7 +4002,7 @@
       "type": "PIECE",
       "date": "2024-02-06",
       "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495424001335/0001654954-24-001335.txt",
-      "nb_caracteres": 151722,
+      "nb_caracteres": 151718,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4186,7 +4186,7 @@
         "annee_cible": 2030
       },
       "groupe": null,
-      "duree_ms": 45420,
+      "duree_ms": 43990,
       "statut_final": "correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées"
     },
     {
@@ -4249,9 +4249,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 18066,
-      "remplace_par": "2026-12-15, d2-c6",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-12-15, d2-c6)"
+      "duree_ms": 19401
     },
     {
       "id": "d102-c3",
@@ -4313,7 +4311,7 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 22051
+      "duree_ms": 23397
     },
     {
       "id": "d102-c4",
@@ -4337,14 +4335,14 @@
         "annee_cible": 2027,
         "horizon": null
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
-          "verdict": "corrige",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -4373,60 +4371,11 @@
         "annee_cible": 2027,
         "horizon": null
       },
-      "avant": {
-        "valeur_min": 13,
-        "valeur_max": 15,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2027
-      },
-      "groupe": 2,
-      "duree_ms": 20205,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 20766,
       "remplace_par": "2026-12-15, d1-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2026-12-15, d1-c1)"
-    },
-    {
-      "id": "d102-c13",
-      "rang": 47,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
-      "metrique": "capex",
-      "extrait": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
-      "contexte_regles": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 15,
-        "valeur_max": 15,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "carnet",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
-          "verdict": "rejete",
-          "raison": "carnet",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 20205
     },
     {
       "id": "d102-c6",
@@ -4488,9 +4437,9 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16481,
-      "remplace_par": "2026-12-15, d2-c10",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-12-15, d2-c10)"
+      "duree_ms": 18412,
+      "remplace_par": "2026-12-15, d2-c8",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-12-15, d2-c8)"
     },
     {
       "id": "d102-c7",
@@ -4552,12 +4501,82 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16293,
+      "duree_ms": 18765,
       "statut_final": "exclu : scénario (autre borne présentée comme objectif : d102-c6)"
     },
     {
-      "id": "d2-c2",
+      "id": "d154-c14",
       "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm",
+      "metrique": "capex",
+      "extrait": "In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.",
+      "contexte_regles": "In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 16,
+        "valeur_max": 16,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "63bp Annual Report and Form 20-F 2023 Strategic report See glossary on page 373 Having considered both geographic factors and the ability of climate models to adequately represent future trends in physical climate parameters, we seek to take the uncertainties concerning climate-related physical risk into account in our approach to design and operating criteria for existing assets and new major projects . Where appropriate, we have updated our metocean design criteria to include consideration of both forward-looking and historic models, including climate and synthetic models, in an attempt to mitigate both models and extrapolation uncertainty. The particular models chosen will depend in part on geographic location. See Risk Management, page 58, for how we manage these uncertainties. As a step in seeking to improve the resilience of our operations to the physical changes that might result from climate change that we have described above, we have undertaken screening of present-day and future potential physical risk exposure for selected key assets and identified those sites with potential for heightened exposure to physical risks in order to prioritize these for further site-based assessment. As part of this prioritized approach, in 2023 we completed a detailed site-based study at our Castell&oacute;n refinery in Spain, which found that the weather hazard contributing the most to risks at site is intense summer storms. Taking account of the results of the study, the Castell&oacute;n integrity management team are assessing new risk barriers to support mitigation of potential risks. Recognizing the potential impact of climate change on water resources, as part of our aim 17 to become water positive by 2035, we are taking steps to be more efficient in operational freshwater use and effluent management (see page 54). Impacts on our financial planning Capital allocation: We plan to invest sufficient capital to execute our strategy, enabling us to mitigate the risks and capture the opportunities we have identified. As part of our annual planning processes, we assess the distribution of capital across our business areas, including consideration of market evolution. In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030. We expect the proportion of that investment directed annually towards our five transition growth engines to have grown by 2030 compared to 2024. To help maintain resilience to the pace of transition and access opportunities, we will continue to flex capital as policies, technologies and markets evolve. Access to capital: While there is potential for concerns about the energy transition to impact banks&#8217; or debt investors&#8217; appetite to finance hydrocarbon activity, we do not anticipate any material change to funding in the short to medium term, and our financial frame includes working to maintain a strong investment grade credit rating, targeting further progress on credit metrics within the &#8217;A&#8217; range. In 2022 we reduced our net debt by over $9 billion and by a further $0.5 billion in 2023. Since the end of 2019 we have repurchased around $24 billion of short-dated existing bonds and issued over $12 billion of new bonds with a duration of 20 years or longer, more than doubling the duration of our debt book to over 10 years. Additionally, we have continued to have good access to the commercial paper markets.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "capex",
+        "valeur_min": 14,
+        "valeur_max": 18,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 16,
+        "valeur_max": 16,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030
+      },
+      "groupe": null,
+      "duree_ms": 62193,
+      "statut_final": "exclu : remplacé par une version plus récente (2026-12-15, d1-c1)",
+      "remplace_par": "2026-12-15, d1-c1"
+    },
+    {
+      "id": "d2-c3",
+      "rang": 13,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
       "metrique": "bpa",
       "extrait": "Increased performance, cost and investment discipline will support expected compound annual growth in earnings per share of greater than 10% from 2025 to 2030 at BP’s price assumptions, alongside growing cash flow, returns and distributions to shareholders.",
@@ -4604,11 +4623,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 19644
+      "duree_ms": 20808
     },
     {
-      "id": "d154-c17",
-      "rang": 14,
+      "id": "d154-c18",
+      "rang": 15,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm",
       "metrique": "ebitda",
       "extrait": "For each of those business areas with both sufficient scale and for which a specific transition risk driver was identified &#8211; which collectively represent over 80% of our 2030 adjusted EBITDA outlook &#8211; we performed a scenario analysis focused on that transition risk driver, across a range of transition pathwaysa, including 1.5&deg;C, as set out below and in our methodology summary on p…",
@@ -4649,249 +4668,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 70019
-    },
-    {
-      "id": "d1-c3",
-      "rang": 15,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
-      "metrique": "capex",
-      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-      "contexte_regles": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-      "score": 7,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 13.5,
-        "valeur_max": 14,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 2,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "●\n\nCapital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 2,
-          "contexte_envoye": "●\n\nCapital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.\n\n●",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 1,
-          "nb_apres": 1,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "capex",
-        "valeur_min": 13.5,
-        "valeur_max": 14,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "avant": null,
-      "groupe": 2,
-      "duree_ms": 43862
-    },
-    {
-      "id": "d1-c4",
-      "rang": 16,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
-      "metrique": "capex",
-      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-      "contexte_regles": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-      "score": 7,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "expression d’horizon +2",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 5.7,
-        "valeur_max": 5.7,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 3,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 1,
-          "contexte_envoye": "●\n\nCapital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 1,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 2,
-          "contexte_envoye": "●\n\nCapital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.\n\n●",
-          "verdict": "contexte_insuffisant",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": false,
-            "raison": "non_verifie",
-            "manquants": [
-              "annee=2026"
-            ]
-          },
-          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
-          "nb_avant": 1,
-          "nb_apres": 1,
-          "titres": false,
-          "notes": false
-        },
-        {
-          "etape": 3,
-          "contexte_envoye": "1 ST JAMES'S SQUARE, LONDON, SW1Y 4PD, ENGLAND\n\n●\n\nThe underlying effective tax rate is expected to be between 31% and 34%.\n\n●\n\nCapital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding.\n\n●",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 3,
-          "nb_apres": 1,
-          "titres": true,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "capex",
-        "valeur_min": 5.7,
-        "valeur_max": 5.7,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "avant": {
-        "valeur_min": 5.7,
-        "valeur_max": 5.7,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null
-      },
-      "groupe": 2,
-      "duree_ms": 59103
+      "duree_ms": 65911
     },
     {
       "id": "d2-c5",
-      "rang": 17,
+      "rang": 16,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
       "metrique": "capex",
       "extrait": "BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.",
@@ -4949,13 +4730,13 @@
         "annee_cible": null
       },
       "groupe": null,
-      "duree_ms": 23370
+      "duree_ms": 24743
     },
     {
       "id": "d2-c6",
-      "rang": 18,
+      "rang": 17,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "metrique": "cagr",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030.",
       "contexte_regles": "Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030.",
       "score": 7,
@@ -5000,7 +4781,7 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "cagr",
+        "metrique": "croissance_bpa",
         "valeur_min": 10,
         "valeur_max": null,
         "unite": "%",
@@ -5010,11 +4791,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 15396
+      "duree_ms": 17709
     },
     {
-      "id": "d2-c10",
-      "rang": 20,
+      "id": "d2-c8",
+      "rang": 19,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
       "metrique": "reduction_couts",
       "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
@@ -5026,21 +4807,21 @@
         "horizon >= 2 ans +1"
       ],
       "valeurs": {
-        "valeur_min": 3.5,
-        "valeur_max": null,
+        "valeur_min": 6,
+        "valeur_max": 6,
         "unite": "Md",
         "devise": "USD",
         "annee_cible": 2030,
         "horizon": null
       },
-      "decision": "valide",
+      "decision": "corrige",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
           "contexte_envoye": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
-          "verdict": "valide",
+          "verdict": "corrige",
           "raison": "aucune",
           "erreur": null,
           "verification": {
@@ -5062,20 +4843,69 @@
       "ailleurs": [],
       "apres": {
         "metrique": "reduction_couts",
-        "valeur_min": 3.5,
-        "valeur_max": null,
+        "valeur_min": 6,
+        "valeur_max": 16,
         "unite": "Md",
         "devise": "USD",
         "annee_cible": 2030,
         "horizon": null
       },
+      "avant": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030
+      },
+      "groupe": 2,
+      "duree_ms": 16408
+    },
+    {
+      "id": "d2-c9",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
+      "metrique": "charges_exploitation",
+      "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
+      "contexte_regles": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1"
+      ],
+      "valeurs": {
+        "valeur_min": 16,
+        "valeur_max": 16,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "carnet",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
+          "verdict": "rejete",
+          "raison": "carnet",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
       "avant": null,
-      "groupe": null,
-      "duree_ms": 19470
+      "groupe": 2,
+      "duree_ms": 16407
     },
     {
       "id": "d46-c5",
-      "rang": 27,
+      "rang": 26,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
       "metrique": "ebitda",
       "extrait": "over 70% of our 2030 adjusted EBITDA «",
@@ -5120,11 +4950,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 15317
+      "duree_ms": 17295
     },
     {
       "id": "d98-c2",
-      "rang": 28,
+      "rang": 27,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm",
       "metrique": "chiffre_affaires",
       "extrait": "increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to",
@@ -5169,11 +4999,11 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 14191
+      "duree_ms": 16001
     },
     {
       "id": "d98-c4",
-      "rang": 29,
+      "rang": 28,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm",
       "metrique": "chiffre_affaires",
       "extrait": "increase in net revenues of 8% in all years up to 2040, and 25% in all remaining years to 2050; and a decrease in net revenues of 20% in all years up to",
@@ -5218,11 +5048,11 @@
       "apres": null,
       "avant": null,
       "groupe": 2,
-      "duree_ms": 14191
+      "duree_ms": 16001
     },
     {
       "id": "d102-c9",
-      "rang": 30,
+      "rang": 29,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
       "metrique": "cagr",
       "extrait": "● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027.",
@@ -5279,13 +5109,13 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 18371,
+      "duree_ms": 19093,
       "remplace_par": "2025-03-06, d98-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2025-03-06, d98-c1)"
     },
     {
       "id": "d102-c11",
-      "rang": 31,
+      "rang": 30,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
       "metrique": "cagr",
       "extrait": "● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027.",
@@ -5342,13 +5172,13 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 15705,
+      "duree_ms": 17856,
       "remplace_par": "2025-03-06, d98-c1",
       "statut_final": "exclu : remplacé par une version plus récente (2025-03-06, d98-c1)"
     },
     {
       "id": "d102-c12",
-      "rang": 32,
+      "rang": 31,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
       "metrique": "reduction_couts",
       "extrait": "● Reducing costs: annual structural cost reduction of >$0.5bn in low carbon energy by 2027.",
@@ -5405,142 +5235,29 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16416,
+      "duree_ms": 18576,
       "statut_final": "exclu : scénario (autre borne présentée comme objectif : d102-c6)"
     },
     {
-      "id": "d2-c12",
-      "rang": 36,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "metrique": "croissance",
-      "extrait": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027.",
-      "contexte_regles": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027.",
-      "score": 5,
+      "id": "d20-c1",
+      "rang": 39,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
+      "metrique": "cagr",
+      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.",
+      "contexte_regles": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.",
+      "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire historique -2"
-      ],
-      "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "croissance",
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030
-      },
-      "groupe": null,
-      "duree_ms": 17333
-    },
-    {
-      "id": "d240-c3",
-      "rang": 41,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "metrique": "marge",
-      "extrait": "The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2025 which are the same as those used in preparing bp Annual Report and Form 20-F 2024. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:4…",
-      "contexte_regles": "impact on the financial information. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">UK Energy Profits Levy</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">In October 2024, the UK government announced changes (effective from 1 November 2024) to the Energy Profits Levy including a 3% increase in the rate taking the headline rate of tax on North Sea profits to 78%, an extension to the period of application of the Levy to 31 March 2030 and the removal of the Levy’s main investment allowance.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
+        "expression d’horizon +2",
         "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 120,
-        "valeur_max": 120,
+        "valeur_min": 20,
+        "valeur_max": 20,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "pas_un_objectif",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "IFRS as adopted by the UK does not differ from IFRS as adopted by the EU. IFRS as adopted by the UK and EU differ in certain respects from IFRS as issued by the IASB. The differences have no impact on the group’s consolidated financial statements for the periods presented. The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2025 which are the same as those used in preparing bp Annual Report and Form 20-F 2024. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">There are no new or amended standards or interpretations adopted from 1 January 2025 onwards that have a significant impact on the financial information. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">UK Energy Profits Levy</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">In October 2024, the UK government announced changes (effective from 1 November 2024) to the Energy Profits Levy including a 3% increase in the rate taking the headline rate of tax on North Sea profits to 78%, an extension to the period of application of the Levy to 31 March 2030 and the removal of the Levy’s main investment allowance. The changes to the rate and to the investment allowance were substantively enacted in 2024. The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">On 11 July 2025, the German federal government substantively enacted a number of changes to its tax legislation, including a 5% reduction in the corporate income tax rate by 2032. The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentation </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">During the first quarter of 2025, our Archaea business has moved from the customers &amp; products segment to the gas &amp; low carbon energy segment.",
-          "verdict": "rejete",
-          "raison": "pas_un_objectif",
-          "erreur": null,
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 75106
-    },
-    {
-      "id": "d142-c1",
-      "rang": 43,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm",
-      "metrique": "reduction_couts",
-      "extrait": "bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023.",
-      "contexte_regles": "• bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2026,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "target for adjusted free cash flow compound annual growth"
       },
       "decision": "valide",
       "raison": null,
@@ -5548,7 +5265,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023. The reduction is expected to result from cost-saving measures across bp’s business underpinned by high-grading the portfolio, digital transformation, supply chain efficiencies and global capability hubs. Some of these cost savings may have associated restructuring charges. Further $1.75 billion share buyback announced for 1Q24; $3.5 billion for first half 2024 unchanged",
+          "contexte_envoye": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -5570,87 +5287,18 @@
       ],
       "ailleurs": [],
       "apres": {
-        "metrique": "reduction_couts",
-        "valeur_min": 2,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2026,
+        "metrique": "cagr",
+        "valeur_min": 20,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2024,
         "horizon": null
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 21703,
-      "remplace_par": "2025-02-26, d102-c6",
-      "statut_final": "exclu : remplacé par une version plus récente (2025-02-26, d102-c6)"
-    },
-    {
-      "id": "d89-c3",
-      "rang": 49,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/a31032025bp6kq1.htm",
-      "metrique": "capex",
-      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027.",
-      "contexte_regles": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027.",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 14.5,
-        "valeur_max": 14.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "bp will continue to invest with discipline, driven by value and focused on delivering returns. We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "capex",
-        "valeur_min": 14.5,
-        "valeur_max": 14.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 14.5,
-        "valeur_max": 14.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025
-      },
-      "groupe": null,
-      "duree_ms": 20025,
-      "statut_final": "périmé : année cible 2025 < 2026"
+      "duree_ms": 22375,
+      "statut_final": "exclu : horizon court (année cible 2024 < 2028 (document 2026))"
     }
   ],
   "ecartes": [
@@ -5730,7 +5378,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 13,
+      "rang": 14,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
       "metrique": "bpa",
       "valeurs": {
@@ -5745,7 +5393,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 19,
+      "rang": 18,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
       "metrique": "cagr",
       "valeurs": {
@@ -5761,36 +5409,6 @@
     },
     {
       "rang": 21,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
-      "metrique": "capex",
-      "valeurs": {
-        "valeur_min": 13.5,
-        "valeur_max": 14,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "score": 7,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 22,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
-      "metrique": "capex",
-      "valeurs": {
-        "valeur_min": 5.7,
-        "valeur_max": 5.7,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": null,
-        "horizon": "Horizon"
-      },
-      "score": 7,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 23,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
       "metrique": "capex",
       "valeurs": {
@@ -5805,9 +5423,9 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 24,
+      "rang": 22,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "metrique": "cagr",
+      "metrique": "croissance_bpa",
       "valeurs": {
         "valeur_min": 10,
         "valeur_max": null,
@@ -5820,7 +5438,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 25,
+      "rang": 23,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
       "metrique": "cagr",
       "valeurs": {
@@ -5835,12 +5453,12 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 26,
+      "rang": 24,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
       "metrique": "reduction_couts",
       "valeurs": {
-        "valeur_min": 3.5,
-        "valeur_max": null,
+        "valeur_min": 6,
+        "valeur_max": 6,
         "unite": "Md",
         "devise": "USD",
         "annee_cible": 2030,
@@ -5850,7 +5468,22 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 33,
+      "rang": 25,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
+      "metrique": "charges_exploitation",
+      "valeurs": {
+        "valeur_min": 16,
+        "valeur_max": 16,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
       "metrique": "cagr",
       "valeurs": {
@@ -5865,7 +5498,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 34,
+      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
       "metrique": "cagr",
       "valeurs": {
@@ -5880,7 +5513,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 35,
+      "rang": 34,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
       "metrique": "reduction_couts",
       "valeurs": {
@@ -5895,22 +5528,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 37,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "metrique": "croissance",
-      "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": 2,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2030,
-        "horizon": null
-      },
-      "score": 5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 38,
+      "rang": 35,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/bp-20250630.htm",
       "metrique": "cagr",
       "valeurs": {
@@ -5925,7 +5543,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 39,
+      "rang": 36,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425008960/a9254t.htm",
       "metrique": "cagr",
       "valeurs": {
@@ -5940,7 +5558,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 40,
+      "rang": 37,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
       "metrique": "cagr",
       "valeurs": {
@@ -5955,7 +5573,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 42,
+      "rang": 38,
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425008960/0001654954-25-008960.txt",
       "metrique": "cagr",
       "valeurs": {
@@ -5970,78 +5588,48 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 44,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/a3857n.htm",
-      "metrique": "reduction_couts",
+      "rang": 40,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/a0879p.htm",
+      "metrique": "cagr",
       "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2026,
-        "horizon": null
+        "valeur_min": 20,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "target for adjusted free cash flow compound annual growth"
       },
-      "score": 9,
+      "score": 7,
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 45,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/0000313807-24-000012.txt",
-      "metrique": "reduction_couts",
+      "rang": 41,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
+      "metrique": "cagr",
       "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2026,
-        "horizon": null
+        "valeur_min": 20,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "target for adjusted free cash flow compound annual growth"
       },
-      "score": 9,
+      "score": 7,
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 46,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/0001654954-24-005652.txt",
-      "metrique": "reduction_couts",
+      "rang": 42,
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/0001654954-26-007201.txt",
+      "metrique": "cagr",
       "valeurs": {
-        "valeur_min": 2,
-        "valeur_max": null,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2026,
-        "horizon": null
+        "valeur_min": 20,
+        "valeur_max": 20,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "target for adjusted free cash flow compound annual growth"
       },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 48,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
-      "metrique": "capex",
-      "valeurs": {
-        "valeur_min": 15,
-        "valeur_max": 15,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 50,
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/0000313807-25-000011.txt",
-      "metrique": "capex",
-      "valeurs": {
-        "valeur_min": 14.5,
-        "valeur_max": 14.5,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2025,
-        "horizon": null
-      },
-      "score": 6,
+      "score": 7,
       "motif": "doublon d’un candidat mieux classé"
     }
   ],
@@ -6055,24 +5643,36 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of more than 10% for 2025–2027 at $70/bbl Brent (2025 real)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of more than 10% for 2025–2027 at $70/bbl Brent (2025 real)."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm",
+      "raison": "ajustement / composante",
+      "metrique": "capex",
+      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "raison": "métrique non liée",
+      "raison": "marché",
       "metrique": "cagr",
       "extrait": "Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "raison": "marché",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online."
     },
@@ -6084,13 +5684,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "raison": "métrique non liée",
-      "metrique": "reduction_couts",
-      "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
-      "raison": "métrique non liée",
+      "raison": "ajustement / composante",
       "metrique": "reduction_couts",
       "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency."
     },
@@ -6099,6 +5693,12 @@
       "raison": "métrique non liée",
       "metrique": "capex",
       "extrait": "Over the plan period of 2027 to 2030, at $50 a barrel Brent and excluding divestment proceeds, BP’s portfolio can generate cash flows that cover its financing costs, sustaining capital expenditure and the progressive dividend."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm",
@@ -6126,13 +5726,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
-      "raison": "horizon court",
-      "metrique": "cagr",
-      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
     },
@@ -6144,13 +5738,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/a0879p.htm",
-      "raison": "horizon court",
-      "metrique": "cagr",
-      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp's target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/a0879p.htm",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp's target for group ROACE above 16% in 2027."
     },
@@ -6231,6 +5819,12 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "The 2027 cost reduction target now equates to around 30 percent of bp's 2023 cost baseline."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
+      "raison": "remuneration",
+      "metrique": "cagr",
+      "extrait": "This buy-out award will also cover performance share awards due to vest in 2027 and 2028 where in-flight performance has been valued at 50% of"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000006/bp-20251231.htm",
@@ -6492,12 +6086,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/a5105g.htm",
-      "raison": "métrique non liée",
-      "metrique": "capex",
-      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/a5105g.htm",
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "When added to the resilient dividend, we expect total shareholder distributions of 30-40% of operating cash flow*, over time."
@@ -6509,8 +6097,8 @@
       "extrait": "We continue to optimize investment plans and now expect 2025 capital expenditure of around $14.5 billion."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/a31032025bp6kq1.htm",
-      "raison": "métrique non liée",
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/a5105g.htm",
+      "raison": "échu",
       "metrique": "capex",
       "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
     },
@@ -6519,6 +6107,18 @@
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "When added to the resilient dividend, we expect total shareholder distributions of 30-40% of operating cash flow*, over time."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/a31032025bp6kq1.htm",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/a31032025bp6kq1.htm",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm",
@@ -6573,6 +6173,12 @@
       "raison": "métrique non liée",
       "metrique": "fcf",
       "extrait": "● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm",
@@ -6671,10 +6277,22 @@
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424009584/a2890y.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/bp-20240630.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "• bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424008717/a5832v.htm",
@@ -6690,9 +6308,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm",
+      "raison": "échu",
+      "metrique": "reduction_couts",
+      "extrait": "bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/a31032024bp6kq1.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "• bp continues to expect capital expenditure* for 2024 to be around $16 billion, but now expects the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/a3857n.htm",
@@ -6720,9 +6350,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/a3857n.htm",
+      "raison": "échu",
+      "metrique": "reduction_couts",
+      "extrait": "We are simplifying and reducing complexity across bp and plan to deliver at least $2 billion of cash cost savings by the end of 2026 through high grading our portfolio, digital transformation, supply chain efficiencies and global capability hubs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/a3857n.htm",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/a3857n.htm",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "● bp continues to expect capital expenditure* for 2024 to be around $16 billion, but now expects the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm",
@@ -7373,12 +7015,6 @@
       "extrait": "The maximum potential scale of downside impact on our 2030 expected group adjusted EBITDA (across the 1.5&deg;C, well-below 2&deg;C and BAU scenarios) from our other natural gas businesses was &lt;6%,while from each of our conventional refining, fuels and low carbon activities was modelled to be &lt;4%. &#8226;"
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm",
-      "raison": "métrique non liée",
-      "metrique": "marge",
-      "extrait": "Capital expenditure in 2023 was $16.3 billion, including $1.3 billion of inorganic capital expenditure « . bp expects capital expenditure of around $16 billion through 2024 and 2025 and expects a range of $14-18 billion per annum through 2030 including inorganic expenditure. bp's cash balancing point is expected to average around $40 per barrel Brent (assuming an average refining marker margin of…"
-    },
-    {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000003/a31122023bp6kq4.htm",
       "raison": "trimestriel",
       "metrique": "marge_brute",
@@ -7447,24 +7083,36 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of more than 10% for 2025–2027 at $70/bbl Brent (2025 real)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
       "raison": "horizon court",
-      "metrique": "croissance",
+      "metrique": "croissance_bpa",
       "extrait": "Adjusted EPS growth of more than 10% for 2025–2027 at $70/bbl Brent (2025 real)."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/0001654954-26-010552.txt",
+      "raison": "ajustement / composante",
+      "metrique": "capex",
+      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "raison": "métrique non liée",
+      "raison": "marché",
       "metrique": "cagr",
       "extrait": "Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "raison": "marché",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "Earnings will grow faster than production, expected to grow by 8% CAGR including price inflation between 2027 and 2030 to around $11 billion earnings per year, as BP brings higher value barrels online."
     },
@@ -7476,13 +7124,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "raison": "métrique non liée",
-      "metrique": "reduction_couts",
-      "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
-      "raison": "métrique non liée",
+      "raison": "ajustement / composante",
       "metrique": "reduction_couts",
       "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency."
     },
@@ -7491,6 +7133,12 @@
       "raison": "métrique non liée",
       "metrique": "capex",
       "extrait": "Over the plan period of 2027 to 2030, at $50 a barrel Brent and excluding divestment proceeds, BP’s portfolio can generate cash flows that cover its financing costs, sustaining capital expenditure and the progressive dividend."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/0001654954-26-010550.txt",
@@ -7518,81 +7166,9 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "tails of the second quarter dividend and timetable are available at </span><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">bp.com/dividends</span><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\"> and further details of the dividend reinvestment program…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "rif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">bp.com/dividends</span><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\"> and further details of the dividend reinvestment programmes are available at </span><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-style:italic;font-weight…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "cagr",
-      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2026, which are the same as those used in preparing </span><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">bp Annual Report and Form 20-F 2025</span…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "Until the new reporting segments take effect from the financial year beginning 1 January 2027, <div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Roboto Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">The directors consider it appropriate to adopt the going concern basis of accounting in preparing these interim financial statements.</span></div><span style=\"c…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "-size:9pt;font-weight:400;line-height:120%\">.</span></div><div style=\"margin-bottom:4pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "-height:120%\">.</span></div><div style=\"margin-bottom:4pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"widt…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "<div style=\"margin-bottom:4pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "<table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "ble;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": ".0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "bottom:0.25pt solid #000;padding:1.5pt 7pt 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Roboto',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">24.6%</span></td><td colspan=\"3\" style=\"border-bottom:0.25pt solid #000;padding:1.5pt 7pt 1.5pt 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Roboto',sans-serif;…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/0000313807-26-000016.txt",
@@ -7602,13 +7178,7 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/0001654954-26-007201.txt",
-      "raison": "horizon court",
-      "metrique": "cagr",
-      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp's target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495426007201/0001654954-26-007201.txt",
-      "raison": "horizon court",
+      "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp's target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp's target for group ROACE above 16% in 2027."
     },
@@ -7800,129 +7370,9 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The extension of the Levy to 31 March 2030 was substantively enacted in the first quarter 2025, resulting in a non-cash deferred charge of approximately $0.5 billion.</span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Germany tax legislation </span></div><div style=\"ma…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "The reduction in the tax rate will be phased in by means of a 1% reduction each year between 2028 and 2032 and is expected to result in a non-cash deferred tax charge of approximately $300 million in the third quarter 2025.</span></div><div><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font-weight:400;line-height:120%\">Change in segmentati…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "bpa",
-      "extrait": "The number of shares in issue is reduced when shares are repurchased, but is not reduced in respect of the period-end commitment to repurchase shares subsequent to the end of the period. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">The calculation of EpS is performed separately f…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "t-size:9pt;font-style:italic;font-weight:400;line-height:120%\">bp.com/dividends</span><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\"> and further details of the dividend reinvestment programmes are available at </span><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
       "raison": "métrique non liée",
       "metrique": "cagr",
       "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "métrique non liée",
-      "metrique": "marge",
-      "extrait": "The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2025 which are the same as those used in preparing bp Annual Report and Form 20-F 2024. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:4…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "métrique non liée",
-      "metrique": "marge",
-      "extrait": "The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2025 which are the same as those used in preparing bp Annual Report and Form 20-F 2024. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:4…"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
@@ -7935,84 +7385,6 @@
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "We continue to expect capital expenditure to be around $14.5 billion in 2025."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "The financial information presented herein has been prepared in accordance with the accounting policies expected to be used in preparing bp Annual Report and Form 20-F 2025 which are the same as those used in preparing bp Annual Report and Form 20-F 2024. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:4…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "500000000 300000000 Non-current assets held for sale<span style=\"color:#ff0090;font-family:'Arial',sans-serif;font-size:9pt;font-weight:700;line-height:120%\"> </span><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">The carrying amount of assets classified as held for sale at 30 June 2025 is $5,40…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "500000000 300000000 Non-current assets held for sale<span style=\"color:#ff0090;font-family:'Arial',sans-serif;font-size:9pt;font-weight:700;line-height:120%\"> </span><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">The carrying amount of assets classified as held for sale at 30 June 2025 is $5,40…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "r-top:0.25pt solid #000;padding:2px 0 2px 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">8,248 </span></td><td style=\"background-color:#f1f1f1;border-bottom:0.25pt solid #000;border-top:0.25pt solid #000;padding:2px 1pt 2px 0;text-align:right;vertical-align:bottom\"></td></tr></tabl…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "000 45000000 1063000000 98000000 522000000 <div style=\"margin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "00 522000000 <div style=\"margin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"widt…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "gin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"w…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "<table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"width:0.1%\"></td><td style=\"widt…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "ble;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"w…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": ".0%\"></td><td style=\"width:49.891%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:10.231%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"w…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "eight:120%\">.</span></div><div><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": ".0%\"></td><td style=\"width:57.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:8.390%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000026/0000313807-25-000026.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "36.25pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">21.6%</span></td><td colspan=\"3\" style=\"border-bottom:0.25pt solid #000;padding:2px 1pt 2px 36.25pt;text-align:left;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425008960/0001654954-25-008960.txt",
@@ -8040,12 +7412,6 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/0001654954-25-004731.txt",
-      "raison": "métrique non liée",
-      "metrique": "capex",
-      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/0001654954-25-004731.txt",
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "When added to the resilient dividend, we expect total shareholder distributions of 30-40% of operating cash flow*, over time."
@@ -8057,8 +7423,8 @@
       "extrait": "We continue to optimize investment plans and now expect 2025 capital expenditure of around $14.5 billion."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/0000313807-25-000011.txt",
-      "raison": "métrique non liée",
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425004731/0001654954-25-004731.txt",
+      "raison": "échu",
       "metrique": "capex",
       "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
     },
@@ -8067,6 +7433,18 @@
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "When added to the resilient dividend, we expect total shareholder distributions of 30-40% of operating cash flow*, over time."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/0000313807-25-000011.txt",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000011/0000313807-25-000011.txt",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "We expect capital expenditure of around $14.5 billion in 2025 and have a capital frame of around $13-15 billion for 2026 and 2027."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
@@ -8097,6 +7475,12 @@
       "raison": "métrique non liée",
       "metrique": "fcf",
       "extrait": "● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
+      "raison": "échu",
+      "metrique": "capex",
+      "extrait": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/0001654954-25-001931.txt",
@@ -8195,22 +7579,10 @@
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "trimestriel",
-      "metrique": "bpa",
-      "extrait": "The number of shares in issue is reduced when shares are repurchased, but is not reduced in respect of the period-end commitment to repurchase shares subsequent to the end of the period. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">The calculation of EpS is performed separately f…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "trimestriel",
-      "metrique": "bpa",
-      "extrait": "e EpS amount for the year-to-date period. </span></div><div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">For the diluted EpS calculation the weighted average number of shares outstanding during the period is adjusted for the number of shares that are potentially issuable in connection with employe…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "trimestriel",
-      "metrique": "marge",
-      "extrait": "t-size:9pt;font-style:italic;font-weight:400;line-height:120%\">bp.com/dividends</span><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\"> and further details of the dividend reinvestment programmes are available at </span><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-style:italic;font…"
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424009584/0001654954-24-009584.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
@@ -8221,68 +7593,8 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
       "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "This includes shares held in trust to settle future employee share plan obligations and excludes 722,282,438 ordinary shares which have been bought back and are held in treasury by bp (31 December 2023 726,338,898 ordinary shares).</span></div> -129000000 1792000000 2134000000 10010000000 1000000 1000000 1000000 1000000 0 0 -10000000 0 -130000000 1791000000 2143000000 10009000000 16590173000 1752…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "bpa",
-      "extrait": "2697000000 939000000 894000000 1883000000 1691000000 252000000 252000000 508000000 488000000 4098000000 3923000000 8248000000 7723000000 1703000000 1338000000 3273000000 2592000000 2395000000 2585000000 4975000000 5131000000 4098000000 3923000000 8248000000 7723000000 Earnings per share and shares in issue <div style=\"margin-bottom:4pt\"><span style=\"color:#000000;font-family:'Univers LT 45 Light'…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "ing the treasury stock method.</span></div><div style=\"margin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "</span></div><div style=\"margin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"widt…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "gin-bottom:4pt;margin-top:6pt\"><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "<table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"width:0.1%\"></td><td style=\"width…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "ble;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": ".0%\"></td><td style=\"width:53.857%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:9.239%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "eight:120%\">.</span></div><div><table style=\"border-collapse:collapse;display:inline-table;margin-bottom:5pt;vertical-align:text-bottom;width:99.879%\"><tr><td style=\"width:1.0%\"></td><td style=\"width:61.789%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:7.256%\"></td><td style=\"wi…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": ".0%\"></td><td style=\"width:61.789%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:7.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.0%\"></td><td style=\"width:7.256%\"></td><td style=\"width:0.1%\"></td><td style=\"width:0.1%\"></td><td style=\"width:1.641%\"></td><td style=\"wid…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000023/0000313807-24-000023.txt",
-      "raison": "horizon court",
-      "metrique": "marge",
-      "extrait": "t solid #000;padding:2px 6.25pt 2px 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Univers LT 45 Light',sans-serif;font-size:9pt;font-weight:400;line-height:120%\">21.7%</span></td><td colspan=\"3\" style=\"border-bottom:0.25pt solid #000;padding:2px 6.25pt 2px 1pt;text-align:right;vertical-align:bottom\"><span style=\"color:#000000;font-family:'Univers LT 45 Light'…"
+      "metrique": "capex",
+      "extrait": "• bp continues to expect capital expenditure* for 2024 to be around $16 billion, and continues to expect the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424008717/0001654954-24-008717.txt",
@@ -8298,9 +7610,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/0000313807-24-000012.txt",
+      "raison": "échu",
+      "metrique": "reduction_couts",
+      "extrait": "bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/0000313807-24-000012.txt",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000012/0000313807-24-000012.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "• bp continues to expect capital expenditure* for 2024 to be around $16 billion, but now expects the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/0001654954-24-005652.txt",
@@ -8328,9 +7652,21 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/0001654954-24-005652.txt",
+      "raison": "échu",
+      "metrique": "reduction_couts",
+      "extrait": "We are simplifying and reducing complexity across bp and plan to deliver at least $2 billion of cash cost savings by the end of 2026 through high grading our portfolio, digital transformation, supply chain efficiencies and global capability hubs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/0001654954-24-005652.txt",
       "raison": "horizon court",
       "metrique": "capex",
       "extrait": "For 2024 and 2025 we expect capital expenditure of around $16 billion per annum."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/313807/000165495424005652/0001654954-24-005652.txt",
+      "raison": "horizon court",
+      "metrique": "capex",
+      "extrait": "● bp continues to expect capital expenditure* for 2024 to be around $16 billion, but now expects the phasing to be split broadly evenly between the first half and the second half."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000003/0000313807-24-000003.txt",
@@ -8395,6 +7731,13 @@
   ],
   "exclusions": [
     {
+      "id": "d20-c1",
+      "raison": "horizon court",
+      "detail": "année cible 2024 < 2028 (document 2026)",
+      "metrique": "cagr",
+      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027."
+    },
+    {
       "id": "d102-c7",
       "raison": "scénario",
       "detail": "autre borne présentée comme objectif : d102-c6",
@@ -8409,13 +7752,6 @@
       "extrait": "● Reducing costs: annual structural cost reduction of >$0.5bn in low carbon energy by 2027."
     },
     {
-      "id": "d98-c1",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2026-12-15, d2-c6",
-      "metrique": "cagr",
-      "extrait": "The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023)."
-    },
-    {
       "id": "d102-c4",
       "raison": "remplacé par une version plus récente",
       "detail": "2026-12-15, d1-c1",
@@ -8425,9 +7761,16 @@
     {
       "id": "d102-c6",
       "raison": "remplacé par une version plus récente",
-      "detail": "2026-12-15, d2-c10",
+      "detail": "2026-12-15, d2-c8",
       "metrique": "reduction_couts",
       "extrait": "● Reducing costs: significantly increasing target to $4-5bn of structural cost reductions 2 by end 2027."
+    },
+    {
+      "id": "d154-c14",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2026-12-15, d1-c1",
+      "metrique": "capex",
+      "extrait": "In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030."
     },
     {
       "id": "d102-c9",
@@ -8442,24 +7785,17 @@
       "detail": "2025-03-06, d98-c1",
       "metrique": "cagr",
       "extrait": "● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027."
-    },
-    {
-      "id": "d142-c1",
-      "raison": "remplacé par une version plus récente",
-      "detail": "2025-02-26, d102-c6",
-      "metrique": "reduction_couts",
-      "extrait": "bp has a target to deliver at least $2 billion of cash cost savings by the end of 2026 relative to 2023."
     }
   ],
   "stats": {
     "documents_lus": 343,
-    "candidats_trouves": 50,
-    "candidats_envoyes": 24,
-    "candidats_exclus": 391
+    "candidats_trouves": 42,
+    "candidats_envoyes": 20,
+    "candidats_exclus": 349
   },
   "notes": [
-    "6 objectif(s) remplacé(s) par une version plus récente."
+    "5 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 785149
+  "duree_ms": 637763
 }

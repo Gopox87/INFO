@@ -1,12 +1,12 @@
 # Journal GSK
 
-Démarré le 2026-12-17T20:18:31.534Z — durée 945044 ms
+Démarré le 2026-12-17T21:00:46.293Z — durée 657754 ms
 
 ## Notes
 
 - 2 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge : 10
+Documents lus : 1467 sur 1467 — candidats trouvés : 29 — envoyés au juge : 6
 
 ## Documents trouvés (tous examinés) (1467)
 
@@ -70,7 +70,7 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge :
 - 6-K — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426007005/a5890o.htm — 0 candidat(s)
 - 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006954/a1993o.htm — 0 candidat(s)
 - 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006951/a1904o.htm — 0 candidat(s)
-- 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm — 4 candidat(s)
+- 6-K — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/a1493o.htm — 3 candidat(s)
 - 6-K — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006862/a8178n.htm — 0 candidat(s)
 - 6-K — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006854/a8274n.htm — 0 candidat(s)
 - 6-K — 2026-07-22 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006789/a4747n.htm — 0 candidat(s)
@@ -731,7 +731,7 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge :
 - 6-K — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001175/a7495b.htm — 0 candidat(s)
 - 6-K — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001171/a7513b.htm — 0 candidat(s)
 - 6-K — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001143/a6kcovergsk.htm — 0 candidat(s)
-- 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm — 4 candidat(s)
+- 6-K — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/a4323b-edgar.htm — 1 candidat(s)
 - 6-K — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000958/a1224bgskedgar.htm — 0 candidat(s)
 - 6-K — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000956/a1191bgskedgar.htm — PRIORITAIRE — 0 candidat(s)
 - 6-K — 2024-01-19 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000751/a3479a.htm — 0 candidat(s)
@@ -805,7 +805,7 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge :
 - PIECE — 2026-07-30 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426007005/0001654954-26-007005.txt — 0 candidat(s)
 - PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006954/0001654954-26-006954.txt — 0 candidat(s)
 - PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006951/0001654954-26-006951.txt — 0 candidat(s)
-- PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt — 4 candidat(s)
+- PIECE — 2026-07-28 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006949/0001654954-26-006949.txt — 3 candidat(s)
 - PIECE — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006862/0001654954-26-006862.txt — 0 candidat(s)
 - PIECE — 2026-07-24 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006854/0001654954-26-006854.txt — 0 candidat(s)
 - PIECE — 2026-07-22 — https://www.sec.gov/Archives/edgar/data/1131399/000165495426006789/0001654954-26-006789.txt — 0 candidat(s)
@@ -1464,7 +1464,7 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge :
 - PIECE — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001175/0001654954-24-001175.txt — 0 candidat(s)
 - PIECE — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001171/0001654954-24-001171.txt — 0 candidat(s)
 - PIECE — 2024-02-01 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001143/0001654954-24-001143.txt — 0 candidat(s)
-- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt — 4 candidat(s)
+- PIECE — 2024-01-31 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424001113/0001654954-24-001113.txt — 1 candidat(s)
 - PIECE — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000958/0001654954-24-000958.txt — 0 candidat(s)
 - PIECE — 2024-01-29 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000956/0001654954-24-000956.txt — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-01-19 — https://www.sec.gov/Archives/edgar/data/1131399/000165495424000751/0001654954-24-000751.txt — 0 candidat(s)
@@ -1478,11 +1478,11 @@ Documents lus : 1467 sur 1467 — candidats trouvés : 37 — envoyés au juge :
 - PIECE — 2023-12-21 — https://www.sec.gov/Archives/edgar/data/1131399/000165495423015851/0001654954-23-015851.txt — 0 candidat(s)
 - PIECE — 2023-12-18 — https://www.sec.gov/Archives/edgar/data/1131399/000165495423015653/0001654954-23-015653.txt — 0 candidat(s)
 
-## Candidats (10)
+## Candidats (6)
 
 ### d696-c9 — croissance — score 9.5
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 91868 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 91971 ms
 
 Extrait de l’algorithme :
 ```
@@ -1501,14 +1501,14 @@ Transitional risk/ description GSK response Selected Scenario Potential financia
 
 ### d90-c1 — chiffre_affaires — score 9
 
-Verdict : **corrigé : 40 à … Md GBP — 2030 → 40 à … Md GBP — 2031** — élargissement jusqu’à l’étape 0 — 22943 ms
+Verdict : **corrigé : 40 à … Md GBP — 2031 → 40 à … M GBP — 2031** — élargissement jusqu’à l’étape 0 — 22753 ms
 
 Extrait de l’algorithme :
 ```
 The acquisition is expected to contribute to revenue growth from 2027, be incremental to the Group's existing ambition for sales of >£40 billion by 2031 and to strengthen core operating profit through the dolutegravir loss of exclusivity period (2028-2030).
 ```
 
-Valeurs candidates : 40 à … Md GBP — 2030
+Valeurs candidates : 40 à … Md GBP — 2031
 
 - étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
@@ -1517,27 +1517,9 @@ Contexte envoyé :
 There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth. The acquisition is expected to contribute to revenue growth from 2027, be incremental to the Group's existing ambition for sales of >£40 billion by 2031 and to strengthen core operating profit through the dolutegravir loss of exclusivity period (2028-2030). We expect accretion to core operating profit in 2027 and core EPS in 2029 inclusive of synergies and reprioritisation. Assuming the transaction closes in Q3 2026, we expect low single-digit percentage dilution to core EPS for the current year, FY 2027 and FY 2028.
 ```
 
-### d21-c1 — chiffre_affaires — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 12229 ms
-
-Extrait de l’algorithme :
-```
-● On track for 2031 sales outlook of more than £40 billion
-```
-
-Valeurs candidates : 40 à … Md GBP — 2031
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-● On track for 2031 sales outlook of more than £40 billion
-```
-
 ### d21-c2 — reduction_couts — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20522 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 20550 ms
 
 Extrait de l’algorithme :
 ```
@@ -1559,7 +1541,7 @@ The Accelerate Growth programme is targeting £1.9 billion of annual savings, to
 
 > remplacé par une version plus récente (2026-10-28, d21-c2)
 
-Verdict : **corrigé : 2.4 Md GBP — 2029 → 2.4 M GBP — 2029** — élargissement jusqu’à l’étape 0 — 15588 ms
+Verdict : **corrigé : 2.4 Md GBP — 2029 → 2.4 M GBP — 2029** — élargissement jusqu’à l’étape 0 — 15584 ms
 
 Extrait de l’algorithme :
 ```
@@ -1577,7 +1559,7 @@ Contexte envoyé :
 
 ### d380-c3 — reduction_couts — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21485 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 21367 ms
 
 Extrait de l’algorithme :
 ```
@@ -1599,7 +1581,7 @@ In June, GSK reaffirmed its support for Gavi, the Vaccine Alliance, with two maj
 
 > remplacé par une version plus récente (2026-06-09, d90-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17677 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 17726 ms
 
 Extrait de l’algorithme :
 ```
@@ -1615,64 +1597,11 @@ Contexte envoyé :
 By 2031, GSK now expects to achieve sales of more than £40 billion (previously >£38 billion) on a risk-adjusted basis and at CER. This further increase reflects the inclusion of Blenrep , the significant phase III progress since last year and multiple launch opportunities in the 2025 to 2031 period.
 ```
 
-### d722-c1 — chiffre_affaires — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 24658 ms
-
-Extrait de l’algorithme :
-```
-For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
-```
-
-Valeurs candidates : 7 à … % — 2026
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-In 2021, GSK set out outlooks and ambitions to shareholders, including for a “step-change” in performance. These followed a significant transformation in GSK’s structure, strategy, capital allocation and culture. Since then, GSK has made significant progress, to deliver consecutive quarters of sales and earnings growth, and invest in new Vaccines and Specialty Medicines, to reshape, strengthen and advance its R&D portfolio, post the demerger of Consumer Healthcare. With this progress made, GSK has today announced upgraded outlooks, from those previously given, for the period 2021-2026 and for 2031. For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis. This compares to previous outlooks of more than 5% and more than 10% respectively. Adjusted operating profit margin in 2026 is now expected to be more than 31%.
-```
-
-### d722-c5 — chiffre_affaires — score 8.5
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 11789 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
-```
-
-Valeurs candidates : 7 % — 2026
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
-```
-
-### d722-c6 — cagr — score 8.5
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 11788 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
-```
-
-Valeurs candidates : 11 % — 2026
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
-```
-
 <details>
-<summary>Candidats écartés au pré-tri (27)</summary>
+<summary>Candidats écartés au pré-tri (23)</summary>
 
-- doublon d’un candidat mieux classé (rang 3) — chiffre_affaires 40 à … Md GBP — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 3) — chiffre_affaires 40 à … Md GBP — 2031 — score 9
+- doublon d’un candidat mieux classé (rang 4) — chiffre_affaires 40 à … Md GBP — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 6) — chiffre_affaires 40 à … Md GBP — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 7) — reduction_couts 1.9 Md GBP — 2029 — score 9
 - doublon d’un candidat mieux classé (rang 8) — reduction_couts 1.9 Md GBP — 2029 — score 9
@@ -1692,18 +1621,13 @@ Contexte envoyé :
 - doublon d’un candidat mieux classé (rang 24) — chiffre_affaires 40 à … Md GBP — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 26) — chiffre_affaires 40 à … Md GBP — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 27) — chiffre_affaires 38 à … Md GBP — 2031 — score 9
+- doublon d’un candidat mieux classé (rang 28) — chiffre_affaires 38 à … Md GBP — 2031 — score 9
 - doublon d’un candidat mieux classé (rang 29) — chiffre_affaires 38 à … Md GBP — 2031 — score 9
-- doublon d’un candidat mieux classé (rang 30) — chiffre_affaires 7 à … % — 2026 — score 9
-- doublon d’un candidat mieux classé (rang 31) — chiffre_affaires 38 à … Md GBP — 2031 — score 9
-- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 7 % — 2026 — score 8.5
-- doublon d’un candidat mieux classé (rang 35) — cagr 11 % — 2026 — score 8.5
-- doublon d’un candidat mieux classé (rang 36) — chiffre_affaires 40 à … Md GBP — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 37) — chiffre_affaires 40 à … Md GBP — 2030 — score 7
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (504)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (536)</summary>
 
 - [métrique non liée] reduction_couts — The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.
 - [métrique non liée] reduction_couts — The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.
@@ -1714,33 +1638,33 @@ Contexte envoyé :
 - [horizon court] resultat_net — The YTD included a charge of £1,040 million (YTD 2025: £193 million) principally arising from the remeasurement of CCLs, partly offset by net income of £735 million (YTD 2025: £326 million) primarily 
 - [réalisé/passé] resultat_net — The YTD included a charge of £1,040 million (YTD 2025: £193 million) principally arising from the remeasurement of CCLs, partly offset by net income of £735 million (YTD 2025: £326 million) primarily 
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3% to 5%, at the upper half of the range
+- [horizon court] ebit — Core operating profit is expected to increase between 7% to 9%, at the upper half of the range
 - [horizon court] bpa — Core earnings per share is expected to increase between 7% to 9%, at the lower half of the range
 - [financement] bpa — Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvale
 - [financement] bpa — Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvale
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [métrique non liée] reduction_couts —  3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)
-- [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [horizon court] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [réalisé/passé] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [métrique non liée] reduction_couts — 3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)
 - [horizon court] chiffre_affaires — 2026 guidance reaffirmed with expected growth in: turnover 3% to 5%;
 - [horizon court] bpa — Core EPS 7% to 9%
+- [horizon court] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [réalisé/passé] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [horizon court] ebit — Core operating profit is expected to grow at the upper half of the range between 7 to 9 per cent at CER.
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [trimestriel] bpa — Assuming the transaction closes in Q3 2026, we expect low single-digit percentage dilution to core EPS for the current year, FY 2027 and FY 2028.
-- [horizon court] bpa — There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth.
+- [horizon court] ebit — There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth.
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
@@ -1748,11 +1672,13 @@ Contexte envoyé :
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [horizon court] croissance — Expect 2026 turnover growth of between 3% to 5%;
 - [horizon court] croissance — Core operating profit growth of between 7% to 9%;
+- [horizon court] croissance_bpa — Core EPS growth of between 7% to 9%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 7 to 9 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 7 to 9 per cent
 - [horizon court] chiffre_affaires — expected decline of a low single-digit per cent to stable in turnover
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue with ongoing productivity initiatives and take a returns-based approach to SG&A investments, with SG&A expected to grow
 - [financement] croissance — Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
 - [horizon court] chiffre_affaires — Additionally, GSK is eligible to receive $20 million upon EU and UK approval, and up to $270 million in sales-based milestone payments.
 - [horizon court] chiffre_affaires — Additionally, GSK is eligible to receive $20 million upon EU and UK approval, and up to $270 million in sales-based milestone payments.
 - [horizon court] cagr — expected to grow at 5–8% CAGR,
@@ -1779,13 +1705,16 @@ Contexte envoyé :
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportions shall be 20% for the CEO, and 25% for the CFO / All Others.
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportions shall be 20% for the CEO, and 25% for the CFO / All Others.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
+- [horizon court] ebit — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
 - [horizon court] bpa — Core earnings per share is also expected to increase between 7 to 9 per cent.
 - [horizon court] croissance — Expect 2026 turnover growth of between 3% to 5%;
 - [horizon court] croissance — Core operating profit growth of between 7% to 9%;
+- [horizon court] croissance_bpa — Core EPS growth of between 7% to 9%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 7 to 9 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 7 to 9 per cent
 - [horizon court] chiffre_affaires — expected decline of a low single-digit per cent to stable in turnover
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] croissance — Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
@@ -1796,6 +1725,8 @@ Contexte envoyé :
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [horizon court] croissance — Long-Acting Medicines contributed over 80% of total HIV growth YTD with Cabenuva contributing more than 50%.
 - [horizon court] croissance — Long-Acting Medicines contributed over 80% of total HIV growth YTD with Cabenuva contributing more than 50%.
+- [horizon court] ebit — Core operating profit is now expected to grow between 9 to 11 per cent at CER.
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] bpa — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
 - [financement] croissance — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
 - [financement] croissance — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
@@ -1804,15 +1735,16 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] chiffre_affaires — GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%.
-- [horizon court] chiffre_affaires — GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%.
+- [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [métrique non liée] chiffre_affaires — Totals sales in 2031 on a risk adjusted basis expected to be more than £40 billion
-- [trimestriel] resultat_net — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
-- [trimestriel] resultat_net — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
+- [trimestriel] ebit — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
+- [trimestriel] ebit — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [marché] reduction_couts — Second, a commitment to a 17% price reduction for the new rotavirus vaccine presentation, which will help save up to €80m for Gavi and implementing countries, assuming constant demand and price over t
 - [marché] reduction_couts — Second, a commitment to a 17% price reduction for the new rotavirus vaccine presentation, which will help save up to €80m for Gavi and implementing countries, assuming constant demand and price over t
-- [financement] bpa — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
+- [horizon court] ebit — Core operating profit is now expected to grow towards the top end of the range of between 6 to 8 per cent at CER.
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] croissance — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
 - [financement] croissance — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
@@ -1820,19 +1752,21 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%.
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%.
+- [horizon court] bpa — Core earnings per share is expected to increase towards the top end of the range between 6% to 8%.
+- [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [remuneration] chiffre_affaires — This element of the PSP will only vest, either in full or in part, if at the time of vesting the most recently governed and published 2031 Sales outlook remains at least £40 billion 2 .
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportion shall be 20% for the CEO.
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [horizon court] croissance — Continue to expect 2025 turnover growth 3% to 5%;
 - [horizon court] croissance — Core operating profit growth 6% to 8%;
+- [horizon court] croissance_bpa — Core EPS growth 6% to 8%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 6 to 8 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 6 to 8 per cent
 - [horizon court] chiffre_affaires — expected decrease of a low single-digit per cent in turnover
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent.
 - [remuneration] croissance — set out below for core operating profit growth, against a target of £76.47bn.
 - [horizon court] chiffre_affaires — 77% of our General Medicines revenue, and we expect our
 - [horizon court] chiffre_affaires — 52% of sales.
@@ -1840,11 +1774,13 @@ Contexte envoyé :
 - [horizon court] chiffre_affaires — balance of 46% of sales originate from the rest of the world.
 - [horizon court] croissance — operating profit growth against a target of £22.49bn.
 - [horizon court] marge_operationnelle — Core operating profit margin in 2026 continues to be expected to be more than 31%.
-- [horizon court] croissance — Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme
+- [horizon court] croissance_bpa — Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme
 - [horizon court] chiffre_affaires — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
-- [horizon court] cagr — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
+- [horizon court] ebit — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
 - [horizon court] croissance — Expect 2025 turnover growth of between 3% to 5%;
+- [horizon court] croissance — Core operating profit growth of between 6% to 8%;
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 6 to 8 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 6 to 8 per cent
 - [horizon court] chiffre_affaires — expected decrease of a low single-digit per cent in turnover
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
@@ -1853,14 +1789,14 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent.
 - [horizon court] bpa — The Core earnings per share guidance assumes that we will implement our £2 billion share buyback programme over the next 18 months.
 - [trimestriel] chiffre_affaires — Jemperli sales continued to grow strongly with sales of £130 million delivered in the quarter.
+- [horizon court] ebit — Core operating profit is expected to grow between 11 to 13 per cent at CER.
 - [horizon court] marge — SG&A continues to be expected to grow low-single digits, with effective cost control driving operating leverage and further margin improvements.
 - [horizon court] croissance — R&D expenditure is expected to increase slightly below sales growth and royalty income is expected to be around £600 million for the full year.
 - [horizon court] bpa — Core earnings per share is expected to increase between 10 to 12 percent at CER.
 - [horizon court] croissance — Core operating profit growth of 11% to 13%;
-- [horizon court] croissance — Core EPS growth of 10% to 12%.
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12%.
 - [horizon court] croissance — The decline year to date reflected continued generic erosion from competitor products in Europe and International, partially offset by mid-single digit growth in the US, driven by favourable impacts f
 - [horizon court] resultat_net — The increase in the year to date Core profit after taxation allocated to NCIs reflected higher core profit allocations from ViiV Healthcare, with £462 million in the year to date (YTD 2023: £412 milli
 - [réalisé/passé] resultat_net — The increase in the year to date Core profit after taxation allocated to NCIs reflected higher core profit allocations from ViiV Healthcare, with £462 million in the year to date (YTD 2023: £412 milli
@@ -1869,7 +1805,7 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
-- [horizon court] bpa — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
+- [horizon court] ebit — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
 - [horizon court] bpa — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
 - [trimestriel] chiffre_affaires — Jemperli , a medicine for front-line treatment in combination with chemotherapy for patients with dMMR/MSI-H primary advanced or recurrent endometrial cancer, continued to grow strongly and delivered 
 - [horizon court] chiffre_affaires — Sales are now expected to grow between 7 to 9 per cent at CER (previously "upper part of the range of between 5 to 7 per cent increase").
@@ -1877,13 +1813,14 @@ Contexte envoyé :
 - [horizon court] marge — SG&A is expected to grow low-single digits, with effective cost control driving operating leverage and further margin improvements.
 - [horizon court] croissance — R&D expenditure is expected to increase slightly below sales growth and for royalty income to be around £600 million for the full year.
 - [horizon court] bpa — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
-- [horizon court] bpa — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
-- [horizon court] croissance — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
-- [horizon court] croissance — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
-- [horizon court] chiffre_affaires — GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent).
-- [horizon court] croissance — Core EPS growth of 10% to 12% (previously 8% to 10%)
-- [horizon court] croissance — Core EPS growth of 10% to 12% (previously 8% to 10%)
+- [horizon court] ebit — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
+- [horizon court] bpa — Core Earnings per share is expected to increase between 10 to 12 per cent (previously 8 to 10 per cent).
+- [horizon court] ebit — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
+- [horizon court] ebit — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
+- [horizon court] croissance — Core operating profit growth of 11% to 13% (previously 9% to 11%);
+- [horizon court] croissance — Core operating profit growth of 11% to 13% (previously 9% to 11%);
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12% (previously 8% to 10%)
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12% (previously 8% to 10%)
 - [horizon court] chiffre_affaires — CureVac will receive €400 million upfront and potentially up to an additional €1.05 billion in development, regulatory and sales milestone payments as well as tiered royalties; all previous financial 
 - [horizon court] chiffre_affaires — CureVac will receive €400 million upfront and potentially up to an additional €1.05 billion in development, regulatory and sales milestone payments as well as tiered royalties; all previous financial 
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
@@ -1894,13 +1831,13 @@ Contexte envoyé :
 - [horizon court] bpa — Core Earnings per share is expected to increase between 8 to 10 percent (previously 6 to 9 per cent).
 - [horizon court] bpa — Core Earnings per share is expected to increase between 8 to 10 percent (previously 6 to 9 per cent).
 - [horizon court] croissance — Now expect 2024 turnover growth towards the upper part of 5% to 7% range;
-- [horizon court] croissance — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
-- [horizon court] croissance — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
+- [horizon court] ebit — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
+- [horizon court] ebit — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
 - [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] croissance — Core EPS growth of 8% to 10% (previously 6% to 9%)
-- [horizon court] croissance — Core EPS growth of 8% to 10% (previously 6% to 9%)
+- [horizon court] croissance — Core operating profit growth of 9% to 11% (previously 7% to 10%);
+- [horizon court] croissance — Core operating profit growth of 9% to 11% (previously 7% to 10%);
+- [horizon court] croissance_bpa — Core EPS growth of 8% to 10% (previously 6% to 9%)
+- [horizon court] croissance_bpa — Core EPS growth of 8% to 10% (previously 6% to 9%)
 - [horizon court] croissance — In addition, GSK continues to anticipate further leverage in Operating Profit due to a step down in SG&A growth to a low single-digit increase.
 - [horizon court] bpa — Core Earnings per share is now expected to increase between 8 to 10 per cent at CER, reflecting higher operating profit and more favourable net finance costs.
 - [horizon court] croissance — The Group continues to expect high single digit to low double-digit growth for Vaccines, low double-digit growth for Specialty Medicines and a mid-single-digit decrease for General Medicines.
@@ -1990,32 +1927,35 @@ Contexte envoyé :
 - [climat/risque] croissance — Transitional risk/ description GSK response Selected Scenario Potential financial impact/ timeframe Metrics Targets Future regulatory policy responses to address climate change could lead to the impos
 - [climat/risque] croissance — Transitional risk/ description GSK response Selected Scenario Potential financial impact/ timeframe Metrics Targets Future regulatory policy responses to address climate change could lead to the impos
 - [climat/risque] croissance — Transitional risk/ description GSK response Selected Scenario Potential financial impact/ timeframe Metrics Targets Future regulatory policy responses to address climate change could lead to the impos
-- [métrique non liée] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
-- [métrique non liée] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
-- [métrique non liée] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
-- [métrique non liée] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
-- [métrique non liée] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
+- [climat/risque] croissance — Transitional risk/ description GSK response Selected Scenario Potential financial impact/ timeframe Metrics Targets Future regulatory policy responses to address climate change could lead to the impos
+- [échu] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
+- [échu] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
+- [échu] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
+- [échu] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
+- [échu] chiffre_affaires — Our strategy for growth Our portfolio of more than 20 marketed vaccines is one of the industry&#8217;s broadest. We deliver approximately 1.5 million doses of our vaccines every day; and 4 out of 10 i
 - [réalisé/passé] chiffre_affaires — Progress in 2023 Climate We have a clear pathway to a net zero impact on climate with ambitious goals for 2030 and 2045. In 2023, the Science Based Targets initiative (SBTi) approved GSK&#8217;s net z
 - [climat/risque] chiffre_affaires — Progress in 2023 Climate We have a clear pathway to a net zero impact on climate with ambitious goals for 2030 and 2045. In 2023, the Science Based Targets initiative (SBTi) approved GSK&#8217;s net z
 - [marché] chiffre_affaires — Progress in 2023 Climate We have a clear pathway to a net zero impact on climate with ambitious goals for 2030 and 2045. In 2023, the Science Based Targets initiative (SBTi) approved GSK&#8217;s net z
 - [réalisé/passé] chiffre_affaires — 2023 Strategic and operational measures The Committee received and considered a performance assessment report for each Executive Director showing the extent of their achievement against the individual
 - [réalisé/passé] chiffre_affaires — 2023 Strategic and operational measures The Committee received and considered a performance assessment report for each Executive Director showing the extent of their achievement against the individual
-- [métrique non liée] croissance — Our strategy for growth Our portfolio of Specialty Medicines focuses on four therapeutic areas: infectious diseases, HIV, respiratory/ immunology and oncology. We are reinforcing our strength and lead
 - [remuneration] croissance — Reflecting our growth agenda, the Threshold for vesting for both measures is 99% of target.
-- [métrique non liée] cagr — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
-- [métrique non liée] marge_operationnelle — Adjusted operating profit margin in 2026 is now expected to be more than 31%.
+- [échu] chiffre_affaires — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
+- [échu] ebit — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
+- [échu] marge_operationnelle — Adjusted operating profit margin in 2026 is now expected to be more than 31%.
+- [échu] chiffre_affaires — 2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
+- [échu] ebit — 2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
 - [horizon court] bpa — Adjusted Earnings per share is expected to increase between 6 to 9 per cent.
 - [horizon court] croissance — Expect 2024 turnover growth of between 5 to 7%;
-- [horizon court] croissance — Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from th
+- [horizon court] ebit — Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from th
 - [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent.
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent.
-- [horizon court] croissance — Adjusted EPS growth of between 6 to 9%
+- [horizon court] croissance — Adjusted operating growth of between 7 to 10%;
+- [horizon court] croissance_bpa — Adjusted EPS growth of between 6 to 9%
 - [horizon court] croissance — In addition, GSK anticipates further leverage in Operating Profit due to a step down in SG&A growth to a low single-digit increase.
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 5 to 7 per cent
+- [horizon court] ebit — Adjusted operating profit is expected to increase between 7 to 10 per cent
 - [horizon court] bpa — Adjusted earnings per share is expected to increase between 6 to 9 per cent
 - [horizon court] chiffre_affaires — expected increase of high single-digit to low double-digit per cent in turnover
 - [horizon court] chiffre_affaires — expected decrease of mid-single-digit per cent in turnover
-- [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [métrique non liée] reduction_couts — The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.
@@ -2027,33 +1967,33 @@ Contexte envoyé :
 - [horizon court] resultat_net — The YTD included a charge of £1,040 million (YTD 2025: £193 million) principally arising from the remeasurement of CCLs, partly offset by net income of £735 million (YTD 2025: £326 million) primarily 
 - [réalisé/passé] resultat_net — The YTD included a charge of £1,040 million (YTD 2025: £193 million) principally arising from the remeasurement of CCLs, partly offset by net income of £735 million (YTD 2025: £326 million) primarily 
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3% to 5%, at the upper half of the range
+- [horizon court] ebit — Core operating profit is expected to increase between 7% to 9%, at the upper half of the range
 - [horizon court] bpa — Core earnings per share is expected to increase between 7% to 9%, at the lower half of the range
 - [financement] bpa — Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvale
 - [financement] bpa — Core earnings per share is expected to increase at the lower half of the 7 to 9 per cent range at CER, reflecting higher interest charges of around £700-750 million, including the impact of the Nuvale
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [métrique non liée] reduction_couts —  3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)
-- [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [horizon court] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [réalisé/passé] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [métrique non liée] reduction_couts — 3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)
 - [horizon court] chiffre_affaires — 2026 guidance reaffirmed with expected growth in: turnover 3% to 5%;
 - [horizon court] bpa — Core EPS 7% to 9%
+- [horizon court] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [réalisé/passé] ebit — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
 - [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [horizon court] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
-- [réalisé/passé] resultat_net — Other operating income/(expense) YTD included a charge of £751 million (YTD 2025: £87 million credit) principally arising from the remeasurement of CCLs, partly offset by net income of £708 million (Y
+- [horizon court] ebit — Core operating profit is expected to grow at the upper half of the range between 7 to 9 per cent at CER.
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
 - [financement] bpa — Core earnings per share is also expected to increase at the lower half of the range between 7 to 9 per cent at CER, reflecting higher interest charges of around £800 million, including the impact of t
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3% to 5%, at the upper half of the range, and Core operating profit to increase between 7% to 9%, at the upper half of the range.
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase by a low double-digit percentage, Vaccines to be broadly stable to an increase at a low-single digit
 - [trimestriel] bpa — Assuming the transaction closes in Q3 2026, we expect low single-digit percentage dilution to core EPS for the current year, FY 2027 and FY 2028.
-- [horizon court] bpa — There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth.
+- [horizon court] ebit — There is no change to GSK's 2026 full-year guidance range of 7-9% core operating profit and core EPS growth.
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
@@ -2061,24 +2001,29 @@ Contexte envoyé :
 - [trimestriel] resultat_net — Other operating income included net income of £420 million (Q1 2025: £9 million expense) primarily related to profit on the sale of the Rockville manufacturing facility to Samsung Biologics, including
 - [horizon court] croissance — Expect 2026 turnover growth of between 3% to 5%;
 - [horizon court] croissance — Core operating profit growth of between 7% to 9%;
+- [horizon court] croissance_bpa — Core EPS growth of between 7% to 9%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 7 to 9 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 7 to 9 per cent
 - [horizon court] chiffre_affaires — expected decline of a low single-digit per cent to stable in turnover
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue with ongoing productivity initiatives and take a returns-based approach to SG&A investments, with SG&A expected to grow
 - [financement] croissance — Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
 - [horizon court] chiffre_affaires — Additionally, GSK is eligible to receive $20 million upon EU and UK approval, and up to $270 million in sales-based milestone payments.
 - [horizon court] chiffre_affaires — Additionally, GSK is eligible to receive $20 million upon EU and UK approval, and up to $270 million in sales-based milestone payments.
 - [remuneration] chiffre_affaires — This element of the PSP will only vest, either in full or in part, if at the time of vesting the most recently governed and published 2031 Sales outlook remains at least £40 billion 1 .
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportions shall be 20% for the CEO, and 25% for the CFO / All Others.
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportions shall be 20% for the CEO, and 25% for the CFO / All Others.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
+- [horizon court] ebit — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 7 to 9 per cent.
 - [horizon court] bpa — Core earnings per share is also expected to increase between 7 to 9 per cent.
 - [horizon court] croissance — Expect 2026 turnover growth of between 3% to 5%;
 - [horizon court] croissance — Core operating profit growth of between 7% to 9%;
+- [horizon court] croissance_bpa — Core EPS growth of between 7% to 9%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 7 to 9 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 7 to 9 per cent
 - [horizon court] chiffre_affaires — expected decline of a low single-digit per cent to stable in turnover
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] croissance — Core earnings per share is also expected to increase between 7 to 9 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
@@ -2089,6 +2034,8 @@ Contexte envoyé :
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [horizon court] croissance — Long-Acting Medicines contributed over 80% of total HIV growth YTD with Cabenuva contributing more than 50%.
 - [horizon court] croissance — Long-Acting Medicines contributed over 80% of total HIV growth YTD with Cabenuva contributing more than 50%.
+- [horizon court] ebit — Core operating profit is now expected to grow between 9 to 11 per cent at CER.
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] bpa — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
 - [financement] croissance — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
 - [financement] croissance — Core earnings per share is now expected to increase between 10 to 12 per cent at CER, one percent above Core operating profit growth, reflecting the expected benefit of up to 1% from the share buyback
@@ -2097,15 +2044,16 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] chiffre_affaires — GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%.
-- [horizon court] chiffre_affaires — GSK now expects its turnover to increase between 6% to 7% and Core operating profit to increase between 9% to 11%.
+- [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a mid-teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [métrique non liée] chiffre_affaires — Totals sales in 2031 on a risk adjusted basis expected to be more than £40 billion
-- [trimestriel] resultat_net — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
-- [trimestriel] resultat_net — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
+- [trimestriel] ebit — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
+- [trimestriel] ebit — Other net operating income at £31 million (Q2 2024: £60 million) includes fair value movements on equity investments and other net income.
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [marché] reduction_couts — Second, a commitment to a 17% price reduction for the new rotavirus vaccine presentation, which will help save up to €80m for Gavi and implementing countries, assuming constant demand and price over t
 - [marché] reduction_couts — Second, a commitment to a 17% price reduction for the new rotavirus vaccine presentation, which will help save up to €80m for Gavi and implementing countries, assuming constant demand and price over t
-- [financement] bpa — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
+- [horizon court] ebit — Core operating profit is now expected to grow towards the top end of the range of between 6 to 8 per cent at CER.
+- [horizon court] ebit — In addition, GSK anticipates further leverage in Operating profit as we continue to take a returns-based approach to SG&A investments, with SG&A expected to grow at a low single-digit percentage.
 - [financement] croissance — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
 - [financement] croissance — Core earnings per share is now expected to increase towards the top end of the range of between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting a higher tax rate which is
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
@@ -2113,25 +2061,29 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with cash charges of £1.7 billion and non-cash charges of £0.7 billion.
 - [horizon court] chiffre_affaires — GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%.
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase towards the top end of the range between 3% to 5% and Core operating profit to increase towards the top end of the range between 6% to 8%.
+- [horizon court] bpa — Core earnings per share is expected to increase towards the top end of the range between 6% to 8%.
+- [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [horizon court] chiffre_affaires — The Group has made planning assumptions that we expect turnover for Specialty Medicines to increase at a low teens percentage, Vaccines to decrease by a low-single digit per cent to broadly stable, an
 - [remuneration] chiffre_affaires — This element of the PSP will only vest, either in full or in part, if at the time of vesting the most recently governed and published 2031 Sales outlook remains at least £40 billion 2 .
 - [remuneration] chiffre_affaires — For the achievement of Threshold performance for both the Pipeline Sales contribution and the number of Programmes, the vesting proportion shall be 20% for the CEO.
 - [trimestriel] bpa — The Core earnings per share guidance includes the implementation of the £2 billion share buyback programme to the end of Q2 2026.
 - [horizon court] croissance — Continue to expect 2025 turnover growth 3% to 5%;
 - [horizon court] croissance — Core operating profit growth 6% to 8%;
+- [horizon court] croissance_bpa — Core EPS growth 6% to 8%
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 6 to 8 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 6 to 8 per cent
 - [horizon court] chiffre_affaires — expected decrease of a low single-digit per cent in turnover
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent.
 - [horizon court] marge_operationnelle — Core operating profit margin in 2026 continues to be expected to be more than 31%.
-- [horizon court] croissance — Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme
+- [horizon court] croissance_bpa — Core EPS growth of between 6% to 8%, including the expected benefit from the share buyback programme
 - [horizon court] chiffre_affaires — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
-- [horizon court] cagr — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
+- [horizon court] ebit — GSK continues to expect sales to grow more than 7% on a CAGR basis and Core operating profit to increase more than 11%, on the same basis.
 - [horizon court] croissance — Expect 2025 turnover growth of between 3% to 5%;
+- [horizon court] croissance — Core operating profit growth of between 6% to 8%;
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 3 to 5 per cent
+- [horizon court] ebit — Core operating profit is expected to increase between 6 to 8 per cent
 - [horizon court] bpa — Core earnings per share is expected to increase between 6 to 8 per cent
 - [horizon court] chiffre_affaires — expected decrease of a low single-digit per cent in turnover
 - [financement] croissance — Core earnings per share is expected to increase between 6 to 8 per cent at CER, in line with Core operating profit growth, reflecting higher interest charges and the tax rate which is expected to rise
@@ -2140,14 +2092,14 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
 - [horizon court] reduction_couts — The programme has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion but lower non-cash charges 
-- [horizon court] chiffre_affaires — GSK expects its turnover to increase between 3 to 5 per cent and Core operating profit to increase between 6 to 8 per cent.
 - [horizon court] bpa — The Core earnings per share guidance assumes that we will implement our £2 billion share buyback programme over the next 18 months.
 - [trimestriel] chiffre_affaires — Jemperli sales continued to grow strongly with sales of £130 million delivered in the quarter.
+- [horizon court] ebit — Core operating profit is expected to grow between 11 to 13 per cent at CER.
 - [horizon court] marge — SG&A continues to be expected to grow low-single digits, with effective cost control driving operating leverage and further margin improvements.
 - [horizon court] croissance — R&D expenditure is expected to increase slightly below sales growth and royalty income is expected to be around £600 million for the full year.
 - [horizon court] bpa — Core earnings per share is expected to increase between 10 to 12 percent at CER.
 - [horizon court] croissance — Core operating profit growth of 11% to 13%;
-- [horizon court] croissance — Core EPS growth of 10% to 12%.
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12%.
 - [horizon court] croissance — The decline year to date reflected continued generic erosion from competitor products in Europe and International, partially offset by mid-single digit growth in the US, driven by favourable impacts f
 - [horizon court] resultat_net — The increase in the year to date Core profit after taxation allocated to NCIs reflected higher core profit allocations from ViiV Healthcare, with £462 million in the year to date (YTD 2023: £412 milli
 - [réalisé/passé] resultat_net — The increase in the year to date Core profit after taxation allocated to NCIs reflected higher core profit allocations from ViiV Healthcare, with £462 million in the year to date (YTD 2023: £412 milli
@@ -2156,7 +2108,7 @@ Contexte envoyé :
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
-- [horizon court] bpa — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
+- [horizon court] ebit — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
 - [horizon court] bpa — Core operating profit is expected to increase between 11 to 13 per cent and Core Earnings per share is expected to increase between 10 to 12 per cent.
 - [trimestriel] chiffre_affaires — Jemperli , a medicine for front-line treatment in combination with chemotherapy for patients with dMMR/MSI-H primary advanced or recurrent endometrial cancer, continued to grow strongly and delivered 
 - [horizon court] chiffre_affaires — Sales are now expected to grow between 7 to 9 per cent at CER (previously "upper part of the range of between 5 to 7 per cent increase").
@@ -2164,13 +2116,14 @@ Contexte envoyé :
 - [horizon court] marge — SG&A is expected to grow low-single digits, with effective cost control driving operating leverage and further margin improvements.
 - [horizon court] croissance — R&D expenditure is expected to increase slightly below sales growth and for royalty income to be around £600 million for the full year.
 - [horizon court] bpa — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
-- [horizon court] bpa — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
-- [horizon court] croissance — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
-- [horizon court] croissance — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
-- [horizon court] chiffre_affaires — GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 turnover to increase between 7 to 9 per cent (previously 5 to 7 per cent) and Core Operating profit to increase between 11 to 13 per cent (previously 9 to 11 per cent).
-- [horizon court] croissance — Core EPS growth of 10% to 12% (previously 8% to 10%)
-- [horizon court] croissance — Core EPS growth of 10% to 12% (previously 8% to 10%)
+- [horizon court] ebit — Core Earnings per share is now expected to increase between 10 to 12 per cent at CER, (previously 8 to 10 per cent increase) reflecting continued higher operating profit with lower net finance costs.
+- [horizon court] bpa — Core Earnings per share is expected to increase between 10 to 12 per cent (previously 8 to 10 per cent).
+- [horizon court] ebit — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
+- [horizon court] ebit — Core Operating profit is now expected to grow between 11 to 13 per cent at CER (previously 9 to 11 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss
+- [horizon court] croissance — Core operating profit growth of 11% to 13% (previously 9% to 11%);
+- [horizon court] croissance — Core operating profit growth of 11% to 13% (previously 9% to 11%);
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12% (previously 8% to 10%)
+- [horizon court] croissance_bpa — Core EPS growth of 10% to 12% (previously 8% to 10%)
 - [horizon court] chiffre_affaires — CureVac will receive €400 million upfront and potentially up to an additional €1.05 billion in development, regulatory and sales milestone payments as well as tiered royalties; all previous financial 
 - [horizon court] chiffre_affaires — CureVac will receive €400 million upfront and potentially up to an additional €1.05 billion in development, regulatory and sales milestone payments as well as tiered royalties; all previous financial 
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
@@ -2181,32 +2134,35 @@ Contexte envoyé :
 - [horizon court] bpa — Core Earnings per share is expected to increase between 8 to 10 percent (previously 6 to 9 per cent).
 - [horizon court] bpa — Core Earnings per share is expected to increase between 8 to 10 percent (previously 6 to 9 per cent).
 - [horizon court] croissance — Now expect 2024 turnover growth towards the upper part of 5% to 7% range;
-- [horizon court] croissance — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
-- [horizon court] croissance — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
+- [horizon court] ebit — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
+- [horizon court] ebit — Core Operating profit is expected to grow between 9 to 11 per cent at CER (previously 7 to 10 per cent increase), despite a 6 percentage point impact to Operating Profit growth following the loss of t
 - [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent but now towards the upper part of the range and Core Operating profit to increase between 9 to 11 percent (previously 7 to 10 per cent).
-- [horizon court] croissance — Core EPS growth of 8% to 10% (previously 6% to 9%)
-- [horizon court] croissance — Core EPS growth of 8% to 10% (previously 6% to 9%)
+- [horizon court] croissance — Core operating profit growth of 9% to 11% (previously 7% to 10%);
+- [horizon court] croissance — Core operating profit growth of 9% to 11% (previously 7% to 10%);
+- [horizon court] croissance_bpa — Core EPS growth of 8% to 10% (previously 6% to 9%)
+- [horizon court] croissance_bpa — Core EPS growth of 8% to 10% (previously 6% to 9%)
 - [horizon court] croissance — In addition, GSK continues to anticipate further leverage in Operating Profit due to a step down in SG&A growth to a low single-digit increase.
 - [horizon court] bpa — Core Earnings per share is now expected to increase between 8 to 10 per cent at CER, reflecting higher operating profit and more favourable net finance costs.
 - [horizon court] croissance — The Group continues to expect high single digit to low double-digit growth for Vaccines, low double-digit growth for Specialty Medicines and a mid-single-digit decrease for General Medicines.
 - [horizon court] croissance — The Group continues to expect high single digit to low double-digit growth for Vaccines, low double-digit growth for Specialty Medicines and a mid-single-digit decrease for General Medicines.
 - [remuneration] croissance — Reflecting our growth agenda, the Threshold for vesting for both measures is 99% of target.
-- [métrique non liée] cagr — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
-- [métrique non liée] marge_operationnelle — Adjusted operating profit margin in 2026 is now expected to be more than 31%.
+- [échu] chiffre_affaires — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
+- [échu] ebit — For the period 2021-2026, GSK now expects sales to grow more than 7% on a CAGR basis and adjusted operating profit to increase more than 11%, on the same basis.
+- [échu] marge_operationnelle — Adjusted operating profit margin in 2026 is now expected to be more than 31%.
+- [échu] chiffre_affaires — 2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
+- [échu] ebit — 2021-2026 outlook increased to sales more than +7% CAGR and Adjusted operating profit more than +11% CAGR
 - [horizon court] bpa — Adjusted Earnings per share is expected to increase between 6 to 9 per cent.
 - [horizon court] croissance — Expect 2024 turnover growth of between 5 to 7%;
-- [horizon court] croissance — Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from th
+- [horizon court] ebit — Adjusted Operating profit is expected to grow between 7 to 10 per cent at CER, despite a 6 percentage point impact to Operating Profit growth following the loss of Gardasil royalties effective from th
 - [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent.
-- [horizon court] chiffre_affaires — GSK expects 2024 sales to increase between 5 to 7 per cent and Adjusted Operating profit to increase between 7 to 10 per cent.
-- [horizon court] croissance — Adjusted EPS growth of between 6 to 9%
+- [horizon court] croissance — Adjusted operating growth of between 7 to 10%;
+- [horizon court] croissance_bpa — Adjusted EPS growth of between 6 to 9%
 - [horizon court] croissance — In addition, GSK anticipates further leverage in Operating Profit due to a step down in SG&A growth to a low single-digit increase.
 - [horizon court] chiffre_affaires — Turnover is expected to increase between 5 to 7 per cent
+- [horizon court] ebit — Adjusted operating profit is expected to increase between 7 to 10 per cent
 - [horizon court] bpa — Adjusted earnings per share is expected to increase between 6 to 9 per cent
 - [horizon court] chiffre_affaires — expected increase of high single-digit to low double-digit per cent in turnover
 - [horizon court] chiffre_affaires — expected decrease of mid-single-digit per cent in turnover
-- [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 - [horizon court] reduction_couts — The programme is now largely complete and has delivered its target of £1.1 billion of annual savings, with total costs still expected at £2.4 billion, with slightly higher cash charges of £1.7 billion
 

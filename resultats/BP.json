@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "BP",
-  "genere_le": "2026-12-17T20:31:30Z",
+  "genere_le": "2026-12-17T21:11:21Z",
   "objectifs": [
     {
       "metrique": "capex",
@@ -17,6 +17,21 @@
         "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm"
       },
       "extrait": "Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030."
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 10,
+      "valeur_max": 10,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm"
+      },
+      "extrait": "The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023)."
     },
     {
       "metrique": "distributions",
@@ -35,36 +50,6 @@
     },
     {
       "metrique": "capex",
-      "valeur_min": 13.5,
-      "valeur_max": 14,
-      "unite": "Md",
-      "devise": "USD",
-      "horizon": "Horizon",
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-12-15",
-        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm"
-      },
-      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
-    },
-    {
-      "metrique": "capex",
-      "valeur_min": 5.7,
-      "valeur_max": 5.7,
-      "unite": "Md",
-      "devise": "USD",
-      "horizon": "Horizon",
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-12-15",
-        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm"
-      },
-      "extrait": "Capital expenditure is expected to be $13.5–14.0 billion, excluding $5.7 billion of Deepwater Horizon Trust funding."
-    },
-    {
-      "metrique": "capex",
       "valeur_min": 12,
       "valeur_max": 12,
       "unite": "Md",
@@ -79,7 +64,7 @@
       "extrait": "BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle."
     },
     {
-      "metrique": "cagr",
+      "metrique": "croissance_bpa",
       "valeur_min": 10,
       "valeur_max": null,
       "unite": "%",
@@ -95,8 +80,8 @@
     },
     {
       "metrique": "reduction_couts",
-      "valeur_min": 3.5,
-      "valeur_max": null,
+      "valeur_min": 6,
+      "valeur_max": 16,
       "unite": "Md",
       "devise": "USD",
       "annee_cible": 2030,
@@ -107,21 +92,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
       },
       "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency."
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 2,
-      "valeur_max": 2,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-12-15",
-        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
-      },
-      "extrait": "Upstream production: growth of 2% a year, 2027–2030, compared with a decline of around 1% a year on a like-for-like basis, 2025–2027."
     }
   ]
 }

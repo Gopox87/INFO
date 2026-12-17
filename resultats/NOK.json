@@ -1,7 +1,7 @@
 {
   "version": 1,
   "symbole": "NOK",
-  "genere_le": "2026-12-17T20:33:58Z",
+  "genere_le": "2026-12-17T21:10:15Z",
   "objectifs": [
     {
       "metrique": "cagr",
@@ -19,19 +19,19 @@
       "extrait": "sales growth in Network Infrastructure: Nokia targets 6-8% net sales CAGR during 2025-2028."
     },
     {
-      "metrique": "cagr",
-      "valeur_min": 22,
-      "valeur_max": 25,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
+      "metrique": "ebit",
+      "valeur_min": 200,
+      "valeur_max": 200,
+      "unite": "M",
+      "devise": "EUR",
+      "annee_cible": 2027,
       "statut": "confirme",
       "source": {
         "type": "EX-99",
-        "date": "2024-02-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465924029302/tm247375d1_ex99-1.pdf"
+        "date": "2024-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm"
       },
-      "extrait": "According to our new Global Network Traffic 2030 report, end-user data traffic demand will increase at a compounded annual growth rate of 22% to 25% from 2022 through 2030 and global network traffic demand is expected to reach between 2 443 and 3 109 exabytes per month in 2030."
+      "extrait": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*."
     },
     {
       "metrique": "chiffre_affaires",
@@ -49,21 +49,6 @@
       "extrait": "We have secured annual contracted recurring revenue of over EUR 800 million through 2030, providing a healthy foundation for future success."
     },
     {
-      "metrique": "capex",
-      "valeur_min": 600,
-      "valeur_max": 600,
-      "unite": "M",
-      "devise": "EUR",
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2024-04-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465924048737/tm2412173d1_6k.htm"
-      },
-      "extrait": "Comparable income tax rate ~25% Cash outflows related to income taxes EUR 450 million (update) Capital Expenditures EUR 600 million 2026 targets Nokia's current targets for 2026 are outlined below."
-    },
-    {
       "metrique": "marge_operationnelle",
       "valeur_min": 13,
       "valeur_max": 17,
@@ -73,10 +58,10 @@
       "statut": "confirme",
       "source": {
         "type": "6-K",
-        "date": "2026-01-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm"
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
       },
-      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028"
+      "extrait": "Infrastructure operating margin: 13% to 17% by 2028"
     },
     {
       "metrique": "marge_brute",
@@ -88,10 +73,25 @@
       "statut": "confirme",
       "source": {
         "type": "6-K",
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
+      },
+      "extrait": "Infrastructure gross margin: 48-50% by 2028"
+    },
+    {
+      "metrique": "ebit",
+      "valeur_min": 1.5,
+      "valeur_max": 1.5,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
         "date": "2026-01-29",
         "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm"
       },
-      "extrait": "Mobile Infrastructure gross margin 48-50% by 2028"
+      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028."
     },
     {
       "metrique": "chiffre_affaires",

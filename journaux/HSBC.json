@@ -1,6 +1,6 @@
 {
   "symbole": "HSBC",
-  "demarre_le": "2026-12-17T20:18:05.195Z",
+  "demarre_le": "2026-12-17T21:00:29.710Z",
   "documents": [
     {
       "type": "6-K",
@@ -354,7 +354,7 @@
       "type": "6-K",
       "date": "2026-11-13",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/hsbc-6xk1113.htm",
-      "nb_caracteres": 3953,
+      "nb_caracteres": 3952,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -582,7 +582,7 @@
       "type": "6-K",
       "date": "2026-11-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/form6-kxnovember2026.htm",
-      "nb_caracteres": 1592,
+      "nb_caracteres": 1591,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -738,19 +738,19 @@
       "type": "6-K",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-      "nb_caracteres": 255883,
+      "nb_caracteres": 255881,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 5
+      "nb_candidats": 4
     },
     {
       "type": "6-K",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
-      "nb_caracteres": 261302,
+      "nb_caracteres": 261246,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1026,7 +1026,7 @@
       "type": "6-K",
       "date": "2026-09-11",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-6xk.htm",
-      "nb_caracteres": 1569,
+      "nb_caracteres": 1568,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1446,7 +1446,7 @@
       "type": "6-K",
       "date": "2026-08-14",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312526351411/d140766d6k.htm",
-      "nb_caracteres": 1547,
+      "nb_caracteres": 1546,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1602,7 +1602,7 @@
       "type": "6-K",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
-      "nb_caracteres": 519758,
+      "nb_caracteres": 517867,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1638,7 +1638,7 @@
       "type": "6-K",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
-      "nb_caracteres": 105553,
+      "nb_caracteres": 105552,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -1878,7 +1878,7 @@
       "type": "6-K",
       "date": "2026-05-18",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312526228336/d467349d6k.htm",
-      "nb_caracteres": 3836,
+      "nb_caracteres": 3835,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1902,7 +1902,7 @@
       "type": "6-K",
       "date": "2026-05-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312526219497/d96024d6k.htm",
-      "nb_caracteres": 1541,
+      "nb_caracteres": 1540,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -1956,7 +1956,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -2010,25 +2010,25 @@
       "type": "6-K",
       "date": "2026-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
-      "nb_caracteres": 219567,
+      "nb_caracteres": 219565,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 3
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
       "date": "2026-05-05",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm",
-      "nb_caracteres": 222507,
+      "nb_caracteres": 222501,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "6-K",
@@ -2250,7 +2250,7 @@
       "type": "6-K",
       "date": "2026-03-24",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312526121809/d63033d6k.htm",
-      "nb_caracteres": 3951,
+      "nb_caracteres": 3950,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2358,7 +2358,7 @@
       "type": "6-K",
       "date": "2026-03-10",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312526100063/d120489d6k.htm",
-      "nb_caracteres": 1584,
+      "nb_caracteres": 1583,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2454,7 +2454,7 @@
       "type": "20-F",
       "date": "2026-02-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
-      "nb_caracteres": 2139360,
+      "nb_caracteres": 2133051,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -2478,7 +2478,7 @@
       "type": "6-K",
       "date": "2026-02-25",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
-      "nb_caracteres": 129815,
+      "nb_caracteres": 129814,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -2778,7 +2778,7 @@
       "type": "6-K",
       "date": "2025-11-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312525268606/d941429d6k.htm",
-      "nb_caracteres": 1596,
+      "nb_caracteres": 1595,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -2898,13 +2898,13 @@
       "type": "6-K",
       "date": "2025-10-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
-      "nb_caracteres": 267275,
+      "nb_caracteres": 267241,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -2922,13 +2922,13 @@
       "type": "6-K",
       "date": "2025-10-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
-      "nb_caracteres": 261967,
+      "nb_caracteres": 261966,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -3822,7 +3822,7 @@
       "type": "6-K",
       "date": "2025-08-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425009687/a5217v.htm",
-      "nb_caracteres": 6156,
+      "nb_caracteres": 6155,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -4026,7 +4026,7 @@
       "type": "6-K",
       "date": "2025-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
-      "nb_caracteres": 535024,
+      "nb_caracteres": 532772,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -5052,7 +5052,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "6-K",
@@ -5130,13 +5130,13 @@
       "type": "6-K",
       "date": "2025-04-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
-      "nb_caracteres": 220108,
+      "nb_caracteres": 220099,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 3
     },
     {
       "type": "6-K",
@@ -5790,7 +5790,7 @@
       "type": "6-K",
       "date": "2025-03-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425002330/a6529z.htm",
-      "nb_caracteres": 8884,
+      "nb_caracteres": 8883,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -5838,7 +5838,7 @@
       "type": "6-K",
       "date": "2025-03-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195d6k.htm",
-      "nb_caracteres": 1575,
+      "nb_caracteres": 1574,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -5934,7 +5934,7 @@
       "type": "6-K",
       "date": "2025-02-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312525038640/d830768d6k.htm",
-      "nb_caracteres": 3854,
+      "nb_caracteres": 3853,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -6030,13 +6030,13 @@
       "type": "20-F",
       "date": "2025-02-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
-      "nb_caracteres": 2222264,
+      "nb_caracteres": 2215867,
       "erreur": null,
       "prioritaire": true,
       "tronque": true,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 2
     },
     {
       "type": "6-K",
@@ -7170,7 +7170,7 @@
       "type": "6-K",
       "date": "2024-11-07",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424013860/a3595l.htm",
-      "nb_caracteres": 8261,
+      "nb_caracteres": 8260,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -7302,7 +7302,7 @@
       "type": "6-K",
       "date": "2024-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
-      "nb_caracteres": 287351,
+      "nb_caracteres": 287350,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -7386,7 +7386,7 @@
       "type": "6-K",
       "date": "2024-10-22",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424013177/a0975j.htm",
-      "nb_caracteres": 6888,
+      "nb_caracteres": 6887,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -7914,7 +7914,7 @@
       "type": "6-K",
       "date": "2024-09-11",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312524217283/d866284d6k.htm",
-      "nb_caracteres": 3860,
+      "nb_caracteres": 3859,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -8334,7 +8334,7 @@
       "type": "6-K",
       "date": "2024-08-02",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009862/a0652z.htm",
-      "nb_caracteres": 3910,
+      "nb_caracteres": 3909,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -8418,7 +8418,7 @@
       "type": "6-K",
       "date": "2024-07-31",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
-      "nb_caracteres": 646307,
+      "nb_caracteres": 644507,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -8598,7 +8598,7 @@
       "type": "6-K",
       "date": "2024-07-17",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009027/a7039w.htm",
-      "nb_caracteres": 8121,
+      "nb_caracteres": 8120,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -9486,7 +9486,7 @@
       "type": "6-K",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm",
-      "nb_caracteres": 235302,
+      "nb_caracteres": 235301,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -9510,7 +9510,7 @@
       "type": "6-K",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005235/a5570m.htm",
-      "nb_caracteres": 7591,
+      "nb_caracteres": 7590,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -9522,7 +9522,7 @@
       "type": "6-K",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
-      "nb_caracteres": 227788,
+      "nb_caracteres": 227782,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -10194,7 +10194,7 @@
       "type": "6-K",
       "date": "2024-03-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862d6k.htm",
-      "nb_caracteres": 1649,
+      "nb_caracteres": 1648,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -10350,7 +10350,7 @@
       "type": "20-F",
       "date": "2024-02-22",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
-      "nb_caracteres": 2323593,
+      "nb_caracteres": 2316984,
       "erreur": null,
       "prioritaire": true,
       "tronque": true,
@@ -11586,7 +11586,7 @@
       "type": "PIECE",
       "date": "2026-11-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026069376/exhibit41-6xk.htm",
-      "nb_caracteres": 214509,
+      "nb_caracteres": 214507,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -11766,19 +11766,19 @@
       "type": "PIECE",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "nb_caracteres": 256694,
+      "nb_caracteres": 256692,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 5
+      "nb_candidats": 4
     },
     {
       "type": "PIECE",
       "date": "2026-10-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
-      "nb_caracteres": 868572,
+      "nb_caracteres": 868366,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -12054,7 +12054,7 @@
       "type": "PIECE",
       "date": "2026-09-11",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026061495/hsbc-exhibit41.htm",
-      "nb_caracteres": 118976,
+      "nb_caracteres": 118975,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -12678,12 +12678,12 @@
       "type": "PIECE",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
-      "nb_caracteres": 1063694,
+      "nb_caracteres": 1079653,
       "erreur": null,
       "prioritaire": false,
       "tronque": true,
       "plafonne": true,
-      "nb_caracteres_convertis": 17142747,
+      "nb_caracteres_convertis": 7172358,
       "nb_candidats": 1
     },
     {
@@ -12714,7 +12714,7 @@
       "type": "PIECE",
       "date": "2026-08-04",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
-      "nb_caracteres": 106364,
+      "nb_caracteres": 106363,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -13080,7 +13080,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 4
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -13134,25 +13134,25 @@
       "type": "PIECE",
       "date": "2026-05-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
-      "nb_caracteres": 220377,
+      "nb_caracteres": 220375,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 3
+      "nb_candidats": 2
     },
     {
       "type": "PIECE",
       "date": "2026-05-05",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt",
-      "nb_caracteres": 829776,
+      "nb_caracteres": 829621,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 0
     },
     {
       "type": "PIECE",
@@ -13650,7 +13650,7 @@
       "type": "PIECE",
       "date": "2026-02-25",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
-      "nb_caracteres": 130625,
+      "nb_caracteres": 130624,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -13699,18 +13699,6 @@
       "date": "2026-01-26",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426000583/0001654954-26-000583.txt",
       "nb_caracteres": 10060,
-      "erreur": null,
-      "prioritaire": false,
-      "tronque": false,
-      "plafonne": false,
-      "nb_caracteres_convertis": null,
-      "nb_candidats": 0
-    },
-    {
-      "type": "PIECE",
-      "date": "2026-01-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426000547/0001654954-26-000547.txt",
-      "nb_caracteres": 10833,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -14094,13 +14082,13 @@
       "type": "PIECE",
       "date": "2025-10-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
-      "nb_caracteres": 874543,
+      "nb_caracteres": 874360,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -14118,13 +14106,13 @@
       "type": "PIECE",
       "date": "2025-10-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
-      "nb_caracteres": 262778,
+      "nb_caracteres": 262777,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 1
+      "nb_candidats": 2
     },
     {
       "type": "PIECE",
@@ -15042,7 +15030,7 @@
       "type": "PIECE",
       "date": "2025-08-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425009687/0001654954-25-009687.txt",
-      "nb_caracteres": 6967,
+      "nb_caracteres": 6966,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -15246,12 +15234,12 @@
       "type": "PIECE",
       "date": "2025-07-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
-      "nb_caracteres": 1103493,
+      "nb_caracteres": 1111422,
       "erreur": null,
       "prioritaire": true,
       "tronque": true,
       "plafonne": true,
-      "nb_caracteres_convertis": 11595615,
+      "nb_caracteres_convertis": 7382850,
       "nb_candidats": 1
     },
     {
@@ -16320,7 +16308,7 @@
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 0
+      "nb_candidats": 1
     },
     {
       "type": "PIECE",
@@ -16398,13 +16386,13 @@
       "type": "PIECE",
       "date": "2025-04-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
-      "nb_caracteres": 827375,
+      "nb_caracteres": 827217,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
-      "nb_candidats": 2
+      "nb_candidats": 3
     },
     {
       "type": "PIECE",
@@ -17058,7 +17046,7 @@
       "type": "PIECE",
       "date": "2025-03-06",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425002330/0001654954-25-002330.txt",
-      "nb_caracteres": 9701,
+      "nb_caracteres": 9700,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -17118,9 +17106,9 @@
       "type": "PIECE",
       "date": "2025-03-03",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex51.htm",
-      "nb_caracteres": 0,
-      "erreur": "HTTP 504 pour https://www.sec.gov/Archives/edgar/data/1089113/000119312525043850/d931195dex51.htm",
-      "prioritaire": false,
+      "nb_caracteres": 6109,
+      "erreur": null,
+      "prioritaire": true,
       "tronque": false,
       "plafonne": false,
       "nb_caracteres_convertis": null,
@@ -18534,7 +18522,7 @@
       "type": "PIECE",
       "date": "2024-11-07",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424013860/0001654954-24-013860.txt",
-      "nb_caracteres": 9079,
+      "nb_caracteres": 9078,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -18666,7 +18654,7 @@
       "type": "PIECE",
       "date": "2024-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
-      "nb_caracteres": 900972,
+      "nb_caracteres": 900822,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -18750,7 +18738,7 @@
       "type": "PIECE",
       "date": "2024-10-22",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424013177/0001654954-24-013177.txt",
-      "nb_caracteres": 7706,
+      "nb_caracteres": 7705,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -19505,6 +19493,18 @@
     {
       "type": "PIECE",
       "date": "2024-08-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424011142/0001654954-24-011142.txt",
+      "nb_caracteres": 4731,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-08-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424011110/0001654954-24-011110.txt",
       "nb_caracteres": 4312,
       "erreur": null,
@@ -19734,7 +19734,7 @@
       "type": "PIECE",
       "date": "2024-08-02",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009862/0001654954-24-009862.txt",
-      "nb_caracteres": 4728,
+      "nb_caracteres": 4727,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -19818,12 +19818,12 @@
       "type": "PIECE",
       "date": "2024-07-31",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
-      "nb_caracteres": 1103724,
+      "nb_caracteres": 1103467,
       "erreur": null,
       "prioritaire": true,
       "tronque": true,
       "plafonne": true,
-      "nb_caracteres_convertis": 15053800,
+      "nb_caracteres_convertis": 15044395,
       "nb_candidats": 0
     },
     {
@@ -19998,7 +19998,7 @@
       "type": "PIECE",
       "date": "2024-07-17",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009027/0001654954-24-009027.txt",
-      "nb_caracteres": 8939,
+      "nb_caracteres": 8938,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -20094,6 +20094,18 @@
       "type": "PIECE",
       "date": "2024-07-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424008698/0001654954-24-008698.txt",
+      "nb_caracteres": 4744,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
+      "date": "2024-07-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424008654/0001654954-24-008654.txt",
       "nb_caracteres": 4744,
       "erreur": null,
       "prioritaire": false,
@@ -20584,6 +20596,18 @@
     },
     {
       "type": "PIECE",
+      "date": "2024-05-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424006717/0001654954-24-006717.txt",
+      "nb_caracteres": 4739,
+      "erreur": null,
+      "prioritaire": false,
+      "tronque": false,
+      "plafonne": false,
+      "nb_caracteres_convertis": null,
+      "nb_candidats": 0
+    },
+    {
+      "type": "PIECE",
       "date": "2024-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424006661/0001654954-24-006661.txt",
       "nb_caracteres": 4739,
@@ -20886,7 +20910,7 @@
       "type": "PIECE",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt",
-      "nb_caracteres": 842576,
+      "nb_caracteres": 842426,
       "erreur": null,
       "prioritaire": false,
       "tronque": false,
@@ -20910,7 +20934,7 @@
       "type": "PIECE",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005235/0001654954-24-005235.txt",
-      "nb_caracteres": 8408,
+      "nb_caracteres": 8407,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -20922,7 +20946,7 @@
       "type": "PIECE",
       "date": "2024-04-30",
       "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
-      "nb_caracteres": 228605,
+      "nb_caracteres": 228599,
       "erreur": null,
       "prioritaire": true,
       "tronque": false,
@@ -22412,6 +22436,136 @@
       "id": "d62-c1",
       "rang": 1,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "metrique": "roe",
+      "extrait": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+      "contexte_regles": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "roe",
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028
+      },
+      "groupe": null,
+      "duree_ms": 46076
+    },
+    {
+      "id": "d62-c2",
+      "rang": 2,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "metrique": "distributions",
+      "extrait": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
+      "contexte_regles": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028. Our target basis payout ratio is calculated as a percentage of earnings per share, excluding material notable items and related impacts.",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "distributions",
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 18722
+    },
+    {
+      "id": "d62-c3",
+      "rang": 3,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
       "metrique": "chiffre_affaires",
       "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
       "contexte_regles": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
@@ -22467,149 +22621,109 @@
         "horizon": null
       },
       "avant": null,
-      "groupe": 2,
-      "duree_ms": 36730,
-      "statut_final": "exclu : scénario (autre borne présentée comme objectif : d62-c2)"
-    },
-    {
-      "id": "d62-c2",
-      "rang": 2,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.",
-      "contexte_regles": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "On 26 January 2026, we completed our privatisation of Hang Seng Bank, following shareholder and Court approval. Hang Seng Bank is now a wholly-owned subsidiary of the HSBC Group and Hang Seng Bank shares have been withdrawn from the Hong Kong Stock Exchange. Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028. We expect to incur associated restructuring costs of $0.6bn, of which one-off income statement impacts would be reported as material notable items. We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "chiffre_affaires",
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028
-      },
-      "groupe": 2,
-      "duree_ms": 36729
-    },
-    {
-      "id": "d207-c1",
-      "rang": 5,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
-      "metrique": "roe",
-      "extrait": "That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028.",
-      "contexte_regles": "That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "\"2025 was a year of decisive action and swift execution, which is reflected in our strong performance. Each of our four businesses performed well and we have strong momentum across the bank. That is why we are raising our ambition and targeting a 17% RoTE or better, excluding notable items, in each year from 2026 to 2028. We are also targeting year-on-year revenue growth over the same period on the same basis, rising to 5% in 2028. We are becoming a simple, more agile, focused bank, one that moves with the speed our customers need to navigate the modern world. We are delivering growth, investing for growth and we are executing our strategy with discipline and precision. That gives us confidence in our ability to continue delivering for our shareholders.\"",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "roe",
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028
-      },
       "groupe": null,
-      "duree_ms": 24724
+      "duree_ms": 27944
     },
     {
-      "id": "d62-c3",
-      "rang": 7,
+      "id": "d242-c1",
+      "rang": 20,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
+      "metrique": "roe",
+      "extrait": "– We maintain confidence in our ability to deliver our mid-teens RoTE target, excluding notable items for 2026 and 2027.",
+      "contexte_regles": "– We maintain confidence in our ability to deliver our mid-teens RoTE target, excluding notable items for 2026 and 2027.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "non_verifie",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "– We maintain confidence in our ability to deliver our mid-teens RoTE target, excluding notable items for 2026 and 2027.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=15",
+              "valeur_max=15"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 17011
+    },
+    {
+      "id": "d3-c1",
+      "rang": 28,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm",
+      "metrique": "bpa",
+      "extrait": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.",
+      "contexte_regles": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "pas_un_objectif",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings. For 2027 and 2028, being the remainder of the period for which targets have been set, HSBC intends to adjust the dividend calculation to maintain consistency with the basis used when the target was originally set. Accordingly, HSBC intends that the dividends per share for 2027 and 2028 will not be impacted by this accounting change.",
+          "verdict": "rejete",
+          "raison": "pas_un_objectif",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "groupe": null,
+      "duree_ms": 23798
+    },
+    {
+      "id": "d62-c5",
+      "rang": 30,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
       "metrique": "croissance",
       "extrait": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.",
@@ -22668,11 +22782,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 17492
+      "duree_ms": 19086
     },
     {
-      "id": "d205-c2",
-      "rang": 13,
+      "id": "d205-c3",
+      "rang": 36,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "metrique": "chiffre_affaires",
       "extrait": "revenue from 2026 to 2028, rising to 5%",
@@ -22717,11 +22831,11 @@
       "apres": null,
       "avant": null,
       "groupe": null,
-      "duree_ms": 15928
+      "duree_ms": 16773
     },
     {
-      "id": "d244-c2",
-      "rang": 14,
+      "id": "d244-c3",
+      "rang": 37,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
       "metrique": "croissance",
       "extrait": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.",
@@ -22773,11 +22887,11 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 15799
+      "duree_ms": 16766
     },
     {
-      "id": "d428-c2",
-      "rang": 20,
+      "id": "d428-c3",
+      "rang": 45,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
       "metrique": "distributions",
       "extrait": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target",
@@ -22829,48 +22943,46 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 16516,
-      "remplace_par": "2026-10-27, d62-c5",
-      "statut_final": "exclu : remplacé par une version plus récente (2026-10-27, d62-c5)"
+      "duree_ms": 17434,
+      "remplace_par": "2026-10-27, d62-c2",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-10-27, d62-c2)"
     },
     {
-      "id": "d338-c2",
-      "rang": 32,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
-      "metrique": "chiffre_affaires",
-      "extrait": "Our Group-wide wealth businesses grew revenue by 22%, on a constant currency basis, in line with our medium-term guidance of growing fee and other income at double-digit rates.",
-      "contexte_regles": "Our Group-wide wealth businesses grew revenue by 22%, on a constant currency basis, in line with our medium-term guidance of growing fee and other income at double-digit rates.",
-      "score": 6.5,
+      "id": "d503-c5",
+      "rang": 49,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
+      "metrique": "roe",
+      "extrait": "external commitment of mid-teens RoTE over the medium term.",
+      "contexte_regles": "environment. The minimum target for RoTE is aligned to our external commitment of mid-teens RoTE over the medium term.",
+      "score": 7,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
         "expression d’horizon +2",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
+        "vocabulaire d’objectif +2"
       ],
       "valeurs": {
-        "valeur_min": 22,
-        "valeur_max": 22,
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "%",
         "devise": null,
         "annee_cible": null,
-        "horizon": "medium-term"
+        "horizon": "medium term"
       },
-      "decision": "rejete",
-      "raison": "autre_metrique",
+      "decision": "corrige",
+      "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "IWPB performed strongly. Our Group-wide wealth businesses grew revenue by 22%, on a constant currency basis, in line with our medium-term guidance of growing fee and other income at double-digit rates. In total, we attracted net new invested assets of $44bn with $27bn booked in Asia.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
+          "contexte_envoye": "external commitment of mid-teens RoTE over the medium term.",
+          "verdict": "corrige",
+          "raison": "aucune",
           "erreur": null,
           "verification": {
             "ok": true,
             "raison": null,
             "manquants": []
           },
-          "note": "incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)",
           "nb_avant": 0,
           "nb_apres": 0,
           "titres": false,
@@ -22878,18 +22990,34 @@
         }
       ],
       "ailleurs": [],
-      "apres": null,
-      "avant": null,
+      "apres": {
+        "metrique": "roe",
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "medium term"
+      },
+      "avant": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null
+      },
       "groupe": null,
-      "duree_ms": 19849
+      "duree_ms": 15308,
+      "remplace_par": "2026-10-27, d62-c1",
+      "statut_final": "exclu : remplacé par une version plus récente (2026-10-27, d62-c1)"
     },
     {
-      "id": "d336-c7",
-      "rang": 34,
+      "id": "d336-c9",
+      "rang": 58,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "metrique": "croissance",
-      "extrait": "to achieve long-term profit growth of 3.00 % .",
-      "contexte_regles": "– Long-term asset growth rate: 3.25 % (31 December 2024: 3.25 % ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term profit growth of 3.00 % .",
+      "extrait": "to achieve long-term profit growth of 3.00% .",
+      "contexte_regles": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term profit growth of 3.00% .",
       "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
@@ -22909,7 +23037,7 @@
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "to achieve long-term profit growth of 3.00 % .",
+          "contexte_envoye": "to achieve long-term profit growth of 3.00% .",
           "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
@@ -22936,116 +23064,41 @@
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 15310,
-      "remplace_par": "2025-10-28, d244-c2",
-      "statut_final": "exclu : remplacé par une version plus récente (2025-10-28, d244-c2)"
+      "duree_ms": 16156,
+      "remplace_par": "2025-10-28, d244-c3",
+      "statut_final": "exclu : remplacé par une version plus récente (2025-10-28, d244-c3)"
     },
     {
-      "id": "d163-c3",
-      "rang": 38,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
-      "metrique": "distributions",
-      "extrait": "Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%.",
-      "contexte_regles": "Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%.",
-      "score": 9,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible >= année du document +3",
-        "horizon >= 2 ans +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "decision": "corrige",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%.",
-          "verdict": "corrige",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "distributions",
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028
-      },
-      "groupe": null,
-      "duree_ms": 17653,
-      "statut_final": "exclu : doublon (identique à d62-c5 (2026-10-27))"
-    },
-    {
-      "id": "d62-c4",
-      "rang": 50,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "id": "d503-c13",
+      "rang": 60,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "metrique": "roe",
-      "extrait": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
-      "contexte_regles": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
-      "score": 6,
+      "extrait": "sustainable returns and mid-teens RoTE over the medium-term.",
+      "contexte_regles": "current year whilst supporting our external commitment to deliver sustainable returns and mid-teens RoTE over the medium-term.",
+      "score": 5,
       "details_score": [
         "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
+        "expression d’horizon +2"
       ],
       "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "medium-term"
       },
-      "decision": "corrige",
+      "decision": "valide",
       "raison": null,
       "etape_max": 0,
       "etapes": [
         {
           "etape": 0,
-          "contexte_envoye": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
-          "verdict": "corrige",
+          "contexte_envoye": "sustainable returns and mid-teens RoTE over the medium-term.",
+          "verdict": "valide",
           "raison": "aucune",
           "erreur": null,
           "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
             "ok": true,
             "raison": null,
             "manquants": []
@@ -23059,138 +23112,82 @@
       "ailleurs": [],
       "apres": {
         "metrique": "roe",
-        "valeur_min": 17,
-        "valeur_max": 17,
+        "valeur_min": 14,
+        "valeur_max": 16,
         "unite": "%",
         "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "avant": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026
-      },
-      "groupe": null,
-      "duree_ms": 17998
-    },
-    {
-      "id": "d62-c5",
-      "rang": 51,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
-      "metrique": "distributions",
-      "extrait": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
-      "contexte_regles": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
-      "score": 6,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "valide",
-      "raison": null,
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028. Our target basis payout ratio is calculated as a percentage of earnings per share, excluding material notable items and related impacts.",
-          "verdict": "valide",
-          "raison": "aucune",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "verification_annee": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": {
-        "metrique": "distributions",
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
+        "annee_cible": null,
+        "horizon": "medium-term"
       },
       "avant": null,
       "groupe": null,
-      "duree_ms": 18061
-    },
-    {
-      "id": "d3-c1",
-      "rang": 65,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/a4948h.htm",
-      "metrique": "bpa",
-      "extrait": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.",
-      "contexte_regles": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings.",
-      "score": 5.5,
-      "details_score": [
-        "mot-clé métrique dans la phrase +3",
-        "année cible = année du document +1",
-        "vocabulaire d’objectif +2",
-        "vocabulaire historique -0.5"
-      ],
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "decision": "rejete",
-      "raison": "autre_metrique",
-      "etape_max": 0,
-      "etapes": [
-        {
-          "etape": 0,
-          "contexte_envoye": "HSBC’s dividend payout ratio target basis [2] of 50% of earnings per share in 2026, 2027 and 2028 was set before consideration of the amendments to IAS 28 and the related impact on HSBC’s earnings. For 2027 and 2028, being the remainder of the period for which targets have been set, HSBC intends to adjust the dividend calculation to maintain consistency with the basis used when the target was originally set. Accordingly, HSBC intends that the dividends per share for 2027 and 2028 will not be impacted by this accounting change.",
-          "verdict": "rejete",
-          "raison": "autre_metrique",
-          "erreur": null,
-          "verification": {
-            "ok": true,
-            "raison": null,
-            "manquants": []
-          },
-          "note": "incohérence métrique/unité : bpa doit être une devise par action (unité reçue : %)",
-          "nb_avant": 0,
-          "nb_apres": 0,
-          "titres": false,
-          "notes": false
-        }
-      ],
-      "ailleurs": [],
-      "apres": null,
-      "avant": null,
-      "groupe": null,
-      "duree_ms": 23341
+      "duree_ms": 15429,
+      "statut_final": "exclu : doublon (identique à d503-c5 (2025-02-20))"
     }
   ],
   "ecartes": [
     {
-      "rang": 3,
+      "rang": 4,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 5,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 6,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 7,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 8,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -23205,14 +23202,14 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 4,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "metrique": "chiffre_affaires",
+      "rang": 9,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "metrique": "roe",
       "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
         "annee_cible": 2028,
         "horizon": null
       },
@@ -23220,7 +23217,127 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 6,
+      "rang": 10,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 11,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 12,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 13,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 14,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 15,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 16,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 17,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 18,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
       "metrique": "roe",
       "valeurs": {
@@ -23235,7 +23352,142 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 8,
+      "rang": 19,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 21,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 22,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 23,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 24,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 25,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 26,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 27,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 29,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/0001654954-26-010570.txt",
+      "metrique": "bpa",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 8.5,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 31,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23250,7 +23502,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 9,
+      "rang": 32,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23265,7 +23517,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 10,
+      "rang": 33,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23280,7 +23532,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 11,
+      "rang": 34,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23295,7 +23547,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 12,
+      "rang": 35,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23310,7 +23562,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 15,
+      "rang": 38,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23325,7 +23577,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 16,
+      "rang": 39,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23340,7 +23592,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 17,
+      "rang": 40,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23355,7 +23607,37 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 18,
+      "rang": 41,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/a2384h.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 42,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/0001654954-25-005028.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "score": 7,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 43,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/a5303g.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23370,7 +23652,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 19,
+      "rang": 44,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23385,7 +23667,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 21,
+      "rang": 46,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/0001654954-25-004763.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23400,7 +23682,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 22,
+      "rang": 47,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23415,7 +23697,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 23,
+      "rang": 48,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/0001089113-25-000046.txt",
       "metrique": "distributions",
       "valeurs": {
@@ -23430,7 +23712,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 24,
+      "rang": 50,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23445,7 +23727,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 25,
+      "rang": 51,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/0001654954-25-001665.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23460,7 +23742,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 26,
+      "rang": 52,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23475,7 +23757,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 27,
+      "rang": 53,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23490,7 +23772,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 28,
+      "rang": 54,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/a5457y.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23505,7 +23787,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 29,
+      "rang": 55,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/0001654954-24-009663.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23520,7 +23802,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 30,
+      "rang": 56,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23535,7 +23817,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 31,
+      "rang": 57,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23550,22 +23832,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 33,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 22,
-        "valeur_max": 22,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": null,
-        "horizon": "medium-term"
-      },
-      "score": 6.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 35,
+      "rang": 59,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23580,7 +23847,52 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 36,
+      "rang": 61,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 62,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 63,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
+      "metrique": "distributions",
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 64,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
       "metrique": "roe",
       "valeurs": {
@@ -23595,7 +23907,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 37,
+      "rang": 65,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23610,37 +23922,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 39,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 40,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
-      "metrique": "croissance",
-      "valeurs": {
-        "valeur_min": 5,
-        "valeur_max": 5,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 41,
+      "rang": 66,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
       "metrique": "distributions",
       "valeurs": {
@@ -23655,7 +23937,52 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 42,
+      "rang": 67,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 68,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
+      "metrique": "croissance",
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 69,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
+      "metrique": "roe",
+      "valeurs": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "score": 9,
+      "motif": "doublon d’un candidat mieux classé"
+    },
+    {
+      "rang": 70,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -23670,14 +23997,14 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 43,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
-      "metrique": "chiffre_affaires",
+      "rang": 71,
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "metrique": "roe",
       "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null,
         "annee_cible": 2028,
         "horizon": null
       },
@@ -23685,7 +24012,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 44,
+      "rang": 72,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
       "metrique": "chiffre_affaires",
       "valeurs": {
@@ -23700,52 +24027,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 45,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 46,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 47,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt",
-      "metrique": "chiffre_affaires",
-      "valeurs": {
-        "valeur_min": 0.4,
-        "valeur_max": 0.4,
-        "unite": "Md",
-        "devise": "USD",
-        "annee_cible": 2028,
-        "horizon": null
-      },
-      "score": 9,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 48,
+      "rang": 73,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm",
       "metrique": "croissance",
       "valeurs": {
@@ -23760,7 +24042,7 @@
       "motif": "doublon d’un candidat mieux classé"
     },
     {
-      "rang": 49,
+      "rang": 74,
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt",
       "metrique": "croissance",
       "valeurs": {
@@ -23773,309 +24055,15 @@
       },
       "score": 7,
       "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 52,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 53,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 54,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 55,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 56,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 57,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 58,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 59,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 60,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 61,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 62,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 63,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 64,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 66,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010570/0001654954-26-010570.txt",
-      "metrique": "bpa",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 5.5,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 67,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 68,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 69,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/a6126d.htm",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 70,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004572/0001654954-26-004572.txt",
-      "metrique": "distributions",
-      "valeurs": {
-        "valeur_min": 50,
-        "valeur_max": 50,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 71,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
-    },
-    {
-      "rang": 72,
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
-      "metrique": "roe",
-      "valeurs": {
-        "valeur_min": 17,
-        "valeur_max": 17,
-        "unite": "%",
-        "devise": null,
-        "annee_cible": 2026,
-        "horizon": null
-      },
-      "score": 6,
-      "motif": "doublon d’un candidat mieux classé"
     }
   ],
   "exclus": [
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
+    },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
       "raison": "horizon court",
@@ -24099,6 +24087,12 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
+      "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm",
@@ -24151,6 +24145,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
       "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/livedocq32026earningsrelea.htm",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in"
     },
@@ -24158,19 +24158,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2025: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
-      "raison": "année absente du texte",
-      "metrique": "distributions",
-      "extrait": "We have established a dividend payout ratio target basis of 50% for"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2025: 3.25% ) for periods after 2029, which is the rate that assets are expected to grow to"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
       "raison": "marché",
       "metrique": "croissance",
-      "extrait": "– Long-term profit growth rate: 3.00 % (31 December 2025: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in the"
+      "extrait": "– Long-term profit growth rate: 3.00% (31 December 2025: 3.00% ) for periods after 2029, which does not exceed forecast GDP growth in the"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
@@ -24269,6 +24263,12 @@
       "extrait": "expected $1.8bn of restructuring costs."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/hsbc-20260630.htm",
+      "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "items of 17% or better for each of 2026, 2027"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/a1266p.htm",
       "raison": "horizon court",
       "metrique": "croissance",
@@ -24291,6 +24291,18 @@
       "raison": "trimestriel",
       "metrique": "reduction_couts",
       "extrait": "To date, we have identified and actioned annualised cost savings of approximately $1.4bn, which resulted in a reduction of around $0.6bn in operating expenses in the income statement in 2025, and a $0.3bn reduction in 1Q26."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better target in 2026."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/a0242d.htm",
@@ -24330,6 +24342,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/livedocq12026earningsrelea.htm",
       "raison": "horizon court",
       "metrique": "roe",
       "extrait": "– We retain all of the Group financial targets we announced at our full year 2025 annual results in February 2026, including a RoTE of 17% or"
@@ -24350,13 +24368,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (2024: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to achieve long-"
+      "extrait": "– Long-term asset growth rate: 3.25% (2024: 3.25% ) for periods after 2029, which is the rate that assets are expected to grow to achieve long-"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "marché",
       "metrique": "croissance",
-      "extrait": "– Long-term profit growth rate: 3.00 % (2024: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in mainland China and"
+      "extrait": "– Long-term profit growth rate: 3.00% (2024: 3.00% ) for periods after 2029, which does not exceed forecast GDP growth in mainland China and"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
@@ -24414,39 +24432,51 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "ebit",
+      "extrait": "– Wealth fees and other operating income of $ 9.39 bn exceeded our maximum target of $ 8.8 bn,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
+      "raison": "réalisé/passé",
+      "metrique": "ebit",
+      "extrait": "– Wealth fees and other operating income of $ 9.39 bn exceeded our maximum target of $ 8.8 bn,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5 % to 8.0 % (2024: 7.5 % to 9.5 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5% to 8.0% (2024: 7.5% to 9.5% ) in the short to medium term, which is similar"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "valeur de départ / ancien objectif",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5 % to 8.0 % (2024: 7.5 % to 9.5 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5% to 8.0% (2024: 7.5% to 9.5% ) in the short to medium term, which is similar"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 0.5 % to 7.4 % (2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar to BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from 0.5% to 7.4% (2024: 0.1% to 9.9% ) in the short to medium term, which is similar to BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 0.5 % to 7.4 % (2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar to BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from 0.5% to 7.4% (2024: 0.1% to 9.9% ) in the short to medium term, which is similar to BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 34.8 % to 40.0 % (2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 34.8% to 40.0% (2024: 34.6% to 39.8% ) in the short to medium term."
     },
     {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000010/hsbc-20251231.htm",
-      "raison": "réalisé/passé",
-      "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 34.8 % to 40.0 % (2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Last February, we set out a three-year target of a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027, excluding notable items."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/a3239u.htm",
@@ -24471,6 +24501,18 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "Taken together, the completed and announced exits will generate $0.7bn in annualised cost savings and exits in active execution, including activities under strategic review, are expected to generate a further $0.6bn."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
+      "raison": "trimestriel",
+      "metrique": "roe",
+      "extrait": "us confidence in our ability to upgrade our targets and we now expect 2025 RoTE excluding notable items to be mid-teens, or better."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "– We expect to deliver a mid-teens or better RoTE for 2025, excluding notable items."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/livedocq32025earningsrelea.htm",
@@ -24505,6 +24547,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
       "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "The positive progress we are making gives us confidence in our ability to upgrade our targets and we now expect 2025 RoTE excluding notable items to be mid-teens, or better."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
+      "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts."
     },
@@ -24519,6 +24567,12 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "The increase primarily reflected new business CSM growth and included a reduction of $1.0bn from the reclassification of our life insurance businesses in France and the UK to held for sale."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "The dilution of the Group's interest resulted in a pre-tax loss of $1.1bn, recognised in other operating income/expense in the Group's consolidated income statement."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm",
@@ -24566,7 +24620,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2024: 3.25 % ) for periods after 2028, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
@@ -24578,7 +24632,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "marché",
       "metrique": "croissance",
-      "extrait": "– Long-term profit growth rate: 3.00 % (31 December 2024: 3.00 % ) for periods after 2028, which does not exceed forecast GDP growth in"
+      "extrait": "– Long-term profit growth rate: 3.00% (31 December 2024: 3.00% ) for periods after 2028, which does not exceed forecast GDP growth in"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "– We continue to target a mid-teens RoTE"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
@@ -24600,39 +24660,51 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
-      "raison": "métrique non liée",
-      "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
-      "raison": "réalisé/passé",
-      "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,"
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "– Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "– Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm",
       "raison": "réalisé/passé",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
@@ -24671,6 +24743,12 @@
       "extrait": "3 Amounts in 'Revenue' and 'Dilution loss of interest in BoCom associate' include a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/a1584t.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "While we would expect the direct impact from tariffs to have a relatively modest impact on our revenue, the broader macroeconomic deterioration may see RoTE excluding notable items fall outside of our mid-teens targeted range in future years."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425005028/a2384h.htm",
       "raison": "horizon court",
       "metrique": "distributions",
@@ -24693,6 +24771,12 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected by the end of 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/a5303g.htm",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "- We continue to target a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, and we continue to expect banking NII of around $42bn in 2025 based on our latest modelling, acknowledging the outlook for interest rates has become more volatile and uncertain."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/a5303g.htm",
@@ -24740,13 +24824,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (2023: 3.00 % ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term"
+      "extrait": "– Long-term asset growth rate: 3.25% (2023: 3.00% ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (2023: 3.00 % ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term"
+      "extrait": "– Long-term asset growth rate: 3.25% (2023: 3.00% ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
@@ -24770,7 +24854,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "horizon court",
       "metrique": "reduction_couts",
-      "extrait": "aims to generate approximately $ 0.3b n of cost reductions in 2025."
+      "extrait": "aims to generate approximately $ 0.3bn of cost reductions in 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
@@ -24792,6 +24876,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "target a mid-teens RoTE 1 , excluding the"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "sales in 2024 exceeded 20%, however this is"
@@ -24800,43 +24890,49 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5 % to 9.5 % (2023: 9.0 % to 10.0 % ) in the short to medium term, which is"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5% to 9.5% (2023: 9.0% to 10.0% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5 % to 9.5 % (2023: 9.0 % to 10.0 % ) in the short to medium term, which is"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 7.5% to 9.5% (2023: 9.0% to 10.0% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 0.1 % to 9.9 % (2023: - 0.4 % to 9.7 % ) in the short to medium term, which is similar to BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from 0.1% to 9.9% (2023: -0.4% to 9.7% ) in the short to medium term, which is similar to BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
-      "raison": "métrique non liée",
+      "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 0.1 % to 9.9 % (2023: - 0.4 % to 9.7 % ) in the short to medium term, which is similar to BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from 0.1% to 9.9% (2023: -0.4% to 9.7% ) in the short to medium term, which is similar to BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 34.6 % to 39.8 % (2023: 35.5 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 34.6% to 39.8% (2023: 35.5% to 39.8% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 34.6 % to 39.8 % (2023: 35.5 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 34.6% to 39.8% (2023: 35.5% to 39.8% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm",
       "raison": "trimestriel",
       "metrique": "croissance",
       "extrait": "In China, the package of fiscal and monetary measures announced in the final quarter of 2024 was welcome and helped it reach its annual target of 'around 5%' GDP growth."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "- We are now targeting a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, while acknowledging the outlook for interest rates remains volatile and uncertain, particularly in the medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/a6200x000.htm",
@@ -24876,6 +24972,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "– We continue to target a mid-teens return on average tangible equity (‘RoTE‘) in 2024 and 2025, excluding the impact of notable items, while acknowledging the outlook for interest rates has changed, and been volatile, since our 1H24 results announcement in July."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/livedocq32024earningsrelea.htm",
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "– We intend to manage our CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target basis of 50% for 2024, which excludes material notable items and related impacts."
@@ -24902,13 +25004,19 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2023: 3.00% ) for periods after 2027, which is the rate that assets are expected to grow"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2023: 3.00% ) for periods after 2027, which is the rate that assets are expected to grow"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "On this basis, we will now target a RoTE in the mid-teens for both 2024 and 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
@@ -24926,25 +25034,31 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "to achieve long-term profit growth of 3.00 % ."
+      "extrait": "to achieve long-term profit growth of 3.00% ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.3% (31 December 2023: -0.4% to 9.7% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
-      "raison": "métrique non liée",
+      "raison": "valeur de départ / ancien objectif",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.3% (31 December 2023: -0.4% to 9.7% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/hsbc-20240630.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.5 % to 39.8 % (31 December 2023: 35.5 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.5% to 39.8% (31 December 2023: 35.5% to 39.8% ) in the short to medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/a5457y.htm",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "We are confident that we have the right strategy and model to grow revenue, even in a lower interest rate environment, and are therefore providing new guidance of a mid-teens return on average tangible equity in 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/a5457y.htm",
@@ -24979,8 +25093,26 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/a1870n.htm",
       "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "And we continue to target a mid-teens return on tangible equity in 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/a1870n.htm",
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Higher interest rates in Western economies are still weighing on global growth which HSBC's economists forecast to come in at 2.6% in 2024 and 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/a1870n.htm",
+      "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "And we are on track to meet all of our 2024 guidance, including a mid-teens return on tangible equity excluding notable items, and our commitment to limit cost growth to around 5% on a target basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Our 2024 guidance remains unchanged, including a mid-teens return on average tangible equity and continued cost discipline.“"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/livedocq12024earningsrelea.htm",
@@ -25014,6 +25146,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Our 2024 guidance remains unchanged, including a mid-teens return on average tangible equity and continued cost discipline.\""
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
       "raison": "financement",
       "metrique": "roe",
       "extrait": "We continue to target a return on average tangible equity ('RoTE'), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income ('banking NII') of at least $41bn, dependent on the path of interest rates globally."
@@ -25034,13 +25172,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
+      "extrait": "While target basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/a5008m.htm",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
+      "extrait": "While target basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/a8239j.htm",
@@ -25073,10 +25211,22 @@
       "extrait": "The HSBC Group's dividend payout ratio target remains at 50% for 2024, excluding material notable items and related impacts."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/a8239j.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "The HSBC Group continues to target a return on average tangible equity in the mid-teens for 2024, excluding the impact of notable items."
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "remuneration",
       "metrique": "roe",
-      "extrait": "RoTE with CET1 capital ratio underpin 2 ( 37.5 % )"
+      "extrait": "external commitment of mid-teens RoTE over the medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
+      "raison": "remuneration",
+      "metrique": "roe",
+      "extrait": "RoTE with CET1 capital ratio underpin 2 ( 37.5% )"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
@@ -25094,7 +25244,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3 % (2022: 3 % ) for periods after 2027, which is the rate that assets are expected to grow to achieve long-term"
+      "extrait": "– Long-term asset growth rate: 3% (2022: 3% ) for periods after 2027, which is the rate that assets are expected to grow to achieve long-term"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
@@ -25118,43 +25268,49 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 9.0 % to 10.0 % (2022: 7.1 % to 11.0 % ) in the short to medium term, reflecting"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 9.0% to 10.0% (2022: 7.1% to 11.0% ) in the short to medium term, reflecting"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 9.0 % to 10.0 % (2022: 7.1 % to 11.0 % ) in the short to medium term, reflecting"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 9.0% to 10.0% (2022: 7.1% to 11.0% ) in the short to medium term, reflecting"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.7 % (2022: 1.9 % to 7.7 % ) in the short to medium term, which is lower than BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.7% (2022: 1.9% to 7.7% ) in the short to medium term, which is lower than BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.7 % (2022: 1.9 % to 7.7 % ) in the short to medium term, which is lower than BoCom’s"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.7% (2022: 1.9% to 7.7% ) in the short to medium term, which is lower than BoCom’s"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.5 % to 39.8 % (2022: 35.5 % to 36.3 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.5% to 39.8% (2022: 35.5% to 36.3% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000004/hsbc-20231231.htm",
       "raison": "valeur de départ / ancien objectif",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.5 % to 39.8 % (2022: 35.5 % to 36.3 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.5% to 39.8% (2022: 35.5% to 36.3% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/a8462d.htm",
       "raison": "trimestriel",
       "metrique": "distributions",
       "extrait": "For the financial year 2023, the Group reverted to paying quarterly dividends, and achieved a dividend payout ratio of 50% of reported earnings per ordinary share ('EPS'), in line with our published target for 2023 and 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/a8462d.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "- We continue to target a return on average tangible equity ('RoTE') in the mid-teens for 2024, excluding the impact of notable items (see page 25 of our Annual Report and Accounts 2023 for information on our RoTE target for 2024)."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/a8462d.htm",
@@ -25173,6 +25329,12 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "We are targeting cost growth of approximately 5% for 2024 compared with 2023, on a target basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/a8462d.htm",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "We continue to target a mid-teens return on average tangible equity."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000162828026073678/exhibit411-6xknov2026.htm",
@@ -25206,6 +25368,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further annualised revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "The Group remains on track to deliver year-on-year growth in operating expenses of approximately 1% in 2026 on a target basis."
@@ -25227,6 +25395,12 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "At our 1H26 interim results, having already exceeded our savings commitment of $1.5bn, we revised our simplification savings commitment with an intention to action around $2bn of annualised savings by the end of 2026, spending up to our originally expected $1.8bn of restructuring costs."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
+      "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/0001654954-26-009161.txt",
@@ -25279,6 +25453,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
       "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "We have established a dividend payout ratio target basis of 50% for 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000030/0001089113-26-000030.txt",
+      "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in"
     },
@@ -25322,19 +25502,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2025: 3.25 % ) for periods after 2029, which is the rate that assets are expected to grow to"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
-      "raison": "année absente du texte",
-      "metrique": "distributions",
-      "extrait": "We have established a dividend payout ratio target basis of 50% for"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2025: 3.25% ) for periods after 2029, which is the rate that assets are expected to grow to"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
       "raison": "marché",
       "metrique": "croissance",
-      "extrait": "– Long-term profit growth rate: 3.00 % (31 December 2025: 3.00 % ) for periods after 2029, which does not exceed forecast GDP growth in the"
+      "extrait": "– Long-term profit growth rate: 3.00% (31 December 2025: 3.00% ) for periods after 2029, which does not exceed forecast GDP growth in the"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
@@ -25433,6 +25607,12 @@
       "extrait": "expected $1.8bn of restructuring costs."
     },
     {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000025/0001089113-26-000025.txt",
+      "raison": "horizon court",
+      "metrique": "distributions",
+      "extrait": "items of 17% or better for each of 2026, 2027"
+    },
+    {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426007212/0001654954-26-007212.txt",
       "raison": "horizon court",
       "metrique": "croissance",
@@ -25488,6 +25668,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028 across both our brands in Hong Kong."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better target in 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426004371/0001654954-26-004371.txt",
       "raison": "horizon court",
       "metrique": "roe",
       "extrait": "Under these scenarios, we could expect a mid-to-high single digit percentage adverse impact on profit before tax, which if unmitigated, could bring RoTE excluding notable items below our 17% or better target in 2026."
@@ -25521,6 +25713,12 @@
       "raison": "réalisé/passé",
       "metrique": "chiffre_affaires",
       "extrait": "This included the planned sales of our business in Malta ($4.1bn, 31 December 2025: Nil), our custody business in Germany ($0.3bn, 31 December 2025: $0.3bn), our business in Uruguay ($1.4bn, 31 December 2025: $1.4bn) and completion of the sale of our business in South Africa (Nil, 31 December 2025: $0.4bn)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt",
+      "raison": "métrique non liée",
+      "metrique": "chiffre_affaires",
+      "extrait": "We also have an ambition to generate further revenue and cost opportunities of around $0.4bn by the end of 2028"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911326000016/0001089113-26-000016.txt",
@@ -25590,6 +25788,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Last February, we set out a three-year target of a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027, excluding notable items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426001527/0001654954-26-001527.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
       "extrait": "We are also targeting year-on-year revenue growth over the same period on the same basis, rising to 5% in 2028."
@@ -25644,6 +25848,18 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
+      "raison": "trimestriel",
+      "metrique": "roe",
+      "extrait": "us confidence in our ability to upgrade our targets and we now expect 2025 RoTE excluding notable items to be mid-teens, or better."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "– We expect to deliver a mid-teens or better RoTE for 2025, excluding notable items."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000056/0001089113-25-000056.txt",
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts."
@@ -25675,6 +25891,12 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
       "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "The positive progress we are making gives us confidence in our ability to upgrade our targets and we now expect 2025 RoTE excluding notable items to be mid-teens, or better."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
+      "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "We maintain our dividend payout ratio target basis of 50% for 2025, excluding material notable items and related impacts."
     },
@@ -25689,6 +25911,12 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "The increase primarily reflected new business CSM growth and included a reduction of $1.0bn from the reclassification of our life insurance businesses in France and the UK to held for sale."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "The dilution of the Group's interest resulted in a pre-tax loss of $1.1bn, recognised in other operating income/expense in the Group's consolidated income statement."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/0001654954-25-012267.txt",
@@ -25748,7 +25976,7 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2024: 3.25 % ) for periods after 2028, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
@@ -25760,7 +25988,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "marché",
       "metrique": "croissance",
-      "extrait": "– Long-term profit growth rate: 3.00 % (31 December 2024: 3.00 % ) for periods after 2028, which does not exceed forecast GDP growth in"
+      "extrait": "– Long-term profit growth rate: 3.00% (31 December 2024: 3.00% ) for periods after 2028, which does not exceed forecast GDP growth in"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "– We continue to target a mid-teens RoTE"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
@@ -25782,39 +26016,51 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
-      "raison": "métrique non liée",
-      "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
-      "raison": "réalisé/passé",
-      "metrique": "croissance",
-      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0 % to 9.0 % (31 December 2024: 7.5 % to 9.5 % ) in the short to medium term,"
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "2 Amount in ‘Net operating income before change in expected credit losses and other credit impairment charges’ includes a loss of $ 1.1 bn inclusive of reserves"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from 1.9 % to 9.1 % (31 December 2024: 0.1 % to 9.9 % ) in the short to medium term, which is similar"
+      "extrait": "– Loans and advances to customers growth rate: ranges from 8.0% to 9.0% (31 December 2024: 7.5% to 9.5% ) in the short to medium term,"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "métrique non liée",
+      "metrique": "croissance",
+      "extrait": "– Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
+      "raison": "réalisé/passé",
+      "metrique": "croissance",
+      "extrait": "– Operating income growth rate: ranges from 1.9% to 9.1% (31 December 2024: 0.1% to 9.9% ) in the short to medium term, which is similar"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/0001089113-25-000052.txt",
       "raison": "réalisé/passé",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.0 % to 39.5 % (31 December 2024: 34.6 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.0% to 39.5% (31 December 2024: 34.6% to 39.8% ) in the short to medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
+      "raison": "horizon court",
+      "metrique": "ebit",
+      "extrait": "2 Amount in 'Net operating income before change in expected credit losses and other credit impairment charges' includes a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
@@ -25851,6 +26097,12 @@
       "raison": "horizon court",
       "metrique": "chiffre_affaires",
       "extrait": "3 Amounts in 'Revenue' and 'Dilution loss of interest in BoCom associate' include a loss of $1.1bn inclusive of reserves recycling as a result of the dilution of our shareholding in BoCom."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425008629/0001654954-25-008629.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "While we would expect the direct impact from tariffs to have a relatively modest impact on our revenue, the broader macroeconomic deterioration may see RoTE excluding notable items fall outside of our mid-teens targeted range in future years."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000119312525135438/d22235dex411.htm",
@@ -25905,6 +26157,12 @@
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of around $1.5bn in our cost base expected by the end of 2026."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/0001654954-25-004763.txt",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "- We continue to target a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, and we continue to expect banking NII of around $42bn in 2025 based on our latest modelling, acknowledging the outlook for interest rates has become more volatile and uncertain."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425004763/0001654954-25-004763.txt",
@@ -25998,6 +26256,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/0001654954-25-001665.txt",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "- We are now targeting a mid-teens return on average tangible equity ('RoTE') in each of the three years from 2025 to 2027 excluding notable items, while acknowledging the outlook for interest rates remains volatile and uncertain, particularly in the medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425001665/0001654954-25-001665.txt",
       "raison": "horizon court",
       "metrique": "reduction_couts",
       "extrait": "- Our cost target includes the impact of simplification-related saves associated with our announced reorganisation, which aims to generate approximately $0.3bn of cost reductions in 2025, with a commitment to an annualised reduction of $1.5bn in our cost base expected by the end of 2026."
@@ -26042,12 +26306,6 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787dex41.htm",
       "raison": "trimestriel",
       "metrique": "marge",
-      "extrait": "The Issuer, for value received, hereby promises to pay CEDE & CO., or registered assigns on November 19, 2028 (the  Maturity Date ) or on such earlier date as this Global Security may be redeemed, the principal amount hereof and to pay interest on the said principal amount from November 19 , 2024 (the  Issue Date ) or the most recent Interest Payment Date on which interest has been paid or du…"
-    },
-    {
-      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000119312524261619/d907787dex41.htm",
-      "raison": "trimestriel",
-      "metrique": "marge",
       "extrait": "The Issuer, for value received, hereby promises to pay CEDE & CO., or registered assigns on November 19, 2030 (the  Maturity Date ) or on such earlier date as this Global Security may be redeemed, the principal amount hereof and to pay interest on the said principal amount from November 19, 2024 (the  Issue Date ) or the most recent Interest Payment Date on which interest has been paid or dul…"
     },
     {
@@ -26079,6 +26337,12 @@
       "raison": "trimestriel",
       "metrique": "roe",
       "extrait": "RoTE excluding notable items has been re-presented for 3Q23 and 9M23 on the revised basis and we no longer disclose RoTE excluding strategic transactions and the impairment of BoCom."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "– We continue to target a mid-teens return on average tangible equity (‘RoTE‘) in 2024 and 2025, excluding the impact of notable items, while acknowledging the outlook for interest rates has changed, and been volatile, since our 1H24 results announcement in July."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000020/0001089113-24-000020.txt",
@@ -26120,13 +26384,19 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2023: 3.00% ) for periods after 2027, which is the rate that assets are expected to grow"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Long-term asset growth rate: 3.25 % (31 December 2023: 3.00 % ) for periods after 2027, which is the rate that assets are expected to grow"
+      "extrait": "– Long-term asset growth rate: 3.25% (31 December 2023: 3.00% ) for periods after 2027, which is the rate that assets are expected to grow"
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "On this basis, we will now target a RoTE in the mid-teens for both 2024 and 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
@@ -26144,25 +26414,31 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
       "raison": "réalisé/passé",
       "metrique": "croissance",
-      "extrait": "to achieve long-term profit growth of 3.00 % ."
+      "extrait": "to achieve long-term profit growth of 3.00% ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
       "raison": "métrique non liée",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.3% (31 December 2023: -0.4% to 9.7% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
-      "raison": "métrique non liée",
+      "raison": "valeur de départ / ancien objectif",
       "metrique": "croissance",
-      "extrait": "– Operating income growth rate: ranges from - 0.4 % to 9.3 % (31 December 2023: - 0.4 % to 9.7 % ) in the short to medium term, which is"
+      "extrait": "– Operating income growth rate: ranges from -0.4% to 9.3% (31 December 2023: -0.4% to 9.7% ) in the short to medium term, which is"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000015/0001089113-24-000015.txt",
       "raison": "métrique non liée",
       "metrique": "ratio_cout_revenu",
-      "extrait": "– Cost-income ratio: ranges from 35.5 % to 39.8 % (31 December 2023: 35.5 % to 39.8 % ) in the short to medium term."
+      "extrait": "– Cost-income ratio: ranges from 35.5% to 39.8% (31 December 2023: 35.5% to 39.8% ) in the short to medium term."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/0001654954-24-009663.txt",
+      "raison": "financement",
+      "metrique": "roe",
+      "extrait": "We are confident that we have the right strategy and model to grow revenue, even in a lower interest rate environment, and are therefore providing new guidance of a mid-teens return on average tangible equity in 2025."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424009663/0001654954-24-009663.txt",
@@ -26221,8 +26497,26 @@
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/0001654954-24-005496.txt",
       "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "And we continue to target a mid-teens return on tangible equity in 2024."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/0001654954-24-005496.txt",
+      "raison": "financement",
+      "metrique": "croissance",
+      "extrait": "Higher interest rates in Western economies are still weighing on global growth which HSBC's economists forecast to come in at 2.6% in 2024 and 2025."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005496/0001654954-24-005496.txt",
+      "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "And we are on track to meet all of our 2024 guidance, including a mid-teens return on tangible equity excluding notable items, and our commitment to limit cost growth to around 5% on a target basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Our 2024 guidance remains unchanged, including a mid-teens return on average tangible equity and continued cost discipline.“"
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000108911324000010/0001089113-24-000010.txt",
@@ -26256,6 +26550,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "Our 2024 guidance remains unchanged, including a mid-teens return on average tangible equity and continued cost discipline.\""
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
       "raison": "financement",
       "metrique": "roe",
       "extrait": "We continue to target a return on average tangible equity ('RoTE'), excluding the impact of notable items, in the mid-teens for 2024, with banking net interest income ('banking NII') of at least $41bn, dependent on the path of interest rates globally."
@@ -26276,13 +26576,13 @@
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
+      "extrait": "While target basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424005233/0001654954-24-005233.txt",
       "raison": "horizon court",
       "metrique": "croissance",
-      "extrait": "While t arget basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
+      "extrait": "While target basis operating expenses rose by 7% , we are reconfirming our cost growth guidance of approximately 5% for 2024 compared with 2023 on this basis ."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/0001654954-24-004380.txt",
@@ -26313,6 +26613,12 @@
       "raison": "horizon court",
       "metrique": "distributions",
       "extrait": "The HSBC Group's dividend payout ratio target remains at 50% for 2024, excluding material notable items and related impacts."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424004380/0001654954-24-004380.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "The HSBC Group continues to target a return on average tangible equity in the mid-teens for 2024, excluding the impact of notable items."
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000119312524057367/d793862dex42.htm",
@@ -26346,6 +26652,12 @@
     },
     {
       "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/0001654954-24-001991.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "- We continue to target a return on average tangible equity ('RoTE') in the mid-teens for 2024, excluding the impact of notable items (see page 25 of our Annual Report and Accounts 2023 for information on our RoTE target for 2024)."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/0001654954-24-001991.txt",
       "raison": "financement",
       "metrique": "croissance",
       "extrait": "- While our outlook for loan growth remains cautious for the first half of 2024, we continue to expect year-on-year customer lending percentage growth in the mid-single digits over the medium to long term."
@@ -26361,51 +26673,57 @@
       "raison": "horizon court",
       "metrique": "croissance",
       "extrait": "We are targeting cost growth of approximately 5% for 2024 compared with 2023, on a target basis."
+    },
+    {
+      "document": "https://www.sec.gov/Archives/edgar/data/1089113/000165495424001991/0001654954-24-001991.txt",
+      "raison": "horizon court",
+      "metrique": "roe",
+      "extrait": "We continue to target a mid-teens return on average tangible equity."
     }
   ],
   "exclusions": [
     {
-      "id": "d163-c3",
+      "id": "d503-c13",
       "raison": "doublon",
-      "detail": "identique à d62-c5 (2026-10-27)",
-      "metrique": "distributions",
-      "extrait": "Over this period, we will now target: 17% RoTE, or better; year-on-year revenue growth, rising to 5% in 2028; while maintaining our dividend payout ratio target of 50%."
+      "detail": "identique à d503-c5 (2025-02-20)",
+      "metrique": "roe",
+      "extrait": "sustainable returns and mid-teens RoTE over the medium-term."
     },
     {
-      "id": "d62-c1",
-      "raison": "scénario",
-      "detail": "autre borne présentée comme objectif : d62-c2",
-      "metrique": "chiffre_affaires",
-      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028."
-    },
-    {
-      "id": "d428-c2",
+      "id": "d428-c3",
       "raison": "remplacé par une version plus récente",
-      "detail": "2026-10-27, d62-c5",
+      "detail": "2026-10-27, d62-c2",
       "metrique": "distributions",
       "extrait": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target"
     },
     {
-      "id": "d336-c7",
+      "id": "d503-c5",
       "raison": "remplacé par une version plus récente",
-      "detail": "2025-10-28, d244-c2",
+      "detail": "2026-10-27, d62-c1",
+      "metrique": "roe",
+      "extrait": "external commitment of mid-teens RoTE over the medium term."
+    },
+    {
+      "id": "d336-c9",
+      "raison": "remplacé par une version plus récente",
+      "detail": "2025-10-28, d244-c3",
       "metrique": "croissance",
-      "extrait": "to achieve long-term profit growth of 3.00 % ."
+      "extrait": "to achieve long-term profit growth of 3.00% ."
     }
   ],
   "stats": {
-    "documents_lus": 1866,
-    "candidats_trouves": 72,
-    "candidats_envoyes": 13,
-    "candidats_exclus": 381
+    "documents_lus": 1869,
+    "candidats_trouves": 74,
+    "candidats_envoyes": 12,
+    "candidats_exclus": 437
   },
   "notes": [
-    "Texte plafonné (PIECE 2026-08-04 0001089113-26-000025.txt) : 17142747 -> 1063694 caractères (début + passages d’objectifs conservés).",
-    "Texte plafonné (PIECE 2025-07-30 0001089113-25-000052.txt) : 11595615 -> 1103493 caractères (début + passages d’objectifs conservés).",
-    "Texte plafonné (PIECE 2024-07-31 0001089113-24-000015.txt) : 15053800 -> 1103724 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2026-08-04 0001089113-26-000025.txt) : 7172358 -> 1079653 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2025-07-30 0001089113-25-000052.txt) : 7382850 -> 1111422 caractères (début + passages d’objectifs conservés).",
+    "Texte plafonné (PIECE 2024-07-31 0001089113-24-000015.txt) : 15044395 -> 1103467 caractères (début + passages d’objectifs conservés).",
     "Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).",
-    "2 objectif(s) remplacé(s) par une version plus récente."
+    "3 objectif(s) remplacé(s) par une version plus récente."
   ],
   "interruption": null,
-  "duree_ms": 1132599
+  "duree_ms": 1127435
 }
