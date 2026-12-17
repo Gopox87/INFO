@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "symbole": "SAP",
+  "genere_le": "2026-12-17T19:48:16Z",
+  "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 80,
+      "valeur_max": 90,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-07-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465925070485/tm2521516d1_ex99-2.htm"
+      },
+      "extrait": "operating expenses to grow at 80% to 90% of total revenue growth through 2027, supported by slightly declining sales and marketing, research and development, and general and administration expense ratios.",
+      "contexte_regles": "– | Total operating expenses to grow at 80% to 90% of total revenue growth through 2027, supported by slightly declining sales and marketing, research and development, and general and administration expense ratios."
+    }
+  ]
+}

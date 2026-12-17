@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "symbole": "SNY",
+  "genere_le": "2026-12-17T19:50:43Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 25,
+      "valeur_max": 25,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000008/pressreleaseq22026english.htm"
+      },
+      "extrait": "Looking ahead, we're confident in our trajectory of profitable growth: Dupixent sales are now expected to reach around €25 billion in 2030, complemented by approximately €10 billion from Pharma launches — both at constant exchange rates.",
+      "contexte_regles": "Looking ahead, we're confident in our trajectory of profitable growth: Dupixent sales are now expected to reach around €25 billion in 2030, complemented by approximately €10 billion from Pharma launches — both at constant exchange rates."
+    }
+  ]
+}

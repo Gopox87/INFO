@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "symbole": "MRK",
+  "genere_le": "2026-12-17T19:50:28Z",
+  "objectifs": [
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 1.7,
+      "valeur_max": 1.7,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "8-K",
+        "date": "2025-07-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_8k.htm"
+      },
+      "extrait": "The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027.",
+      "contexte_regles": "The Company expects the actions under the 2025 Restructuring Program to result in annual cost savings of approximately $1.7 billion, which will be substantially realized by the end of 2027."
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 3,
+      "valeur_max": 3,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-07-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465925071380/tm2521736d1_ex99-1.htm"
+      },
+      "extrait": "This restructuring program is part of the multiyear optimization initiative expected to achieve $3.0 billion in annual cost savings by the end of 2027.",
+      "contexte_regles": "This restructuring program is part of the multiyear optimization initiative expected to achieve $3.0 billion in annual cost savings by the end of 2027."
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 750,
+      "valeur_max": 750,
+      "unite": "M",
+      "devise": "USD",
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "10-K",
+        "date": "2026-02-24",
+        "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+      },
+      "extrait": "The Company anticipates the actions under the 2024 Restructuring Program will result in cumulative annual net cost savings of approximately $750 million by the end of 2031.",
+      "contexte_regles": "The Company anticipates the actions under the 2024 Restructuring Program will result in cumulative annual net cost savings of approximately $750 million by the end of 2031."
+    }
+  ]
+}

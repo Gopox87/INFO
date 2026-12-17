@@ -403,6 +403,29 @@ function choisirAnnee(futures, phrase, posVal) {
   return proche(neutres.length ? neutres : futures);
 }
 
+// Horizon cyclique (« through the cycle ») : une distribution / un ratio « through the cycle » n'a pas d'année cible.
+const RE_CYCLE = /through[\s-]+the[\s-]+cycle|(?:over|across|throughout)\s+the\s+cycle/i;
+const RE_FIN_CLAUSE_TXT = /[.;:!?](?=\s)|[•▪￮●◦■○◆▸]|\[[A-Za-z0-9]{1,2}\]/g;
+
+/** Clause du chiffre : texte de `phrase` autour de `pos`, borné par la ponctuation forte, les puces et les renvois « [A] ». */
+function clauseAutour(phrase, pos) {
+  let debut = 0;
+  let fin = phrase.length;
+  RE_FIN_CLAUSE_TXT.lastIndex = 0;
+  let m;
+  while ((m = RE_FIN_CLAUSE_TXT.exec(phrase))) {
+    if (m.index + m[0].length <= pos) debut = m.index + m[0].length;
+    else if (m.index >= pos) {
+      fin = m.index;
+      break;
+    }
+  }
+  return { debut, fin, texte: phrase.slice(debut, fin) };
+}
+
+// Cadre de pilotage des coûts : « operating expenses to grow at 80% to 90% of total revenue growth » (croissance des coûts rapportée à celle du CA).
+const RE_COUTS_RELATIFS = /(?:operating\s+(?:expenses|costs)|opex|(?:total\s+)?(?:costs|expenses))\s+(?:to\s+|will\s+|should\s+)?(?:grow|increase|rise)[^.;]{0,40}?\d[^.;]{0,30}?%\s+(?:to\s+\d+(?:\.\d+)?%\s+)?of\s+(?:total\s+)?(?:revenues?|sales)\s+growth/i;
+
 function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, entetesTexte, voisines = [], mots: motsPre = null, annees: anneesPre = null, kt: ktPre = null }) {
   const detail = [];
   let score = 0;
@@ -427,6 +450,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
     }
   }
   if (!metrique) return null;
+  if ((metrique === 'croissance' || metrique === 'cagr') && RE_COUTS_RELATIFS.test(phrase)) metrique = 'croissance_couts_relative';
 
   const minAn = anneeDoc || 2020;
   const annees = anneesPre || anneesDe(phrase);
@@ -442,11 +466,20 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
       proche = a;
     }
   }
-  const futures = annees.filter((a) => a.annee >= minAn);
+  let futures = annees.filter((a) => a.annee >= minAn);
+  // L'année doit être dans la même clause que la valeur : « 40–50 % … through the cycle [A] Capex … 2025--2028 » n'a pas d'année cible
+  // (le 2028 est celui du capex), l'horizon est textuel.
+  let cycle = null;
+  {
+    const cl = clauseAutour(phrase, posVal);
+    cycle = cl.texte.match(RE_CYCLE);
+    if (cycle && futures.some((a) => a.pos >= cl.debut && a.pos < cl.fin)) cycle = null;
+    if (cycle) futures = [];
+  }
   // Ordre de préférence pour l'année : même phrase, puis même paragraphe (phrases voisines), puis titre de section.
   let voisine = null;
   // Horizon exprimé dans la phrase du chiffre (« through the cycle », « long-term ») : il l'emporte sur une année empruntée à une phrase voisine.
-  const horizonPropre = !futures.length ? phrase.match(RE_HORIZON) : null;
+  const horizonPropre = !futures.length ? cycle || phrase.match(RE_HORIZON) : null;
   if (!futures.length && !horizonPropre) {
     for (const vo of typeof voisines === 'function' ? voisines() : voisines) {
       const af = anneesDe(vo).filter((a) => a.annee >= minAn);
@@ -479,7 +512,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
       detail.push('horizon >= 2 ans +1');
     }
   } else {
-    const mh = phrase.match(RE_HORIZON);
+    const mh = cycle || phrase.match(RE_HORIZON);
     if (mh) {
       horizon = mh[0].trim();
       score += 2;

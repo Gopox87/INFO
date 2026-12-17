@@ -356,7 +356,19 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       nbJuges++;
       journal.candidat(cand, res, { duree_ms: maintenant() - t0 + partGroupe, document: doc.url, id: idJ(e), rang: e.rang, groupe: sorties ? g.length : 1 });
       let obj = null;
-      if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };
+      if (res.decision === 'valide' || res.decision === 'corrige') {
+        obj = { ...res.objectif, statut: 'confirme' };
+        // Correction du juge qui remplace les valeurs du candidat par celles d'un AUTRE candidat de la même phrase (« volume growth ≥ 2 % »
+        // devenu « sales growth 4–6 % ») : le candidat est un objectif distinct, on garde ses valeurs propres.
+        if (res.decision === 'corrige' && (obj.valeur_min !== cand.valeur_min || obj.valeur_max !== cand.valeur_max)) {
+          const memeValeurs = (a, b) => a.valeur_min === b.valeur_min && a.valeur_max === b.valeur_max;
+          const autre = (e.candidats || []).some((c) => c !== cand && c.extrait === cand.extrait && memeValeurs(c, obj));
+          if (autre) {
+            obj = { ...obj, valeur_min: cand.valeur_min, valeur_max: cand.valeur_max, unite: cand.unite, devise: cand.devise };
+            journal.final(idJ(e), 'correction du juge écartée : valeurs identiques à un autre candidat de la même phrase, valeurs du candidat conservées');
+          }
+        }
+      }
       else if (res.decision === 'incertain') {
         // Un incertain n'est publié que si sa métrique est une famille connue, qu'il n'est pas hors sujet et que son score suffit.
         const exclu = raisonExclusion(cand.extrait, cand.contexte && cand.contexte.titre_section);

@@ -147,7 +147,7 @@ const anneeDe = (date) => (date && /^\d{4}/.test(String(date)) ? Number(String(d
 
 // Marché / secteur / dépense du secteur / demande / TAM.
 const RE_MARCHE_LOC = re(
-  "(?<![{L}])(?:(?:semi(?:conductors?)?|pharma(?:ceutical)?|drug|global|industry)\\s+(?:sales|market|industry|spending)|(?:end[\\s-]+)?markets?|industry|industries|sector|spending|wafers?|demand|TAM|SAM|SOM|total\\s+addressable|serviceable\\s+(?:addressable|available)|addressable|march[ée]s?|Markt)(?![{L}])"
+  "(?<![{L}])(?:(?:semi(?:conductors?)?|pharma(?:ceutical)?|drug|global|industry)\\s+(?:sales|market|industry|spending)|(?:end[\\s-]+)?markets?|industry|industries|sector|spending|wafers?|demand|TAM|SAM|SOM|total\\s+addressable|serviceable\\s+(?:addressable|available)|addressable|march[ée]s?|Markt|IMF|International\\s+Monetary\\s+Fund|World\\s+Bank|OECD|GDP|(?:global|world|economic)\\s+(?:economic\\s+)?growth|inflation|interest\\s+rates|projects?\\s+global|consensus)(?![{L}])"
 );
 const RE_CAPITAL_MARKETS = /capital\s+markets?(?:\s+day)?|stock\s+markets?|financial\s+markets?|marchés\s+de\s+capitaux/gi;
 // Sujet « nous » seul : ne suffit pas à lever un doute de marché (« we expect semi sales to grow… »).
@@ -603,23 +603,46 @@ const cleValeurs = (o) => [cleFamille(o), num(o.valeur_min), num(o.valeur_max), 
 
 /**
  * Objectifs identiques (même famille, mêmes valeurs, même année) : garde la source la plus récente
- * (à date égale : le « confirmé », puis le premier).
+ * (à date égale : le « confirmé », puis le premier). Même famille et mêmes valeurs avec des échéances différentes :
+ * fusionnés aussi quand c'est une distribution (ratio sans année cible propre) ou quand l'un des deux n'a qu'un horizon
+ * textuel (« through the cycle ») ; on garde la source la plus récente (à date égale : le « confirmé », puis une année explicite).
  * @returns {{gardes:[], retires:[{objet, par}]}}
  */
 export function dedoublonnerIdentiques(objectifs) {
-  const meilleurs = new Map();
+  const sansAnnee = (o) => [cleFamille(o), num(o.valeur_min), num(o.valeur_max), o.unite || '', o.devise || ''].join('|');
+  const groupes = new Map();
   for (const o of objectifs) {
-    const k = cleValeurs(o);
-    const m = meilleurs.get(k);
-    if (!m) meilleurs.set(k, o);
-    else if (o.source.date > m.source.date || (o.source.date === m.source.date && m.statut !== 'confirme' && o.statut === 'confirme')) meilleurs.set(k, o);
+    const k = sansAnnee(o);
+    if (!groupes.has(k)) groupes.set(k, []);
+    groupes.get(k).push(o);
+  }
+  const meilleur = (a, b) => {
+    if (b.source.date !== a.source.date) return b.source.date > a.source.date ? b : a;
+    if (a.statut !== 'confirme' && b.statut === 'confirme') return b;
+    if (a.statut === b.statut && !a.annee_cible && b.annee_cible) return b;
+    return a;
+  };
+  const retire = new Map(); // objet -> garde
+  for (const g of groupes.values()) {
+    if (g.length < 2) continue;
+    const fusion = g.some((o) => !o.annee_cible) || g.every((o) => cleFamille(o) === 'distributions');
+    const sousGroupes = new Map();
+    for (const o of g) {
+      const k = fusion ? 'tout' : cleValeurs(o);
+      if (!sousGroupes.has(k)) sousGroupes.set(k, []);
+      sousGroupes.get(k).push(o);
+    }
+    for (const sg of sousGroupes.values()) {
+      if (sg.length < 2) continue;
+      const m = sg.reduce(meilleur);
+      for (const o of sg) if (o !== m) retire.set(o, m);
+    }
   }
   const gardes = [];
   const retires = [];
   for (const o of objectifs) {
-    const m = meilleurs.get(cleValeurs(o));
-    if (m === o) gardes.push(o);
-    else retires.push({ objet: o, par: m });
+    if (retire.has(o)) retires.push({ objet: o, par: retire.get(o) });
+    else gardes.push(o);
   }
   return { gardes, retires };
 }

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "symbole": "UL",
+  "genere_le": "2026-12-17T19:51:44Z",
+  "objectifs": [
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 1,
+      "valeur_max": 1,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426009451/a6665b.htm"
+      },
+      "extrait": "At the Investor Event, Unilever will set out plans to deliver productivity savings of €1 billion by end 2029, addressing stranded costs arising from the Foods transaction and savings from organisational simplification, process redesign and technology initiatives.",
+      "contexte_regles": "At the Investor Event, Unilever will set out plans to deliver productivity savings of €1 billion by end 2029, addressing stranded costs arising from the Foods transaction and savings from organisational simplification, process redesign and technology initiatives."
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426009451/a6665b.htm"
+      },
+      "extrait": "The plans set out at the Investor Event will support Unilever’s medium-term financial algorithm: annual underlying sales growth of 4–6%, with underlying volume growth of at least 2% and modest improvement in underlying operating margin, supporting its ambition to deliver top-third shareholder returns.",
+      "contexte_regles": "The plans set out at the Investor Event will support Unilever’s medium-term financial algorithm: annual underlying sales growth of 4–6%, with underlying volume growth of at least 2% and modest improvement in underlying operating margin, supporting its ambition to deliver top-third shareholder returns."
+    }
+  ]
+}
