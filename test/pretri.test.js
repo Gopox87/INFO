@@ -250,3 +250,12 @@ test('pipeline : document tronqué signalé dans le journal', async () => {
   assert.equal(r2.journal.donnees.documents[0].tronque, true);
   assert.ok(versMarkdown(r2.journal.terminer()).includes('TRONQUÉ'));
 });
+
+test('budget de temps : au-delà, les candidats restants ne sont pas jugés', async () => {
+  const client = fabriquerSEC();
+  const juge = creerJugeFactice();
+  let t = 0;
+  const r = await traiterEntreprise({ symbole: 'T', nom: 'T', cik: '1' }, { client, juge, plafond: 5, budgetMs: -1, maintenant: () => (t += 1000), dateReference: '2026-12-17' });
+  assert.equal(juge.appels.length, 0);
+  assert.ok(r.journal.donnees.notes.some((n) => n.startsWith('Budget de temps du juge atteint')));
+});

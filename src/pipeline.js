@@ -13,6 +13,8 @@ export const RE_SYMBOLES = /^[A-Z0-9.,-]{1,200}$/;
 export const MAX_CANDIDATS_PAR_DOC = 20;
 /** Plafond global de candidats soumis au juge par entreprise (~35 s chacun sur GitHub : 40 ≈ 25 min). */
 export const PLAFOND_JUGE = 40;
+/** Budget de temps du juge par entreprise : au-delà, les candidats restants ne sont pas jugés (noté au journal). */
+export const BUDGET_JUGE_MS = 25 * 60_000;
 
 // Documents « stratégiques » : nom de fichier ou début du texte.
 const RE_PRIORITE_DOC = /investor[\s_-]*day|capital[\s_-]*markets?[\s_-]*day|analyst[\s_-]*day|strateg(?:y|ic)|(?<![\d.,])20[3]\d(?!\d)|mid[\s_-]?term|medium[\s_-]?term/i;
@@ -122,7 +124,7 @@ export function dedoublonnerParDate(objectifs) {
  * -> cohérence métrique/unité -> dédoublonnage par date.
  * @returns {{journal, objectifs, ecrit:boolean}}
  */
-export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, ans = FENETRE_ANS, dateReference = null, documents = null }) {
+export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, budgetMs = BUDGET_JUGE_MS, ans = FENETRE_ANS, dateReference = null, documents = null }) {
   const journal = creerJournal(entreprise.symbole, { maintenant });
   const objectifs = [];
   if (!documents && !entreprise.cik && !entreprise.lei && !entreprise.nom) {
@@ -188,7 +190,12 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   );
   // 3. Juge, dans l'ordre du classement.
   const vus = new Set();
-  for (const e of retenus) {
+  const debutJuge = maintenant();
+  for (const [k, e] of retenus.entries()) {
+    if (maintenant() - debutJuge > budgetMs) {
+      journal.note(`Budget de temps du juge atteint : ${retenus.length - k} candidat(s) non jugé(s) (rangs ${e.rang} et suivants).`);
+      break;
+    }
     const { doc, cand } = e;
     const t0 = maintenant();
     const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date });
