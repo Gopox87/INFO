@@ -27,7 +27,7 @@ test('rejeu df90eb7 : objectifs gardés par entreprise (avant : GSK 2, BP 7, HSB
   const sig = (s) => rejeu(s).gardes.map(cle).sort();
   assert.deepEqual(sig('GSK'), ['chiffre_affaires 40-null 2031', 'reduction_couts 1.9-1.9 2029']);
   // BP : plus de « ~10 % CAGR by 2030 (as set in 2023) », ni de distributions 30-40 % de 2025 (nouveau cadre d'allocation du capital du 2026-12-15), ni de fourchette 6–16.
-  assert.deepEqual(sig('BP'), ['cagr 20-20 target for adjusted free cash flow compound annual growth', 'cagr 20-null 2027', 'capex 12-12 through the cycle', 'capex 14-15 2030', 'croissance_bpa 10-null 2030', 'reduction_couts 6-6 2030']);
+  assert.deepEqual(sig('BP'), ['capex 12-12 through the cycle', 'capex 14-15 2030', 'croissance_bpa 10-null 2030', 'reduction_couts 6-6 2030']);
   // HSBC : plus de synergies de la privatisation de Hang Seng Bank (0,5 Md$).
   assert.deepEqual(sig('HSBC'), ['croissance 4-6 long term', 'croissance 5-5 2028', 'distributions 50-50 2028', 'roe 17-17 2028']);
   assert.deepEqual(sig('PHG'), ['marge_operationnelle 14-16 2028', 'reduction_couts 1.5-1.5 2028']);

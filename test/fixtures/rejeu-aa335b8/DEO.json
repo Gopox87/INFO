@@ -52,7 +52,8 @@
       },
       "extrait": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%.",
       "contexte_regles": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%.",
-      "id_journal": "d82-c1"
+      "id_journal": "d82-c1",
+      "cadre": true
     },
     {
       "metrique": "cagr",

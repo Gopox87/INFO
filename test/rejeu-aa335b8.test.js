@@ -31,11 +31,11 @@ test('rejeu aa335b8 : objectifs gardés par entreprise (avant : DEO 3, BCS 4, TT
   assert.deepEqual(sig('DEO'), ['croissance 5-7 medium term', 'reduction_couts 625-625 over the next 3 years']);
   // Barclays : 14,8 % (« delivered … in H126 ») est réalisé ; 13,5 % : fragment sans verbe dans le rejeu figé (le contexte complet « For Q126, … delivered » est
   // rattaché par l'extracteur corrigé). Les >£15bn de distributions sont en Md GBP.
-  assert.deepEqual(sig('BCS'), ['cagr 5-5 2028', 'distributions 15-15 2028', 'reduction_couts 2-2 2028', 'roe 13.5-13.5 2028']);
+  assert.deepEqual(sig('BCS'), ['cagr 5-5 2028', 'distributions 15-15 2028', 'reduction_couts 2-2 2028', 'roe 14-14 2028']);
   // TotalEnergies : plus de sensibilité CO 2 ni de variation de guidance (« lowering … by $1 billion »).
-  assert.deepEqual(sig('TTE'), ['capex 7.5-7.5 2030', 'croissance 2-3 2035', 'croissance 5-null 2030', 'fcf 10-10 2030']);
+  assert.deepEqual(sig('TTE'), ['croissance 2-3 2035', 'croissance 5-null 2030', 'fcf 10-10 2030']);
   // Stellantis : plus de 5–7 % fusionné ni d'hypothèse de test de dépréciation (le 7 % 2028 est le candidat d'ancienne extraction : année corrigée par l'extracteur, voir plus bas).
-  assert.deepEqual(sig('STLA'), ['fcf 6-6 2030', 'marge 5-5 2028', 'marge 7-7 2028', 'marge 7-7 2030', 'reduction_couts 6-6 2028']);
+  assert.deepEqual(sig('STLA'), ['fcf 6-6 2030', 'marge 5-5 2028', 'marge 7-7 2030', 'reduction_couts 6-6 2028']);
   assert.deepEqual(sig('RACE'), ['capex 4.7-4.7 2030', 'ebit 2.75-null 2030', 'ebitda 3.6-null 2030', 'fcf 8-8 2030', 'marge 30-null 2030', 'marge_ebitda 40-null 2030']);
   assert.deepEqual(sig('MMM'), ['marge_operationnelle 25-25 2027']);
   for (const s of ['LOGI', 'MDT', 'WMT', 'SONY']) assert.deepEqual(sig(s), [], s);
@@ -44,8 +44,8 @@ test('rejeu aa335b8 : objectifs gardés par entreprise (avant : DEO 3, BCS 4, TT
 test('rejeu aa335b8 : raisons d’exclusion (réalisé, sensibilité, hypothèse, variation de guidance, doublon)', () => {
   const ex = (s) => rejeu(s).exclus.map((x) => cle(x.objet) + ' => ' + x.raison).sort();
   assert.deepEqual(ex('DEO'), ['cagr 4.4-4.4 2023 => échu', 'capex 3.75-3.75 over 3 years => ajustement / composante']);
-  assert.deepEqual(ex('BCS'), ['roe 14-14 2028 => remplacé par une version plus récente', 'roe 14.8-14.8 2028 => réalisé/passé']);
-  assert.deepEqual(ex('TTE').filter((x) => !/remplacé/.test(x)), ['capex 1-1 2030 => variation de guidance', 'resultat_net 0.2-0.2 2030 => sensibilité / hypothèse', 'resultat_net 0.5-0.5 2030 => sensibilité / hypothèse', 'resultat_net 0.8-0.8 2029 => sensibilité / hypothèse']);
+  assert.deepEqual(ex('BCS'), ['roe 13.5-13.5 2028 => année absente du texte', 'roe 14.8-14.8 2028 => réalisé/passé']);
+  assert.deepEqual(ex('TTE').filter((x) => !/remplacé/.test(x)), ['capex 1-1 2030 => variation de guidance', 'capex 7.5-7.5 2030 => métrique non liée', 'resultat_net 0.2-0.2 2030 => sensibilité / hypothèse', 'resultat_net 0.5-0.5 2030 => sensibilité / hypothèse', 'resultat_net 0.8-0.8 2029 => sensibilité / hypothèse']);
   assert.deepEqual(ex('STLA').filter((x) => /sensibilité/.test(x)).length, 3);
 });
 
@@ -198,4 +198,23 @@ test('7. TotalEnergies : « lowering its annual net Capex guidance by $1 billion
   assert.ok(!p.includes('capex 1-1 2030 Md'), p.join());
   assert.ok(p.includes('capex 14-16 2030 Md'), p.join());
   assert.deepEqual(publiables('We plan to reduce costs by $2 billion by 2028.', '2026-02-11'), ['reduction_couts 2-2 2028 Md']);
+});
+
+// ------------------------------------------------------------------------------------------------ garde-fous supplémentaires
+test('qualificatif « greater than £15bn » = borne basse sans maximum ; « raised to 15% » reste un objectif ; « new guidance » n’est pas un nouveau cadre', async () => {
+  const { estNouveauCadre } = await import('../src/pipeline.js');
+  const v = extraireValeurs('a distribution of greater than £15bn by 2028');
+  assert.equal(v[0].min, 15);
+  assert.equal(v[0].max ?? null, null);
+  const t = 'Our operating margin target was raised to 15% by 2028.';
+  const c = extraire(t, { dateDocument: '2026-07-28' }).candidats.find((x) => x.valeur_min === 15);
+  assert.ok(c);
+  assert.equal(raisonFiltre(c, t, { date: '2026-07-28', aujourdhui: AUJ }), null);
+  assert.ok(!estNouveauCadre({ extrait: 'We issued new guidance for capex of $14 billion by 2030' }));
+});
+
+test('« $7.5 billion savings program (Capex + Opex) » = réduction de coûts, pas un capex', () => {
+  const t = 'TotalEnergies launches a $7.5 billion savings program (Capex + Opex) by 2030.';
+  const cs = extraire(t, { dateDocument: '2026-07-28' }).candidats;
+  assert.ok(!cs.some((c) => c.metrique === 'capex' && c.valeur_min === 7.5 && !raisonFiltre(c, t, { date: '2026-07-28', aujourdhui: AUJ })));
 });

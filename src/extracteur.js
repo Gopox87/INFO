@@ -551,6 +551,8 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
     const juste = avantV.slice(-25);
     if (lib && lib.index + lib[0].length >= avantV.length - 160 && !RE_BAISSE_APRES.test(apresV) && !RE_BAISSE_AVANT.test(juste)) metrique = 'charges_exploitation';
   }
+  // « a $7.5 billion savings program (Capex + Opex) » : le montant suivi de « savings » est une économie de coûts, quel que soit le mot de métrique voisin.
+  if (metrique !== 'reduction_couts' && metrique !== 'charges_exploitation' && ['Md', 'M', 'k', 'T'].includes(v.unite) && /^\s*(?:billion|million|bn|mn|m)?\s*(?:(?:annual|annualised|annualized|run[\s-]rate|cumulative|cost|gross|net|total)\s+){0,2}(?:savings?|cost\s+reductions?)(?![A-Za-z])/i.test(phrase.slice(finVal, finVal + 50))) metrique = 'reduction_couts';
   // « Adjusted earnings per share: compound annual growth rate above 10% a year », « EPS growth of 8% » : croissance du BPA, pas une croissance sans sujet.
   if (kw && (metrique === 'croissance' || metrique === 'cagr')) {
     const bpa = mots.filter((k) => k.metrique === 'bpa' && k.fin <= kw.debut).sort((a, b) => b.fin - a.fin)[0];

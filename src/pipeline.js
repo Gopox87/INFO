@@ -125,10 +125,10 @@ export function preTrier(entrees, plafond = PLAFOND_JUGE) {
 
 // Un document qui présente un NOUVEAU cadre d'objectifs (nouveau cadre d'allocation du capital, objectifs mis à jour, Capital Markets Day)
 // remplace les objectifs plus anciens de la même famille, même si les années diffèrent.
-export const RE_NOUVEAU_CADRE = /(?<![A-Za-z])(?:new\s+(?:capital\s+allocation\s+|financial\s+|strategic\s+|medium[\s-]term\s+)*(?:framework|frame|targets?|ambitions?|guidance|plan)|updated\s+(?:financial\s+|capital\s+allocation\s+|medium[\s-]term\s+)*(?:targets?|framework|frame|ambitions?|guidance)|capital\s+markets?\s+(?:day|event)|investor\s+day|analyst\s+day|strategy\s+(?:update|day))(?![A-Za-z])/i;
+export const RE_NOUVEAU_CADRE = /(?<![A-Za-z])(?:new\s+(?:capital\s+allocation\s+|financial\s+|strategic\s+|medium[\s-]term\s+)*(?:framework|frame|targets?|ambitions?|plan)|updated\s+(?:financial\s+|capital\s+allocation\s+|medium[\s-]term\s+)*(?:targets?|framework|frame|ambitions?)|capital\s+markets?\s+(?:day|event)|investor\s+day|analyst\s+day|strategy\s+(?:update|day))(?![A-Za-z])/i;
 /** Objectif issu d'un nouveau cadre : marqueur posé sur le document (`_cadre`) ou présent dans l'extrait / le contexte. */
 export function estNouveauCadre(o) {
-  return !!(o && (o._cadre || RE_NOUVEAU_CADRE.test(String(o.extrait || '')) || RE_NOUVEAU_CADRE.test(String(o.contexte_regles || ''))));
+  return !!(o && (o._cadre || o.cadre || RE_NOUVEAU_CADRE.test(String(o.extrait || '')) || RE_NOUVEAU_CADRE.test(String(o.contexte_regles || ''))));
 }
 // Les objectifs d'allocation du capital (investissements, distributions, levier) forment un seul cadre : un nouveau cadre d'allocation
 // remplace les anciennes distributions même si la famille de la nouvelle valeur est « capex ».
@@ -151,7 +151,7 @@ export function dedoublonnerParDate(objectifs) {
     if (ancien.statut === 'confirme' && n.statut !== 'confirme') return false;
     // Croissance dont la famille est ambiguë dans la phrase du nouveau cadre (« low-single-digit organic net sales growth and mid-single-digit
     // organic operating profit growth ») : un nouveau cadre remplace l'ancienne croissance du groupe.
-    const croissance = (o) => o.metrique === 'cagr' || o.metrique === 'croissance';
+    const croissance = (o) => o.metrique === 'cagr' || o.metrique === 'croissance' || o.metrique === 'croissance_bpa';
     if (cleFamille(n) !== cleFamille(ancien) && !(estNouveauCadre(n) && croissance(n) && croissance(ancien)))
       return estNouveauCadre(n) && groupeCadre(n) === groupeCadre(ancien) && groupeCadre(n) === 'allocation';
     if (echeance(n) === echeance(ancien)) return true;

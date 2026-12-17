@@ -81,7 +81,8 @@
       },
       "extrait": "Barclays is on track to deliver 2026 targets and is announcing new targets to 2028, including RoTE of greater than 14% in 2028 and capital distributions of greater than £15bn between 2026 and 2028",
       "contexte_regles": "Barclays is on track to deliver 2026 targets and is announcing new targets to 2028, including RoTE of greater than 14% in 2028 and capital distributions of greater than £15bn between 2026 and 2028",
-      "id_journal": "d61-c1"
+      "id_journal": "d61-c1",
+      "cadre": true
     },
     {
       "metrique": "distributions",
@@ -99,6 +100,7 @@
       "extrait": "Our aim is to secure sustainably higher returns through to 2028 and beyond, delivering Group RoTE of greater than 14% in 2028 and greater than £15bn of capital distributions to shareholders between 2026 and 2028.\"",
       "contexte_regles": "Our aim is to secure sustainably higher returns through to 2028 and beyond, delivering Group RoTE of greater than 14% in 2028 and greater than £15bn of capital distributions to shareholders between 2026 and 2028.\"",
       "id_journal": "d61-c3",
+      "cadre": true,
       "candidat": {
         "valeur_min": 15,
         "valeur_max": 15,

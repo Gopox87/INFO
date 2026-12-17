@@ -95,9 +95,9 @@ export function parserNombre(brut) {
 
 function qualificatif(avant) {
   const fin = avant.slice(-40);
-  if (/(?:>=?|≥|more than|over|above|at least|exceed(?:ing|s)?|plus de|supérieur à|mehr als|mindestens|au moins|más de)\s*$/i.test(fin))
+  if (/(?:>=?|≥|more than|greater than|higher than|in excess of|north of|over|above|at least|exceed(?:ing|s)?|plus de|supérieur à|mehr als|mindestens|au moins|más de)\s*$/i.test(fin))
     return '>';
-  if (/(?:<=?|≤|less than|below|under|up to|no more than|jusqu['’]à|bis zu|moins de|maximum|hasta)\s*$/i.test(fin))
+  if (/(?:<=?|≤|less than|lower than|smaller than|below|under|up to|no more than|jusqu['’]à|bis zu|moins de|maximum|hasta)\s*$/i.test(fin))
     return '<';
   if (/(?:approx(?:imately|\.)?|about|around|~|circa|ca\.|environ|rund|c\.|aproximadamente|unos)\s*$/i.test(fin))
     return '~';

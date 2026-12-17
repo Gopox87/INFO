@@ -279,10 +279,10 @@ const RE_VARIATION_AVANT = re(
 // Synergies d'une opération (acquisition, privatisation, fusion) : jamais un objectif autonome de l'entreprise.
 const RE_SYNERGIES = re("(?<![{L}])synerg(?:y|ies)(?![{L}])");
 // Rappel historique : « (as set in 2023) », « announced in February 2024 » : objectif d'une année passée, remplacé par le cadre en cours.
-const RE_RAPPEL_ANNEE = re("(?<![{L}])(?:as|was|were|first|previously|originally)\\s+(?:set|announced|presented|outlined|published|introduced|communicated|laid\\s+out|stated|given|unveiled|defined)(?:\\s+out)?\\s+(?:in|at|on|during)\\s+(?:[{L}]+\\s+){0,2}?(20\\d\\d)(?!\\d)");
+const RE_RAPPEL_ANNEE = re("(?<![{L}])(?:as|was|were|first|previously|originally)\\s+(?:set|announced|presented|outlined|published|introduced|communicated|laid\\s+out|stated|given|unveiled|defined)(?:\\s+out)?\\s+(?:by\\s+(?:[{L}.&-]+\\s+){1,2}?)?(?:in|at|on|during)\\s+(?:the\\s+)?(?:\\d{1,2}(?:st|nd|rd|th)?\\s+)?(?:[{L}]+\\s+){0,2}?(?:\\d{1,2}(?:st|nd|rd|th)?,?\\s+)?(20\\d\\d)(?!\\d)");
 // Valeur réalisée : verbe passé AVANT la valeur dans sa clause (« delivered a RoTE of 14.8% », « margin was 12.3% »).
 const RE_REALISE_AVANT = re(
-  "(?<![{L}])(?:delivered|(?<!(?:a|an|the|our|its|and|or|on|of)\\s)reported|posted|recorded|achieved|attained|realised|realized|generated|reached|came\\s+in\\s+at|stood\\s+at|(?:was|were)(?!\\s+(?:to|set|expected|targeted|announced|aiming|planned|intended)))(?![{L}])"
+  "(?<![{L}])(?:delivered|(?<!(?:a|an|the|our|its|and|or|on|of)\\s)reported|posted|recorded|achieved|attained|realised|realized|generated|reached|came\\s+in\\s+at|stood\\s+at|(?:was|were)(?!\\s+(?:to|set|expected|targeted|announced|aiming|planned|intended|raised|increased|lifted|upgraded|revised|updated|confirmed|reiterated|reaffirmed|lowered|reduced|cut)))(?![{L}])"
 );
 // Marqueur prospectif entre le verbe passé et la valeur : la valeur est alors une cible (« delivered … and target 14% »).
 const RE_PROSPECTIF = re("(?<![{L}])(?:targets?|targeted|aims?|expects?|expected|ambitions?|will|would|plans?|planned|intends?|on\\s+track|to\\s+(?:deliver|achieve|reach|generate)|set\\s+(?:out|a)|by\\s+(?:the\\s+end\\s+of\\s+)?(?:fiscal\\s+|FY\\s?)?20\\d\\d)(?![{L}])");
@@ -354,7 +354,7 @@ export function texteSansPeriodes(texte, anneeDoc = null) {
   }
   const fin = (a, b) => (b.length === 2 ? a.slice(0, 2) + b : b);
   t = t.replace(/between\s+(?:FY\s?)?(20\d\d)\s+and\s+(?:FY\s?)?(20\d\d)(?!\d)/gi, (m, a, b) => b);
-  t = t.replace(/(?<![\d.,])(?:FY\s?)?(20\d\d)\s*(?:[-–—]|to|through|until|thru)\s*(?:FY\s?)?(20\d\d|\d\d)(?![\d%])/gi, (m, a, b) => fin(a, b));
+  t = t.replace(/(?<![\d.,])(?:FY\s?)?(20\d\d)\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?)?(20\d\d|\d\d)(?![\d%])/gi, (m, a, b) => fin(a, b));
   // Énumération « 2026, 2027 and 2028 » : seule la dernière année vaut.
   t = t.replace(/(?<![\d.,])(?:FY\s?)?20\d\d(?:\s*(?:,\s*(?:and\s+|or\s+)?|and\s+|&\s*)(?:FY\s?)?20\d\d)+(?![\d%])/gi, (m) => [...m.matchAll(/20\d\d/g)].pop()[0]);
   return t;
@@ -576,6 +576,12 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   const marche = marcheLocal(sansCM, ws, i, o, reNom);
   if (marche) return { raison: RAISON_MARCHE, detail: marche };
 
+  // --- 2 bis. montant suivi de « savings » (« a $7.5 billion savings program (Capex + Opex) ») : économies, pas la métrique de l'objectif
+  if (i >= 0 && o.metrique !== 'reduction_couts' && o.metrique !== 'charges_exploitation' && ['Md', 'M', 'k', 'T'].includes(o.unite)) {
+    const sv = /^\s*(?:billion|million|bn|mn|m)?\s*(?:(?:annual|annualised|annualized|run[\s-]rate|cumulative|cost|gross|net|total)\s+){0,2}(?:savings?|cost\s+reductions?)(?![A-Za-z])/i.exec(texte.slice(ws[i].f, ws[i].f + 50));
+    if (sv) return { raison: RAISON_NON_LIEE, detail: 'le montant est suivi de « ' + sv[0].trim() + ' » : économies de coûts, pas ' + o.metrique };
+  }
+
   // --- 3. chiffre rattaché à la bonne métrique (même segment, à moins de 8 mots)
   if (i >= 0 && MOTS_METRIQUE[o.metrique]) {
     // Un libellé de plusieurs mots (« free cash flow per share ») compte s'il se TERMINE à moins de 8 mots du chiffre.
@@ -619,6 +625,18 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   if (o.annee_cible) {
     const a = o.annee_cible;
     if (estAnneeDeBase(texte, a)) return { raison: RAISON_ANNEE, detail: 'année ' + a + ' = année de base du cadre (point de départ), pas une année cible' };
+    if (i >= 0) {
+      // Année écrite juste après la valeur (« 7 percent by 2030 ») : c'est la sienne ; une autre année (« 5 percent by 2028 and 7 percent by 2030 » -> 2028
+      // empruntée à la valeur voisine) n'est pas la cible de cette valeur.
+      const apres = texteSansPeriodes(texte.slice(ws[i].f, ws[i].f + 60), anneeDoc);
+      const ya = /^[^\d,;.:]{0,25}?(?:by|in|until|through|before|for|to)\s+(?:the\s+end\s+of\s+)?(?:fiscal\s+|FY\s?)?(20\d\d)(?!\d)/i.exec(apres);
+      if (ya && Number(ya[1]) !== a)
+        return { raison: RAISON_ANNEE, detail: 'année écrite après la valeur : ' + ya[1] + ', pas ' + a + ' (année d’une autre valeur de la phrase)' };
+      // « …, and reiterated all 2026 and 2028 targets » : l'année qualifie « targets » placé APRÈS la valeur (qui est un chiffre réalisé), jamais la valeur.
+      const occ = [...texte.matchAll(new RegExp('(?<![\\d.,])' + a + '(?!\\d)', 'g'))];
+      const emprunte = (m) => m.index > ws[i].d && /^(?:\s*(?:,|and|or|&)\s*(?:fiscal\s+|FY\s?)?20\d\d)*\s+(?:targets?|guidance|ambitions?)(?![A-Za-z])/i.test(texte.slice(m.index + 4, m.index + 60));
+      if (occ.length && occ.every(emprunte)) return { raison: RAISON_ANNEE, detail: 'année ' + a + ' = « ' + a + ' targets » placé après la valeur (année de cibles citées, pas celle de la valeur)' };
+    }
     const t2 = texteSansPeriodes(texte, anneeDoc);
     const present = new RegExp('(?<![\\d.,])' + a + '(?!\\d)').test(t2) || new RegExp("(?<![A-Za-z\\d])(?:FY|GJ|AF)\\s?['’]?" + String(a).slice(2) + '(?!\\d)', 'i').test(t2) || new RegExp("['’]" + String(a).slice(2) + '(?!\\d)').test(t2);
     if (!present && !horizonCompatible(texte, a, anneeDoc)) {
