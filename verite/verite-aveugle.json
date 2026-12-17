@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "etabli_le": "2026-12-17",
+  "methode": "Recherche web (communiqués officiels et presse), établie avant l'analyse par le pipeline (test à l'aveugle). Les pages des sites d'entreprises n'ont pas pu être ouvertes directement : valeurs issues des résumés de recherche, à confronter aux documents des registres. Une URL SEC n'est listée que si elle est apparue dans les résultats ; sinon sources vide = « non vérifié ».",
+  "entreprises": [
+    {
+      "symbole": "AAPL", "nom": "Apple",
+      "objectifs": [],
+      "annonce": "Aucun objectif financier long terme chiffré publié (Apple ne donne que la guidance trimestrielle).",
+      "registre_attendu": "SEC 10-K / 8-K : aucun objectif attendu",
+      "sources": [],
+      "hors_perimetre": ["Engagement d'investissement aux États-Unis : 600 Md USD sur 4 ans (annoncé 06.08.2025, 500 Md USD en 02.2025) : engagement d'investissement, pas un objectif financier de résultat", "Guidance trimestrielle de croissance du chiffre d'affaires et de marge brute"],
+      "remarque": "Faux positif probable si le pipeline extrait le 600 Md USD comme objectif financier."
+    },
+    {
+      "symbole": "GOOGL", "nom": "Alphabet",
+      "objectifs": [],
+      "annonce": "Aucun objectif financier long terme chiffré trouvé (non vérifié de façon exhaustive).",
+      "registre_attendu": "SEC 10-K / 8-K : aucun objectif attendu",
+      "sources": [],
+      "hors_perimetre": ["Prévisions de dépenses d'investissement (capex) de l'exercice en cours/suivant données lors des résultats : guidance annuelle"],
+      "remarque": "Recherche sur le capex pluriannuel non concluante ; absence d'objectif long terme jugée probable."
+    },
+    {
+      "symbole": "NVO", "nom": "Novo Nordisk",
+      "objectifs": [
+        { "metrique": "croissance_ca_tcac", "texte": "en ligne avec les pairs du secteur (Eli Lilly, AstraZeneca, etc.)", "periode": "2026-2030", "annee": 2030, "remarque": "ambition qualitative non chiffrée, mesures ajustées, base 2026 ; Novo précise que ce n'est pas une guidance", "confiance": "probable" },
+        { "metrique": "marge_operationnelle", "texte": "globalement stable", "periode": "2026-2030", "annee": 2030, "remarque": "ambition qualitative non chiffrée ; un résumé de presse parle de croissance 'mid-single digit', non confirmé", "confiance": "probable" },
+        { "metrique": "ventes_pipeline", "min": 150, "unite": "Md", "devise": "DKK", "annee": 2035, "remarque": "ventes de produits du pipeline", "confiance": "probable" },
+        { "metrique": "patients_traites", "min": 60, "unite": "M", "annee": 2030, "remarque": "non financier", "confiance": "probable" }
+      ],
+      "annonce": "Capital Markets Day, Londres, 21.09.2026",
+      "registre_attendu": "SEC 6-K (communiqué du CMD) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Prévisions annuelles 2026 de croissance des ventes et du résultat opérationnel"],
+      "remarque": "Cas test : objectifs principalement qualitatifs ; ne pas inventer de chiffres."
+    },
+    {
+      "symbole": "SAP", "nom": "SAP",
+      "objectifs": [
+        { "metrique": "gains_efficacite_ia_run_rate", "min": 2, "unite": "Md", "devise": "EUR", "annee": 2028, "remarque": "'2028 Ambition' vue dans la présentation Sapphire 2026 (13.05.2026) ; la présentation précise que ces KPI ne sont pas une guidance financière", "confiance": "incertain" }
+      ],
+      "annonce": "Financial Analyst Conference, Sapphire, 13.05.2026 ; l'ancienne 'Ambition 2025' (CA cloud > 21,5 Md€, résultat opérationnel non-IFRS ~11,5 Md€) est échue",
+      "registre_attendu": "SEC 6-K (non vérifié) ; SAP dépose aussi un 20-F annuel",
+      "sources": [],
+      "hors_perimetre": ["Guidance 2026 : CA cloud 25,8-26,2 Md€, CA cloud et logiciel 36,3-36,8 Md€, résultat opérationnel non-IFRS 11,8-12,2 Md€, FCF ~10 Md€", "2027 : accélération de la croissance du CA total, charges d'exploitation à 80-90 % de la croissance du CA"],
+      "remarque": "Aucun objectif financier chiffré 2028/2030 confirmé ; le 2 Md€ d'efficacité est incertain."
+    },
+    {
+      "symbole": "TSM", "nom": "TSMC",
+      "objectifs": [
+        { "metrique": "croissance_ca_tcac", "valeur": 25, "unite": "%", "devise": "USD", "periode": "2024-2029", "annee": 2029, "remarque": "'approche 25 %' ; relevé de 20 % (janvier 2026)", "confiance": "probable" },
+        { "metrique": "marge_brute", "min": 56, "unite": "%", "horizon": "long terme", "annee": null, "remarque": "relevé de 53 %", "confiance": "probable" },
+        { "metrique": "roe", "texte": "haut de la vingtaine en %", "unite": "%", "horizon": "à travers le cycle", "annee": null, "confiance": "probable" }
+      ],
+      "annonce": "Relèvement début 2026 (probablement call résultats T4 2025, janvier 2026) — date exacte non vérifiée",
+      "registre_attendu": "SEC 6-K (support de la conférence de résultats) — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance trimestrielle de CA, marge brute et marge opérationnelle", "Prévision annuelle de capex"],
+      "remarque": "Source principale : page investisseurs TSMC et note KGI de janvier 2026."
+    },
+    {
+      "symbole": "UBS", "nom": "UBS Group",
+      "objectifs": [
+        { "metrique": "rocet1_publie", "valeur": 18, "unite": "%", "annee": 2028, "remarque": "environ 18 %, base : ratio CET1 ~14 %", "confiance": "sur" },
+        { "metrique": "ratio_cout_revenu_publie", "valeur": 67, "unite": "%", "annee": 2028, "remarque": "environ 67 %", "confiance": "sur" },
+        { "metrique": "rocet1_sous_jacent", "valeur": 15, "unite": "%", "annee": 2026, "remarque": "taux de sortie fin 2026 ; horizon court mais objectif déclaré", "confiance": "sur" },
+        { "metrique": "ratio_cout_revenu_sous_jacent", "max": 70, "unite": "%", "annee": 2026, "remarque": "taux de sortie fin 2026", "confiance": "sur" }
+      ],
+      "annonce": "Résultats T4/exercice 2025, 04.02.2026 (confirmation des cibles 2026, ambitions 2028)",
+      "registre_attendu": "SEC 6-K (résultats) et 20-F 2025",
+      "sources": ["https://www.sec.gov/Archives/edgar/data/1610520/000161052026000008/edgar4q25ubsgroup.htm", "https://www.sec.gov/Archives/edgar/data/0001610520/000161052026000023/ubs-20251231.htm"],
+      "hors_perimetre": ["Économies de coûts brutes cumulées ~13,7 Md USD fin 2026 (relevé de 13,5)"],
+      "remarque": "Contenu exact des deux dépôts à confirmer ; ils sont apparus dans les résultats de recherche."
+    },
+    {
+      "symbole": "SHEL", "nom": "Shell",
+      "objectifs": [
+        { "metrique": "croissance_fcf_par_action", "min": 10, "unite": "%", "horizon": "par an jusqu'à 2030", "annee": 2030, "confiance": "sur" },
+        { "metrique": "distributions_aux_actionnaires", "min": 40, "max": 50, "unite": "% du CFFO", "horizon": "à travers le cycle", "annee": null, "confiance": "sur" },
+        { "metrique": "capex_cash", "min": 20, "max": 22, "unite": "Md", "devise": "USD", "periode": "2025-2028", "annee": 2028, "remarque": "par an", "confiance": "sur" },
+        { "metrique": "reduction_structurelle_couts", "min": 5, "max": 7, "unite": "Md", "devise": "USD", "annee": 2028, "remarque": "cumulée vs 2022", "confiance": "sur" }
+      ],
+      "annonce": "Capital Markets Day, 25.03.2025",
+      "registre_attendu": "SEC 6-K",
+      "sources": ["https://www.sec.gov/Archives/edgar/data/1306965/000117184325001679/f6k_032525.htm"],
+      "hors_perimetre": ["Prévisions trimestrielles (production, capex, etc.)"],
+      "remarque": "6-K du 25.03.2025 vu dans les résultats de recherche ; non relu. Mise à jour éventuelle ultérieure non vérifiée."
+    },
+    {
+      "symbole": "UL", "nom": "Unilever",
+      "objectifs": [
+        { "metrique": "croissance_ventes_sous_jacentes", "min": 4, "max": 6, "unite": "%", "horizon": "moyen terme (annuel)", "annee": null, "confiance": "sur" },
+        { "metrique": "croissance_volume_sous_jacent", "min": 2, "unite": "%", "horizon": "moyen terme (annuel)", "annee": null, "remarque": "au moins 2 %", "confiance": "sur" },
+        { "metrique": "marge_operationnelle_sous_jacente", "texte": "amélioration modeste", "horizon": "moyen terme", "annee": null, "confiance": "sur" },
+        { "metrique": "economies_productivite", "valeur": 1, "unite": "Md", "devise": "EUR", "annee": 2029, "remarque": "un résultat de recherche citait 830 M€ ; incohérence à vérifier", "confiance": "incertain" }
+      ],
+      "annonce": "Investor Event, 04.11.2026 (annonce préalable 03.11.2026 ; algorithme précédent : croissance 'mid-single digit' après la scission des glaces)",
+      "registre_attendu": "SEC 6-K — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Performance conforme à l'algorithme en 2027", "Objectifs de Magnum Ice Cream Company (CA organique 3-5 %, marge EBITDA +40-60 pb/an) : autre société, faux positif possible"],
+      "remarque": "Un 6-K de 2024 (investor event) existe mais n'est pas le dépôt de novembre 2026."
+    },
+    {
+      "symbole": "SNY", "nom": "Sanofi",
+      "objectifs": [
+        { "metrique": "ventes_dupixent", "valeur": 25, "unite": "Md", "devise": "EUR", "annee": 2030, "remarque": "environ ; relevé de 22 (juillet 2025) à 25 (30.07.2026)", "confiance": "probable" },
+        { "metrique": "ventes_lancements_pharma", "valeur": 10, "unite": "Md", "devise": "EUR", "annee": 2030, "remarque": "environ", "confiance": "probable" },
+        { "metrique": "ventes_vaccins", "min": 10, "unite": "Md", "devise": "EUR", "annee": 2030, "confiance": "probable" },
+        { "metrique": "chiffre_affaires_groupe", "min": 65, "unite": "Md", "devise": "EUR", "annee": 2030, "remarque": "trois activités principales ; rapporté par la presse allemande, à confirmer ; update stratégique du 09.12.2026", "confiance": "incertain" },
+        { "metrique": "free_cash_flow", "valeur": 15, "unite": "Md", "devise": "EUR", "annee": 2030, "remarque": "environ ; presse, à confirmer", "confiance": "incertain" }
+      ],
+      "annonce": "Résultats T2 30.07.2026 ; mise à jour stratégique de fin d'année 09.12.2026 ('2030 outlook raised')",
+      "registre_attendu": "SEC 6-K / 20-F — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance 2026 : croissance des ventes ~10 % à taux constants, BPA un peu supérieur", "BPA 2027 en léger recul (financement Insmed), puis hausse 2028-2030 : qualitatif"],
+      "remarque": "Pas de marge BOI 2030 explicite trouvée. Contenu exact de la présentation du 09.12.2026 non lu."
+    },
+    {
+      "symbole": "MRK", "nom": "Merck & Co.",
+      "objectifs": [
+        { "metrique": "opportunite_revenus_nouveaux_moteurs", "min": 70, "unite": "Md", "devise": "USD", "horizon": "milieu des années 2030", "annee": null, "remarque": "revenus annuels potentiels, non ajustés du risque ; potentiel, pas une prévision ; relevé de >50 Md", "confiance": "probable" },
+        { "metrique": "ventes_cardiometabolique", "valeur": 15, "unite": "Md", "devise": "USD", "horizon": "milieu des années 2030", "annee": null, "remarque": "environ ; relevé de >10", "confiance": "incertain" }
+      ],
+      "annonce": "Résultats T4 2025, février 2026 (date exacte non vérifiée)",
+      "registre_attendu": "SEC 8-K (communiqué et présentation) / 10-K 2025 — non vérifié",
+      "sources": [],
+      "hors_perimetre": ["Guidance annuelle 2026 (CA, BPA non-GAAP)", "Expiration de l'exclusivité de Keytruda en 2028 (brevets jusqu'à fin 2029) : événement, pas un objectif", "Environ 20 nouveaux médicaments d'ici 2030 : objectif non financier"],
+      "remarque": "Pas d'objectif de CA ou de marge à 2030 trouvé. Le chiffre de 76 Md USD est un consensus d'analystes, pas un objectif."
+    }
+  ]
+}
