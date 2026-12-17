@@ -1,22 +1,6 @@
 {
   "version": 1,
   "symbole": "AMD",
-  "genere_le": "2026-12-17T12:13:32Z",
-  "objectifs": [
-    {
-      "metrique": "marge",
-      "valeur_min": 0.575,
-      "valeur_max": 1.2,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2027,
-      "statut": "confirme",
-      "source": {
-        "type": "10-K",
-        "date": "2025-02-05",
-        "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm"
-      },
-      "extrait": "Each SOFR Loan will bear interest at a rate per annum equal to the applicable SOFR plus a margin between 0.575% and 1.20%."
-    }
-  ]
+  "genere_le": "2026-12-17T13:28:29Z",
+  "objectifs": []
 }

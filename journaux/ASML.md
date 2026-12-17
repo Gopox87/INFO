@@ -1,13 +1,12 @@
 # Journal ASML
 
-Démarré le 2026-12-17T12:12:10.080Z — durée 1522892 ms
+Démarré le 2026-12-17T13:27:57.662Z — durée 1127896 ms
 
 ## Notes
 
-- Budget de temps du juge atteint : 10 candidat(s) non jugé(s).
-- 3 objectif(s) remplacé(s) par une version plus récente.
+- 4 objectif(s) remplacé(s) par une version plus récente.
 
-Documents lus : 80 sur 80 — candidats trouvés : 83 — envoyés au juge : 40
+Documents lus : 80 sur 80 — candidats trouvés : 68 — envoyés au juge : 36
 
 ## Documents trouvés (tous examinés) (80)
 
@@ -47,7 +46,7 @@ Documents lus : 80 sur 80 — candidats trouvés : 83 — envoyés au juge : 40
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/agenda_inclxexplanatoryx.htm — 0 candidat(s)
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/noticeannualgeneralmeeti.htm — 0 candidat(s)
 - PIECE — 2026-03-11 — https://www.sec.gov/Archives/edgar/data/937966/000162828026016671/pressrelease_asmlpublish.htm — 0 candidat(s)
-- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm — PRIORITAIRE — 4 candidat(s)
+- PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm — PRIORITAIRE — 2 candidat(s)
 - PIECE — 2026-02-25 — https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asmlpublishes2025annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2026-01-28 — https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2026-01-28 — https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/financialstatementsusgaa.htm — 0 candidat(s)
@@ -62,7 +61,7 @@ Documents lus : 80 sur 80 — candidats trouvés : 83 — envoyés au juge : 40
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2025-04-16 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/pressreleasequarterlyresul.htm — 0 candidat(s)
-- PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm — PRIORITAIRE — 10 candidat(s)
+- PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm — PRIORITAIRE — 5 candidat(s)
 - PIECE — 2025-03-05 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/asmlpublishes2024annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2025-01-29 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/a2025_01x29presentationi.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2025-01-29 — https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/financialstatementsusgaapq.htm — 0 candidat(s)
@@ -86,17 +85,17 @@ Documents lus : 80 sur 80 — candidats trouvés : 83 — envoyés au juge : 40
 - PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2024-04-17 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000013/pressreleasequarterlyresul.htm — 0 candidat(s)
-- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/a2023annualreportbasedon.htm — PRIORITAIRE — 9 candidat(s)
+- PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/a2023annualreportbasedon.htm — PRIORITAIRE — 1 candidat(s)
 - PIECE — 2024-02-14 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/asmlpublishes2023annualrep.htm — PRIORITAIRE — 0 candidat(s)
 - PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/financialstatementsusgaapq.htm — 0 candidat(s)
 - PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/presentationinvestorrela.htm — PRIORITAIRE — 3 candidat(s)
 - PIECE — 2024-01-24 — https://www.sec.gov/Archives/edgar/data/937966/000093796624000003/pressreleasequarterlyresul.htm — 0 candidat(s)
 
-## Candidats (30)
+## Candidats (36)
 
 ### d58-c3 — chiffre_affaires — score 9.5
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 49543 ms — jugé en groupe de 2
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 43428 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -114,7 +113,7 @@ Public Cloud infrastructure Edge computing Energy transition Automation Healthca
 
 ### d58-c4 — chiffre_affaires — score 9.5
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 49541 ms — jugé en groupe de 2
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 43425 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -130,28 +129,9 @@ Contexte envoyé :
 Public Cloud infrastructure Edge computing Energy transition Automation Healthcare, medical tech Technological sovereignty Working, learning remotely Hyperconnectivity Electrification, smart mobility Agricultural innovation Smarter use of limited resources We reconfirm our view calling for global semi sales >$1T by 2030 Major investments are on-going in AI, the exact pace of its roll-out to consumer products is still unknown >1T$ 2030 Semi Sales 2015 100 200 300 400 500 600 700 800 900 1000 2016 2017 2018 2019 2020 2021 2022 2023 2024 S e m i S a le s [ B $ ] 0 High performance compute 40% Other IoT Automotive Mobile Data AI power compute (+memory) Page 6 *Source: Kevin Zhang, TSMC, Semiconductor Industry: Present and Future, IEEE solid state Circuit Conference, Feb 2024 *Source: WSTS and Gartner Global data center and edge AI demands are expected to grow significantly year on year to represent >40% of semi sales demand in 2030 and generate some upside for our industry Connecting IoT Sensors Mainstream edge compute AI ? *Source: McKinsey and Company, GenAI: The next S-curve for the semiconductor industry? | March 2024November 14, 2024
 ```
 
-### d37-c2 — cagr — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 92394 ms
-
-Extrait de l’algorithme :
-```
-Market outlook At our 2024 Investor Day, we communicated an expected semiconductor market growth of a 9% CAGR between 2025-2030, projected to surpass $1 trillion by 2030.
-```
-
-Valeurs candidates : 1 T USD — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : cagr doit être en % (unité reçue : T)
-
-Contexte envoyé :
-```
-3. Semiconductor industry market developments Semiconductor technology plays a crucial role in shaping the interconnected and intelligent network future – and we believe end markets will continue to grow. The industry’s historical market compound annual growth rate (CAGR) from 2014 to 2024 was 7%. In 2024, almost one trillion chips were shipped around the world, feeding a $631 billion industry (data source: WSTS). In 2025, the semiconductor market continued to be driven by strong demand for AI servers, which exceeded supply, resulting in a strong pricing environment for both Logic and DRAM. PC and smartphone market demand went up by single digits, while the industrial and automotive chip markets started to slowly recover. Generative AI Generative AI remained a key demand driver in 2025, resulting in strong demand for graphics processing unit (GPU) chips (Logic) and high-bandwidth memory (HBM) among our customers – and both products are growing fast. This is expected to continue. The cost and energy consumption of transferring data between current Memory and Logic architectures is high, so we expect AI applications to integrate DRAM and Logic in new architectures. Wafer bonding Wafer bonding is a rising trend in chip manufacturing that enables the fusion of separate wafers – such as Logic and Memory (see box) – into a single, high-performance stack. This technique supports 3D integration and heterogeneous materials, allowing for more compact and efficient microchips. It improv
-[… tronqué dans le journal …]
-```
-
 ### d37-c3 — chiffre_affaires — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 69436 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 65886 ms
 
 Extrait de l’algorithme :
 ```
@@ -170,7 +150,7 @@ Contexte envoyé :
 
 ### d39-c1 — chiffre_affaires — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 43676 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 40517 ms
 
 Extrait de l’algorithme :
 ```
@@ -186,32 +166,13 @@ Contexte envoyé :
 Page 4January 28, 2026 Public Investor key messages1 • The semiconductor industry remains strong, driven by artificial intelligence adoption across an expanding applications space and is expected to surpass $1 trillion in revenue by 2030 • The industry will require major innovations to address AI power consumption and cost challenges • Our customers remain at the core of our strategy and we believe that lithography will remain at the heart of their innovation. We anticipate that an increased number of critical lithography exposures for advanced logic and memory processes will be required • Our flexible and versatile portfolio is well positioned to address all customer needs as we extend holistic lithography to support 3D integration, improve DUV and EUV performance and cost effectiveness and scale EUV technology well into the next decade • Based on different market and lithography intensity scenarios, as presented during our Investor Day in November 2024, we see an opportunity to achieve 2030 annual revenue between approximately €44 billion and €60 billion with a gross margin between approximately 56% and 60% • ASML values the strong industry partnerships which are critical to our success and our collective commitment to a leadership position in ESG • We expect to continue to return significant amounts of cash to our shareholders through growing dividends and share buybacks 1 Investor key messages as presented during our Investor Day in November 2024
 ```
 
-### d52-c3 — cagr — score 9
-
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 72010 ms
-
-Extrait de l’algorithme :
-```
-We expect that the microchip market will continue to grow in line with a 9% CAGR from 2025 to 2030 and surpass $1 trillion by 2030.
-```
-
-Valeurs candidates : 9 % — 2030
-
-- étape 0 (avant 0, après 0) : validé — vérification finale : ok
-
-Contexte envoyé :
-```
-3. Semiconductor industry market Semiconductor technology plays a crucial role in shaping the interconnected and intelligent network future – and we believe end markets will continue to grow. The industry’s historical market compound annual growth rate (CAGR) from 2013 to 2023 was 6%. In 2023, almost 1 trillion chips were shipped around the world, feeding a $527 billion industry. In 2024, the semiconductor market recovered, led by strong demand for AI servers and overall recovery of memory chip pricing. The PC and smartphone market did see a recovery, though not as strong as initially expected, while the industrial and automotive chip markets were still in the middle of a correction. We expect that the microchip market will continue to grow in line with a 9% CAGR from 2025 to 2030 and surpass $1 trillion by 2030. The global annual wafer capacity is expected to be 780,000 wafer starts per month per year in this five-year time frame. Compared to the expectations set at the 2022 Investor Day, we now expect more weighting to advanced Logic (≤7 nm and below nodes) and advanced DRAM, required to support AI-related applications, and less weighting on NAND and mainstream wafers. We believe this mix change can be favorable for ASML, given that advanced Logic and DRAM are more lithography-intensive than NAND and mainstream. Logic and Memory markets explained The semiconductor market can be broadly divided into two segments based on the types of chips they produce: the Logic market and 
-[… tronqué dans le journal …]
-```
-
 ### d58-c5 — cagr — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2025-03-05, d52-c3)
+> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
 
-> remplacé par une version plus récente (2025-03-05, d52-c3)
+> remplacé par une version plus récente (2026-02-25, d6-c1)
 
-Verdict : **corrigé : 10 à 20 % — 2029 → 10 à 20 % — 2029** — élargissement jusqu’à l’étape 0 — 22948 ms — jugé en groupe de 2
+Verdict : **corrigé : 10 à 20 % — 2029 → 10 à 20 % — 2029** — élargissement jusqu’à l’étape 0 — 20638 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -231,7 +192,7 @@ Public Logic and DRAM are expected to drive further critical lithography exposur
 
 > écarté : périmé : année cible 2024 < 2026
 
-Verdict : **corrigé : 15 à 25 % — 2024 → 15 à 25 % — 2024** — élargissement jusqu’à l’étape 0 — 22948 ms — jugé en groupe de 2
+Verdict : **corrigé : 15 à 25 % — 2024 → 15 à 25 % — 2024** — élargissement jusqu’à l’étape 0 — 20636 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -249,7 +210,7 @@ Public Logic and DRAM are expected to drive further critical lithography exposur
 
 ### d59-c2 — cagr — score 9
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 44332 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 39608 ms
 
 Extrait de l’algorithme :
 ```
@@ -267,7 +228,7 @@ Public End Markets, Wafer Demand & Litho Spending The long-term outlook for the 
 
 ### d59-c4 — chiffre_affaires — score 9
 
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 23716 ms — jugé en groupe de 2
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 20149 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -285,7 +246,7 @@ Public We see Servers, Datacenters & Storage as the key initial beneficiary of A
 
 ### d59-c5 — chiffre_affaires — score 9
 
-Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 23716 ms — jugé en groupe de 2
+Verdict : **rejeté (carnet)** — élargissement jusqu’à l’étape 0 — 20148 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -303,11 +264,11 @@ Public We see Servers, Datacenters & Storage as the key initial beneficiary of A
 
 ### d62-c1 — cagr — score 9
 
-> écarté : exclu : remplacé par une version plus récente (2025-03-05, d52-c3)
+> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
 
-> remplacé par une version plus récente (2025-03-05, d52-c3)
+> remplacé par une version plus récente (2026-02-25, d6-c1)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 32584 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 28704 ms
 
 Extrait de l’algorithme :
 ```
@@ -325,7 +286,7 @@ Public Holistic Lithography Opportunity & Growth Drivers • Holistic Lithograph
 
 ### d63-c2 — marge_brute — score 9
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 32450 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 27637 ms
 
 Extrait de l’algorithme :
 ```
@@ -345,7 +306,7 @@ Public Business model and capital allocation strategy Our continued investments 
 
 > écarté : exclu : scénario (autre borne présentée comme objectif : d63-c2)
 
-Verdict : **corrigé : 58 % — 2030 → 58 % — 2030** — élargissement jusqu’à l’étape 0 — 24595 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22434 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
@@ -354,7 +315,7 @@ This positive GM impact is partly offset by a change in product mix (more DUV dr
 
 Valeurs candidates : 58 % — 2030
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
 
 Contexte envoyé :
 ```
@@ -365,7 +326,7 @@ Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume 
 
 > écarté : périmé : année cible 2025 < 2026
 
-Verdict : **corrigé : 52 % — 2025 → 52 % — 2025** — élargissement jusqu’à l’étape 0 — 24594 ms — jugé en groupe de 2
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 22435 ms — jugé en groupe de 3
 
 Extrait de l’algorithme :
 ```
@@ -374,7 +335,25 @@ This positive GM impact is partly offset by a change in product mix (more DUV dr
 
 Valeurs candidates : 52 % — 2025
 
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume growth and increased productivity in 0.33 NA systems positively impacting the overall GM. The volume growth in the 0.55 NA systems has a small dilutive effect on the overall GM • Non-EUV: GM increase is predominantly driven by the increase in volume. This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margin % ~52% 2025 Gross margin % FY30 GM%IBM*Non-EUVEUVFY25 GM% 2025-2030 GM% development ~4% ~1% ~1% November 14, 2024
+```
+
+### d63-c20 — marge_brute — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 22433 ms — jugé en groupe de 3
+
+Extrait de l’algorithme :
+```
+This positive GM impact is partly offset by a change in product mix (more DUV dry systems). • IBM*: GM increase due to growth in installed base and move towards more value- based services and upgrades * IBM = Installed Base Management, equals our net service and field option business Margin growth drivers ASML 2025 – 2030 Gross margin bridge (mid-point to mid-point guidance) ~58% 2030 Gross margi…
+```
+
+Valeurs candidates : 4 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
 
 Contexte envoyé :
 ```
@@ -383,7 +362,7 @@ Public Gross margin development potential FY25 – FY30 Page 17 • EUV: volume 
 
 ### d64-c5 — cagr — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 28310 ms — jugé en groupe de 2
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 25294 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -401,7 +380,7 @@ Public • The long-term outlook for the semiconductor industry remains promisin
 
 ### d64-c6 — cagr — score 9
 
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 28310 ms — jugé en groupe de 2
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 25294 ms — jugé en groupe de 2
 
 Extrait de l’algorithme :
 ```
@@ -423,7 +402,7 @@ Public • The long-term outlook for the semiconductor industry remains promisin
 
 > remplacé par une version plus récente (2024-11-18, d63-c2)
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 38970 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 34962 ms
 
 Extrait de l’algorithme :
 ```
@@ -439,85 +418,9 @@ Contexte envoyé :
 Public Page 4July 17, 2024 Investor key messages • Global megatrends in the electronics industry, supported by a highly profitable and fiercely innovative ecosystem, are expected to continue to fuel growth across the semiconductor market • Growth in semiconductor end markets and increasing lithography intensity are driving demand for our products and services • ASML’s comprehensive product portfolio is aligned with our customers’ roadmaps, delivering cost effective solutions in support of all applications from leading edge to mature nodes • Based on different market scenarios1 as presented during our Investor Day in November 2022, we modeled an opportunity to reach annual revenue in 2025 between approximately €30 billion and €40 billion, with a gross margin between approximately 54% and 56% and in 2030 an annual revenue between approximately €44 billion and €60 billion, with a gross margin between approximately 56% and 60% • ASML and its supply chain partners are actively adding and improving capacity to meet current and future customer demand • We continue to execute our ESG Sustainability strategy and shared the latest progress and actions to reach our targets in our integrated Annual Report 2023, published on February 14, 2024 • We expect to continue to return significant amounts of cash to our shareholders through a combination of growing dividends and share buybacks 1 based on third party research and our assumptions
 ```
 
-### d76-c1 — chiffre_affaires — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 52007 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,4…
-```
-
-Valeurs candidates : 100 % — 2100
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,426.2 11,936.3 15,025.2 n Total footprint (in kt)1 11,465.6 11,974.4 15,060.3 n No target Scope 3 CO2e emissions intensity (per €m revenue)3 0.61 0.56 0.55 n/a 1.016 Scope 3 CO2e emissions intensity (per €m gross profit)3 1.165 1.116 1.060 • No target Reduction in GHG emissions from projects (kt) n/a 2.6 1.6 n/a Energy efficiency 5.1 Products – NXE energy use per wafer pass (in kWh) 8.3 (NXE:3600D) 8.3 (NXE:3600D) 7.7 (NXE:3600D) n No target Products – NXT energy use per wafer pass (in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 100% Renewable electricity (of total electricity purchased) 92% 91% 91% n (10)% Energy consumption (NXE) (reduction in % of baseline 2018 1.4 MW) (6)% (NXE:3600D) (6)% (NXE:3600D) (12)% (NXE:3600D) n No target Throughput (in wph) (NXE) 160 (NXE:3600D) 160 (NXE:3600D) 160 (NXE:3600D) n/a (60)% Energy use per wafer pass (NXE) (reduction in % of baseline 2018)6 (35)% (NXE:3600D) (35)% (NXE:3600D) (40)% (NXE:3600D)
-[… tronqué dans le journal …]
-```
-
-### d76-c2 — chiffre_affaires — score 9
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 52008 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,4…
-```
-
-Valeurs candidates : 92 % — 2100
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,426.2 11,936.3 15,025.2 n Total footprint (in kt)1 11,465.6 11,974.4 15,060.3 n No target Scope 3 CO2e emissions intensity (per €m revenue)3 0.61 0.56 0.55 n/a 1.016 Scope 3 CO2e emissions intensity (per €m gross profit)3 1.165 1.116 1.060 • No target Reduction in GHG emissions from projects (kt) n/a 2.6 1.6 n/a Energy efficiency 5.1 Products – NXE energy use per wafer pass (in kWh) 8.3 (NXE:3600D) 8.3 (NXE:3600D) 7.7 (NXE:3600D) n No target Products – NXT energy use per wafer pass (in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 100% Renewable electricity (of total electricity purchased) 92% 91% 91% n (10)% Energy consumption (NXE) (reduction in % of baseline 2018 1.4 MW) (6)% (NXE:3600D) (6)% (NXE:3600D) (12)% (NXE:3600D) n No target Throughput (in wph) (NXE) 160 (NXE:3600D) 160 (NXE:3600D) 160 (NXE:3600D) n/a (60)% Energy use per wafer pass (NXE) (reduction in % of baseline 2018)6 (35)% (NXE:3600D) (35)% (NXE:3600D) (40)% (NXE:3600D)
-[… tronqué dans le journal …]
-```
-
-### d76-c3 — chiffre_affaires — score 9
-
-Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 52006 ms — jugé en groupe de 3
-
-Extrait de l’algorithme :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,4…
-```
-
-Valeurs candidates : 91 % — 2100
-
-- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
-
-Contexte envoyé :
-```
-Our overall performance in 2023 Progress tracking Topic Target 2025 Performance indicator 2021 2022 2023 Status Climate action Net zero Scope 1 – Direct emissions from fossil fuels in our operations (kt) 19.3 17.3 19.2 • Net zero Scope 2 – Indirect emissions from energy consumption (kt) [market-based]2 20.1 20.8 15.9 • Net zero (2040) Scope 3 – Indirect emissions from total value chain (kt)3 11,426.2 11,936.3 15,025.2 n Total footprint (in kt)1 11,465.6 11,974.4 15,060.3 n No target Scope 3 CO2e emissions intensity (per €m revenue)3 0.61 0.56 0.55 n/a 1.016 Scope 3 CO2e emissions intensity (per €m gross profit)3 1.165 1.116 1.060 • No target Reduction in GHG emissions from projects (kt) n/a 2.6 1.6 n/a Energy efficiency 5.1 Products – NXE energy use per wafer pass (in kWh) 8.3 (NXE:3600D) 8.3 (NXE:3600D) 7.7 (NXE:3600D) n No target Products – NXT energy use per wafer pass (in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 100% Renewable electricity (of total electricity purchased) 92% 91% 91% n (10)% Energy consumption (NXE) (reduction in % of baseline 2018 1.4 MW) (6)% (NXE:3600D) (6)% (NXE:3600D) (12)% (NXE:3600D) n No target Throughput (in wph) (NXE) 160 (NXE:3600D) 160 (NXE:3600D) 160 (NXE:3600D) n/a (60)% Energy use per wafer pass (NXE) (reduction in % of baseline 2018)6 (35)% (NXE:3600D) (35)% (NXE:3600D) (40)% (NXE:3600D)
-[… tronqué dans le journal …]
-```
-
-### d37-c9 — chiffre_affaires — score 8.5
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 115324 ms
-
-Extrait de l’algorithme :
-```
-Description Target Performance Energy efficiency and climate action Net scope 1 and 2 CO2e emissions GHG neutral by 2025 0 kt Gross scope 1 and 2 CO2e emissions 45 kt by 2025 (SBTi) 26 kt Net scope 3 CO2e emissions (Mt) GHG neutral by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-80% suppliers (based on CO2e emissions) to reduc…
-```
-
-Valeurs candidates : 75 % — 2030
-
-- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
-
-Contexte envoyé :
-```
-STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 142 General disclosures Environmental Social Governance ESG sustainability at a glance We are focused on creating sustainable long-term value for all our stakeholders and shaping a sustainable future. Our ESG sustainability strategy is based on the topics significant to our organization. The strategic performance indicators on this page are monitored at Board level, underpinned by additional performance indicators which we report on in the following chapters/sections. Our vision is to enable groundbreaking technology to solve some of humanity’s toughest challenges Our business strategy 1 Deepen customer trust 2 Extend our technology and holistic product leadership 3 Strengthen ecosystem relationships 4 Create an exceptional workplace 5 Drive operational excellence 6 Deliver on ESG sustainability Environmental Read more on page 149 > Social Read more on page 206 > Governance Read more on page 257 > We aim to help expand computing power while minimizing energy use, emissions and waste. Our focus on energy efficiency and climate action – and on the circular economy – is fundamental to achieving this goal. We aim to deliver responsible growth that benefits all our stakeholders – providing an attractive workplace for all, building a responsible value chain, fueling innovation in our ecosystem and being a valued partner to communities. We aim to act on our responsibilities and anchor them across
-[… tronqué dans le journal …]
-```
-
 ### d37-c19 — croissance — score 8.5
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 56502 ms
+Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 52792 ms
 
 Extrait de l’algorithme :
 ```
@@ -534,66 +437,9 @@ Our pathway toward our scope 1 and 2 emission targets 1. Historic values shown i
 [… tronqué dans le journal …]
 ```
 
-### d52-c7 — chiffre_affaires — score 8.5
+### d76-c11 — chiffre_affaires — score 8.5
 
-Verdict : **rejeté (non_verifie)** — élargissement jusqu’à l’étape 0 — 88291 ms
-
-Extrait de l’algorithme :
-```
-In line with prior years, we aim for R&D costs to be in the 10–15% range of revenue in future years.
-```
-
-Valeurs candidates : 10 à 15 % — 2040
-
-- étape 0 (avant 0, après 0) : corrigé — vérification finale : ÉCHEC valeur_min=5
-
-Contexte envoyé :
-```
-Resources Following our product roadmaps, we innovate across our entire product portfolio through strong investments in R&D. When we design new systems, we increasingly focus on reducing energy consumption and cost, while increasing performance and availability. The R&D costs are therefore not solely attributable to our GHG emission- reduction targets, but our product roadmaps always aim to contribute to ASML's strategic goals. With the inclusion of the Circular Economy objective under the EU Taxonomy Regulation as of 2024, the R&D costs related to the design and manufacturing of our products are reported as eligible opex under the target activity CE 1.2 Manufacture of electrical and electronic equipment. When the R&D costs are capitalized under IFRS, it is part of the EU Taxonomy capex KPI. In line with prior years, we aim for R&D costs to be in the 10–15% range of revenue in future years. The incremental part of the financial resources directly contributing to the achievement of our product use energy- reduction targets cannot be derived from our total R&D costs. Looking ahead We will continue to work on the energy efficiency of our systems and other product families. For our EUV systems, we plan to deliver LSM (Turbo Pumps) Sleep Mode, which is part of our overarching Sleep Mode product family (TWINSCAN NXE:3800). This feature will enable further energy reduction toward our 5.1 kWh/wafer target. As part of an overall semiconductor industry initiative, several customers con
-[… tronqué dans le journal …]
-```
-
-### d52-c8 — fcf — score 8.5
-
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 63567 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and aligned in their decision-making and the execution of the strategy in the business via mutual approval on (i) certain investment decisions affecting the lithography business, and (ii) the r…
-```
-
-Valeurs candidates : 0.01 % — 2032
-
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
-
-Contexte envoyé :
-```
-26. Related parties Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems. Carl Zeiss SMT GmbH is capable of developing and producing these items only in limited numbers and only through the use of manufacturing and testing facilities in Oberkochen and Wetzlar, Germany. Our relationship with Carl Zeiss SMT GmbH is structured as a strategic alliance that is run under the principle of ‘two companies, one business’ and is focused on continuous innovation and improvement of operational excellence in the lithography business. We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH. Based on the 24.9% investment, Carl Zeiss SMT Holding GmbH & Co. KG and its subsidiaries are considered related parties. We have had several framework agreements in place with Carl Zeiss SMT GmbH since 1997. 2021 framework agreement We entered into a new framework agreement in September 2021 with Carl Zeiss SMT GmbH, with effect as of the beginning of 2021. This agreement, which we refer to as the 2021 framework agreement, replaced our key existing framework agreements and continues our strategic alliance to meet end customer demand. The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and a
-[… tronqué dans le journal …]
-```
-
-### d52-c9 — fcf — score 8.5
-
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 63567 ms — jugé en groupe de 2
-
-Extrait de l’algorithme :
-```
-The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and aligned in their decision-making and the execution of the strategy in the business via mutual approval on (i) certain investment decisions affecting the lithography business, and (ii) the r…
-```
-
-Valeurs candidates : 1 % — 2032
-
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
-
-Contexte envoyé :
-```
-26. Related parties Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems. Carl Zeiss SMT GmbH is capable of developing and producing these items only in limited numbers and only through the use of manufacturing and testing facilities in Oberkochen and Wetzlar, Germany. Our relationship with Carl Zeiss SMT GmbH is structured as a strategic alliance that is run under the principle of ‘two companies, one business’ and is focused on continuous innovation and improvement of operational excellence in the lithography business. We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH. Based on the 24.9% investment, Carl Zeiss SMT Holding GmbH & Co. KG and its subsidiaries are considered related parties. We have had several framework agreements in place with Carl Zeiss SMT GmbH since 1997. 2021 framework agreement We entered into a new framework agreement in September 2021 with Carl Zeiss SMT GmbH, with effect as of the beginning of 2021. This agreement, which we refer to as the 2021 framework agreement, replaced our key existing framework agreements and continues our strategic alliance to meet end customer demand. The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and a
-[… tronqué dans le journal …]
-```
-
-### d76-c13 — chiffre_affaires — score 8.5
-
-Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 103740 ms
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 99879 ms
 
 Extrait de l’algorithme :
 ```
@@ -610,114 +456,366 @@ Q Is shrink still the most important driver of innovation? Martin: In line with 
 [… tronqué dans le journal …]
 ```
 
-### d76-c16 — fcf — score 8.5
+### d52-c12 — chiffre_affaires — score 7
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 44173 ms — jugé en groupe de 3
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 49442 ms
 
 Extrait de l’algorithme :
 ```
-The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and aligned in their decision-making and the execution of the strategy in the business via mutual approval on (i) certain investment decisions affecting the lithography business, and (ii) the r…
+Our market opportunity Based on different market scenarios shared during our 2024 Investor Day, we presented an opportunity to achieve the following: 2030 €44–60bn Annual revenue 56–60% Gross margin STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 39 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our business strate…
 ```
 
-Valeurs candidates : … à 1 Md EUR — 2032
+Valeurs candidates : 56 à 60 % — 2030
+
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
+
+Contexte envoyé :
+```
+Our purpose is to unlock the potential of people and society by pushing technology to new limits. Our vision is that we enable groundbreaking technology to solve some of humanity’s toughest challenges. Our market opportunity Based on different market scenarios shared during our 2024 Investor Day, we presented an opportunity to achieve the following: 2030 €44–60bn Annual revenue 56–60% Gross margin STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 39 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct Our business strategy Our business strategy consists of six priorities that will drive long-term growth Deepen customer trust Extend our technology and holistic product leadership 1 2 • Innovate on our entire portfolio to continue to provide critical, differentiated and cost-effective solutions to our customers • Enable chipmakers in their pursuit of more powerful, smaller, cheaper, more integrated and more energy- efficient chips, with an affordable and holistic lithography roadmap across the entire ASML portfolio • Place cost and energy consumption reduction at the core of value creation for customers by continuing to simplify process flows, ensuring the highest transistor density at all process steps, and promoting technologies that scale improved productivity, lower costs of technology for customers and reduce emissions • Maximize good printed transistors from lithography by: a. Maximizing yield with 
+[… tronqué dans le journal …]
+```
+
+### d59-c19 — chiffre_affaires — score 7
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18531 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0…
+```
+
+Valeurs candidates : 0.6 % — 2030
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0.6% 0.8% 1980 1990 2000 2010 2020 2030 S e m ic o n d u c to r s a le s a s % o f n o m in a l G D P Semiconductor sales as % of global nominal GDP have steadily grown across the previous computing waves
+```
+
+### d59-c20 — chiffre_affaires — score 7
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 18531 ms — jugé en groupe de 2
+
+Extrait de l’algorithme :
+```
+Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0…
+```
+
+Valeurs candidates : 0.8 % — 2030
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public Page 11 We are particularly encouraged by the rapid progress in Artificial Intelligence We also see AI driving an increase in semiconductor sales as a % of global GDP, in the coming years Data AI power compute (+memory) Mainstream edge compute Sensors Connecting IoT AI Source: ASML analysis, International Monetary Fund (IMF), SEMINovember 14, 2024 PC Internet Smartphone AI 0.0% 0.2% 0.4% 0.6% 0.8% 1980 1990 2000 2010 2020 2030 S e m ic o n d u c to r s a le s a s % o f n o m in a l G D P Semiconductor sales as % of global nominal GDP have steadily grown across the previous computing waves
+```
+
+### d63-c16 — croissance — score 7
+
+> écarté : exclu : remplacé par une version plus récente (2026-02-25, d6-c1)
+
+> remplacé par une version plus récente (2026-02-25, d6-c1)
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 29348 ms
+
+Extrait de l’algorithme :
+```
+Strategic considerationsWafer capacity: Million wafer starts/month (Mwspm) 11.2 15.1 2025 2030 5% 5-8% Growth 2025-2030 (Kwspm/yr.) Total wafer demand 780 Strategic considerations 85 Total wafer capacity 865 November 14, 2024 Source: ASML analysis
+```
+
+Valeurs candidates : 5 à 8 % — 2030
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+Public Wafer capacity will be driven by both wafer demand & strategic considerations As a result, we expect 5-8% extra overall capacity by 2030 on top of demand-driven additions Page 12 • Tech sovereignty leading to less efficient use of the installed capacity as countries/regions aim to (re)gain fab footprint. • Increased emphasis on supply security resulting in geographically diversified ownership profile, in turn making load balancing more difficult. • Intensified competition could lead to period with overcapacity as players try to capture market share. Strategic considerationsWafer capacity: Million wafer starts/month (Mwspm) 11.2 15.1 2025 2030 5% 5-8% Growth 2025-2030 (Kwspm/yr.) Total wafer demand 780 Strategic considerations 85 Total wafer capacity 865 November 14, 2024 Source: ASML analysis
+```
+
+### d52-c14 — chiffre_affaires — score 6.5
+
+> écarté : exclu : horizon court (année cible 2024 < 2027 (document 2025))
+
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+
+Extrait de l’algorithme :
+```
+STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+```
+
+Valeurs candidates : 28.3 Md EUR — 2030
+
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
+
+Contexte envoyé :
+```
+Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
+[… tronqué dans le journal …]
+```
+
+### d52-c15 — chiffre_affaires — score 6.5
+
+Verdict : **rejeté (autre_metrique)** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+
+Extrait de l’algorithme :
+```
+STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+```
+
+Valeurs candidates : 50.5 % — 2030
+
+- étape 0 (avant 0, après 0) : rejeté [autre_metrique] — vérification finale : ok — incohérence métrique/unité : chiffre_affaires doit être un montant en Md/M (unité reçue : %)
+
+Contexte envoyé :
+```
+Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
+[… tronqué dans le journal …]
+```
+
+### d52-c16 — marge_brute — score 6.5
+
+Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 38316 ms — jugé en groupe de 3
+
+Extrait de l’algorithme :
+```
+STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2024 52 At a glance Q&A with the CEO 2024 stories Our business Performance Risk Corporate conduct A year of transition and preparation, ahead of the upturn to come (continued) Message from our Executive Vice President and Chief Financial Officer Roger Dassen €28.3bn Total net sales 50.5% Gross margin €3.0bn Returne…
+```
+
+Valeurs candidates : 3 Md EUR — 2030
 
 - étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
 
 Contexte envoyé :
 ```
-26. Related parties Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems. Carl Zeiss SMT GmbH is capable of developing and producing these items only in limited numbers and only through the use of manufacturing and testing facilities in Oberkochen and Wetzlar, Germany. Our relationship with Carl Zeiss SMT GmbH is structured as a strategic alliance that is run under the principle of ‘two companies, one business’ and is focused on continuous innovation and improvement of operational excellence in the lithography business. We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH. Based on the 24.9% investment, Carl Zeiss SMT Holding GmbH & Co. KG and its subsidiaries are considered related parties. We have had several framework agreements in place with Carl Zeiss SMT GmbH since 1997. 2021 Framework Agreement We entered into a new framework agreement in September 2021 with Carl Zeiss SMT GmbH, with effect as of the beginning of 2021. This agreement, which we refer to as the 2021 framework agreement, replaced our key existing framework agreements and continues our strategic alliance to meet end customer demand. The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and a
+Managing the cycles of our industry The semiconductor industry has always been cyclical, with the peaks and troughs driving a sharp focus on cost and cash management in the short term while preparing the ground for the growth opportunities throughout the entire ecosystem in the longer term. While artificial intelligence (AI) continues to be a growth driver for the semiconductor industry, this is not benefiting all customers equally in the short term. This, combined with competitive foundry dynamics, has led to several fab push-outs and consequent changes in lithography demand timing, in particular for EUV. In terms of our Memory business, customers have limited their capacity additions, with greater emphasis on the technology transition supporting high-bandwidth memory (HBM) and DDR5 (double data rate 5) AI-related demand. However, ASML is very much a business focused on the long term. Led by AI together with the energy transition and electrification, the industry growth drivers will continue to expand the application space for both advanced and mature nodes. Therefore, we remain confident about growth opportunities in the long term. Realizing the potential of AI AI has the potential to be the next big driver of productivity and innovation for the wider society. Today, we see industries across the board preparing to incorporate AI capabilities in their upcoming critical applications. This in turn is translating into major investments in the field of high- performance computin
 [… tronqué dans le journal …]
 ```
 
-### d76-c19 — fcf — score 8.5
+### d6-c1 — cagr — score 7
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 44173 ms — jugé en groupe de 3
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 14825 ms
 
 Extrait de l’algorithme :
 ```
-The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and aligned in their decision-making and the execution of the strategy in the business via mutual approval on (i) certain investment decisions affecting the lithography business, and (ii) the r…
+of a 9% CAGR between 2025-2030, projected
 ```
 
-Valeurs candidates : 912.4 M EUR — 2032
+Valeurs candidates : 9 % — 2030
 
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
+- étape 0 (avant 0, après 0) : validé — vérification finale : ok
 
 Contexte envoyé :
 ```
-26. Related parties Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems. Carl Zeiss SMT GmbH is capable of developing and producing these items only in limited numbers and only through the use of manufacturing and testing facilities in Oberkochen and Wetzlar, Germany. Our relationship with Carl Zeiss SMT GmbH is structured as a strategic alliance that is run under the principle of ‘two companies, one business’ and is focused on continuous innovation and improvement of operational excellence in the lithography business. We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH. Based on the 24.9% investment, Carl Zeiss SMT Holding GmbH & Co. KG and its subsidiaries are considered related parties. We have had several framework agreements in place with Carl Zeiss SMT GmbH since 1997. 2021 Framework Agreement We entered into a new framework agreement in September 2021 with Carl Zeiss SMT GmbH, with effect as of the beginning of 2021. This agreement, which we refer to as the 2021 framework agreement, replaced our key existing framework agreements and continues our strategic alliance to meet end customer demand. The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and a
-[… tronqué dans le journal …]
+of a 9% CAGR between 2025-2030, projected
 ```
 
-### d76-c20 — fcf — score 8.5
+### d63-c14 — cagr — score 8
 
-Verdict : **rejeté (pas_un_objectif)** — élargissement jusqu’à l’étape 0 — 44173 ms — jugé en groupe de 3
+> écarté : périmé : année cible 2025 < 2026
+
+Verdict : **corrigé : 15 à 25 % — 2025 → 15 à 25 % — 2025** — élargissement jusqu’à l’étape 0 — 32157 ms
 
 Extrait de l’algorithme :
 ```
-The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and aligned in their decision-making and the execution of the strategy in the business via mutual approval on (i) certain investment decisions affecting the lithography business, and (ii) the r…
+Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Logic: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 10-20% November 14, 2024 ; * Source: ASML analysis; * EUV exposures are 0.33NA equivalents, which can also include 0.55NA e…
 ```
 
-Valeurs candidates : 364.4 M EUR — 2032
+Valeurs candidates : 15 à 25 % — 2025
 
-- étape 0 (avant 0, après 0) : rejeté [pas_un_objectif]
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
 
 Contexte envoyé :
 ```
-26. Related parties Carl Zeiss SMT GmbH is our single supplier, and we are their single customer, of optical columns for lithography systems. Carl Zeiss SMT GmbH is capable of developing and producing these items only in limited numbers and only through the use of manufacturing and testing facilities in Oberkochen and Wetzlar, Germany. Our relationship with Carl Zeiss SMT GmbH is structured as a strategic alliance that is run under the principle of ‘two companies, one business’ and is focused on continuous innovation and improvement of operational excellence in the lithography business. We have a 24.9% interest in Carl Zeiss SMT Holding GmbH & Co. KG (ultimate parent is Carl Zeiss AG), which owns 100% of the shares in Carl Zeiss SMT GmbH. Based on the 24.9% investment, Carl Zeiss SMT Holding GmbH & Co. KG and its subsidiaries are considered related parties. We have had several framework agreements in place with Carl Zeiss SMT GmbH since 1997. 2021 Framework Agreement We entered into a new framework agreement in September 2021 with Carl Zeiss SMT GmbH, with effect as of the beginning of 2021. This agreement, which we refer to as the 2021 framework agreement, replaced our key existing framework agreements and continues our strategic alliance to meet end customer demand. The key components to the framework agreement are: • A behavior and interaction model that fosters mutual respect and understanding • A governance model that enables both companies to become more effective and a
-[… tronqué dans le journal …]
+Public Advanced logic & DRAM shrink is expected to drive further layers & spending Increase in exposures, combined with wafer volume translates into double-digit EUV spending CAGRs Page 13 Advanced Logic: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 10-20% November 14, 2024 ; * Source: ASML analysis; * EUV exposures are 0.33NA equivalents, which can also include 0.55NA exposures at a ratio of one 0.55NA exposure to two 0.33NA exposures 2025 2030 19-21 25-30 DRAM: Average # of Total EUV Exposures* EUV litho spending CAGR (2025-2030): 15-25% 2025 2030 5 7-10 4-6Expected average High NA (0.55NA) Exposures 2-3Expected average High NA (0.55NA) Exposures
+```
+
+### d58-c7 — croissance — score 6
+
+> écarté : exclu : métrique non liée (aucun mot « croissance » à moins de 8 mots du chiffre)
+
+Verdict : **corrigé : 26 % — 2024 → 18 à 26 % — 2025** — élargissement jusqu’à l’étape 0 — 29556 ms
+
+Extrait de l’algorithme :
+```
+Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRAM Page 18 D R A M G b p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ’15-’23: 18% DRAM Source: Logic history: ASML end market model, DRAM history: WSTS, projections: ASML 10 100 1000 2015 2020 2025 2030…
+```
+
+Valeurs candidates : 26 % — 2024
+
+- étape 0 (avant 0, après 0) : corrigé — vérification finale : ok
+
+Contexte envoyé :
+```
+Public 10 100 1000 2015 2020 2025 2030 So, we continue to anticipate strong transistor growth for both logic and DRAM And we expect the semiconductor demand mix to shift towards advanced logic and DRAM Page 18 D R A M G b p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ’15-’23: 18% DRAM Source: Logic history: ASML end market model, DRAM history: WSTS, projections: ASML 10 100 1000 2015 2020 2025 2030 T ra n s is to rs p ro d u c e d [ 1 0 1 8 / m o n th ] C GR ‘15-’23: 26% Logic November 14, 2024
+```
+
+### d60-c1 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 0 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c2 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 50 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c3 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 100 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c4 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 150 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c5 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 200 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c6 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 14822 ms — jugé en groupe de 6
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 250 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
+```
+
+### d60-c7 — chiffre_affaires — score 6
+
+Verdict : **rejeté (chiffre_historique)** — élargissement jusqu’à l’étape 0 — 32789 ms
+
+Extrait de l’algorithme :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capabilit…
+```
+
+Valeurs candidates : 300 % — 2024
+
+- étape 0 (avant 0, après 0) : rejeté [chiffre_historique]
+
+Contexte envoyé :
+```
+Public EUV Installed Base will further grow in coming years, >20 years lifetime anticipated ASML supports customers to optimize output of their 0.33 NA EUV & 0.55 NA EUV installed base over lifetime Page 34 Availability (Service) Life cycle extension (Service) Upgrades Cost per Exposure (Service) Increase fleet availability Reduce machine long downs Performance extension Increase system capability Cost roadmap over lifetime Standardize service actions over NXE and EXE Upgrade machines to extend lifetime R e la ti v e s a le s o v e r th e s c a n n e r lif e ti m e 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 0% 50% 100% 150% 200% 250% Years Upgrades and service System sales 300% Over 20 years, service & upgrades expected to add significant value for customers and ASML November 14, 2024
 ```
 
 <details>
-<summary>Candidats écartés au pré-tri (43)</summary>
+<summary>Candidats écartés au pré-tri (32)</summary>
 
+- doublon d’un candidat mieux classé (rang 5) — chiffre_affaires 1 T USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 6) — chiffre_affaires 1 T USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 7) — chiffre_affaires 1 T USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 8) — chiffre_affaires 1 T USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 10) — chiffre_affaires 1 T USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 16) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 14) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 16) — cagr 1 aucune USD — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 18) — cagr 1 aucune USD — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 20) — cagr 1 aucune USD — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 21) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 22) — marge_brute 56 à 60 % — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 23) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
 - doublon d’un candidat mieux classé (rang 24) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 25) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 26) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 28) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 29) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 30) — marge_brute 54 à 56 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 31) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 32) — marge_brute 56 à 60 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 36) — marge_brute 54 à 56 % — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 37) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
-- doublon d’un candidat mieux classé (rang 38) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 26) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 27) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 28) — marge_brute 54 à 56 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 29) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 30) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 31) — marge_brute 54 à 56 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 32) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 33) — marge_brute 56 à 60 % — 2030 — score 9
+- doublon d’un candidat mieux classé (rang 34) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 35) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 37) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 38) — marge_brute 56 à 60 % — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 39) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 40) — marge_brute 56 à 60 % — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 41) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
+- doublon d’un candidat mieux classé (rang 42) — marge_brute 56 à 60 % — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 43) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 44) — marge_brute 56 à 60 % — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 45) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
 - doublon d’un candidat mieux classé (rang 46) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 47) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 48) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 49) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 50) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 54) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 55) — marge_brute 56 à 60 % — 2030 — score 8.5
-- doublon d’un candidat mieux classé (rang 58) — fcf 0.01 % — 2032 — score 8.5
-- doublon d’un candidat mieux classé (rang 59) — fcf 1 % — 2032 — score 8.5
-- doublon d’un candidat mieux classé (rang 62) — chiffre_affaires 1 T USD — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 63) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 7
-- doublon d’un candidat mieux classé (rang 71) — cagr 9 % — 2030 — score 7
-- écarté au pré-tri (rang 77) — chiffre_affaires 50 % — 2024 — score 6
-- écarté au pré-tri (rang 78) — chiffre_affaires 100 % — 2024 — score 6
-- écarté au pré-tri (rang 79) — chiffre_affaires 150 % — 2024 — score 6
-- écarté au pré-tri (rang 80) — chiffre_affaires 200 % — 2024 — score 6
-- écarté au pré-tri (rang 81) — chiffre_affaires 250 % — 2024 — score 6
-- écarté au pré-tri (rang 82) — chiffre_affaires 300 % — 2024 — score 6
-- écarté au pré-tri (rang 83) — marge_brute 4 % — 2024 — score 6
+- doublon d’un candidat mieux classé (rang 48) — chiffre_affaires 44 à 60 Md EUR — 2030 — score 7
 
 </details>
 
 <details>
-<summary>Candidats exclus avant le juge : hors sujet (532)</summary>
+<summary>Candidats exclus avant le juge : hors sujet (523)</summary>
 
 - [horizon court] chiffre_affaires — Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%", press release dated October 14, 2026
 - [horizon court] marge_brute — Full-year 2026 total net sales expected to be between €44 billion and €45 billion, with a gross margin around 56%", press release dated October 14, 2026
@@ -807,57 +905,59 @@ Contexte envoyé :
 - [horizon court] bpa — The proposed total dividend per ordinary share represents approximately 30% of earnings per share in 2025.
 - [marche] croissance — This resulted in semiconductor market growth of more than 20% in 2025 and created a supply-demand imbalance as the manufacturing capacity additions following the severe Memory market correction in 202
 - [marche] chiffre_affaires — With the semiconductor industry projected to surpass $1 trillion in sales by 20301, ASML is preparing for a period of significant business growth through 2030.
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
-- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
 - [marche] croissance — Under the venture capital valuation method, expected market growth and market share (applying a business expansion rate of approximately 60%, which reflects market consensus on AI sector growth rate t
 - [marche] croissance — Under the venture capital valuation method, expected market growth and market share (applying a business expansion rate of approximately 60%, which reflects market consensus on AI sector growth rate t
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Performance metric Weight Performance targets1 Actual performance Pay-out2 % of targetThreshold Target Stretch EBIT Margin (%) (Non-GAAP measure) 60% 28.0% 30.5% 33.0% 34.6% 150.0% Customer Orientatio
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
+- [remuneration] marge_operationnelle — Short-Term Incentive 2026 For 2026, the Supervisory Board has decided to apply the following STI performance measures: Performance metric Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orienta
 - [marché] croissance — Market outlook At our 2024 Investor Day, we communicated an expected semiconductor market growth of a 9% CAGR between 2025-2030, projected to surpass $1 trillion by 2030.
+- [marché] cagr — Market outlook At our 2024 Investor Day, we communicated an expected semiconductor market growth of a 9% CAGR between 2025-2030, projected to surpass $1 trillion by 2030.
 - [marché] chiffre_affaires — Based on our modelling of the different scenarios we expect global semi sales to grow at 9% CAGR (2025-2030) and surpass $1 trillion by 2030.
 - [marché] croissance — This translates into an expected overall wafer demand growth of 780K wafer starts per month per year (2025-2030), on average.
 - [marché] cagr — For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
 - [marché] cagr — For the period from 2025 to 2030, for advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
-- [métrique non liée] chiffre_affaires — Description Target Performance Energy efficiency and climate action Net scope 1 and 2 CO2e emissions GHG neutral by 2025 0 kt Gross scope 1 and 2 CO2e emissions 45 kt by 2025 (SBTi) 26 kt Net scope 3 
+- [métrique non liée] chiffre_affaires — emissions 45 kt by 2025 (SBTi) 26 kt Net scope 3 CO2e emissions (Mt) GHG neutral by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-
+- [métrique non liée] chiffre_affaires — l by 2040 11.5 Mt Scope 3 intensity in CO2e (per €m gross profit) 0.93 kt by 2025 (SBTi) 0.67 kt Commitment from our top-80% suppliers (based on CO2e emissions) to reduce their CO2e footprint by 2030 
 - [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
 - [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
 - [métrique non liée] croissance — STRATEGIC REPORT CORPORATE GOVERNANCE SUSTAINABILITY FINANCIALS ASML Annual Report 2025 155 General disclosures Environmental Social Governance How we are managing energy efficiency and climate action
@@ -979,13 +1079,18 @@ Contexte envoyé :
 - [remuneration] marge_operationnelle — Short-Term Incentive 2025 For 2025, the Supervisory Board has decided to apply the following STI performance measures under the proposed 2025 Remuneration Policy for the Board of Management: Performan
 - [marché] chiffre_affaires — We expect that global semiconductor sales will grow by 9% compound annual growth rate over the period 2025 to 2030 and passing the $1 trillion mark in 2030.
 - [métrique non liée] cagr — We expect that global semiconductor sales will grow by 9% compound annual growth rate over the period 2025 to 2030 and passing the $1 trillion mark in 2030.
+- [marché] cagr — We expect that the microchip market will continue to grow in line with a 9% CAGR from 2025 to 2030 and surpass $1 trillion by 2030.
 - [marché] chiffre_affaires — In terms of end markets, we see servers, data centers and storage as the key initial beneficiary of this emergence of AI, with associated semiconductor sales for this end market expected to exceed $35
 - [marché] cagr — For the period from 2025 to 2030, for Advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
 - [marché] cagr — For the period from 2025 to 2030, for Advanced Logic, we expect an EUV litho spending CAGR of 10-20% and for DRAM, we expect an EUV litho spending CAGR of 15-25%.
 - [horizon court] croissance — During 2024, we invested €45.2 million in community projects, including a collaboration with local partners that aims to add affordable homes to the Brainport Eindhoven area, alleviating some of the p
 - [horizon court] croissance — In addition, we started the execution of the following projects per region: Veldhoven (the Netherlands): • Investigation of improving waste management at our main Veldhoven campus to accommodate furth
 - [horizon court] croissance — In addition, we started the execution of the following projects per region: Veldhoven (the Netherlands): • Investigation of improving waste management at our main Veldhoven campus to accommodate furth
+- [marché] chiffre_affaires — our people Powering technology forward... with With the semiconductor industry projected to grow to $1 trillion in sales by 2030, ASML will need to grow to meet customer and market demand – and our ne
 - [marché] croissance — We continue to invest heavily in R&D, positioning ourselves to capitalize on the anticipated growth in the semiconductor market, which could exceed $1 trillion by 2030, driven largely by AI advancemen
+- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
+- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
+- [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
 - [horizon court] cagr — Semiconductor industry market (continued) Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key d
 - [trimestriel] chiffre_affaires — ASML 2024 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 29, 2025 ASML reports €28.3 billion total net sales and €7.6 billion net income in 2024 2025 total net sales expected 
 - [trimestriel] chiffre_affaires — ASML 2024 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 29, 2025 ASML reports €28.3 billion total net sales and €7.6 billion net income in 2024 2025 total net sales expected 
@@ -1192,30 +1297,7 @@ Contexte envoyé :
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
 - [remuneration] marge_operationnelle — Short-Term Incentive 2024 For 2024, the Supervisory Board has decided to apply the following STI performance measures: Weight EBIT Margin (%) (Non-GAAP measure) 60% Customer Orientation 20% Consisting
-- [remuneration] chiffre_affaires — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] chiffre_affaires — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] chiffre_affaires — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
-- [remuneration] resultat_net — Relationship between accounted remuneration and company’s performance The following table provides an overview of the relationship between accounted remuneration and the company’s performance for the 
+- [métrique non liée] chiffre_affaires — in kWh)4 0.56 (NXT:1980Ei) 0.55 (NXT:2100i) 0.52 (NXT:1980Fi) n/a No target Energy consumption (in TJ) 1,689 1,633 1,729 n/a 100 TJ Energy savings worldwide through projects (in TJ)5 12.7 31.7 47.3 • 
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
@@ -1227,6 +1309,13 @@ Contexte envoyé :
 - [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
 - [métrique non liée] chiffre_affaires — As our revenue increases rapidly, so too does our financial commitment to supporting innovation – in 2023, we invested €4.0 billion (based on US GAAP) in R&D.
 - [marché] croissance — The semiconductor end markets, such as automotive, data centers, industrial and consumer electronics, are expected to grow, and we expect the total semiconductor market to grow around 9%1 year-on-year
+- [financement] fcf — Carl Zeiss SMT GmbH a minimum adjusted free cash flow floor in an annual period, if certain criteria are met • A commitment from ASML to finance the capital expenditures of Carl Zeiss SMT GmbH up to €
+- [financement] fcf — inancing takes place through loan agreements, with the key terms being: • Ten years term loans with linear annual repayment after a three years-year grace period • Interest rate subject to a floor of 
+- [financement] fcf — e through loan agreements, with the key terms being: • Ten years term loans with linear annual repayment after a three years-year grace period • Interest rate subject to a floor of 0.01% and a cap of 
+- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [horizon court] chiffre_affaires — Key facts in 2023 €27.6bn 42,416 Total net sales Employees (FTE) €23.2bn Asia €3.2bn US €1.2bn EMEA 19,805 in Operations 15,604 in R&D 7,007 in Sales and Support Read more on page 42 > Read more on pa
+- [horizon court] cagr — Smartphone Personal computing Consumer electronics Automotive Industrial electronics Wired and wireless infrastructure Servers, data centers and storage Key driver Continued refresh of all semiconduct
 - [trimestriel] chiffre_affaires — Public ASML 2023 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 24, 2024 ASML reports €27.6 billion net sales and €7.8 billion net income in 2023 2024 expected to be a transit
 - [trimestriel] chiffre_affaires — Public ASML 2023 Fourth-Quarter and Full-Year results Veldhoven, the Netherlands January 24, 2024 ASML reports €27.6 billion net sales and €7.8 billion net income in 2023 2024 expected to be a transit
 - [trimestriel] chiffre_affaires — Q4 results summary • Net sales of €7.2 billion, net system sales of €5.7 billion, Installed Base Management1 sales of €1.6 billion • Gross margin of 51.4% • Operating margin2 of 33.1% • Net income as 
