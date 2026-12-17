@@ -180,6 +180,66 @@
       "nom": "NIKE, Inc.",
       "cik": "0000320187",
       "lei": null
+    },
+    {
+      "symbole": "DEO",
+      "nom": "Diageo plc",
+      "cik": "0000835403",
+      "lei": null
+    },
+    {
+      "symbole": "BCS",
+      "nom": "Barclays PLC",
+      "cik": "0000312069",
+      "lei": null
+    },
+    {
+      "symbole": "TTE",
+      "nom": "TotalEnergies SE",
+      "cik": "0000879764",
+      "lei": null
+    },
+    {
+      "symbole": "RACE",
+      "nom": "Ferrari N.V.",
+      "cik": "0001648416",
+      "lei": null
+    },
+    {
+      "symbole": "STLA",
+      "nom": "Stellantis N.V.",
+      "cik": "0001605484",
+      "lei": null
+    },
+    {
+      "symbole": "LOGI",
+      "nom": "Logitech International S.A.",
+      "cik": "0001032975",
+      "lei": null
+    },
+    {
+      "symbole": "MDT",
+      "nom": "Medtronic plc",
+      "cik": "0001613103",
+      "lei": null
+    },
+    {
+      "symbole": "MMM",
+      "nom": "3M Company",
+      "cik": "0000066740",
+      "lei": null
+    },
+    {
+      "symbole": "WMT",
+      "nom": "Walmart Inc.",
+      "cik": "0000104169",
+      "lei": null
+    },
+    {
+      "symbole": "SONY",
+      "nom": "Sony Group Corporation",
+      "cik": "0000313838",
+      "lei": null
     }
   ]
 }
