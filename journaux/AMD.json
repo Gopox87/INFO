@@ -1,0 +1,372 @@
+{
+  "symbole": "AMD",
+  "demarre_le": "2026-12-17T07:28:43.880Z",
+  "documents": [
+    {
+      "type": "8-K",
+      "date": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+      "nb_caracteres": 3985,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
+      "nb_caracteres": 5348,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+      "nb_caracteres": 4401,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+      "nb_caracteres": 3749,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000163/amd-20260817.htm",
+      "nb_caracteres": 5029,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526354029/d142696d8k.htm",
+      "nb_caracteres": 15067,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amd-20260804.htm",
+      "nb_caracteres": 4392,
+      "erreur": null
+    },
+    {
+      "type": "8-K",
+      "date": "2026-07-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "nb_caracteres": 8464,
+      "erreur": null
+    }
+  ],
+  "candidats": [
+    {
+      "id": "c1",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 40875
+    },
+    {
+      "id": "c2",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 41356
+    },
+    {
+      "id": "c3",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+      "score": 8.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "vocabulaire historique -0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2028,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "(b) The recipient will earn an additional number of PRSUs equal to 0%, 25% or 50% of the number of PRSUs (if any) earned by such named executive officer under clause (a), above, depending on the Company’s non-GAAP earnings per share (“ EPS ”) for fiscal 2028 as compared to the Company’s target fiscal 2026 non-GAAP EPS.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 41538
+    },
+    {
+      "id": "c4",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3"
+      ],
+      "valeurs": {
+        "valeur_min": 0,
+        "valeur_max": 0,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 43563
+    },
+    {
+      "id": "c5",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3"
+      ],
+      "valeurs": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "bpa",
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 25,
+        "valeur_max": 25,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027
+      },
+      "duree_ms": 46245
+    },
+    {
+      "id": "c6",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "bpa",
+      "extrait": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS.",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3"
+      ],
+      "valeurs": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2027,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "If a change of control occurs before the Company reports its fiscal 2028 earnings, but after the Company reports its fiscal 2027 earnings, the recipient will earn 0%, 25%, or 50% of the number of PRSUs (if any) earned by the recipient under clause (a), above, based on the percentage by which the Company’s fiscal 2027 non-GAAP EPS exceeds its fiscal 2026 non-GAAP EPS. If a change of control occurs before the Company reports its fiscal 2027 earnings, no additional PRSUs will be earned by the recipient under this clause (b).",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 44022
+    },
+    {
+      "id": "c7",
+      "document": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000115/amd-20260626.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Name and Title | Target Value // Darren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 7500000,
+        "valeur_max": 7500000,
+        "unite": "aucune",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Name and Title | Target Value\n\nDarren Grasby, Executive Vice President, Chief Sales Officer and President EMEA | $7,500,000",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 36581
+    }
+  ],
+  "notes": [],
+  "duree_ms": 296938
+}

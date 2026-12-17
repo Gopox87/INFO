@@ -1,0 +1,115 @@
+{
+  "symbole": "AZN",
+  "demarre_le": "2026-12-17T07:27:59.956Z",
+  "documents": [
+    {
+      "type": "6-K",
+      "date": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "nb_caracteres": 19507,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010269/a2870f.htm",
+      "nb_caracteres": 3565,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010268/a2867f.htm",
+      "nb_caracteres": 2989,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010111/a6378e.htm",
+      "nb_caracteres": 4071,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009815/a2430d.htm",
+      "nb_caracteres": 22826,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009811/a2426d.htm",
+      "nb_caracteres": 16204,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009808/a2301d.htm",
+      "nb_caracteres": 12140,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009804/a2029d.htm",
+      "nb_caracteres": 11839,
+      "erreur": null
+    }
+  ],
+  "candidats": [
+    {
+      "id": "c1",
+      "document": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010534/a3226h.htm",
+      "metrique": "bpa",
+      "extrait": "The transaction is expected to be dilutive to core EPS by a low to mid single digit percentage through 2029 and become accretive from 2030 and beyond, adding a strong source of earnings growth through the next decade.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "non_verifie",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "AstraZeneca expects to finance the transaction using new debt, supported by a fully committed bridge financing. The transaction is expected to be dilutive to core EPS by a low to mid single digit percentage through 2029 and become accretive from 2030 and beyond, adding a strong source of earnings growth through the next decade.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "valeur_min=5",
+              "valeur_max=5"
+            ]
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 41387
+    }
+  ],
+  "notes": [],
+  "duree_ms": 43924
+}

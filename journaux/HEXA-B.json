@@ -1,0 +1,11 @@
+{
+  "symbole": "HEXA-B",
+  "demarre_le": "2026-12-17T07:42:37.561Z",
+  "documents": [],
+  "candidats": [],
+  "notes": [
+    "Échec de récupération des documents : fetch failed",
+    "Aucun document : resultats non écrits (pas de fichier vide trompeur)."
+  ],
+  "duree_ms": 10494
+}

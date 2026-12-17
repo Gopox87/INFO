@@ -1,6 +1,6 @@
 {
   "symbole": "ASML",
-  "demarre_le": "2026-12-17T07:06:10.690Z",
+  "demarre_le": "2026-12-17T07:17:06.621Z",
   "documents": [
     {
       "type": "6-K",
@@ -116,7 +116,7 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 40960
+      "duree_ms": 46180
     },
     {
       "id": "c2",
@@ -180,7 +180,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 35380
+      "duree_ms": 40704
     },
     {
       "id": "c3",
@@ -244,7 +244,7 @@
         "devise": null,
         "annee_cible": 2026
       },
-      "duree_ms": 39869
+      "duree_ms": 44803
     },
     {
       "id": "c1",
@@ -302,7 +302,7 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 41270
+      "duree_ms": 46694
     },
     {
       "id": "c2",
@@ -366,7 +366,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 35765
+      "duree_ms": 40208
     },
     {
       "id": "c3",
@@ -424,7 +424,7 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 40327
+      "duree_ms": 45818
     },
     {
       "id": "c4",
@@ -488,7 +488,7 @@
         "devise": null,
         "annee_cible": 2026
       },
-      "duree_ms": 35526
+      "duree_ms": 40632
     },
     {
       "id": "c1",
@@ -552,7 +552,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 40568
+      "duree_ms": 45755
     },
     {
       "id": "c2",
@@ -616,7 +616,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 35175
+      "duree_ms": 41255
     },
     {
       "id": "c3",
@@ -674,7 +674,7 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 40304
+      "duree_ms": 46370
     },
     {
       "id": "c4",
@@ -738,7 +738,7 @@
         "devise": null,
         "annee_cible": 2026
       },
-      "duree_ms": 35664
+      "duree_ms": 40903
     },
     {
       "id": "c1",
@@ -802,7 +802,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 40138
+      "duree_ms": 45065
     },
     {
       "id": "c2",
@@ -866,7 +866,7 @@
         "devise": "EUR",
         "annee_cible": 2026
       },
-      "duree_ms": 35332
+      "duree_ms": 40623
     },
     {
       "id": "c3",
@@ -924,7 +924,7 @@
         "horizon": null
       },
       "avant": null,
-      "duree_ms": 37557
+      "duree_ms": 42539
     },
     {
       "id": "c4",
@@ -988,9 +988,9 @@
         "devise": null,
         "annee_cible": 2026
       },
-      "duree_ms": 35692
+      "duree_ms": 40926
     }
   ],
   "notes": [],
-  "duree_ms": 572530
+  "duree_ms": 653333
 }

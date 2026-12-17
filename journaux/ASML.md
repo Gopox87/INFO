@@ -1,6 +1,6 @@
 # Journal ASML
 
-Démarré le 2026-12-17T07:06:10.690Z — durée 572530 ms
+Démarré le 2026-12-17T07:17:06.621Z — durée 653333 ms
 
 ## Documents trouvés (8)
 
@@ -17,7 +17,7 @@ Démarré le 2026-12-17T07:06:10.690Z — durée 572530 ms
 
 ### c1 — chiffre_affaires — score 6
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 40960 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 46180 ms
 
 Extrait de l’algorithme :
 ```
@@ -35,7 +35,7 @@ Contexte envoyé :
 
 ### c2 — marge_brute — score 6
 
-Verdict : **corrigé : 45 Md EUR — 2026 → 44 à 45 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 35380 ms
+Verdict : **corrigé : 45 Md EUR — 2026 → 44 à 45 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 40704 ms
 
 Extrait de l’algorithme :
 ```
@@ -53,7 +53,7 @@ Contexte envoyé :
 
 ### c3 — marge_brute — score 6
 
-Verdict : **corrigé : 56 % — 2026 → 56 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 39869 ms
+Verdict : **corrigé : 56 % — 2026 → 56 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 44803 ms
 
 Extrait de l’algorithme :
 ```
@@ -71,7 +71,7 @@ Contexte envoyé :
 
 ### c1 — chiffre_affaires — score 6
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 41270 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 46694 ms
 
 Extrait de l’algorithme :
 ```
@@ -89,7 +89,7 @@ Contexte envoyé :
 
 ### c2 — marge_brute — score 6
 
-Verdict : **corrigé : 45 Md EUR — 2026 → 43 à 45 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 35765 ms
+Verdict : **corrigé : 45 Md EUR — 2026 → 43 à 45 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 40208 ms
 
 Extrait de l’algorithme :
 ```
@@ -107,7 +107,7 @@ Contexte envoyé :
 
 ### c3 — marge_brute — score 6
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 40327 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 45818 ms
 
 Extrait de l’algorithme :
 ```
@@ -125,7 +125,7 @@ Contexte envoyé :
 
 ### c4 — marge_brute — score 6
 
-Verdict : **corrigé : 56 % — 2026 → 54 à 56 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 35526 ms
+Verdict : **corrigé : 56 % — 2026 → 54 à 56 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 40632 ms
 
 Extrait de l’algorithme :
 ```
@@ -143,7 +143,7 @@ Contexte envoyé :
 
 ### c1 — chiffre_affaires — score 6
 
-Verdict : **corrigé : 36 Md EUR — 2026 → 36 à 40 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 40568 ms
+Verdict : **corrigé : 36 Md EUR — 2026 → 36 à 40 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 45755 ms
 
 Extrait de l’algorithme :
 ```
@@ -161,7 +161,7 @@ Contexte envoyé :
 
 ### c2 — marge_brute — score 6
 
-Verdict : **corrigé : 40 Md EUR — 2026 → 36 à 40 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 35175 ms
+Verdict : **corrigé : 40 Md EUR — 2026 → 36 à 40 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 41255 ms
 
 Extrait de l’algorithme :
 ```
@@ -179,7 +179,7 @@ Contexte envoyé :
 
 ### c3 — marge_brute — score 6
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 40304 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 46370 ms
 
 Extrait de l’algorithme :
 ```
@@ -197,7 +197,7 @@ Contexte envoyé :
 
 ### c4 — marge_brute — score 6
 
-Verdict : **corrigé : 53 % — 2026 → 51 à 53 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 35664 ms
+Verdict : **corrigé : 53 % — 2026 → 51 à 53 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 40903 ms
 
 Extrait de l’algorithme :
 ```
@@ -215,7 +215,7 @@ Contexte envoyé :
 
 ### c1 — chiffre_affaires — score 6
 
-Verdict : **corrigé : 34 Md EUR — 2026 → 34 à 39 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 40138 ms
+Verdict : **corrigé : 34 Md EUR — 2026 → 34 à 39 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 45065 ms
 
 Extrait de l’algorithme :
 ```
@@ -233,7 +233,7 @@ Contexte envoyé :
 
 ### c2 — marge_brute — score 6
 
-Verdict : **corrigé : 39 Md EUR — 2026 → 34 à 39 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 35332 ms
+Verdict : **corrigé : 39 Md EUR — 2026 → 34 à 39 Md EUR — 2026** — élargissement jusqu’à l’étape 0 — 40623 ms
 
 Extrait de l’algorithme :
 ```
@@ -251,7 +251,7 @@ Contexte envoyé :
 
 ### c3 — marge_brute — score 6
 
-Verdict : **validé** — élargissement jusqu’à l’étape 0 — 37557 ms
+Verdict : **validé** — élargissement jusqu’à l’étape 0 — 42539 ms
 
 Extrait de l’algorithme :
 ```
@@ -269,7 +269,7 @@ Contexte envoyé :
 
 ### c4 — marge_brute — score 6
 
-Verdict : **corrigé : 53 % — 2026 → 51 à 53 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 35692 ms
+Verdict : **corrigé : 53 % — 2026 → 51 à 53 % EUR — 2026** — élargissement jusqu’à l’étape 0 — 40926 ms
 
 Extrait de l’algorithme :
 ```

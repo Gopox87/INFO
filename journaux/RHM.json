@@ -1,0 +1,11 @@
+{
+  "symbole": "RHM",
+  "demarre_le": "2026-12-17T07:42:16.578Z",
+  "documents": [],
+  "candidats": [],
+  "notes": [
+    "Échec de récupération des documents : fetch failed",
+    "Aucun document : resultats non écrits (pas de fichier vide trompeur)."
+  ],
+  "duree_ms": 10488
+}

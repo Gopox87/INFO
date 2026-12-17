@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "symbole": "NVS",
+  "genere_le": "2026-12-17T07:42:16Z",
+  "objectifs": [
+    {
+      "metrique": "marge",
+      "valeur_min": 40,
+      "valeur_max": 40,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "35+ potentially submission-enabling readouts through 2031 and 30+ potential high-value pipeline assets, including 10 in late-stage development with multi-billion-dollar peak sales guidance, expected to support sustained mid-single-digit growth long term"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029."
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "“The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031."
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 3,
+      "valeur_max": 10,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 5,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-09-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm"
+      },
+      "extrait": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030"
+    }
+  ]
+}

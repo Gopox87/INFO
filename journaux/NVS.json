@@ -1,0 +1,646 @@
+{
+  "symbole": "NVS",
+  "demarre_le": "2026-12-17T07:33:40.819Z",
+  "documents": [
+    {
+      "type": "6-K",
+      "date": "2026-12-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
+      "nb_caracteres": 12741,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007768/f6k_113026.htm",
+      "nb_caracteres": 16637,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "nb_caracteres": 10843,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000110465926126289/tm2629242d6_6k.htm",
+      "nb_caracteres": 2333,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm",
+      "nb_caracteres": 1520,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+      "nb_caracteres": 11221,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-09-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm",
+      "nb_caracteres": 11804,
+      "erreur": null
+    },
+    {
+      "type": "6-K",
+      "date": "2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm",
+      "nb_caracteres": 16480,
+      "erreur": null
+    }
+  ],
+  "candidats": [
+    {
+      "id": "c1",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "marge",
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "marge",
+        "valeur_min": 40,
+        "valeur_max": 40,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 39180
+    },
+    {
+      "id": "c2",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "croissance",
+      "extrait": "35+ potentially submission-enabling readouts through 2031 and 30+ potential high-value pipeline assets, including 10 in late-stage development with multi-billion-dollar peak sales guidance, expected to support sustained mid-single-digit growth long term",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "35+ potentially submission-enabling readouts through 2031 and 30+ potential high-value pipeline assets, including 10 in late-stage development with multi-billion-dollar peak sales guidance, expected to support sustained mid-single-digit growth long term",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "croissance",
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031
+      },
+      "duree_ms": 41125
+    },
+    {
+      "id": "c3",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "cagr",
+      "extrait": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029. The updated outlook will be featured at the Meet Novartis Management event in London and reflects continued momentum from in-market growth drivers as well as upcoming launches.",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031
+      },
+      "duree_ms": 45593
+    },
+    {
+      "id": "c4",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "“The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031.",
+      "score": 9,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "“As a pure-play innovative medicines company, Novartis has a strong track record of sales growth and core margin expansion, and in 2026 we expect to grow through the largest loss-of-exclusivity impact in our history,” said Vas Narasimhan, CEO of Novartis. “The strength of our in-market portfolio is reflected in higher peak sales guidance for Rhapsido, Kesimpta, Scemblix and Leqvio, which together with our other priority brands underpin our expectation of a +5% cc 1 sales CAGR through 2031. Alongside our late-stage programs advancing through Phase III, our full Phase I and II pipeline gives us further confidence that we can sustain mid-single-digit growth over the longer term.”",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "chiffre_affaires",
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2031,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 49664
+    },
+    {
+      "id": "c5",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Together, these are expected to support sustained mid-single-digit sales growth over the long term.",
+      "score": 7,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "expression d’horizon +2",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 4,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": null,
+        "horizon": "long term"
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Beyond its in-market portfolio, Novartis expects 35+ potentially submission-enabling readouts through 2031. The pipeline includes 30+ potential high-value assets across four core therapeutic areas and three advanced technology platforms: 20+ in registration, Phase III or Phase II, and 10+ currently in or entering Phase I. Ten of the assets in late-stage development have multi-billion-dollar peak sales guidance. Together, these are expected to support sustained mid-single-digit sales growth over the long term.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 41250
+    },
+    {
+      "id": "c6",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "cagr",
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
+      "score": 6,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible = année du document +1",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "cagr",
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2026,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 43409
+    },
+    {
+      "id": "c7",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 3,
+        "valeur_max": 10,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "corrige",
+      "raison": null,
+      "etape_max": 1,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2026"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029\n\nPeak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine in-market assets now with USD 3-10 billion peak sales potential",
+          "verdict": "corrige",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "chiffre_affaires",
+        "valeur_min": 3,
+        "valeur_max": 10,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": 2029,
+        "horizon": null
+      },
+      "avant": {
+        "valeur_min": 3,
+        "valeur_max": 10,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null
+      },
+      "duree_ms": 88094
+    },
+    {
+      "id": "c8",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
+      "score": 5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "vocabulaire d’objectif +2"
+      ],
+      "valeurs": {
+        "valeur_min": 8,
+        "valeur_max": 8,
+        "unite": "Md",
+        "devise": "USD",
+        "annee_cible": null,
+        "horizon": null
+      },
+      "decision": "rejete",
+      "raison": "chiffre_historique",
+      "etape_max": 2,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "This follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2026"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 1,
+          "contexte_envoye": "Leqvio raised from USD 4 billion to USD 5 billion\n\nThis follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.",
+          "verdict": "contexte_insuffisant",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": false,
+            "raison": "non_verifie",
+            "manquants": [
+              "annee=2026"
+            ]
+          },
+          "note": "année absente du contexte envoyé : contexte insuffisant (pas un rejet)",
+          "nb_avant": 1,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        },
+        {
+          "etape": 2,
+          "contexte_envoye": "Leqvio raised from USD 4 billion to USD 5 billion\n\nThis follows the recent upgrade of Rhapsido/remibrutinib peak sales guidance to USD 8 billion across chronic spontaneous urticaria (CSU), chronic inducible urticaria (CIndU) and relapsing multiple sclerosis (RMS), with additional multi-billion-dollar potential across all other indications.\n\nNovartis now has nine de-risked, in-market assets with peak sales potential of USD 3-10 billion: Kisqali, Rhapsido, Cosentyx, Kesimpta, Pluvicto, Scemblix, Leqvio, the Zolgensma Group (Zolgensma and Itvisma) and Fabhalta.",
+          "verdict": "rejete",
+          "raison": "chiffre_historique",
+          "erreur": null,
+          "nb_avant": 1,
+          "nb_apres": 1,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": null,
+      "avant": null,
+      "duree_ms": 122560
+    },
+    {
+      "id": "c1",
+      "document": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+      "metrique": "chiffre_affaires",
+      "extrait": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
+      "score": 9.5,
+      "details_score": [
+        "mot-clé métrique dans la phrase +3",
+        "année cible >= année du document +3",
+        "horizon >= 2 ans +1",
+        "vocabulaire d’objectif +2",
+        "tableau avec année +0.5"
+      ],
+      "valeurs": {
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "decision": "valide",
+      "raison": null,
+      "etape_max": 0,
+      "etapes": [
+        {
+          "etape": 0,
+          "contexte_envoye": "&middot; | Novartis maintains its 5-6% five-year sales CAGR guidance for 2025-2030",
+          "verdict": "valide",
+          "raison": "aucune",
+          "erreur": null,
+          "verification": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "verification_annee": {
+            "ok": true,
+            "raison": null,
+            "manquants": []
+          },
+          "nb_avant": 0,
+          "nb_apres": 0,
+          "titres": false,
+          "notes": false
+        }
+      ],
+      "ailleurs": [],
+      "apres": {
+        "metrique": "chiffre_affaires",
+        "valeur_min": 5,
+        "valeur_max": 6,
+        "unite": "%",
+        "devise": null,
+        "annee_cible": 2030,
+        "horizon": null
+      },
+      "avant": null,
+      "duree_ms": 42326
+    }
+  ],
+  "notes": [],
+  "duree_ms": 515759
+}
