@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "symbole": "BP",
+  "genere_le": "2026-12-17T21:11:21Z",
+  "objectifs": [
+    {
+      "metrique": "capex",
+      "valeur_min": 14,
+      "valeur_max": 15,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010552/a3876h.htm"
+      },
+      "extrait": "Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030.",
+      "contexte_regles": "Capital expenditure is expected to be around $14–15 billion, within the $13–15 billion frame for 2027–2030.",
+      "id_journal": "d1-c1"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 10,
+      "valeur_max": 10,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380725000007/bp-20241231.htm"
+      },
+      "extrait": "The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023).",
+      "contexte_regles": "The 2025 target represents the wider aim of achieving ~10% CAGR by 2030 (as set in 2023).",
+      "id_journal": "d98-c1"
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 30,
+      "valeur_max": 40,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "$20bn divestments by 2027, including potential proceeds from Lightsource bp and strategic review of Castrol; reducing net debt, targeting $14-18bn by end 2027; resilient shareholder distributions, guidance of 30-40% of operating cash flow.",
+      "contexte_regles": "$20bn divestments by 2027, including potential proceeds from Lightsource bp and strategic review of Castrol; reducing net debt, targeting $14-18bn by end 2027; resilient shareholder distributions, guidance of 30-40% of operating cash flow.",
+      "id_journal": "d102-c3"
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 13,
+      "valeur_max": 15,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
+      "contexte_regles": "● Reducing capital expenditure: total capex of $13-15bn p.a. to 2027 - $1-3bn lower than in 2024; expected to be ~$15bn in 2025.",
+      "id_journal": "d102-c4"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 4,
+      "valeur_max": 5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Reducing costs: significantly increasing target to $4-5bn of structural cost reductions 2 by end 2027.",
+      "contexte_regles": "● Reducing costs: significantly increasing target to $4-5bn of structural cost reductions 2 by end 2027.",
+      "id_journal": "d102-c6"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 1.5,
+      "valeur_max": 1.5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Structural cost reductions of ~$1.5bn expected to be safely delivered by end 2027.",
+      "contexte_regles": "● Structural cost reductions of ~$1.5bn expected to be safely delivered by end 2027.",
+      "id_journal": "d102-c7"
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 14,
+      "valeur_max": 18,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-03-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380724000008/bp-20231231.htm"
+      },
+      "extrait": "In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.",
+      "contexte_regles": "In February 2024 we announced that we expect capital expenditure to be around $16 billion in 2024 and 2025; and in a range of $14-18 billion through to 2030.",
+      "id_journal": "d154-c14",
+      "candidat": {
+        "valeur_min": 16,
+        "valeur_max": 16,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 12,
+      "valeur_max": 12,
+      "unite": "Md",
+      "devise": "USD",
+      "horizon": "through the cycle",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
+      },
+      "extrait": "BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.",
+      "contexte_regles": "BP’s new capital allocation framework commits to a dividend with an expected annual increase of at least 4% per ordinary share and around $12 billion of annual sustaining capex, through the cycle.",
+      "id_journal": "d2-c5",
+      "candidat": {
+        "valeur_min": 12,
+        "valeur_max": 12,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "croissance_bpa",
+      "valeur_min": 10,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
+      },
+      "extrait": "Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030.",
+      "contexte_regles": "Adjusted earnings per share: compound annual growth rate above 10% a year, 2025–2030.",
+      "id_journal": "d2-c6"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 6,
+      "valeur_max": 16,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-12-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495426010550/a3873h.htm"
+      },
+      "extrait": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
+      "contexte_regles": "Underlying operating expenditure: around $6 billion lower than 2025 to around $16 billion by 2030, including more than $3.5 billion savings from business improvements and cost efficiency.",
+      "id_journal": "d2-c8",
+      "candidat": {
+        "valeur_min": 6,
+        "valeur_max": 6,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 20,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027.",
+      "contexte_regles": "● Growing free cash flow and returns: targeting >20% compound annual growth in adjusted free cash flow to 2027, and returns on average capital employed of >16% by 2027.",
+      "id_journal": "d102-c9"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 20,
+      "valeur_max": 20,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027.",
+      "contexte_regles": "● Growing free cash flow 5 , with compound annual growth of greater than 20%, 2024-2027.",
+      "id_journal": "d102-c11"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 0.5,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000165495425001931/a5454y.htm"
+      },
+      "extrait": "● Reducing costs: annual structural cost reduction of >$0.5bn in low carbon energy by 2027.",
+      "contexte_regles": "● Reducing costs: annual structural cost reduction of >$0.5bn in low carbon energy by 2027.",
+      "id_journal": "d102-c12"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 20,
+      "valeur_max": 20,
+      "unite": "%",
+      "devise": null,
+      "horizon": "target for adjusted free cash flow compound annual growth",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-08-04",
+        "url": "https://www.sec.gov/Archives/edgar/data/313807/000031380726000016/bp-20260630.htm"
+      },
+      "extrait": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.",
+      "contexte_regles": "CMU Cash Flow and ROACE Targets are the following targets first announced by bp on 26 February 2025: (i) bp’s target for adjusted free cash flow compound annual growth of greater than 20% from 2024-2027; and (ii) bp’s target for group ROACE above 16% in 2027.",
+      "id_journal": "d20-c1"
+    }
+  ]
+}

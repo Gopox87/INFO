@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "symbole": "GSK",
+  "genere_le": "2026-12-17T21:11:44Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 40,
+      "valeur_max": null,
+      "unite": "M",
+      "devise": "GBP",
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-06-09",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426005800/a5507h.htm"
+      },
+      "extrait": "The acquisition is expected to contribute to revenue growth from 2027, be incremental to the Group's existing ambition for sales of >£40 billion by 2031 and to strengthen core operating profit through the dolutegravir loss of exclusivity period (2028-2030).",
+      "contexte_regles": "The acquisition is expected to contribute to revenue growth from 2027, be incremental to the Group's existing ambition for sales of >£40 billion by 2031 and to strengthen core operating profit through the dolutegravir loss of exclusivity period (2028-2030).",
+      "id_journal": "d90-c1",
+      "candidat": {
+        "valeur_min": 40,
+        "valeur_max": null,
+        "unite": "Md",
+        "devise": "GBP"
+      }
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 1.9,
+      "valeur_max": 1.9,
+      "unite": "Md",
+      "devise": "GBP",
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009181/a6993a.htm"
+      },
+      "extrait": "The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.",
+      "contexte_regles": "The Accelerate Growth programme is targeting £1.9 billion of annual savings, to be fully realised by 2029, for expected total costs of £2.4 billion, of which £2.1 billion is expected to be cash costs.",
+      "id_journal": "d21-c2"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 2.4,
+      "valeur_max": 2.4,
+      "unite": "M",
+      "devise": "GBP",
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-09-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000119312526384439/d331501d6k.htm"
+      },
+      "extrait": " 3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)",
+      "contexte_regles": " 3-year programme to fund investment in late-stage portfolio and to improve operating margin with £1.9 billion annual savings targeted by 2029 for costs of £2.4 billion (£2.1 billion cash costs)",
+      "id_journal": "d47-c2",
+      "candidat": {
+        "valeur_min": 2.4,
+        "valeur_max": 2.4,
+        "unite": "Md",
+        "devise": "GBP"
+      }
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 38,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "GBP",
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001166/finalresults05-0225.htm"
+      },
+      "extrait": "By 2031, GSK now expects to achieve sales of more than £40 billion (previously >£38 billion) on a risk-adjusted basis and at CER.",
+      "contexte_regles": "By 2031, GSK now expects to achieve sales of more than £40 billion (previously >£38 billion) on a risk-adjusted basis and at CER.",
+      "id_journal": "d565-c2"
+    }
+  ]
+}

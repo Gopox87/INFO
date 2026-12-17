@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "symbole": "NOK",
+  "genere_le": "2026-12-17T21:10:15Z",
+  "objectifs": [
+    {
+      "metrique": "ebit",
+      "valeur_min": 2.7,
+      "valeur_max": 3.2,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
+      },
+      "extrait": "The company now targets to grow its annual comparable operating profit to a range of EUR 2.7 to 3.2 billion by 2028.",
+      "contexte_regles": "The company now targets to grow its annual comparable operating profit to a range of EUR 2.7 to 3.2 billion by 2028.",
+      "id_journal": "d52-c1"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 6,
+      "valeur_max": 8,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
+      },
+      "extrait": "sales growth in Network Infrastructure: Nokia targets 6-8% net sales CAGR during 2025-2028.",
+      "contexte_regles": "&middot; | Net sales growth in Network Infrastructure: Nokia targets 6-8% net sales CAGR during 2025-2028.",
+      "id_journal": "d52-c3"
+    },
+    {
+      "metrique": "ebit",
+      "valeur_min": 200,
+      "valeur_max": 200,
+      "unite": "M",
+      "devise": "EUR",
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2024-06-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000119312524171437/d824486dex993.htm"
+      },
+      "extrait": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*.",
+      "contexte_regles": "Targeted net comparable operating profit synergies of EUR 200 million by 2027*.",
+      "id_journal": "d304-c1"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 800,
+      "valeur_max": null,
+      "unite": "M",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-03-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926024172/tm268130d1_ex99-1.htm"
+      },
+      "extrait": "We have secured annual contracted recurring revenue of over EUR 800 million through 2030, providing a healthy foundation for future success.",
+      "contexte_regles": "We have secured annual contracted recurring revenue of over EUR 800 million through 2030, providing a healthy foundation for future success.",
+      "id_journal": "d200-c7"
+    },
+    {
+      "metrique": "marge_operationnelle",
+      "valeur_min": 13,
+      "valeur_max": 17,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
+      },
+      "extrait": "Infrastructure operating margin: 13% to 17% by 2028",
+      "contexte_regles": "Infrastructure operating margin: 13% to 17% by 2028",
+      "id_journal": "d52-c6"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 48,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925113946/tm2531737d1_6k.htm"
+      },
+      "extrait": "Infrastructure gross margin: 48-50% by 2028",
+      "contexte_regles": "Infrastructure gross margin: 48-50% by 2028",
+      "id_journal": "d52-c7"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 200,
+      "valeur_max": 200,
+      "unite": "M",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-07-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926086081/tm2621179d1_6k.htm"
+      },
+      "extrait": "At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings.",
+      "contexte_regles": "At the time this was expected to take 2-3 years with integration charges of between EUR 350 and 400 million and the expectation to deliver EUR 200 million in cost savings.",
+      "id_journal": "d13-c5",
+      "candidat": {
+        "valeur_min": 200,
+        "valeur_max": 200,
+        "unite": "M",
+        "devise": "EUR"
+      }
+    },
+    {
+      "metrique": "ebit",
+      "valeur_min": 1.5,
+      "valeur_max": 1.5,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-01-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465926007608/tm264427d1_6k.htm"
+      },
+      "extrait": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028.",
+      "contexte_regles": "Network Infrastructure operating margin 13% to 17% by 2028 Mobile Infrastructure gross margin 48-50% by 2028 Mobile Infrastructure operating profit Grow from a base of EUR 1.5 billion Group common and other operating expenses EUR 150 million operating expenses down from the current EUR 350 million run-rate by 2028.",
+      "id_journal": "d46-c6"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 1,
+      "valeur_max": 1,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-03-13",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000092461325000008/nok-20241231.htm"
+      },
+      "extrait": "net sales of EUR 1 billion by 2028.",
+      "contexte_regles": "in data center IP networking, with a view to driving incremental net sales of EUR 1 billion by 2028.",
+      "id_journal": "d99-c1"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 1.4,
+      "valeur_max": 1.5,
+      "unite": "Md",
+      "devise": "EUR",
+      "horizon": "mid-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2024-04-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465924048737/tm2412173d1_6k.htm"
+      },
+      "extrait": "The business will now focus its resources on expanding in new growth areas with the next goal to increase our annual licensing net sales run-rate to EUR 1.4 to 1.5 billion in the mid-term.",
+      "contexte_regles": "The business will now focus its resources on expanding in new growth areas with the next goal to increase our annual licensing net sales run-rate to EUR 1.4 to 1.5 billion in the mid-term.",
+      "id_journal": "d145-c14"
+    }
+  ]
+}

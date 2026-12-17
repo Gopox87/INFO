@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "symbole": "SONY",
+  "genere_le": "2026-12-17T21:26:18Z",
+  "objectifs": [
+    {
+      "metrique": "capex",
+      "valeur_min": 1.5,
+      "valeur_max": 1.5,
+      "unite": "T",
+      "devise": "USD",
+      "annee_cible": 2024,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-06-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312524167500/d797371d20f.htm"
+      },
+      "extrait": "plan, Sony Group Corporation established a capital expenditure target of 1.5 trillion yen and a strategic investment target of 2 trillion yen or more including share repurchases, aiming to grow its business over the long term, beyond the duration of the plan.",
+      "contexte_regles": "Regarding the capital allocation plan in the fourth mid-range plan, Sony Group Corporation established a capital expenditure target of 1.5 trillion yen and a strategic investment target of 2 trillion yen or more including share repurchases, aiming to grow its business over the long term, beyond the duration of the plan.",
+      "id_journal": "d139-c1",
+      "candidat": {
+        "valeur_min": 1.5,
+        "valeur_max": 1.5,
+        "unite": "T",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 10,
+      "valeur_max": 11.2,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2026-06-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/313838/000119312526274893/d28719d20f.htm"
+      },
+      "extrait": "The target range to be achieved for CAGR of operating income (continuing operations) for the fiscal year ended March 31, 2026, was set between 10%, which is the target under the fifth mid-range plan, and 11.2%, which is the CAGR calculated based on the operating income of continuing operations of 1 trillion 35.3 billion yen for the fiscal year ended March 31, 2024, and the forecast for the operat…",
+      "contexte_regles": "The target range to be achieved for CAGR of operating income (continuing operations) for the fiscal year ended March 31, 2026, was set between 10%, which is the target under the fifth mid-range plan, and 11.2%, which is the CAGR calculated based on the operating income of continuing operations of 1 trillion 35.3 billion yen for the fiscal year ended March 31, 2024, and the forecast for the operating income of continuing operations of 1 trillion 280 billion yen for the fiscal year ended March 31, 2026, which was disclosed in May 2025.",
+      "id_journal": "d28-c3",
+      "candidat": {
+        "valeur_min": 11.2,
+        "valeur_max": 11.2,
+        "unite": "%",
+        "devise": null
+      }
+    }
+  ]
+}

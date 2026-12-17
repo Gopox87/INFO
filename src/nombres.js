@@ -26,7 +26,7 @@ const PCT_SRC =
 const VALEUR_SRC =
   '(?:(?<cur1>' + CUR_SRC + ')\\s*|(?<![' + L + '\\d.,]))' +
   NUM.replace('(', '(?<num>') +
-  '(?:\\s*(?<mot>' + MULT_MOTS + ')\\.?(?![' + L + '])|(?<court>[kKmM])(?![' + L + ']))?' +
+  '(?:\\s*(?<mot>' + MULT_MOTS + ')\\.?(?![' + L + '])|(?<court>[kKmM])(?![' + L + '])|(?<fois>[x\u00D7])(?![' + L + '\\d]))?' +
   '(?:\\s*(?<pct>' + PCT_SRC + '))?' +
   '(?:\\s*(?<cur2>' + CUR_SRC + ')(?!\\s*\\d))?';
 
@@ -117,6 +117,7 @@ function lireValeur(m) {
     echelle: ech.code,
     facteur: ech.facteur,
     pourcentage: !!g.pct,
+    fois: !!g.fois,
     devise: deviseDe(g.cur1) || deviseDe(g.cur2),
     aMonnaie: !!(g.cur1 || g.cur2),
   };
@@ -145,7 +146,8 @@ function assembler(v1, v2, texte) {
   if (min > max) [min, max] = [max, min];
   min = Number(min.toPrecision(12));
   max = Number(max.toPrecision(12));
-  const unite = pourcentage ? '%' : code || 'aucune';
+  const fois = v1.fois || (v2 ? v2.fois : false);
+  const unite = pourcentage ? '%' : code || (fois ? 'x' : 'aucune');
   const res = {
     min,
     max,
@@ -234,10 +236,12 @@ export function extraireValeurs(texte) {
       const m2 = RE_VALEUR_Y.exec(texte);
       if (m2) {
         const cand = lireValeur(m2);
-        const sansUniteChezV1 = !v1.pourcentage && !v1.echelle && !v1.aMonnaie;
-        if (cand && !(estAnneeNue(cand) && !sansUniteChezV1) && !estAnneeNue(v1)) {
+        const sansUniteChezV1 = !v1.pourcentage && !v1.echelle && !v1.aMonnaie && !v1.fois;
+        // Une fourchette relie deux nombres de la MÊME grandeur : « 5 % to $16 billion » n'en est pas une.
+        const memeGrandeur = !((v1.pourcentage && cand && (cand.echelle || cand.aMonnaie) && !cand.pourcentage) || (cand && cand.pourcentage && (v1.echelle || v1.aMonnaie) && !v1.pourcentage));
+        if (cand && memeGrandeur && !(estAnneeNue(cand) && !sansUniteChezV1) && !estAnneeNue(v1)) {
           // Une fourchette n'a de sens que si au moins une borne porte une unité.
-          if (!sansUniteChezV1 || cand.pourcentage || cand.echelle || cand.aMonnaie) {
+          if (!sansUniteChezV1 || cand.pourcentage || cand.echelle || cand.aMonnaie || cand.fois) {
             v2 = cand;
             if (!v2.devise && v1.devise) v2.devise = v1.devise;
             if (!v1.devise && v2.devise) v1.devise = v2.devise;
@@ -245,7 +249,7 @@ export function extraireValeurs(texte) {
         }
       }
     }
-    const aUnite = v1.pourcentage || v1.echelle || v1.aMonnaie || (v2 && (v2.pourcentage || v2.echelle || v2.aMonnaie));
+    const aUnite = v1.pourcentage || v1.echelle || v1.aMonnaie || v1.fois || (v2 && (v2.pourcentage || v2.echelle || v2.aMonnaie || v2.fois));
     if (!aUnite) continue;
     const r = assembler(v1, v2, texte);
     res.push(r);

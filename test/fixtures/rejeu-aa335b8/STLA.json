@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "symbole": "STLA",
+  "genere_le": "2026-12-17T21:30:27Z",
+  "objectifs": [
+    {
+      "metrique": "marge",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm"
+      },
+      "extrait": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "contexte_regles": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "id_journal": "d134-c4",
+      "candidat": {
+        "valeur_min": 5,
+        "valeur_max": 5,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm"
+      },
+      "extrait": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "contexte_regles": "• AOI margin of 5 percent by 2028 and 7 percent by 2030, with improvements expected in the near term;",
+      "id_journal": "d134-c5",
+      "candidat": {
+        "valeur_min": 7,
+        "valeur_max": 7,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": 7,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-05-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm"
+      },
+      "extrait": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
+      "contexte_regles": "• AOI margin of 7% by 2030, with significant improvements in the near term;",
+      "id_journal": "d140-c4"
+    },
+    {
+      "metrique": "fcf",
+      "valeur_min": 6,
+      "valeur_max": 6,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-05-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000047/a99305222026_stla.htm"
+      },
+      "extrait": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
+      "contexte_regles": "• Positive Industrial Free Cashflow in 2027, increasing to €6 billion in 2030; and",
+      "id_journal": "d140-c5"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 6,
+      "valeur_max": 6,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000064/stellantisnv20260630semi-a.htm"
+      },
+      "extrait": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives.",
+      "contexte_regles": "The recently launched multi‑year Value Creation Program is set to deliver approximately €6 billion run-rate of annual cost reductions by 2028 compared with a 2025 baseline, while supporting revenue initiatives.",
+      "id_journal": "d134-c11"
+    },
+    {
+      "metrique": "marge",
+      "valeur_min": null,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "horizon": "across the cycle",
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2024-06-13",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000085/a99206132024_stla.htm"
+      },
+      "extrait": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point",
+      "contexte_regles": "Ability to deliver double-digit margins across the cycle, with a < 50% break-even point",
+      "id_journal": "d239-c2",
+      "candidat": {
+        "valeur_min": null,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 1.9,
+      "valeur_max": 2.2,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2026-02-26",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm"
+      },
+      "extrait": "time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.2",
+      "id_journal": "d29-c3"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 1.9,
+      "valeur_max": 2.1,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000013/stellantis-20241231.htm"
+      },
+      "extrait": "period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
+      "contexte_regles": "• The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 1.9 percent to 2.1 percent .",
+      "id_journal": "d59-c4"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 2,
+      "valeur_max": 2,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-02-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548424000022/stellantis-20231231.htm"
+      },
+      "extrait": "the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+      "contexte_regles": "◦ The expected future cash flows include a normalized terminal period to estimate the future result beyond the time period explicitly considered which incorporated a long-term growth rate assumption of 2.0 percent",
+      "id_journal": "d110-c3"
+    }
+  ]
+}

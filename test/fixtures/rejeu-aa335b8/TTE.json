@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "symbole": "TTE",
+  "genere_le": "2026-12-17T21:32:57Z",
+  "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 5,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-11-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926120831/tm2628570d1_ex99-10.htm"
+      },
+      "extrait": "This increase is in line with the shareholder returns policy approved by the Board of Directors and announced during the Strategy and Outlook Presentation in New York on September 28, 2026, which provides for annual dividend growth of more than 5% through 2030, in line with the Company’s expected cash flow growth.",
+      "contexte_regles": "This increase is in line with the shareholder returns policy approved by the Board of Directors and announced during the Strategy and Outlook Presentation in New York on September 28, 2026, which provides for annual dividend growth of more than 5% through 2030, in line with the Company’s expected cash flow growth.",
+      "id_journal": "d73-c1"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 2,
+      "valeur_max": 3,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2035,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      "extrait": "This solid base allows TotalEnergies to set an ambition for 2-3% growth per year over the period 2030-2035 by leveraging its proven track record in exploration and accessing discovered resources.",
+      "contexte_regles": "This solid base allows TotalEnergies to set an ambition for 2-3% growth per year over the period 2030-2035 by leveraging its proven track record in exploration and accessing discovered resources.",
+      "id_journal": "d91-c1"
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 7.5,
+      "valeur_max": 7.5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-17.htm"
+      },
+      "extrait": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030.",
+      "contexte_regles": "While confirming its growth objectives, TotalEnergies announces a $7.5 billion savings program (Capex + Opex) over 2026-2030.",
+      "id_journal": "d230-c1",
+      "candidat": {
+        "valeur_min": 7.5,
+        "valeur_max": 7.5,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 70,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-17.htm"
+      },
+      "extrait": "Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 2 compared to 2024 at $70/b and $8/Mbtu.",
+      "contexte_regles": "Integrated LNG is expected to deliver cash flow growth of more than 70% by 2030 2 compared to 2024 at $70/b and $8/Mbtu.",
+      "id_journal": "d230-c2"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 20,
+      "valeur_max": 20,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      "extrait": "+20% electricity generation growth per year , reaching 100-120 TWh/y by 2030 representing around 20% of the Company's energy mix by then .",
+      "contexte_regles": "+20% electricity generation growth per year , reaching 100-120 TWh/y by 2030 representing around 20% of the Company's energy mix by then .",
+      "id_journal": "d91-c4"
+    },
+    {
+      "metrique": "fcf",
+      "valeur_min": 10,
+      "valeur_max": 10,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      "extrait": "This growth of cash accretive new productions will translate into a strong free cash flow increase of around $10 billion from 2025 to 2030 at same price deck, representing an increase of more than $4 per share.",
+      "contexte_regles": "This growth of cash accretive new productions will translate into a strong free cash flow increase of around $10 billion from 2025 to 2030 at same price deck, representing an increase of more than $4 per share.",
+      "id_journal": "d91-c6",
+      "candidat": {
+        "valeur_min": 10,
+        "valeur_max": 10,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 3,
+      "valeur_max": 3,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2025-10-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925095236/tm2526548d1_ex99-17.htm"
+      },
+      "extrait": "TotalEnergies plans for +3% per year oil and gas growth between 2024 and 2030 thanks to the start-up of accretive projects from its rich portfolio, 95% of 2030 production being either already running or under development.",
+      "contexte_regles": "TotalEnergies plans for +3% per year oil and gas growth between 2024 and 2030 thanks to the start-up of accretive projects from its rich portfolio, 95% of 2030 production being either already running or under development.",
+      "id_journal": "d230-c8"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 50,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2024-11-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465924113348/tm2426879d1_ex99-2.htm"
+      },
+      "extrait": "Natural gas is indeed at the core of TotalEnergies’ transition strategy through an outstanding LNG growth (+50% over 2024-2030) and a gas-to-power integration supporting its profitable Integrated Power strategy to complement the intermittent renewables.",
+      "contexte_regles": "Natural gas is indeed at the core of TotalEnergies’ transition strategy through an outstanding LNG growth (+50% over 2024-2030) and a gas-to-power integration supporting its profitable Integrated Power strategy to complement the intermittent renewables.",
+      "id_journal": "d345-c4",
+      "candidat": {
+        "valeur_min": 50,
+        "valeur_max": 50,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "capex",
+      "valeur_min": 1,
+      "valeur_max": 1,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "EX-99",
+        "date": "2026-02-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465926013065/tm265640d1_ex99-2.htm"
+      },
+      "extrait": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
+      "contexte_regles": "Due to this accelerated inorganic growth within the Integrated Power segment, the Company is lowering its annual net Capex guidance by $1 billion per year to $14-16 billion per year for 2026-2030, of which $2-3 billion is for Integrated Power, while maintaining its 2030 electricity generation target of 100-120 TWh.",
+      "id_journal": "d172-c1"
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur_min": 0.2,
+      "valeur_max": 0.2,
+      "unite": "M",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm"
+      },
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.",
+      "contexte_regles": "// Ø taking into account a CO 2 cost of $200 /t, inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of $0.2 on net income, TotalEnergies share.",
+      "id_journal": "d38-c3",
+      "candidat": {
+        "valeur_min": 0.2,
+        "valeur_max": 0.2,
+        "unite": "aucune",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur_min": 0.5,
+      "valeur_max": 0.5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-03-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465925029751/tot-20241231x20f.htm"
+      },
+      "extrait": "Ø | taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.",
+      "contexte_regles": "// Ø taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2030 onwards for all assets would have an additional negative impact of approximately $0.5 billion in net income, TotalEnergies share.",
+      "id_journal": "d38-c4",
+      "candidat": {
+        "valeur_min": 0.5,
+        "valeur_max": 0.5,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    },
+    {
+      "metrique": "resultat_net",
+      "valeur_min": 0.8,
+      "valeur_max": 0.8,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-03-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/879764/000110465924040994/tot-20231231x20f.htm"
+      },
+      "extrait": "Ø | Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.",
+      "contexte_regles": "// Ø Taking into account a CO 2 cost of $200 /t inflated by 2% /year from 2029 onwards for all assets would have an additional negative impact of approximately $0.8 billion in net income, TotalEnergies share.",
+      "id_journal": "d57-c4",
+      "candidat": {
+        "valeur_min": 0.8,
+        "valeur_max": 0.8,
+        "unite": "Md",
+        "devise": "USD"
+      }
+    }
+  ]
+}

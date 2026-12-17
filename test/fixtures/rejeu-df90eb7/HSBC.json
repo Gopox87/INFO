@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "symbole": "HSBC",
+  "genere_le": "2026-12-17T21:19:17Z",
+  "objectifs": [
+    {
+      "metrique": "roe",
+      "valeur_min": 17,
+      "valeur_max": 17,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+      "contexte_regles": "We remain confident in achieving the targets we set out in February 2026, including a RoTE of 17% or better for 2026, 2027 and 2028, excluding notable items.",
+      "id_journal": "d62-c1",
+      "candidat": {
+        "valeur_min": 17,
+        "valeur_max": 17,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 50,
+      "valeur_max": 50,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
+      "contexte_regles": "We maintain our dividend payout ratio target basis of 50% for 2026, 2027 and 2028.",
+      "id_journal": "d62-c2"
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 0.5,
+      "valeur_max": 0.5,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
+      "contexte_regles": "Through the privatisation of Hang Seng Bank, we expect to realise $0.5bn in annualised pre-tax revenue and cost synergies across both our brands in Hong Kong by the end of 2028.",
+      "id_journal": "d62-c3"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-10-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426009161/a6042a-689248271.htm"
+      },
+      "extrait": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.",
+      "contexte_regles": "We continue to target year-on-year growth in revenue from 2026 to 2028, rising to 5% growth in 2028 compared with 2027, excluding notable items and on a constant currency basis.",
+      "id_journal": "d62-c5"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-10-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495425012267/a0904fnew.htm"
+      },
+      "extrait": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.",
+      "contexte_regles": "- While demand for lending remained muted in 9M25, we continue to expect mid-single digit percentage growth for year-on-year customer lending balances over the medium to long term.",
+      "id_journal": "d244-c3"
+    },
+    {
+      "metrique": "distributions",
+      "valeur_min": 14,
+      "valeur_max": 14.5,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000046/livedocq12025earningsrelea.htm"
+      },
+      "extrait": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target",
+      "contexte_regles": "– We intend to manage the CET1 capital ratio within our medium-term target range of 14% to 14.5%, with a dividend payout ratio target",
+      "id_journal": "d428-c3"
+    },
+    {
+      "metrique": "roe",
+      "valeur_min": 14,
+      "valeur_max": 16,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-02-20",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm"
+      },
+      "extrait": "external commitment of mid-teens RoTE over the medium term.",
+      "contexte_regles": "environment. The minimum target for RoTE is aligned to our external commitment of mid-teens RoTE over the medium term.",
+      "id_journal": "d503-c5",
+      "candidat": {
+        "valeur_min": 14,
+        "valeur_max": 16,
+        "unite": "%",
+        "devise": null
+      }
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 3,
+      "valeur_max": 3,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000052/hsbc-20250630.htm"
+      },
+      "extrait": "to achieve long-term profit growth of 3.00% .",
+      "contexte_regles": "– Long-term asset growth rate: 3.25% (31 December 2024: 3.25% ) for periods after 2028, which is the rate that assets are expected to grow to achieve long-term profit growth of 3.00% .",
+      "id_journal": "d336-c9"
+    },
+    {
+      "metrique": "roe",
+      "valeur_min": 14,
+      "valeur_max": 16,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium-term",
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2025-02-20",
+        "url": "https://www.sec.gov/Archives/edgar/data/1089113/000108911325000040/hsbc-20241231.htm"
+      },
+      "extrait": "sustainable returns and mid-teens RoTE over the medium-term.",
+      "contexte_regles": "current year whilst supporting our external commitment to deliver sustainable returns and mid-teens RoTE over the medium-term.",
+      "id_journal": "d503-c13"
+    }
+  ]
+}

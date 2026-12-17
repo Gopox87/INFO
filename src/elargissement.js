@@ -12,7 +12,7 @@
 // Un rejet exige une raison de la liste fermée RAISONS_REJET.
 
 import { estDelai } from './delai.js';
-import { verifierSortie, verifierCoherence } from './verification.js';
+import { verifierSortie, verifierCoherence, reconcilierEcriture } from './verification.js';
 
 export const MAX_ETAPES = 4;
 export const MAX_AILLEURS = 5;
@@ -209,8 +209,41 @@ async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '',
       trace.note = 'incohérence métrique/unité : ' + coh.motif;
       return { type: 'rejete', raison: coh.raison, trace };
     }
+    // Écriture du texte : « £15bn » = 15 Md GBP. Une unité / devise changée par le juge est corrigée d'après le texte ; des nombres qui
+    // ne sont pas une valeur écrite du texte (fusion « 5 % by 2028 and 7 % by 2030 » -> 5–7 %) ramènent aux valeurs du candidat.
+    if (sortie.verdict === 'corrige') {
+      const rec = reconcilierEcriture(finales, texte, candidat);
+      if (rec.action === 'unite_corrigee' || rec.action === 'repli') {
+        Object.assign(finales, rec.valeurs);
+        // Valeurs ramenées au candidat : la correction du juge n'est pas fiable, son année non plus.
+        if (rec.action === 'repli') {
+          finales.annee_cible = candidat.annee_cible;
+          if (sortie.annee != null) sortie = { ...sortie, annee: null };
+        }
+        const coh2 = verifierCoherence(finales);
+        finales.devise = coh2.devise;
+        if (!coh2.ok) {
+          trace.verdict = 'rejete';
+          trace.raison = coh2.raison;
+          trace.note = 'incohérence métrique/unité : ' + coh2.motif;
+          return { type: 'rejete', raison: coh2.raison, trace };
+        }
+        trace.note = (trace.note ? trace.note + ' ; ' : '') + 'cohérence valeur / écriture : ' + rec.detail;
+      }
+    }
     // Année absente du texte envoyé (ex. année du titre de section non encore incluse) :
     // ce n'est pas une invention de valeur, c'est un contexte insuffisant -> on élargit.
+    // Année du juge : sur « valide » le candidat est correct tel quel (l'année de la phrase, « full-year 2026 », ne remplace pas son
+    // horizon) ; sur « corrige » un horizon textuel pluriannuel (« CAGR target ») n'est pas remplacé par une année trop proche.
+    const anneeDoc = dateDocument && /^\d{4}/.test(dateDocument) ? Number(dateDocument.slice(0, 4)) : null;
+    if (sortie.annee != null && (candidat.annee_cible || candidat.horizon)) {
+      const courte = anneeDoc !== null && sortie.annee < anneeDoc + 2;
+      if (sortie.verdict === 'valide' || (candidat.horizon && !candidat.annee_cible && courte)) {
+        trace.note = (trace.note ? trace.note + ' ; ' : '') + 'année du juge ' + sortie.annee + ' ignorée : ' + (sortie.verdict === 'valide' ? 'candidat validé tel quel' : 'horizon pluriannuel « ' + candidat.horizon + ' » conservé');
+        sortie = { ...sortie, annee: null };
+        finales.annee_cible = candidat.annee_cible;
+      }
+    }
     if (sortie.annee != null) {
       const va = verifierSortie({ annee: sortie.annee }, texte);
       trace.verification_annee = va;

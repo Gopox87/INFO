@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "symbole": "PHG",
+  "genere_le": "2026-12-17T21:02:21Z",
+  "objectifs": [
+    {
+      "metrique": "marge_operationnelle",
+      "valeur_min": 14,
+      "valeur_max": 16,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm"
+      },
+      "extrait": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "contexte_regles": "• Philips publishes 2026-2028 financial targets, including mid-single-digit comparable sales growth CAGR over the period and mid-teens Adjusted EBITA margin in 2028",
+      "id_journal": "d11-c2"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 1.5,
+      "valeur_max": 1.5,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2028,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/313216/000162828026006653/a2025q4-philipsquarterlyen.htm"
+      },
+      "extrait": "• EUR 1.5 billion of productivity savings in the period 2026-2028",
+      "contexte_regles": "• EUR 1.5 billion of productivity savings in the period 2026-2028",
+      "id_journal": "d11-c3"
+    }
+  ]
+}

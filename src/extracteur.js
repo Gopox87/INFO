@@ -14,6 +14,8 @@ export const SEUIL_CANDIDAT = 5;
 const METRIQUES = [
   // Rendement des fonds propres (ROE, ROTE, RoCET1), ratio coûts/revenus, FCF par action, distributions, réduction de coûts, capex.
   ['roe', re("(?<![{L}])(?:ROTE|ROCET\\s?1|ROE|ROTCE)(?![{L}])|return\\s+on\\s+(?:average\\s+|allocated\\s+)?(?:tangible\\s+|common\\s+|total\\s+|shareholders['’]?\\s+)*equity|return\\s+on\\s+(?:tangible\\s+)?CET\\s?1(?:\\s+capital)?|rentabilit[ée]\\s+des\\s+capitaux\\s+propres|Eigenkapitalrendite")],
+  // Levier financier : dette nette / EBITDA, ratio de levier, gearing (multiple « 2.5x » ou %). Avant « ebitda » (le mot y est compris).
+  ['levier', re("net\\s+debt\\s*(?:/|to|-to-)\\s*(?:adjusted\\s+)?EBITDA(?:\\s+(?:ratio|multiple|leverage))?|(?:debt|leverage)[\\s-]*to[\\s-]*EBITDA|(?<![{L}])(?:(?:adjusted\\s+|net\\s+|financial\\s+)?leverage\\s+ratio|(?<!operating\\s)(?<!operational\\s)leverage|gearing)(?![{L}])|ratio\\s+d['’]endettement|Verschuldungsgrad")],
   ['ratio_cout_revenu', re("cost[\\s/-]*(?:to[\\s/-]*)?income(?:\\s+ratio)?|cost[\\s/-]*(?:to[\\s/-]*)?revenues?\\s+ratio|efficiency\\s+ratio|coefficient\\s+d['’]exploitation|Aufwand[\\s/-]*Ertrags?[\\s-]*(?:Verh[äa]ltnis|Quote)")],
   ['fcf_par_action', re("(?:free\\s+cash[\\s-]*flow|FCF)(?:\\s+growth)?\\s+per[\\s-]*share|FCF\\s*/\\s*share|cash[\\s-]*flow\\s+(?:growth\\s+)?per\\s+share")],
   ['distributions', re("(?:shareholder|total|cash)\\s+distributions?|distributions?\\s+(?:to|for)\\s+(?:our\\s+)?(?:share|stock)holders|(?:dividend\\s+)?payout\\s+ratio|(?:cash\\s+|capital\\s+)?returns?\\s+to\\s+(?:share|stock)holders|(?:share|stock)holder\\s+returns?")],
@@ -42,7 +44,8 @@ const METRIQUES = [
       "(?<![{L}])EPS(?![{L}])|earnings\\s+per\\s+share|(?<![{L}])BPA(?![{L}])|b[ée]n[ée]fices?\\s+par\\s+action|Ergebnis\\s+je\\s+Aktie|Gewinn\\s+je\\s+Aktie|beneficio\\s+por\\s+acci[oó]n"
     ),
   ],
-  ['fcf', re("free\\s+cash[\\s-]*flow|(?<![{L}])FCF(?![{L}])|cash[\\s-]*flow\\s+libre|freier\\s+Cashflow|Free\\s+Cashflow|flujo\\s+de\\s+caja\\s+libre")],
+  // « we expect to generate around $8 billion of cash over 3 years » : trésorerie générée = flux de trésorerie disponible cumulé.
+  ['fcf', re("(?<![{L}])generat(?:e|es|ed|ing)(?![{L}])(?=[^.;]{0,60}?\\d[^.;]{0,30}?\\s+of\\s+(?:free\\s+|operating\\s+)?cash(?![\\s-]*(?:costs?|outflows?|charges?|returns?)))|free\\s+cash[\\s-]*flow|(?<![{L}])FCF(?![{L}])|cash[\\s-]*flow\\s+libre|freier\\s+Cashflow|Free\\s+Cashflow|flujo\\s+de\\s+caja\\s+libre")],
   ['roic', re("(?<![{L}])ROIC(?![{L}])|return\\s+on\\s+invested\\s+capital|rentabilit[ée]\\s+du\\s+capital\\s+investi")],
   [
     'cagr',
@@ -71,7 +74,9 @@ export const RE_HORIZON = re(
   "through[\\s-]+the[\\s-]+cycle|(?:over|across|throughout)\\s+the\\s+cycle|(?:early|mid|late)[\\s-]+20[2-9]0s|(?<![\\d.,])20[2-9]0s(?![{L}\\d])|d['’]ici|(?<![{L}])mid[\\s-]?term|medium[\\s-]?term|long[\\s-]?term|moyen\\s+terme|long\\s+terme|mittelfristig|langfristig|a\\s+medio\\s+plazo|a\\s+largo\\s+plazo|(?:within|over|in)\\s+(?:the\\s+)?(?:next|coming)?\\s*\\d+\\s*(?:[-–]\\s*\\d+\\s*)?(?:years|ans|Jahren?|a[ñn]os)|\\d+\\s*(?:[-–]|to|à|bis)\\s*\\d+\\s*(?:years|ans|Jahre|a[ñn]os)|(?<![{L}])bis\\s+(?:zum\\s+)?(?:Ende\\s+)?20\\d\\d"
 );
 const RE_ANNEE = /(?<![\d.,€$£])(?:20[2-9]\d|2100)(?!\d)(?!s(?![A-Za-z]))/g;
-const RE_ANNEE_FY = /(?<![A-Za-z\d])(?:FY|GJ|AF)\s?'?(\d{2})(?!\d)/gi;
+const RE_ANNEE_FY = /(?<![A-Za-z\d])(?:FY|GJ|AF|fiscal(?:\s+year)?)\s?['’]?(\d{2})(?!\d)/gi;
+// Préfixe d'un exercice (« fiscal », « FY ») placé juste avant une année à 4 chiffres : fait partie de l'écriture de l'année.
+const RE_PREFIXE_EXERCICE = /(?<![A-Za-z\d])(?:fiscal(?:\s+year)?|FY|GJ|AF)\s?['’]?$/i;
 
 // ------------------------------------------------------------ hors sujet (exclu AVANT le juge)
 // Rémunération des dirigeants, marchés/industries, carnet de commandes, prévisions trimestrielles.
@@ -91,6 +96,12 @@ const RE_TRIMESTRIEL = re(
   "(?<![{L}\\d])(?:Q[1-4]|[1-4]Q|(?:first|second|third|fourth|next|current|coming|last|previous)\\s+quarter|quarterly|quarters?|trimestr(?:e|es|iel|ielle|ielles)|Quartal|Quartals|quartal|trimestre)(?![{L}])"
 );
 
+// Sensibilités, hypothèses comptables (test de dépréciation, goodwill, valeur terminale, taux d'actualisation) et coût du carbone :
+// « a CO 2 cost of $200 /t … would have an additional negative impact of $0.5 billion », « long-term growth rate assumption of 1.9 percent to 2.2 ».
+export const RE_SENSIBILITE = re(
+  "(?<![{L}])(?:sensitivit(?:y|ies)|would\\s+have\\s+(?:an?\\s+)?(?:(?:additional|further|negative|positive|adverse|favou?rable|net|estimated|annual)\\s+)*impacts?|(?:an?\\s+)?(?:additional\\s+)?(?:negative|positive|adverse)\\s+impact\\s+of|impairments?|goodwill|terminal\\s+(?:value|growth(?:\\s+rate)?)|discount\\s+rates?|WACC|weighted\\s+average\\s+cost\\s+of\\s+capital|(?:(?:long|medium)[\\s-]term\\s+)?growth\\s+rate\\s+assumptions?|growth\\s+assumptions?|CO\\s?2\\s+(?:cost|price)s?|carbon\\s+(?:price|cost)s?)(?![{L}])"
+);
+
 const RE_PERIODE_TRIMESTRES = /\(\s*Q[1-4]\s*['’]?\s*\d{2,4}\s*(?:-{1,2}|[–—]|to)\s*Q[1-4]\s*['’]?\s*\d{2,4}\s*\)/gi;
 
 /**
@@ -102,6 +113,7 @@ export function raisonExclusion(phrase, titre = '') {
   const t = String(titre || '');
   if (RE_REMUNERATION.test(p) || RE_REMUNERATION.test(t)) return 'remuneration';
   if (RE_CARNET.test(p)) return 'carnet';
+  if (RE_SENSIBILITE.test(p)) return 'sensibilite';
   // « (Q4’24-Q3’25) » : libellé de la période des douze derniers mois, pas une prévision trimestrielle.
   if (RE_TRIMESTRIEL.test(p.replace(RE_PERIODE_TRIMESTRES, ' '))) return 'trimestriel';
   const sansCM = p.replace(RE_CAPITAL_MARKETS, ' ');
@@ -371,11 +383,18 @@ function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
   return meilleur;
 }
 
+/** Années d'un texte : {annee, pos (début des chiffres), fin (fin des chiffres), deb (début du préfixe « fiscal / FY » s'il y en a)}. */
 function anneesDe(texte) {
   const out = [];
-  for (const m of texte.matchAll(RE_ANNEE)) out.push({ annee: Number(m[0]), pos: m.index });
-  for (const m of texte.matchAll(RE_ANNEE_FY)) out.push({ annee: 2000 + Number(m[1]), pos: m.index });
-  return out;
+  for (const m of texte.matchAll(RE_ANNEE)) {
+    const pre = RE_PREFIXE_EXERCICE.exec(texte.slice(Math.max(0, m.index - 14), m.index));
+    out.push({ annee: Number(m[0]), pos: m.index, fin: m.index + 4, deb: pre ? m.index - pre[0].length : m.index });
+  }
+  for (const m of texte.matchAll(RE_ANNEE_FY)) {
+    const pos = m.index + m[0].length - 2;
+    out.push({ annee: 2000 + Number(m[1]), pos, fin: pos + 2, deb: m.index });
+  }
+  return out.sort((a, b) => a.pos - b.pos);
 }
 
 function anneeDuDocument(opts) {
@@ -394,20 +413,32 @@ function tronquer(s, n = 400) {
 const RE_AVANT_CIBLE = /(?:\b(?:by|in|until|till|through|thru|for|to|than|d['’]ici|en|pour|jusqu['’]?(?:en|à|au)|bis|zum)|FY|GJ)\s*(?:the\s+(?:end\s+of|year)\s+)?['’]?$/i;
 const RE_AVANT_REPERE = /(?:\b(?:from|since|beyond|after|vs\.?|versus|compared\s+(?:to|with)|depuis|apr[èe]s|au-del[àa]\s+de|ab|seit)|[-–]\s*|\b(?:in|on|of|since|from|as\s+of)\s+(?:early\s+|mid\s+|late\s+)?(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+(?:\d{1,2}(?:st|nd|rd|th)?,?\s*)?)\s*$/i;
 
+const RE_VALEUR_SUIVANTE = /(?<![\d.,A-Za-z])[$€£~]?\d[\d.,]*\s?(?:%|percent|bn|billion|million|mn|m\b)/i;
+
 /** Choisit l'année cible parmi des années futures d'une phrase : cible explicite d'abord, puis la plus proche de la valeur. */
-function choisirAnnee(futures, phrase, posVal) {
+function choisirAnnee(futures, phrase, posVal, finVal = null) {
   // Énumération « 2026, 2027 and 2028 » : seule la dernière année est la cible.
-  const terminales = futures.filter((a) => !futures.some((b) => b.pos > a.pos && b.pos - a.pos <= 16 && RE_LIAISON_ANNEES.test(phrase.slice(a.pos + 4, b.pos))));
+  const terminales = futures.filter((a) => !futures.some((b) => b.pos > a.pos && b.deb - a.fin <= 14 && b.deb >= a.fin && RE_LIAISON_ANNEES.test(phrase.slice(a.fin, b.pos))));
   if (terminales.length) futures = terminales;
   const proche = (liste) => liste.reduce((x, y) => (Math.abs(x.pos - posVal) <= Math.abs(y.pos - posVal) ? x : y));
-  const avant = (a) => phrase.slice(Math.max(0, a.pos - 24), a.pos);
+  const avant = (a) => phrase.slice(Math.max(0, a.deb - 24), a.deb);
   // Période « 2025--2028 », « 2025 to 2028 » : elle ne vaut que par son année de fin (le début n'est ni une cible ni un repère à lui seul).
-  const RE_SUITE_PERIODE = /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?)?(?:20)?\d\d(?!\d)/i;
-  const debuts = futures.filter((a) => RE_SUITE_PERIODE.test(phrase.slice(a.pos + 4, a.pos + 16)));
-  const fins = futures.filter((a) => debuts.some((d) => a !== d && a.pos > d.pos && a.pos - d.pos <= 14 && /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?)?['’]?$/i.test(phrase.slice(d.pos + 4, a.pos))));
+  const RE_SUITE_PERIODE = /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?|fiscal\s+(?:year\s+)?)?['’]?(?:20)?\d\d(?!\d)/i;
+  const debuts = futures.filter((a) => RE_SUITE_PERIODE.test(phrase.slice(a.fin, a.fin + 20)));
+  const fins = futures.filter((a) => debuts.some((d) => a !== d && a.pos > d.pos && a.deb - d.fin <= 14 && /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?|fiscal\s+(?:year\s+)?)?['’]?$/i.test(phrase.slice(d.fin, a.pos))));
   if (fins.length) return proche(fins);
   const explicites = futures.filter((a) => RE_AVANT_CIBLE.test(avant(a)) && !RE_AVANT_REPERE.test(avant(a)));
-  if (explicites.length) return proche(explicites);
+  if (explicites.length) {
+    // « AOI margin of 5 percent by 2028 and 7 percent by 2030 » : chaque valeur garde l'année explicite qui la SUIT, avant la valeur suivante
+    // (sinon le 2028 qui précède le « 7 percent » lui serait attribué).
+    if (finVal !== null && finVal !== undefined && explicites.length > 1) {
+      const suivante = RE_VALEUR_SUIVANTE.exec(phrase.slice(finVal, finVal + 400));
+      const limite = suivante ? finVal + suivante.index : phrase.length;
+      const siennes = explicites.filter((a) => a.deb >= finVal && a.pos < limite);
+      if (siennes.length && siennes.length < explicites.length) return proche(siennes);
+    }
+    return proche(explicites);
+  }
   const neutres = futures.filter((a) => !RE_AVANT_REPERE.test(avant(a)));
   return proche(neutres.length ? neutres : futures);
 }
@@ -542,7 +573,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   }
   let futures = annees.filter((a) => a.annee >= minAn);
   // Année de base d'un cadre (« with fiscal 2027 as the base ») : ce n'est pas une cible.
-  futures = futures.filter((a) => !(RE_ANNEE_DE_BASE_APRES.test(phrase.slice(a.pos + 4, a.pos + 40)) || RE_ANNEE_DE_BASE_AVANT.test(phrase.slice(Math.max(0, a.pos - 30), a.pos))));
+  futures = futures.filter((a) => !(RE_ANNEE_DE_BASE_APRES.test(phrase.slice(a.fin, a.fin + 36)) || RE_ANNEE_DE_BASE_AVANT.test(phrase.slice(Math.max(0, a.deb - 30), a.pos))));
   // « our 5 to 7 percent CAGR target … in 2026 » : la croissance composée est pluriannuelle ; une année proche (celle de la prévision
   // annuelle) n'est pas son horizon.
   let cagrCible = null;
@@ -584,7 +615,7 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
       detail.push('horizon >= 2 ans +1');
     }
   } else if (futures.length) {
-    const f = choisirAnnee(futures, phrase, posVal);
+    const f = choisirAnnee(futures, phrase, posVal, finVal);
     anneeCible = f.annee;
     if (anneeDoc && f.annee === anneeDoc) {
       score += 1;
@@ -686,7 +717,7 @@ export function contexteRegles(phrase, posVal, finVal, avant = '') {
     }
   }
   let out = s.slice(a, b);
-  if (a === 0 && /^\s*[a-z\u00DF-\u00FF]/.test(out) && avant) out = avant.slice(-RAYON_REGLES) + ' ' + out;
+  if (a === 0 && /^\s*(?:[a-z\u00DF-\u00FF]|\([A-Za-z])/.test(out) && avant) out = avant.slice(-RAYON_REGLES) + ' ' + out;
   return out.replace(/\s+/g, ' ').trim().slice(0, CONTEXTE_REGLES_MAX);
 }
 
@@ -739,7 +770,7 @@ function creerFenetreur(phrase) {
       if (k > finVal) b = k;
     }
     const w = phrase.slice(a, b);
-    const ya = anneesTriees.filter((y) => y.pos >= a && y.pos < b).map((y) => ({ annee: y.annee, pos: y.pos - a }));
+    const ya = anneesTriees.filter((y) => y.pos >= a && y.pos < b).map((y) => ({ annee: y.annee, pos: y.pos - a, fin: y.fin - a, deb: y.deb - a }));
     const e0 = Math.max(0, posVal - 200);
     return { phrase: w, mots: bornerMots(motsTries, a, b), annees: ya, posVal: posVal - a, finVal: finVal - a, extrait: phrase.slice(e0, Math.min(phrase.length, finVal + 200)) };
   };
@@ -884,7 +915,7 @@ export function extraire(texte, opts = {}) {
         // Contexte des règles : phrase complète (et phrase / bloc précédent si le fragment commence en minuscule).
         const sphr = b.texte.slice(ph[0], ph[1]);
         let avantTxt = '';
-        if (/^\s*[a-z\u00DF-\u00FF]/.test(sphr)) {
+        if (/^\s*(?:[a-z\u00DF-\u00FF]|\([A-Za-z])/.test(sphr)) {
           if (idxPh > 0) avantTxt = b.texte.slice(phrases[idxPh - 1][0], phrases[idxPh - 1][1]);
           else for (let k = b.idx - 1, n = 0; k >= 0 && n < 20; k--, n++) if (blocs[k].type !== 'titre') { avantTxt = blocs[k].texte; break; }
         }

@@ -7,7 +7,7 @@ import { raisonFiltre, dedoublonnerIdentiques, departagerScenarios, RAISON_DOUBL
 import { raisonExclusion } from './extracteur.js';
 import { analyserDocument, RAISON_DELAI_ANALYSE } from './analyse.js';
 import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
-import { verifierCoherence } from './verification.js';
+import { verifierCoherence, reconcilierEcriture } from './verification.js';
 import { estDelai } from './delai.js';
 import { creerJournal, ecrireResume, masquerAdresses } from './journal.js';
 import { construireResultats, ecrireResultats } from './resultats.js';
@@ -123,6 +123,18 @@ export function preTrier(entrees, plafond = PLAFOND_JUGE) {
   return { retenus, ecartes };
 }
 
+// Un document qui présente un NOUVEAU cadre d'objectifs (nouveau cadre d'allocation du capital, objectifs mis à jour, Capital Markets Day)
+// remplace les objectifs plus anciens de la même famille, même si les années diffèrent.
+export const RE_NOUVEAU_CADRE = /(?<![A-Za-z])(?:new\s+(?:capital\s+allocation\s+|financial\s+|strategic\s+|medium[\s-]term\s+)*(?:framework|frame|targets?|ambitions?|guidance|plan)|updated\s+(?:financial\s+|capital\s+allocation\s+|medium[\s-]term\s+)*(?:targets?|framework|frame|ambitions?|guidance)|capital\s+markets?\s+(?:day|event)|investor\s+day|analyst\s+day|strategy\s+(?:update|day))(?![A-Za-z])/i;
+/** Objectif issu d'un nouveau cadre : marqueur posé sur le document (`_cadre`) ou présent dans l'extrait / le contexte. */
+export function estNouveauCadre(o) {
+  return !!(o && (o._cadre || RE_NOUVEAU_CADRE.test(String(o.extrait || '')) || RE_NOUVEAU_CADRE.test(String(o.contexte_regles || ''))));
+}
+// Les objectifs d'allocation du capital (investissements, distributions, levier) forment un seul cadre : un nouveau cadre d'allocation
+// remplace les anciennes distributions même si la famille de la nouvelle valeur est « capex ».
+const GROUPE_CADRE = { capex: 'allocation', distributions: 'allocation', levier: 'allocation' };
+const groupeCadre = (o) => GROUPE_CADRE[cleFamille(o)] || cleFamille(o);
+
 /**
  * Dédoublonnage final par FAMILLE de métrique (synonymes normalisés, voir familles.js) : un objectif est « remplacé »
  * lorsqu'un document plus récent donne un objectif de la même famille (même unité) dont l'année de fin est >= la sienne,
@@ -137,9 +149,14 @@ export function dedoublonnerParDate(objectifs) {
   const remplace = (ancien, n) => {
     if (n === ancien || !(n.source.date > ancien.source.date)) return false;
     if (ancien.statut === 'confirme' && n.statut !== 'confirme') return false;
-    if (cleFamille(n) !== cleFamille(ancien)) return false;
+    // Croissance dont la famille est ambiguë dans la phrase du nouveau cadre (« low-single-digit organic net sales growth and mid-single-digit
+    // organic operating profit growth ») : un nouveau cadre remplace l'ancienne croissance du groupe.
+    const croissance = (o) => o.metrique === 'cagr' || o.metrique === 'croissance';
+    if (cleFamille(n) !== cleFamille(ancien) && !(estNouveauCadre(n) && croissance(n) && croissance(ancien)))
+      return estNouveauCadre(n) && groupeCadre(n) === groupeCadre(ancien) && groupeCadre(n) === 'allocation';
     if (echeance(n) === echeance(ancien)) return true;
     if ((n.unite || 'aucune') !== (ancien.unite || 'aucune')) return false;
+    if (estNouveauCadre(n)) return true;
     const fn = anneeFin(n);
     const fa = anneeFin(ancien);
     if (fn === null && fa === null) return true;
@@ -262,6 +279,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     if (ex.limites && (ex.limites.valeurs_non_notees || ex.limites.exclus_non_listes))
       journal.note('Limites de sécurité atteintes (' + doc.type + ' ' + doc.date + ' ' + nomDoc + ') : ' + ex.limites.valeurs_non_notees + ' valeur(s) non notée(s), ' + ex.limites.exclus_non_listes + ' exclusion(s) non listée(s).');
     // Une pièce annexe hérite de la priorité du dépôt parent (ex. 6-K « Investor Day » dont le contenu est dans les pièces).
+    info.cadre = RE_NOUVEAU_CADRE.test(String(ex.debut_texte || ''));
     info.prioritaire = documentPrioritaire(doc.url, ex.debut_texte) || !!(doc.parent && (prioParUrl.get(doc.parent) || documentPrioritaire(doc.parent, '')));
     prioParUrl.set(doc.url, info.prioritaire);
     for (const x of ex.exclus || []) exclusTous.push({ ...x, document: doc.url });
@@ -274,7 +292,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     }
     info.nb_candidats = propres.length;
     prog(ligneDoc(`${tailleBrute} ${entree.genre === 'pdf' ? 'octets' : 'caractères'} -> ${ex.nb_caracteres} caractères${ex.plafonne ? ' (plafonné)' : ''}, ${ex.candidats.length} candidat(s) extrait(s), ${propres.length} retenu(s) après règles, lecture ${(dureeLecture / 1000).toFixed(1)} s, analyse ${((maintenant() - t0Analyse) / 1000).toFixed(1)} s`));
-    for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
+    for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire, cadre: !!info.cadre }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
   }
   journal.documents(infos);
   if (infos.some((d) => d.tronque)) journal.note('Document(s) HTML plus gros que la limite : seuls les premiers octets ont été lus (voir « TRONQUÉ »).');
@@ -382,6 +400,17 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
         }
       }
       if (!obj) continue;
+      // Cohérence valeur / unité / devise avec l'écriture du texte (« £15bn » = 15 Md GBP, jamais « 15 M GBP »).
+      {
+        const rec = reconcilierEcriture(obj, cand.contexte_regles || cand.extrait);
+        if (rec.action === 'unite_corrigee') {
+          const corrige = { ...obj, ...rec.valeurs };
+          if (verifierCoherence({ metrique: corrige.metrique, unite: corrige.unite, devise: corrige.devise }).ok) {
+            obj = corrige;
+            journal.final(idJ(e), 'cohérence valeur / écriture : ' + rec.detail);
+          }
+        }
+      }
       // Règles déterministes après le juge (il peut avoir corrigé l'année ou les valeurs).
       const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole, contexte: cand.contexte_regles, aujourdhui });
       if (filtre) {
@@ -396,7 +425,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       const cle = [obj.metrique, obj.valeur_min, obj.valeur_max, obj.unite, obj.annee_cible, obj.horizon].join('|');
       if (vus.has(cle)) continue;
       vus.add(cle);
-      objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
+      objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, contexte_regles: cand.contexte_regles, _idj: idJ(e), _cadre: !!doc.cadre });
     }
   }
   cloreGroupe();
@@ -411,7 +440,7 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
     journal.exclusion(r.ancien._idj, RAISON_REMPLACE, r.nouveau.source.date + ', ' + r.nouveau._idj, r.ancien);
   }
   if (remplaces.length) journal.note(remplaces.length + ' objectif(s) remplacé(s) par une version plus récente.');
-  const finaux = gardes.map(({ _idj, ...o }) => o);
+  const finaux = gardes.map(({ _idj, _cadre, contexte_regles, ...o }) => o);
   let ecrit = false;
   if (docs.length) {
     const res = construireResultats(entreprise.symbole, finaux, genereLe ? { genereLe } : {});

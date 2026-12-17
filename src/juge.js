@@ -66,7 +66,8 @@ export const SYSTEME =
   "des dirigeants (primes, actions de performance) ; marche pour une taille ou prévision de marché ou d'industrie ; carnet pour un carnet de commandes ; " +
   "trimestriel pour une prévision trimestrielle) ; " +
   "contexte_insuffisant (le texte ne permet pas de trancher : ce n'est PAS un rejet, raison = aucune).\n" +
-  "N'utilise QUE des nombres et années présents dans l'extrait.\n" +
+  "N'utilise QUE des nombres et années présents dans l'extrait. Unités : Md = milliards (bn, billion), M = millions (m, million), k = milliers, " +
+  "% = pourcentage, x = multiple (2.5x) ; recopie l'échelle écrite dans l'extrait (« £15bn » = 15 Md GBP, « £750m » = 750 M GBP).\n" +
   "Format de réponse : s'il n'y a qu'un seul candidat, un objet JSON de verdict ; s'il y a plusieurs candidats numérotés, " +
   "un objet {\"resultats\": [...]} contenant un verdict par candidat, avec le champ numero égal à son numéro. " +
   "Réponds uniquement par le JSON demandé.";

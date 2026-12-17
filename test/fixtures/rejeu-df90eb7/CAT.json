@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "symbole": "CAT",
+  "genere_le": "2026-12-17T21:02:04Z",
+  "objectifs": [
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "horizon": "CAGR target",
+      "statut": "confirme",
+      "source": {
+        "type": "10-K",
+        "date": "2026-02-13",
+        "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+      },
+      "extrait": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.",
+      "contexte_regles": "For the full-year 2026, we anticipate sales and revenues to grow around the top end of our 5 to 7 percent compound annual growth rate (CAGR) target, as compared to 2025.",
+      "id_journal": "d10-c1"
+    }
+  ]
+}

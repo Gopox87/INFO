@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "symbole": "DEO",
+  "genere_le": "2026-12-17T21:28:22Z",
+  "objectifs": [
+    {
+      "metrique": "capex",
+      "valeur_min": 3.75,
+      "valeur_max": 3.75,
+      "unite": "Md",
+      "devise": "USD",
+      "horizon": "over 3 years",
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-08-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/835403/000162828026057527/dia045-arax2026annualrep.htm"
+      },
+      "extrait": "After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years.",
+      "contexte_regles": "After investing $3.75 billion of capital expenditure and funding the restructuring charges, we expect to generate around $8 billion of cash over 3 years.",
+      "id_journal": "d101-c11"
+    },
+    {
+      "metrique": "reduction_couts",
+      "valeur_min": 625,
+      "valeur_max": 625,
+      "unite": "M",
+      "devise": "USD",
+      "horizon": "over the next 3 years",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-11-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/835403/000165495425012619/a3913g.htm"
+      },
+      "extrait": "Our Accelerate programme to create a more agile operating model is progressing well, cost savings guidance of c.$625m over the next 3 years fully on track.",
+      "contexte_regles": "Our Accelerate programme to create a more agile operating model is progressing well, cost savings guidance of c.$625m over the next 3 years fully on track.",
+      "id_journal": "d36-c1"
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 5,
+      "valeur_max": 7,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2024-01-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/835403/000165495424001045/diageoplc2902b.htm"
+      },
+      "extrait": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%.",
+      "contexte_regles": "As discussed at our recent Capital Markets Event, over the medium term, we expect to deliver organic net sales growth in the range of 5% to 7%.",
+      "id_journal": "d82-c1"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 4.4,
+      "valeur_max": 4.4,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2023,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-08-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/835403/000083540324000029/deo-20240630.htm"
+      },
+      "extrait": "TBA has grown at 4.4% CAGR in the 10 years through to 2023, and international",
+      "contexte_regles": "TBA has grown at 4.4% CAGR in the 10 years through to 2023, and international",
+      "id_journal": "d70-c3",
+      "candidat": {
+        "valeur_min": 4.4,
+        "valeur_max": 4.4,
+        "unite": "%",
+        "devise": null
+      }
+    }
+  ]
+}

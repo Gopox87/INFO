@@ -4,7 +4,8 @@
 
 import { cleFamille, anneeFin } from './familles.js';
 import { nombresPresents, cleNombre, extraireValeurs } from './nombres.js';
-import { RE_HORIZON, horizonsTextuels, horizonCagrCible, estAnneeDeBase } from './extracteur.js';
+import { reconcilierEcriture } from './verification.js';
+import { RE_HORIZON, RE_SENSIBILITE, horizonsTextuels, horizonCagrCible, estAnneeDeBase } from './extracteur.js';
 
 const L = 'A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF';
 const re = (src, flags = 'i') => new RegExp(src.replace(/\{L\}/g, L), flags);
@@ -30,6 +31,8 @@ export const RAISON_ECHU = 'échu';
 export const RAISON_AJUSTEMENT = 'ajustement / composante';
 export const RAISON_NON_FINANCIER = 'non financier';
 export const RAISON_PART = 'part / proportion';
+export const RAISON_SENSIBILITE = 'sensibilité / hypothèse';
+export const RAISON_VARIATION = 'variation de guidance';
 
 /**
  * Année courante pour la règle « échu » : `ctx.aujourdhui` (Date, timestamp ou « AAAA-MM-JJ », injectable pour les tests),
@@ -192,7 +195,8 @@ const MOTS_METRIQUE = {
   ebitda: 'EBITDA',
   ebit: 'EBITA?|operating\\s+(?:profit|income|result)',
   bpa: "EPS|earnings|b[ée]n[ée]fices?|BPA",
-  fcf: "free\\s+cash|FCF|cash[\\s-]*flow",
+  fcf: "free\\s+cash|FCF|cash[\\s-]*flow|generat(?:e|es|ed|ing)|of\\s+cash",
+  levier: "net\\s+debt|leverage|gearing|EBITDA|levier|endettement|debt",
   resultat_net: "net\\s+income|net\\s+profit|net\\s+earnings|r[ée]sultat",
   roic: 'ROIC|return\\s+on\\s+invested',
   roe: "ROE|ROTE|ROCET\\s?1|ROTCE|return\\s+on\\s+(?:[A-Za-z]+\\s+){0,3}?(?:equity|CET\\s?1)|rentabilit[ée]\\s+des\\s+capitaux",
@@ -262,6 +266,30 @@ const RE_DEMANDE_HAUSSE = re(
 );
 // Valeur de départ : « from 30–40% to 40–50% », « lowered to $20–22 billion … from $22–25 billion ».
 const RE_PRECEDE_DE = /(?<![A-Za-z])from(?:\s+(?:approximately|about|around|roughly|circa|c\.|~))?\s*$/i;
+
+// Valeur de départ d'une trajectoire : « Grow from a base of EUR 1.5 billion », « from a baseline of $2bn » (le chiffre est le point de départ, pas la cible).
+const RE_BASE_AVANT = re("(?<![{L}])(?:from|off|on|against)\\s+(?:an?\\s+|the\\s+|its\\s+|our\\s+)?(?:(?:current|existing|2\\d{3}|FY\\s?\\d{2,4})\\s+)?(?:base|baseline|starting\\s+point|run[\\s-]?rate)(?:\\s+(?:of|at|level\\s+of))?\\s*(?:around\\s+|about\\s+|approximately\\s+|c\\.\\s*|~\\s*)?(?:(?:US\\$|[$€£]|EUR|USD|GBP|CHF|SEK|DKK|NOK)\\s*)?$");
+// Hypothèse introduite par « after investing $3.75 billion of capital expenditure … » : montant déduit / préalable, pas l'objectif.
+const RE_APRES_INVEST = re("(?<![{L}])(?:after|net\\s+of|following)\\s+(?:(?:having|further|also)\\s+)?(?:investing|invested|spending|spent|funding|paying|investments?|capex|capital\\s+expenditures?|restructuring)(?:\\s+of)?\\s*(?:around\\s+|about\\s+|approximately\\s+|c\\.\\s*|~\\s*)?(?:(?:US\\$|[$€£]|EUR|USD|GBP|CHF|SEK|DKK|NOK)\\s*)?$");
+// Variation d'une guidance : « the Company is lowering its annual net Capex guidance by $1 billion per year » (l'écart, pas un objectif autonome).
+// « reduce costs by $2bn » (cible de réduction) n'en est pas une : le complément du verbe doit être une guidance / un objectif / une fourchette.
+const RE_VARIATION_AVANT = re(
+  "(?<![{L}])(?:lower(?:ing|ed|s)?|rais(?:ing|ed|es?)|reduc(?:ing|ed|es?)|increas(?:ing|ed|es?)|cut(?:ting|s)?|revis(?:ing|ed|es?)|trim(?:ming|med|s)?|upgrad(?:ing|ed|es?)|downgrad(?:ing|ed|es?)|adjust(?:ing|ed|s)?|narrow(?:ing|ed|s)?|widen(?:ing|ed|s)?|boost(?:ing|ed|s)?|tighten(?:ing|ed|s)?)\\s+(?:[{L}'’-]+\\s+){0,6}?(?:guidance|outlook|forecasts?|targets?|ranges?|frameworks?|expectations?)\\s+(?:[{L}'’-]+\\s+){0,3}?by\\s+(?:(?:around|about|approximately|~|c\\.|up\\s+to|at\\s+least|more\\s+than)\\s*)?(?:(?:US\\$|[$€£]|EUR|USD|GBP|CHF|SEK|DKK|NOK)\\s*)?$"
+);
+// Synergies d'une opération (acquisition, privatisation, fusion) : jamais un objectif autonome de l'entreprise.
+const RE_SYNERGIES = re("(?<![{L}])synerg(?:y|ies)(?![{L}])");
+// Rappel historique : « (as set in 2023) », « announced in February 2024 » : objectif d'une année passée, remplacé par le cadre en cours.
+const RE_RAPPEL_ANNEE = re("(?<![{L}])(?:as|was|were|first|previously|originally)\\s+(?:set|announced|presented|outlined|published|introduced|communicated|laid\\s+out|stated|given|unveiled|defined)(?:\\s+out)?\\s+(?:in|at|on|during)\\s+(?:[{L}]+\\s+){0,2}?(20\\d\\d)(?!\\d)");
+// Valeur réalisée : verbe passé AVANT la valeur dans sa clause (« delivered a RoTE of 14.8% », « margin was 12.3% »).
+const RE_REALISE_AVANT = re(
+  "(?<![{L}])(?:delivered|(?<!(?:a|an|the|our|its|and|or|on|of)\\s)reported|posted|recorded|achieved|attained|realised|realized|generated|reached|came\\s+in\\s+at|stood\\s+at|(?:was|were)(?!\\s+(?:to|set|expected|targeted|announced|aiming|planned|intended)))(?![{L}])"
+);
+// Marqueur prospectif entre le verbe passé et la valeur : la valeur est alors une cible (« delivered … and target 14% »).
+const RE_PROSPECTIF = re("(?<![{L}])(?:targets?|targeted|aims?|expects?|expected|ambitions?|will|would|plans?|planned|intends?|on\\s+track|to\\s+(?:deliver|achieve|reach|generate)|set\\s+(?:out|a)|by\\s+(?:the\\s+end\\s+of\\s+)?(?:fiscal\\s+|FY\\s?)?20\\d\\d)(?![{L}])");
+// Période déjà réalisée juste après la valeur : « 14.8% in H126 », « in Q3 2026 », « in the first half ».
+const RE_PERIODE_REALISEE = re(
+  "^[^.;,]{0,25}?(?<![{L}])(?:in|for|during|over|of)\\s+(?:the\\s+)?(?:(?:H[12]|[12]H|Q[1-4]|[1-4]Q)\\s?['’]?(\\d{2,4})|(?:first|second)\\s+half|(?:first|second|third|fourth)\\s+quarter)(?![{L}\\d])"
+);
 
 // Prévisions trimestrielles / à un an.
 const RE_TRIM = re(
@@ -364,7 +392,8 @@ function suiteAnneesDecroissantes(texte, anneeDoc) {
  */
 export function raisonFiltre(o, extrait, ctx = {}) {
   // Les règles voient le contexte complet de la phrase (contexte_regles) ; l'extrait affiché peut être plus court.
-  const texte = String(ctx.contexte || extrait || '').replace(/\s+/g, ' ').trim();
+  // « fiscal 28 » / « FY26 » : exercice écrit sur deux chiffres, ramené à quatre (« fiscal 2028 ») pour les comparaisons d'années.
+  const texte = String(ctx.contexte || extrait || '').replace(/\s+/g, ' ').trim().replace(/(?<![A-Za-z\d])((?:fiscal(?:\s+year)?|FY|GJ|AF)\s?['’]?)(\d{2})(?!\d)/gi, '$120$2');
   const ws = mots(texte);
   const i = ws.length ? positionValeur(texte, ws, o) : -1;
   const anneeDoc = anneeDe(ctx.date);
@@ -414,6 +443,21 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     }
     const m = seg.match(RE_REALISE);
     if (m) return { raison: RAISON_REALISE, detail: '« ' + m[0] + ' »' };
+    if (i >= 0) {
+      // « Barclays delivered a return on tangible equity (RoTE) of 14.8% in H126 » : verbe passé avant la valeur, ou période déjà réalisée
+      // juste après elle. L'année cible d'une AUTRE clause (« 2026 and 2028 targets ») ne fait pas de cette valeur une cible.
+      const [lo, hi] = fenetre(ws, i, 40, true);
+      const avantV = texte.slice(ws[lo].d, ws[i].d);
+      const vb = RE_REALISE_AVANT.exec(avantV);
+      if (vb && !RE_PROSPECTIF.test(avantV.slice(vb.index + vb[0].length))) return { raison: RAISON_REALISE, detail: 'valeur réalisée « ' + vb[0] + ' » avant le chiffre dans sa clause' };
+      const fin = ws[i].f;
+      const pr = RE_PERIODE_REALISEE.exec(texte.slice(fin, fin + 60));
+      if (pr) {
+        let ya = pr[1] ? Number(pr[1]) : null;
+        if (ya !== null && ya < 100) ya += 2000;
+        if (ya === null || anneeDoc === null || ya <= anneeDoc) return { raison: RAISON_REALISE, detail: 'période déjà réalisée « ' + pr[0].trim().slice(-30) + ' »' };
+      }
+    }
     const prod = seg.match(RE_REALISE_PRODUIT);
     if (prod) return { raison: RAISON_REALISE, detail: 'ventes réalisées « ' + prod[0].trim() + ' »' };
     const tab = large.match(RE_TABLE_PASSE);
@@ -451,6 +495,24 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     }
     const m = seg.match(RE_CLIMAT);
     if (m) return { raison: RAISON_CLIMAT, detail: '« ' + m[0].trim() + ' »' };
+  }
+
+  // --- 0 quater. sensibilité / hypothèse comptable, synergies d'une opération, variation de guidance, valeur de départ, hypothèse « after investing »,
+  // rappel historique (« as set in 2023 »)
+  if (i >= 0) {
+    const [lo, hi] = fenetre(ws, i, 40, false);
+    const seg = texte.slice(ws[lo].d, ws[hi].f);
+    const sens = seg.match(RE_SENSIBILITE);
+    if (sens) return { raison: RAISON_SENSIBILITE, detail: 'sensibilité / hypothèse comptable ou carbone « ' + sens[0].trim() + ' », pas un objectif' };
+    const [lo2, hi2] = fenetre(ws, i, 14, false);
+    const syn = texte.slice(ws[lo2].d, ws[hi2].f).match(RE_SYNERGIES);
+    if (syn) return { raison: RAISON_OPERATION, detail: 'synergies d’une opération « ' + syn[0] + ' », pas un objectif autonome' };
+    const avantV = texte.slice(Math.max(0, ws[i].d - 140), ws[i].d);
+    if (RE_VARIATION_AVANT.test(avantV)) return { raison: RAISON_VARIATION, detail: 'variation d’une guidance (« … by » + valeur) : l’écart n’est pas un objectif autonome' };
+    if (RE_BASE_AVANT.test(avantV)) return { raison: RAISON_ANCIEN, detail: 'valeur de départ (« from a base of ») : le chiffre est le point de départ, pas la cible' };
+    if (RE_APRES_INVEST.test(avantV)) return { raison: RAISON_AJUSTEMENT, detail: 'montant introduit par « after investing / net of » : hypothèse préalable, pas l’objectif' };
+    const rp = RE_RAPPEL_ANNEE.exec(seg);
+    if (rp && anneeDoc !== null && Number(rp[1]) < anneeDoc) return { raison: RAISON_ANCIEN, detail: 'rappel historique « ' + rp[0].trim() + ' » (objectif d’une année passée)' };
   }
 
   // --- ajustement : « excluding $5.7 billion of … », « including more than $3.5 billion savings » (composante du chiffre principal)
@@ -801,7 +863,10 @@ export function departagerScenarios(objectifs) {
 export function rejouerObjectifs(objectifs, ctx = {}, remplacer = null) {
   const exclus = [];
   let reste = [];
-  for (const o of objectifs) {
+  for (let o of objectifs) {
+    // Cohérence valeur / unité avec l'écriture du texte (« £15bn » = 15 Md GBP) avant les filtres.
+    const rec = reconcilierEcriture(o, o.contexte_regles || o.extrait, o.candidat || null);
+    if (rec.action === 'unite_corrigee' || rec.action === 'repli') o = { ...o, ...rec.valeurs };
     const f = raisonFiltre(o, o.extrait, { ...ctx, date: o.source && o.source.date, contexte: o.contexte_regles });
     if (f) exclus.push({ objet: o, raison: f.raison, detail: f.detail });
     else reste.push(o);

@@ -31,7 +31,8 @@ const raison = (texte, date, ctx = {}) => extraire(texte, { dateDocument: date }
 test('rejeu f128198 : objectifs gardés par entreprise après les règles (avant : GSK 3, BP 8, HSBC 6, PHG 3, NOK 7, KO 1, NKE 6)', () => {
   const sig = (s) => rejeu(s).gardes.map(cle).sort();
   assert.deepEqual(sig('GSK'), ['chiffre_affaires 40-null 2031', 'reduction_couts 1.9-1.9 2029']);
-  assert.deepEqual(sig('BP'), ['cagr 10-null 2030', 'capex 12-12 through the cycle', 'capex 14-15 2030', 'distributions 30-40 2027']);
+  // « new capital allocation framework » (2026-12-15) remplace les distributions 30-40 % de 2025 (cadre d'allocation du capital plus récent).
+  assert.deepEqual(sig('BP'), ['cagr 10-null 2030', 'capex 12-12 through the cycle', 'capex 14-15 2030']);
   assert.deepEqual(sig('HSBC'), ['croissance 4-6 long term', 'croissance 5-5 2028', 'roe 17-17 2028']);
   assert.deepEqual(sig('PHG'), ['croissance 4-6 2028', 'reduction_couts 1.5-1.5 2028']);
   assert.deepEqual(sig('NOK'), ['cagr 6-8 2028', 'chiffre_affaires 1-1 2028', 'chiffre_affaires 800-null 2030', 'marge_brute 48-50 2028', 'marge_operationnelle 13-17 2028']);
@@ -42,7 +43,7 @@ test('rejeu f128198 : objectifs gardés par entreprise après les règles (avant
 test('rejeu f128198 : raisons d’exclusion (échu, horizon, ajustement, part, marché, non financier, volume physique, opportunités, année de base)', () => {
   const ex = (s) => rejeu(s).exclus.map((x) => cle(x.objet) + ' => ' + x.raison).sort();
   assert.deepEqual(ex('GSK'), ['cagr 11-11 2026 => échu']);
-  assert.deepEqual(ex('BP'), ['capex 13.5-14 Horizon => horizon court', 'capex 5.7-5.7 Horizon => ajustement / composante', 'croissance 2-2 2030 => métrique non liée', 'reduction_couts 3.5-null 2030 => ajustement / composante']);
+  assert.deepEqual(ex('BP'), ['capex 13.5-14 Horizon => horizon court', 'capex 5.7-5.7 Horizon => ajustement / composante', 'croissance 2-2 2030 => métrique non liée', 'distributions 30-40 2027 => remplacé par une version plus récente', 'reduction_couts 3.5-null 2030 => ajustement / composante']);
   assert.deepEqual(ex('HSBC'), ['chiffre_affaires 0.4-0.4 2028 => métrique non liée', 'distributions 50-50 2026 => échu', 'roe 17-17 2026 => échu']);
   assert.deepEqual(ex('PHG'), ['croissance 6-6 2030 => non financier']);
   assert.deepEqual(ex('NOK'), ['cagr 22-25 2030 => marché', 'capex 600-600 2026 => échu']);
