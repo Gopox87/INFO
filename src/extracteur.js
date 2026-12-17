@@ -12,6 +12,18 @@ export const SEUIL_CANDIDAT = 5;
 // Ordre = spécificité décroissante (un mot-clé déjà couvert par un motif plus
 // spécifique n'est pas compté deux fois).
 const METRIQUES = [
+  // Rendement des fonds propres (ROE, ROTE, RoCET1), ratio coûts/revenus, FCF par action, distributions, réduction de coûts, capex.
+  ['roe', re("(?<![{L}])(?:ROTE|ROCET\\s?1|ROE|ROTCE)(?![{L}])|return\\s+on\\s+(?:average\\s+|allocated\\s+)?(?:tangible\\s+|common\\s+|total\\s+|shareholders['’]?\\s+)*equity|return\\s+on\\s+(?:tangible\\s+)?CET\\s?1(?:\\s+capital)?|rentabilit[ée]\\s+des\\s+capitaux\\s+propres|Eigenkapitalrendite")],
+  ['ratio_cout_revenu', re("cost[\\s/-]*(?:to[\\s/-]*)?income(?:\\s+ratio)?|cost[\\s/-]*(?:to[\\s/-]*)?revenues?\\s+ratio|efficiency\\s+ratio|coefficient\\s+d['’]exploitation|Aufwand[\\s/-]*Ertrags?[\\s-]*(?:Verh[äa]ltnis|Quote)")],
+  ['fcf_par_action', re("(?:free\\s+cash[\\s-]*flow|FCF)(?:\\s+growth)?\\s+per[\\s-]*share|FCF\\s*/\\s*share|cash[\\s-]*flow\\s+(?:growth\\s+)?per\\s+share")],
+  ['distributions', re("(?:shareholder|total|cash)\\s+distributions?|distributions?\\s+(?:to|for)\\s+(?:our\\s+)?(?:share|stock)holders|(?:dividend\\s+)?payout\\s+ratio|(?:cash\\s+|capital\\s+)?returns?\\s+to\\s+(?:share|stock)holders|(?:share|stock)holder\\s+returns?")],
+  [
+    'reduction_couts',
+    re(
+      "(?:structural\\s+|gross\\s+|net\\s+)?(?:costs?|expenses?)\\s+(?:reductions?|savings?|cuts?|efficienc(?:y|ies))|(?:cost|efficiency|productivity)\\s+savings?|(?:cumulative|annual|annualized|annualised|run[\\s-]rate|incremental)\\s+(?:cost\\s+|gross\\s+)?savings|reduc(?:e|ing)\\s+(?:structural\\s+|operating\\s+)?costs|r[ée]duction\\s+des\\s+co[uû]ts|[ée]conomies\\s+de\\s+co[uû]ts|Kosteneinsparungen"
+    ),
+  ],
+  ['capex', re("capital\\s+expenditures?|capital\\s+spending|(?<![{L}])capex(?![{L}])|d[ée]penses\\s+d['’]investissement|Investitionsausgaben")],
   ['marge_brute', re("gross\\s+(?:profit\\s+)?margins?|marges?\\s+brutes?|Bruttomarge|margen\\s+bruto")],
   ['marge_ebitda', re("EBITDA[\\s-]*(?:margins?|marges?|Marge|margen)|(?:margins?|marges?|Marge)\\s+(?:d['’]\\s*)?EBITDA")],
   [
@@ -55,15 +67,15 @@ const RE_HISTO = re(
   "(?<![{L}])(?:was|were|reached|achieved|increased|decreased|grew|rose|fell|declined|reported|compared\\s+(?:to|with)|versus|vs\\.?|a\\s+atteint|a\\s+progress[ée]|s['’]est\\s+[ée]lev[ée]|erreichte|stieg|lag\\s+bei|alcanz[oó]|creci[oó])(?![{L}])"
 );
 const RE_HORIZON = re(
-  "d['’]ici|(?<![{L}])mid[\\s-]?term|medium[\\s-]?term|long[\\s-]?term|moyen\\s+terme|long\\s+terme|mittelfristig|langfristig|a\\s+medio\\s+plazo|a\\s+largo\\s+plazo|(?:within|over|in)\\s+(?:the\\s+)?(?:next|coming)?\\s*\\d+\\s*(?:[-–]\\s*\\d+\\s*)?(?:years|ans|Jahren?|a[ñn]os)|\\d+\\s*(?:[-–]|to|à|bis)\\s*\\d+\\s*(?:years|ans|Jahre|a[ñn]os)|(?<![{L}])horizon(?![{L}])|(?<![{L}])bis\\s+(?:zum\\s+)?(?:Ende\\s+)?20\\d\\d"
+  "through[\\s-]+the[\\s-]+cycle|(?:over|across|throughout)\\s+the\\s+cycle|(?:early|mid|late)[\\s-]+20[2-9]0s|(?<![\\d.,])20[2-9]0s(?![{L}\\d])|d['’]ici|(?<![{L}])mid[\\s-]?term|medium[\\s-]?term|long[\\s-]?term|moyen\\s+terme|long\\s+terme|mittelfristig|langfristig|a\\s+medio\\s+plazo|a\\s+largo\\s+plazo|(?:within|over|in)\\s+(?:the\\s+)?(?:next|coming)?\\s*\\d+\\s*(?:[-–]\\s*\\d+\\s*)?(?:years|ans|Jahren?|a[ñn]os)|\\d+\\s*(?:[-–]|to|à|bis)\\s*\\d+\\s*(?:years|ans|Jahre|a[ñn]os)|(?<![{L}])horizon(?![{L}])|(?<![{L}])bis\\s+(?:zum\\s+)?(?:Ende\\s+)?20\\d\\d"
 );
-const RE_ANNEE = /(?<![\d.,€$£])(?:20[2-9]\d|2100)(?!\d)/g;
+const RE_ANNEE = /(?<![\d.,€$£])(?:20[2-9]\d|2100)(?!\d)(?!s(?![A-Za-z]))/g;
 const RE_ANNEE_FY = /(?<![A-Za-z\d])(?:FY|GJ|AF)\s?'?(\d{2})(?!\d)/gi;
 
 // ------------------------------------------------------------ hors sujet (exclu AVANT le juge)
 // Rémunération des dirigeants, marchés/industries, carnet de commandes, prévisions trimestrielles.
 const RE_REMUNERATION = re(
-  "(?<![{L}])(?:incentives?|compensation|payouts?|awards?|awarded|vesting|vested|vests|LTIPs?|PSUs?|RSUs?|change[\\s-]+(?:of|in)[\\s-]+control|bonus(?:es)?|remun[ée]ration|R[ée]mun[ée]ration|Verg[üu]tung)(?![{L}])|%\\s+of\\s+target|percent\\s+of\\s+target|performance[\\s-]+shares?"
+  "(?<![{L}])(?:incentives?|compensation|(?<!dividend\\s)(?<!shareholder\\s)(?<!distribution\\s)payouts?(?!\\s+ratio)|awards?|awarded|vesting|vested|vests|LTIPs?|PSUs?|RSUs?|change[\\s-]+(?:of|in)[\\s-]+control|bonus(?:es)?|remun[ée]ration|R[ée]mun[ée]ration|Verg[üu]tung)(?![{L}])|%\\s+of\\s+target|percent\\s+of\\s+target|performance[\\s-]+shares?"
 );
 const RE_MARCHE = re(
   "(?<![{L}])(?:markets?|industry|industries|sector|TAM|SAM|SOM|total\\s+addressable|serviceable\\s+(?:addressable|available)|addressable|estimated\\s+pharmaceutical\\s+sales|pharmaceutical\\s+sales|semiconductor\\s+industry|march[ée]s?|Markt)(?![{L}])"
@@ -96,6 +108,10 @@ export function raisonExclusion(phrase, titre = '') {
 const ABREV = /^(?:approx|ca|c|Mrd|Mio|Mill|Md|Mds|bn|mn|vs|no|nr|inc|corp|ltd|co|etc|fig|pp?|St|Dr|Mr|Ms|Mrs|U\.S|U\.K|e\.g|i\.e)$/i;
 
 const MOT_LONG = 'mot-trop-long';
+// Puces de listes (PDF / diapositives aplatis) : chaque puce est sa propre « phrase » (un chiffre n'emprunte ni la métrique ni l'année d'une puce voisine).
+export const PUCES = '•▪￮●◦■○◆▸◾◼';
+const RE_PUCE_DEBUT = new RegExp('^\\s*[' + PUCES + ']');
+const RE_PUCE_G = new RegExp('(?<=\\s|^)[' + PUCES + '](?=\\s)', 'g');
 
 /** Découpe un texte en phrases, retourne des intervalles [debut, fin) relatifs au texte. Linéaire (aucune copie du préfixe). */
 export function decouperPhrases(texte) {
@@ -112,9 +128,14 @@ export function decouperPhrases(texte) {
     if (ABREV.test(mot) || /^[A-Z]$/.test(mot)) continue;
     coupures.push(m.index + m[0].length);
   }
+  let pm;
+  RE_PUCE_G.lastIndex = 0;
+  while ((pm = RE_PUCE_G.exec(texte))) if (pm.index > 0) coupures.push(pm.index);
+  coupures.sort((x, y) => x - y);
   const out = [];
   let d = 0;
   for (const c of coupures) {
+    if (c <= d) continue;
     out.push([d, c]);
     d = c;
   }
@@ -313,10 +334,17 @@ function trouverMotsCles(texte) {
 // il compte encore moins (+30) : la métrique qui précède l'emporte.
 const RE_SEPARATEUR = /[,;:]|(?<![A-Za-z])(?:with|and|while|whereas|but|et|und|avec|mit)(?![A-Za-z])/i;
 
+const RE_PUCE_ENTRE = new RegExp('[' + PUCES + ']');
+// Modificateurs qui suivent un chiffre dans une énumération : « 53% and higher gross margin », « 25% or more return on equity ».
+const RE_MODIF_APRES = /^\s*(?:(?:and|or)\s+(?:higher|above|more|greater|better|lower|below|less|up)|(?:and|or)\s+(?:at\s+least)|plus|\+)\s*/i;
+
 function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
   let meilleur = null;
   let dmin = Infinity;
   for (const k of motsCles) {
+    // Une puce entre le mot-clé et le chiffre : le mot-clé appartient à une autre ligne.
+    if (k.fin <= debutVal && RE_PUCE_ENTRE.test(phrase.slice(k.fin, debutVal))) continue;
+    if (k.debut >= finVal && RE_PUCE_ENTRE.test(phrase.slice(finVal, k.debut))) continue;
     let dist;
     if (k.fin <= debutVal) dist = debutVal - k.fin;
     else {
@@ -327,6 +355,12 @@ function metriquePlusProche(motsCles, debutVal, finVal, phrase = '') {
       dmin = dist;
       meilleur = k;
     }
+  }
+  // Énumération « …, 53% and higher gross margin, and 25% and higher return on equity » : le libellé qui SUIT immédiatement le chiffre
+  // l'emporte sur le libellé de l'élément précédent (séparé du chiffre par une virgule / « and »).
+  if (meilleur && meilleur.fin <= debutVal && RE_SEPARATEUR.test(phrase.slice(meilleur.fin, debutVal))) {
+    const apres = motsCles.filter((k) => k.debut >= finVal).sort((a, b) => a.debut - b.debut)[0];
+    if (apres && /^\s*$/.test(phrase.slice(finVal, apres.debut).replace(RE_MODIF_APRES, ' '))) return apres;
   }
   return meilleur;
 }
@@ -358,6 +392,11 @@ const RE_AVANT_REPERE = /(?:\b(?:from|since|beyond|after|vs\.?|versus|compared\s
 function choisirAnnee(futures, phrase, posVal) {
   const proche = (liste) => liste.reduce((x, y) => (Math.abs(x.pos - posVal) <= Math.abs(y.pos - posVal) ? x : y));
   const avant = (a) => phrase.slice(Math.max(0, a.pos - 24), a.pos);
+  // Période « 2025--2028 », « 2025 to 2028 » : elle ne vaut que par son année de fin (le début n'est ni une cible ni un repère à lui seul).
+  const RE_SUITE_PERIODE = /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?)?(?:20)?\d\d(?!\d)/i;
+  const debuts = futures.filter((a) => RE_SUITE_PERIODE.test(phrase.slice(a.pos + 4, a.pos + 16)));
+  const fins = futures.filter((a) => debuts.some((d) => a !== d && a.pos > d.pos && a.pos - d.pos <= 14 && /^\s*(?:-{1,2}|[–—]|to|through|until|thru)\s*(?:FY\s?)?['’]?$/i.test(phrase.slice(d.pos + 4, a.pos))));
+  if (fins.length) return proche(fins);
   const explicites = futures.filter((a) => RE_AVANT_CIBLE.test(avant(a)) && !RE_AVANT_REPERE.test(avant(a)));
   if (explicites.length) return proche(explicites);
   const neutres = futures.filter((a) => !RE_AVANT_REPERE.test(avant(a)));
@@ -370,6 +409,12 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   const mots = motsPre || trouverMotsCles(phrase);
   const kw = metriquePlusProche(mots, posVal, finVal, phrase);
   let metrique = kw ? kw.metrique : null;
+  // « 15-20% revenue compound annual growth rate » : un pourcentage suivi de « revenue » puis d'un mot de croissance est une croissance
+  // (cagr), pas un chiffre d'affaires.
+  if (kw && metrique === 'chiffre_affaires' && v.unite === '%') {
+    const suivant = mots.filter((k) => k.debut >= kw.fin && (k.metrique === 'cagr' || k.metrique === 'croissance')).sort((a, b) => a.debut - b.debut)[0];
+    if (suivant && /^\s{0,3}$/.test(phrase.slice(kw.fin, suivant.debut))) metrique = suivant.metrique;
+  }
   if (kw) {
     score += 3;
     detail.push('mot-clé métrique dans la phrase +3');
@@ -400,7 +445,9 @@ function noter({ phrase, v, posVal, finVal, anneeDoc, titreSection, enTableau, e
   const futures = annees.filter((a) => a.annee >= minAn);
   // Ordre de préférence pour l'année : même phrase, puis même paragraphe (phrases voisines), puis titre de section.
   let voisine = null;
-  if (!futures.length) {
+  // Horizon exprimé dans la phrase du chiffre (« through the cycle », « long-term ») : il l'emporte sur une année empruntée à une phrase voisine.
+  const horizonPropre = !futures.length ? phrase.match(RE_HORIZON) : null;
+  if (!futures.length && !horizonPropre) {
     for (const vo of typeof voisines === 'function' ? voisines() : voisines) {
       const af = anneesDe(vo).filter((a) => a.annee >= minAn);
       if (af.length) {
@@ -522,6 +569,18 @@ export function contexteRegles(phrase, posVal, finVal, avant = '') {
   let out = s.slice(a, b);
   if (a === 0 && /^\s*[a-z\u00DF-\u00FF]/.test(out) && avant) out = avant.slice(-RAYON_REGLES) + ' ' + out;
   return out.replace(/\s+/g, ' ').trim().slice(0, CONTEXTE_REGLES_MAX);
+}
+
+const RE_CHIFFRE_ECHELLE = /(?<![\d.,])\d[\d.,]*(?:\s?(?:-{1,2}|[–—]|to)\s?\d[\d.,]*)?\s?(?:%|percent\b|(?:bn|billion|million|mn|m)\b)/gi;
+/** Fin (≈ 200 caractères) de l'introduction d'une liste à puces, sans ses chiffres à valeur (restent les années) ni sa puce de tête. */
+function introCourte(t, sansChiffres = true) {
+  let x = (sansChiffres ? t.replace(RE_CHIFFRE_ECHELLE, ' ') : t).replace(new RegExp('[' + PUCES + ']', 'g'), ' ').replace(/\s+/g, ' ').trim();
+  if (x.length > 200) {
+    x = x.slice(-200);
+    const k = x.indexOf(' ');
+    if (k >= 0) x = x.slice(k + 1);
+  }
+  return x;
 }
 
 function bornerMots(mots, a, b) {
@@ -649,6 +708,14 @@ export function extraire(texte, opts = {}) {
       if (!vals.length) return;
       const ktBloc = trouverMotsCles(' ' + titre);
       const fenetreurs = new Map();
+      // Listes à puces : une puce est une phrase à part ; elle hérite de l'introduction de la liste (« …, management expects: ») mais
+      // pas des puces voisines (ni leur métrique, ni leur année).
+      const estPuce = (j) => j >= 0 && j < phrases.length && RE_PUCE_DEBUT.test(b.texte.slice(phrases[j][0], phrases[j][0] + 8));
+      const intro = (j) => {
+        for (let q = j - 1; q >= 0 && j - q <= 12; q--) if (/:\s*$/.test(b.texte.slice(phrases[q][0], phrases[q][1]))) return q;
+        for (let q = j - 1; q >= 0; q--) if (!estPuce(q)) return q;
+        return -1;
+      };
       const tout = [0, b.texte.length];
       let p = 0;
       for (const v of vals) {
@@ -672,8 +739,13 @@ export function extraire(texte, opts = {}) {
         notesBloc++;
         const voisines = () => {
           const out = [];
+          const dePuce = idxPh >= 0 && estPuce(idxPh);
+          if (dePuce) {
+            const q = intro(idxPh);
+            if (q >= 0) out.push(b.texte.slice(phrases[q][0], Math.min(phrases[q][1], phrases[q][0] + FENETRE_MAX)));
+          }
           for (let k = 1; k <= MAX_VOISINES && idxPh >= 0; k++)
-            for (const j of [idxPh + k, idxPh - k]) if (j >= 0 && j < phrases.length) out.push(b.texte.slice(phrases[j][0], Math.min(phrases[j][1], phrases[j][0] + FENETRE_MAX)));
+            for (const j of [idxPh + k, idxPh - k]) if (j >= 0 && j < phrases.length && !(dePuce && estPuce(j))) out.push(b.texte.slice(phrases[j][0], Math.min(phrases[j][1], phrases[j][0] + FENETRE_MAX)));
           return out;
         };
         const note = noter({
@@ -697,8 +769,19 @@ export function extraire(texte, opts = {}) {
           if (idxPh > 0) avantTxt = b.texte.slice(phrases[idxPh - 1][0], phrases[idxPh - 1][1]);
           else for (let k = b.idx - 1, n = 0; k >= 0 && n < 20; k--, n++) if (blocs[k].type !== 'titre') { avantTxt = blocs[k].texte; break; }
         }
-        const ctxR = contexteRegles(sphr, v.debut - ph[0], v.fin - ph[0], avantTxt);
-        ajouter(b, v, w.extrait, note, [], ctxR, ctxR);
+        let ctxR = contexteRegles(sphr, v.debut - ph[0], v.fin - ph[0], avantTxt);
+        let extraitV = w.extrait;
+        if (idxPh >= 0 && estPuce(idxPh)) {
+          const q = intro(idxPh);
+          if (q >= 0) {
+            const tete = introCourte(b.texte.slice(phrases[q][0], phrases[q][1]));
+            if (tete) {
+              ctxR = (tete + ' ' + ctxR).slice(0, CONTEXTE_REGLES_MAX);
+              extraitV = (introCourte(b.texte.slice(phrases[q][0], phrases[q][1]), false) + ' ' + extraitV).slice(0, 2000);
+            }
+          }
+        }
+        ajouter(b, v, extraitV, note, [], ctxR, ctxR);
       }
     } else {
       const entete = entetesTab.get(b.tableau);

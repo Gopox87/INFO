@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "symbole": "UL",
+  "genere_le": "2026-12-17T15:57:58Z",
+  "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 4,
+      "valeur_max": 6,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426009451/a6665b.htm"
+      },
+      "extrait": "The plans set out at the Investor Event will support Unilever’s medium-term financial algorithm: annual underlying sales growth of 4–6%, with underlying volume growth of at least 2% and modest improvement in underlying operating margin, supporting its ambition to deliver top-third shareholder returns."
+    },
+    {
+      "metrique": "croissance",
+      "valeur_min": 2,
+      "valeur_max": null,
+      "unite": "%",
+      "devise": null,
+      "horizon": "medium-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426009451/a6665b.htm"
+      },
+      "extrait": "The plans set out at the Investor Event will support Unilever’s medium-term financial algorithm: annual underlying sales growth of 4–6%, with underlying volume growth of at least 2% and modest improvement in underlying operating margin, supporting its ambition to deliver top-third shareholder returns."
+    }
+  ]
+}

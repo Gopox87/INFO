@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "symbole": "SNY",
+  "genere_le": "2026-12-17T15:59:36Z",
+  "objectifs": [
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 25,
+      "valeur_max": 25,
+      "unite": "Md",
+      "devise": "EUR",
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-07-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000008/pressreleaseq22026english.htm"
+      },
+      "extrait": "Looking ahead, we're confident in our trajectory of profitable growth: Dupixent sales are now expected to reach around €25 billion in 2030, complemented by approximately €10 billion from Pharma launches — both at constant exchange rates."
+    },
+    {
+      "metrique": "chiffre_affaires",
+      "valeur_min": 300,
+      "valeur_max": 300,
+      "unite": "M",
+      "devise": "EUR",
+      "annee_cible": 2026,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2024-02-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140424000009/sny-20231231.htm"
+      },
+      "extrait": "Under the terms of the agreement, Sanofi committed to target annual net sales of approximately € 300 million for a list of specified active ingredients until the agreement expires in 2026."
+    }
+  ]
+}

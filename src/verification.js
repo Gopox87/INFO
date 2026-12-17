@@ -31,8 +31,10 @@ export function verifierSortie(sortie, contexteTexte) {
 
 // ------------------------------------------------- cohérence métrique / unité
 
-const METRIQUES_POURCENTAGE = ['marge_brute', 'marge_ebitda', 'marge_operationnelle', 'marge_nette', 'marge', 'croissance', 'cagr', 'roic'];
-const METRIQUES_MONTANT = ['chiffre_affaires', 'ebitda', 'ebit', 'resultat_net', 'fcf'];
+const METRIQUES_POURCENTAGE = ['marge_brute', 'marge_ebitda', 'marge_operationnelle', 'marge_nette', 'marge', 'croissance', 'cagr', 'roic', 'roe', 'ratio_cout_revenu'];
+const METRIQUES_MONTANT = ['chiffre_affaires', 'ebitda', 'ebit', 'resultat_net', 'fcf', 'capex', 'reduction_couts'];
+// Pourcentage (croissance du FCF par action, part du flux de trésorerie distribuée) OU montant avec devise (dividende par action, rachats).
+const METRIQUES_PCT_OU_MONTANT = ['fcf_par_action', 'distributions'];
 const ECHELLES = ['Md', 'M', 'k', 'T'];
 
 /**
@@ -53,6 +55,10 @@ export function verifierCoherence({ metrique, unite, devise = null }) {
   if (METRIQUES_MONTANT.includes(metrique)) {
     if (!ECHELLES.includes(u)) return viol(metrique + ' doit être un montant en Md/M (unité reçue : ' + u + ')');
     if (!dev) return viol(metrique + ' doit avoir une devise');
+  }
+  if (METRIQUES_PCT_OU_MONTANT.includes(metrique) && u !== '%') {
+    if (!ECHELLES.includes(u) && u !== 'aucune') return viol(metrique + ' doit être un % ou un montant (unité reçue : ' + u + ')');
+    if (!dev) return viol(metrique + ' en montant doit avoir une devise');
   }
   if (metrique === 'bpa') {
     if (u !== 'aucune') return viol('bpa doit être une devise par action (unité reçue : ' + u + ')');

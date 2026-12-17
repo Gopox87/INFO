@@ -21,6 +21,10 @@ export const RAISON_CLIMAT = 'climat/risque';
 export const RAISON_VALEUR = 'valeur absente du texte';
 export const RAISON_TRONQUE = 'contexte tronqué';
 export const RAISON_REMPLACE = 'remplacé par une version plus récente';
+export const RAISON_QUESTION = 'question/transcription';
+export const RAISON_CONTRAT = 'engagement contractuel';
+export const RAISON_OPERATION = 'effet d’une opération';
+export const RAISON_ANCIEN = 'valeur de départ / ancien objectif';
 
 // ----------------------------------------------------------------------------------------- outils texte
 
@@ -32,16 +36,21 @@ function mots(texte) {
   while ((x = r.exec(texte)) !== null) m.push({ t: x[0], d: x.index, f: x.index + x[0].length });
   return m;
 }
-const FIN_SEG = /[.;:!?]$/;
-const FIN_CLAUSE = /[.;:!?,]$/;
+const FIN_SEG_RE = /[.;:!?]$/;
+const FIN_CLAUSE_RE = /[.;:!?,]$/;
+// Abréviations dont le point ne ferme pas la phrase (« 10 % p.a. normalised… », « e.g. », « approx. »).
+const ABREV_MOT = /^(?:p\.a\.|p\.s\.|e\.g\.|i\.e\.|vs\.|approx\.|ca\.|c\.|U\.S\.|U\.K\.|no\.|inc\.|corp\.|ltd\.|co\.|etc\.|[A-Za-z]\.)$/i;
+const PUCES_SET = new Set([...'•▪￮●◦■○◆▸◾◼']);
+const FIN_SEG = { test: (t) => FIN_SEG_RE.test(t) && !ABREV_MOT.test(t) };
+const FIN_CLAUSE = { test: (t) => FIN_CLAUSE_RE.test(t) && !ABREV_MOT.test(t) };
 
 /** Fenêtre autour du mot i : au plus `n` mots de chaque côté, bornée par la ponctuation forte (et la virgule si `virgule`). */
 function fenetre(ws, i, n, virgule = false) {
   const fin = virgule ? FIN_CLAUSE : FIN_SEG;
   let lo = i;
-  while (lo > 0 && i - lo < n && !fin.test(ws[lo - 1].t) && ws[lo - 1].t !== '•') lo--;
+  while (lo > 0 && i - lo < n && !fin.test(ws[lo - 1].t) && !PUCES_SET.has(ws[lo - 1].t)) lo--;
   let hi = i;
-  while (hi < ws.length - 1 && hi - i < n && !fin.test(ws[hi].t) && ws[hi + 1].t !== '•') hi++;
+  while (hi < ws.length - 1 && hi - i < n && !fin.test(ws[hi].t) && !PUCES_SET.has(ws[hi + 1].t)) hi++;
   return [lo, hi];
 }
 
@@ -52,6 +61,23 @@ function positionValeur(texte, ws, obj) {
   const cibles = [obj.valeur_min, obj.valeur_max].filter((v) => typeof v === 'number');
   if (!cibles.length) return -1;
   const pct = obj.unite === '%';
+  const mot = (pos) => ws.findIndex((w) => pos >= w.d && pos < w.f);
+  // 1) la fourchette entière (« 40--50% » : le 40 de « 30–40% » qui précède ne doit pas être pris pour le début) ;
+  // 2) un nombre isolé ; 3) une approximation « high-20s » (valeurs 27 à 29).
+  if (cibles.length === 2 && cibles[0] !== cibles[1]) {
+    const lo = Math.min(...cibles);
+    const hi = Math.max(...cibles);
+    const rg = new RegExp(RE_NOMBRE.source + '\\s?(?:-{1,2}|–|—|to|à)\\s?' + RE_NOMBRE.source.replace(/^\(\?<!\[\\d\.,A-Za-z\]\)/, ''), 'g');
+    let y;
+    while ((y = rg.exec(texte)) !== null) {
+      const a = Number(y[1].replace(/,/g, ''));
+      const b = Number(y[2].replace(/,/g, ''));
+      if (Math.abs(a - lo) < 1e-9 && Math.abs(b - hi) < 1e-9) {
+        const k = mot(y.index);
+        if (k >= 0) return k;
+      }
+    }
+  }
   const r = new RegExp(RE_NOMBRE.source, 'g');
   let x;
   while ((x = r.exec(texte)) !== null) {
@@ -59,10 +85,18 @@ function positionValeur(texte, ws, obj) {
     if (!cibles.some((c) => Math.abs(c - v) < 1e-9)) continue;
     if (pct) {
       const suite = texte.slice(x.index + x[1].length, x.index + x[1].length + 14);
-      if (!/^\s?(?:%|percent|(?:-|–|to)\s?\d+(?:\.\d+)?\s?%)/i.test(suite)) continue;
+      if (!/^\s?(?:%|percent|(?:-{1,2}|–|—|to)\s?\d+(?:\.\d+)?\s?%)/i.test(suite)) continue;
     }
-    const k = ws.findIndex((w) => x.index >= w.d && x.index < w.f);
+    const k = mot(x.index);
     if (k >= 0) return k;
+  }
+  const ap = /(?<![A-Za-z])(?:low|mid|high)[\s-]*(\d)0s(?![A-Za-z])/gi;
+  while ((x = ap.exec(texte)) !== null) {
+    const d = Number(x[1]) * 10;
+    if (cibles.some((c) => c >= d && c <= d + 9)) {
+      const k = mot(x.index);
+      if (k >= 0) return k;
+    }
   }
   return -1;
 }
@@ -82,6 +116,27 @@ function occurrences(texte, ws, lo, hi, regex) {
     const pos = base + x.index;
     const k = ws.findIndex((w, idx) => idx >= lo && idx <= hi && pos >= w.d && pos < w.f);
     if (k >= 0) res.push(k);
+  }
+  return res;
+}
+
+/** Occurrences d'une regex dans [lo, hi] : indices du premier et du dernier mot de chaque occurrence. */
+function occurrencesSpan(texte, ws, lo, hi, regex) {
+  const r = new RegExp(regex.source, 'gi');
+  const sous = texte.slice(ws[lo].d, ws[hi].f);
+  const base = ws[lo].d;
+  const res = [];
+  let x;
+  while ((x = r.exec(sous)) !== null) {
+    if (x[0].length === 0) {
+      r.lastIndex++;
+      continue;
+    }
+    const d = base + x.index;
+    const f = d + x[0].length - 1;
+    const k0 = ws.findIndex((w, idx) => idx >= lo && idx <= hi && d >= w.d && d < w.f);
+    const k1 = ws.findIndex((w, idx) => idx >= lo && idx <= hi && f >= w.d && f < w.f);
+    if (k0 >= 0 && k1 >= 0) res.push([k0, k1]);
   }
   return res;
 }
@@ -117,10 +172,16 @@ const MOTS_METRIQUE = {
   fcf: "free\\s+cash|FCF|cash[\\s-]*flow",
   resultat_net: "net\\s+income|net\\s+profit|net\\s+earnings|r[ée]sultat",
   roic: 'ROIC|return\\s+on\\s+invested',
+  roe: "ROE|ROTE|ROCET\\s?1|ROTCE|return\\s+on\\s+(?:[A-Za-z]+\\s+){0,3}?(?:equity|CET\\s?1)|rentabilit[ée]\\s+des\\s+capitaux",
+  ratio_cout_revenu: "cost[\\s/-]*(?:to[\\s/-]*)?(?:income|revenues?)|efficiency\\s+ratio|C/I|coefficient\\s+d['’]exploitation",
+  fcf_par_action: "(?:free\\s+cash[\\s-]*flow|FCF|cash[\\s-]*flow)(?:\\s+growth)?\\s+per[\\s-]*share|FCF\\s*/\\s*share",
+  distributions: "distributions?|payout|(?:cash\\s+|capital\\s+)?returns?\\s+to\\s+(?:share|stock)holders|(?:share|stock)holder\\s+returns?|cash\\s+flow\\s+from\\s+operating|CFFO|operating\\s+cash\\s+flow",
+  reduction_couts: "(?:costs?|expenses?)\\s+(?:reductions?|savings?|cuts?|efficienc(?:y|ies))|savings?|reduc(?:e|ing)\\s+(?:\\w+\\s+)?costs|(?:r[ée]duction|[ée]conomies)\\s+(?:de|des)\\s+co[uû]ts|Kosteneinsparungen",
+  capex: "capital\\s+(?:expenditures?|spending)|capex|d[ée]penses\\s+d['’]investissement|Investitionsausgaben",
 };
 // Tous les mots de métrique (ancrage d'un chiffre dans sa phrase), quelle que soit la métrique.
 const RE_TOUTE_METRIQUE = re(
-  "(?<![{L}])(?:revenues?|net\\s+sales|sales|turnover|growth|grow|grows|CAGR|TCAC|margins?|EBITDA|EBIT|EPS|earnings|income|cash[\\s-]*flow|FCF|ROIC|croissance|marges?|chiffre\\s+d['’]affaires)(?![{L}])"
+  "(?<![{L}])(?:revenues?|net\\s+sales|sales|turnover|growth|grow|grows|CAGR|TCAC|margins?|EBITDA|EBIT|EPS|earnings|income|cash[\\s-]*flow|FCF|ROIC|ROE|ROTE|ROCET\\s?1|croissance|marges?|chiffre\\s+d['’]affaires|distributions?|savings|capex|capital\\s+expenditures?)(?![{L}])"
 );
 
 // Financement : taux d'intérêt, marges de crédit, dette (« SOFR plus a margin between 0.575% and 1.20% »). Jamais un objectif.
@@ -135,6 +196,27 @@ const RE_FIN_FAIBLE = re("(?<![{L}])(?:interest|per\\s+annum|bps|basis\\s+points
 const RE_FIN_TAUX = re("(?<![{L}])(?:rates?|borrow(?:ing|ings|ed|s)?|debts?|bear(?:s|ing)?|lenders?|spreads?|floating|fixed|prime|mortgages?|bonds?)(?![{L}])");
 // « Earnings before interest and taxes » : définition de l'EBIT, pas un financement.
 const RE_DEF_EBIT = re("before\\s+(?:net\\s+)?interest|interest\\s*,?\\s*(?:and\\s+)?tax(?:es)?|interest\\s*,?\\s*(?:and\\s+)?depreciation");
+
+// Question d'analyste / tournures orales d'une transcription : seule une réponse ou une déclaration de la direction compte.
+const RE_ORAL = re(
+  "(?<![{L}])(?:you\\s+know|I\\s+mean|kind\\s+of\\s+(?:plan|thing|question|target|number)|what\\s+is\\s+the\\s+kind|I\\s+was\\s+wondering|(?:my|your|a|the\\s+next|a\\s+follow[\\s-]up)\\s+question|Operator|thanks?\\s+for\\s+(?:taking|the\\s+question))(?![{L}])|\\?|(?:^|\\s)Q\\s?:|(?:^|\\s)Analyst\\s?:"
+);
+// Engagement contractuel envers un tiers (accord de cession, licence) : pas un objectif financier du groupe.
+const RE_CONTRAT = re(
+  "(?<![{L}])(?:under\\s+the\\s+terms\\s+of\\s+(?:the|this|that|such)\\s+(?:[{L}]+\\s+)?(?:agreement|contract|arrangement|licen[cs]e)|(?:until|when|before)\\s+the\\s+(?:[{L}]+\\s+)?agreement\\s+expires?|pursuant\\s+to\\s+(?:the|this)\\s+(?:[{L}]+\\s+)?agreement|for\\s+a\\s+list\\s+of\\s+(?:specified|certain|selected)\\s+[{L}\\s]{0,30}?(?:ingredients|products|compounds|assets|brands))(?![{L}])"
+);
+// Effet d'une opération (acquisition, cession) : « This acquisition increases Shell's production CAGR from 1% to 4% ».
+const RE_OPERATION = re(
+  "(?<![{L}])(?:this|the|that)\\s+(?:acquisition|transaction|deal|merger|divestment|disposal|combination)\\s+(?:[{L}'’]+\\s+){0,2}?(?:increases?|adds?|accelerates?|boosts?|raises?|lifts?|brings?|supports?|will\\s+(?:add|increase|accelerate|boost|support|bring))(?![{L}])"
+);
+// Croissance d'un volume physique (production, barils) : pas un objectif financier de croissance.
+const RE_PHYSIQUE = re("(?<![{L}])(?:production|output|kboe/?d?|boe/?d|barrels?|tonnes?)(?![{L}])");
+// Marché fort : « global demand for LNG to rise by 60% », « demand for X to grow ». Le sujet est la demande, pas l'entreprise.
+const RE_DEMANDE = re(
+  "(?<![{L}])(?:(?:global|world(?:wide)?|overall|total|market|industry|end)\\s+demand|demand\\s+for\\s+(?!our\\b|its\\b|the\\s+company|the\\s+group|[{L}]+['’]s\\s)[^.;,]{1,40}?\\s+(?:to\\s+)?(?:rise|grow|increase|reach|expand|double|climb|exceed))(?![{L}])"
+);
+// Valeur de départ : « from 30–40% to 40–50% », « lowered to $20–22 billion … from $22–25 billion ».
+const RE_PRECEDE_DE = /(?<![A-Za-z])from(?:\s+(?:approximately|about|around|roughly|circa|c\.|~))?\s*$/i;
 
 // Prévisions trimestrielles / à un an.
 const RE_TRIM = re(
@@ -255,6 +337,24 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     if (taux) return { raison: RAISON_FINANCEMENT, detail: '« ' + faible[0].trim() + ' » avec « ' + taux[0].trim() + ' »' };
   }
 
+  // --- 0 ter. question d'analyste (transcription), engagement contractuel, effet d'une opération : phrase du chiffre
+  {
+    let seg = texte;
+    let segLarge = texte;
+    if (i >= 0) {
+      const [lo, hi] = fenetre(ws, i, 40, false);
+      seg = texte.slice(ws[lo].d, ws[hi].f);
+      const [lo2, hi2] = fenetre(ws, i, 25, false);
+      segLarge = texte.slice(ws[lo2].d, ws[hi2].f);
+    }
+    const q = segLarge.match(RE_ORAL);
+    if (q) return { raison: RAISON_QUESTION, detail: 'tournure orale / question « ' + q[0].trim() + ' » (seule une déclaration de la direction compte)' };
+    const c = seg.match(RE_CONTRAT);
+    if (c) return { raison: RAISON_CONTRAT, detail: 'engagement contractuel « ' + c[0].trim() + ' » (pas un objectif du groupe)' };
+    const op = seg.match(RE_OPERATION);
+    if (op) return { raison: RAISON_OPERATION, detail: 'effet d’une opération « ' + op[0].trim() + ' », pas un objectif autonome' };
+  }
+
   // --- 5. chiffre réalisé / passé (clause du chiffre, sinon tout l'extrait)
   {
     let seg = texte;
@@ -276,6 +376,19 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     if (i >= 0 && anneeDoc !== null) {
       const avant = /(?<![\d.,])(20\d\d)\s*[:(]?\s*$/.exec(texte.slice(Math.max(0, ws[i].d - 14), ws[i].d));
       if (avant && Number(avant[1]) < anneeDoc) return { raison: RAISON_REALISE, detail: 'valeur collée à l’année passée ' + avant[1] };
+    }
+    // « $21 billion in 2025 » (document de 2026) : valeur datée d'une année passée.
+    if (i >= 0 && anneeDoc !== null) {
+      const apres = /^\s*(?:[A-Za-z]+\s+){0,2}?(?:in|for|during)\s+(?:fiscal\s+|FY\s?)?(20\d\d)(?!\d)(?!\s*(?:-{1,2}|[–—]|to)\s*\d)/i.exec(texte.slice(ws[i].f, ws[i].f + 40));
+      if (apres && Number(apres[1]) < anneeDoc) return { raison: RAISON_REALISE, detail: 'valeur datée d’une année passée « ' + apres[0].trim() + ' »' };
+    }
+    // « from 30–40% to 40–50% », « lowered to $20–22 billion … from $22–25 billion » : valeur de départ / ancien objectif.
+    if (i >= 0) {
+      const [lo, hi] = fenetre(ws, i, 40, false);
+      const sg = texte.slice(ws[lo].d, ws[hi].f);
+      const cibles = [o.valeur_min, o.valeur_max].filter((v) => typeof v === 'number');
+      const autres = [...sg.matchAll(/(?<![\d.,A-Za-z])(\d+(?:[.,]\d+)*)\s?(?:%|percent|bn|billion|million|mn|m\b)|[$€£]\s?(\d+(?:[.,]\d+)*)/gi)].map((x) => Number((x[1] || x[2]).replace(/,/g, ''))).filter((v) => !cibles.some((c) => Math.abs(c - v) < 1e-9));
+      if (RE_PRECEDE_DE.test(texte.slice(0, ws[i].d)) && autres.length) return { raison: RAISON_ANCIEN, detail: 'valeur précédée de « from » : valeur de départ / ancien objectif, une autre valeur est la cible' };
     }
     const r = new RegExp(RE_ANNEE_VENTES.source, 'gi');
     let y;
@@ -317,13 +430,40 @@ export function raisonFiltre(o, extrait, ctx = {}) {
   const noms = [ctx.symbole, ...String(ctx.nom || '').split(/[\s,.]+/)].filter((s) => s && s.length >= 4 && !/^(?:holding|group|corp|corporation|company|inc|plc|ltd|limited|n\.?v\.?|s\.?a\.?|ag|se|ab)$/i.test(s));
   const reNom = noms.length ? new RegExp('(?<![A-Za-z])(?:' + noms.map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![A-Za-z])', 'i') : null;
   const sansCM = texte.replace(RE_CAPITAL_MARKETS, (s) => ' '.repeat(s.length));
+  if (i >= 0) {
+    const [lo, hi] = fenetre(ws, i, 14, true);
+    const dm = texte.slice(ws[lo].d, ws[hi].f).match(RE_DEMANDE);
+    if (dm) return { raison: RAISON_MARCHE, detail: 'demande du marché « ' + dm[0].trim() + ' » (sujet de la hausse), pas l’entreprise' };
+  }
   const marche = marcheLocal(sansCM, ws, i, o, reNom);
   if (marche) return { raison: RAISON_MARCHE, detail: marche };
 
   // --- 3. chiffre rattaché à la bonne métrique (même segment, à moins de 8 mots)
   if (i >= 0 && MOTS_METRIQUE[o.metrique]) {
-    const [lo, hi] = fenetre(ws, i, 8);
-    if (!occurrences(texte, ws, lo, hi, re('(?<![{L}])(?:' + MOTS_METRIQUE[o.metrique] + ')(?![{L}])')).length) return { raison: RAISON_NON_LIEE, detail: 'aucun mot « ' + o.metrique + ' » à moins de 8 mots du chiffre' };
+    // Un libellé de plusieurs mots (« free cash flow per share ») compte s'il se TERMINE à moins de 8 mots du chiffre.
+    // « target from $2–3 billion by 2025 to a cumulative $5–7 billion » : la cible hérite du libellé placé avant le « from ».
+    let ic = i;
+    const mf = /(?<![A-Za-z])from\s+(?:approximately\s+|about\s+|around\s+)?(?![$€£]?20\d\d(?!\d|\s?%|\s?bn|\s?billion))[$€£~]?\d[^.;•▪￮●◦■○◆▸◾◼]{0,80}?\bto\b[^.;•▪￮●◦■○◆▸◾◼]{0,25}$/i.exec(texte.slice(0, ws[i].d));
+    if (mf) {
+      const kf = ws.findIndex((w) => mf.index >= w.d && mf.index < w.f);
+      if (kf >= 0) ic = kf;
+    }
+    const [lo, hi] = fenetre(ws, ic, 18);
+    const reMetrique = re('(?<![{L}])(?:' + MOTS_METRIQUE[o.metrique] + ')(?![{L}])');
+    const propres = occurrencesSpan(texte, ws, lo, hi, reMetrique).filter(([k0, k1]) => (k1 >= ic - 8 && k1 <= i + 8) || (k0 <= i + 8 && k0 >= ic - 8));
+    if (!propres.length) return { raison: RAISON_NON_LIEE, detail: 'aucun mot « ' + o.metrique + ' » à moins de 8 mots du chiffre' };
+    // Énumération (« 15-20% revenue CAGR, 53% and higher gross margin ») : si la clause du chiffre (entre virgules) nomme une AUTRE
+    // métrique et pas la sienne, le chiffre appartient à l'autre.
+    const [cl, ch] = fenetre(ws, i, 7, true);
+    if (!propres.some(([k0, k1]) => k1 >= cl && k0 <= ch)) {
+      const clause = texte.slice(ws[cl].d, ws[ch].f);
+      const groupe = (m) => (m === 'cagr' || m === 'croissance' ? 'croissance' : /^marge/.test(m) ? 'marge' : m);
+      for (const [m, src] of Object.entries(MOTS_METRIQUE)) {
+        if (groupe(m) === groupe(o.metrique) || m === 'fcf' || m === 'fcf_par_action') continue;
+        const x = clause.match(re('(?<![{L}])(?:' + src + ')(?![{L}])'));
+        if (x) return { raison: RAISON_NON_LIEE, detail: 'le chiffre est rattaché à « ' + x[0] + ' » (' + m + ') dans sa clause, pas à ' + o.metrique };
+      }
+    }
   }
   // --- 5 bis. année cible : doit figurer dans le contexte de la valeur (tous statuts) ou découler d'un horizon explicite.
   // Une période « 2026-2031 », « 2025 to 2030 », « from 2026 to 2031 » ne vaut que par son année de fin ; la date du document
@@ -354,6 +494,14 @@ export function raisonFiltre(o, extrait, ctx = {}) {
     const avant = texte.slice(ws[lo].d, ws[i].d);
     const seg = /\bthe\s+(?:(?!our\b|company\b|group\b)[^\s,;.]+\s+){1,5}?(?:business|segment|division|unit|opportunity|franchise)\s+(?:is|are|will|should|could|may)\s+(?:be\s+)?(?:expected\s+to\s+)?(?:grow|expand)/i.exec(avant);
     if (seg && !RE_NOUS.test(avant) && !RE_NOTRE.test(avant) && !RE_ENTREPRISE_FORTE.test(avant)) return { raison: RAISON_MARCHE, detail: 'croissance d’un segment / d’une activité « ' + seg[0].trim() + ' », non rattachée à un objectif du groupe' };
+  }
+
+  // --- 5 ter ter. croissance d'un volume physique (« production CAGR of 4% ») : pas un objectif financier de croissance
+  if ((o.metrique === 'cagr' || o.metrique === 'croissance') && i >= 0) {
+    const [lo, hi] = fenetre(ws, i, 12, true);
+    const clause = texte.slice(ws[lo].d, ws[hi].f);
+    const ph = clause.match(RE_PHYSIQUE);
+    if (ph && !RE_CA_MOT.test(clause)) return { raison: RAISON_NON_LIEE, detail: 'croissance d’un volume physique « ' + ph[0] + ' », pas un objectif financier' };
   }
 
   // --- 5 quater. fragment tronqué (« of a 9% CAGR between 2025-2030 ») sans sujet : on ne sait pas de qui est la croissance

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "symbole": "UBS",
+  "genere_le": "2026-12-17T15:53:54Z",
+  "objectifs": [
+    {
+      "metrique": "marge",
+      "valeur_min": 15,
+      "valeur_max": 15,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2027,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2025-02-05",
+        "url": "https://www.sec.gov/Archives/edgar/data/1610520/000161052025000004/6k20250205invpr.htm"
+      },
+      "extrait": "15% PBT margin in 2027, you know, what is the kind of plan or"
+    }
+  ]
+}

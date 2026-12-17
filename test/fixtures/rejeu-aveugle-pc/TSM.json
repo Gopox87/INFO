@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "symbole": "TSM",
+  "genere_le": "2026-12-17T15:51:41Z",
+  "objectifs": [
+    {
+      "metrique": "cagr",
+      "valeur_min": 25,
+      "valeur_max": 25,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-01-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25presentatione.htm"
+      },
+      "extrait": "132026 TSMC, Ltd TSMC Property Future Outlook Based on our current business outlook, management expects: ▪ 2026 revenue to increase by close to 30% in US dollar terms From 2024 to 2029, management expects: ▪ Revenue CAGR to approach 25% in US dollar terms ▪ Long-term gross margin to be 56% and higher through the cycle ▪ ROE to be high-20s% through the cycle"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 56,
+      "valeur_max": 56,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-01-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25presentatione.htm"
+      },
+      "extrait": "132026 TSMC, Ltd TSMC Property Future Outlook Based on our current business outlook, management expects: ▪ 2026 revenue to increase by close to 30% in US dollar terms From 2024 to 2029, management expects: ▪ Revenue CAGR to approach 25% in US dollar terms ▪ Long-term gross margin to be 56% and higher through the cycle ▪ ROE to be high-20s% through the cycle"
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 27,
+      "valeur_max": 29,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2029,
+      "statut": "confirme",
+      "source": {
+        "type": "autre",
+        "date": "2026-01-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25presentatione.htm"
+      },
+      "extrait": "132026 TSMC, Ltd TSMC Property Future Outlook Based on our current business outlook, management expects: ▪ 2026 revenue to increase by close to 30% in US dollar terms From 2024 to 2029, management expects: ▪ Revenue CAGR to approach 25% in US dollar terms ▪ Long-term gross margin to be 56% and higher through the cycle ▪ ROE to be high-20s% through the cycle"
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 53,
+      "valeur_max": 53,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2024-04-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm"
+      },
+      "extrait": "The company remains committed to its long-term financial goals, which are 15-20% revenue compound annual growth rate (CAGR) in USD terms, 53% and higher gross margin, and 25% and higher return on equity (ROE)."
+    },
+    {
+      "metrique": "marge_brute",
+      "valeur_min": 25,
+      "valeur_max": 25,
+      "unite": "%",
+      "devise": null,
+      "horizon": "long-term",
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2024-04-08",
+        "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617924000040/a20240408.htm"
+      },
+      "extrait": "The company remains committed to its long-term financial goals, which are 15-20% revenue compound annual growth rate (CAGR) in USD terms, 53% and higher gross margin, and 25% and higher return on equity (ROE)."
+    }
+  ]
+}

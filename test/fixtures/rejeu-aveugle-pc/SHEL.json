@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "symbole": "SHEL",
+  "genere_le": "2026-12-17T15:56:14Z",
+  "objectifs": [
+    {
+      "metrique": "croissance",
+      "valeur_min": 60,
+      "valeur_max": 60,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2040,
+      "statut": "confirme",
+      "source": {
+        "type": "20-F",
+        "date": "2026-03-12",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+      },
+      "extrait": "Shell's 2025 LNG Outlook forecasts global demand for LNG to rise by around 60% by 2040, largely driven by economic growth in Asia."
+    },
+    {
+      "metrique": "cagr",
+      "valeur_min": 4,
+      "valeur_max": 4,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2030,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-09-03",
+        "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326005865/f6k_090226.htm"
+      },
+      "extrait": "The acquisition accelerates Shell's strategy by adding approximately 370 kboe/d immediately across liquids and gas, supporting a production compound annual growth rate (CAGR) of around 4% through to 2030 compared with 2025."
+    }
+  ]
+}

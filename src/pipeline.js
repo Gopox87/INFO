@@ -126,8 +126,8 @@ export function preTrier(entrees, plafond = PLAFOND_JUGE) {
 /**
  * Dédoublonnage final par FAMILLE de métrique (synonymes normalisés, voir familles.js) : un objectif est « remplacé »
  * lorsqu'un document plus récent donne un objectif de la même famille (même unité) dont l'année de fin est >= la sienne,
- * même si l'année cible diffère (ex. 2026–2031 remplace 2025–2030). Sans année de fin comparable des deux côtés, seule
- * l'identité exacte (même année cible / même horizon) remplace. Un objectif « confirmé » n'est jamais remplacé par un « incertain ».
+ * même si l'année cible diffère (ex. 2026–2031 remplace 2025–2030). Sans année de fin des deux côtés, seule
+ * l'identité exacte (même année cible / même horizon) remplace ; un ancien objectif sans année de fin (horizon vague) est remplacé par une version plus récente datée. Un objectif « confirmé » n'est jamais remplacé par un « incertain ».
  * @returns {{gardes:[], remplaces:[{ancien, nouveau}]}}
  */
 export function dedoublonnerParDate(objectifs) {
@@ -143,7 +143,9 @@ export function dedoublonnerParDate(objectifs) {
     const fn = anneeFin(n);
     const fa = anneeFin(ancien);
     if (fn === null && fa === null) return true;
-    return fn !== null && fa !== null && fn >= fa;
+    // Ancien objectif sans année de fin (« long-term », « through the cycle ») : une version plus récente DATÉE de la même famille le remplace.
+    if (fa === null) return true;
+    return fn !== null && fn >= fa;
   };
   for (const ancien of objectifs) {
     const nouveau = objectifs.find((n) => remplace(ancien, n));

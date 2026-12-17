@@ -35,7 +35,7 @@ const RE_VALEUR_Y = new RegExp(VALEUR_SRC, 'yi');
 // Connecteurs de fourchette. Les mots sont entourés de bornes (sinon « a » avalerait « and »).
 // Les conjonctions (and, et, und, y) n'introduisent une fourchette que précédées de « between / entre / zwischen ».
 const RE_CONNECTEUR = new RegExp(
-  "\\s*(?:(?<sym>-|–|—|‑|‒)|(?<mot>à|a|to|bis|until|jusqu['’]à)(?![" + L + "])|(?<conj>and|et|und|y)(?![" + L + "]))\\s*",
+  "\\s*(?:(?<sym>-{1,2}|–|—|‑|‒)|(?<mot>à|a|to|bis|until|jusqu['’]à)(?![" + L + "])|(?<conj>and|et|und|y)(?![" + L + "]))\\s*",
   'yi'
 );
 const RE_ENTRE = new RegExp("(?<![" + L + "])(?:between|entre|zwischen)\\s*(?:(?:approx(?:imately|\\.)?|about|around|circa|ca\\.|environ|rund)\\s*)?$", 'i');
