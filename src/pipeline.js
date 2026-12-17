@@ -6,6 +6,7 @@ import { cleFamille, metriqueConnue, anneeFin } from './familles.js';
 import { extraire, raisonExclusion } from './extracteur.js';
 import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
 import { verifierCoherence } from './verification.js';
+import { estDelai } from './delai.js';
 import { creerJournal, ecrireResume } from './journal.js';
 import { construireResultats, ecrireResultats } from './resultats.js';
 
@@ -18,6 +19,10 @@ export const PLAFOND_JUGE = 40;
 /** Taille maximale d'un groupe (candidats du même paragraphe jugés en un seul appel). */
 export const MAX_GROUPE = 6;
 export const BUDGET_JUGE_MS = 25 * 60_000;
+/** Garde-fou global par entreprise (documents + juge) : au-delà, arrêt propre et résultats/journaux partiels. */
+export const DELAI_GLOBAL_MS = 40 * 60_000;
+export const RAISON_DELAI_GLOBAL = 'délai global dépassé';
+export const RAISON_BUDGET_JUGE = 'budget de temps du juge atteint';
 
 // Documents « stratégiques » : nom de fichier ou début du texte.
 const RE_PRIORITE_DOC = /investor[\s_-]*day|capital[\s_-]*markets?[\s_-]*day|analyst[\s_-]*day|strateg(?:y|ic)|(?<![\d.,])20[3]\d(?!\d)|mid[\s_-]?term|medium[\s_-]?term/i;
@@ -154,9 +159,18 @@ export function dedoublonnerParDate(objectifs) {
  * -> cohérence métrique/unité -> dédoublonnage par date.
  * @returns {{journal, objectifs, ecrit:boolean}}
  */
-export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, budgetMs = BUDGET_JUGE_MS, ans = FENETRE_ANS, dateReference = null, documents = null }) {
+export async function traiterEntreprise(entreprise, { client, juge, dossierResultats, dossierJournaux, maintenant = () => Date.now(), genereLe, maxCandidats = MAX_CANDIDATS_PAR_DOC, plafond = PLAFOND_JUGE, budgetMs = BUDGET_JUGE_MS, delaiGlobalMs = DELAI_GLOBAL_MS, ans = FENETRE_ANS, dateReference = null, documents = null }) {
   const journal = creerJournal(entreprise.symbole, { maintenant });
   const objectifs = [];
+  const debutGlobal = maintenant();
+  let debutJuge = null;
+  // Raison d'arrêt (ou null) : délai global, puis budget du juge une fois la phase juge commencée.
+  const limite = () => {
+    if (maintenant() - debutGlobal > delaiGlobalMs) return RAISON_DELAI_GLOBAL;
+    if (debutJuge !== null && maintenant() - debutJuge > budgetMs) return RAISON_BUDGET_JUGE;
+    return null;
+  };
+  let interrompu = false;
   if (!documents && !entreprise.cik && !entreprise.lei && !entreprise.nom) {
     journal.note('Aucun identifiant (CIK, LEI, nom) : entreprise ignorée.');
     if (dossierJournaux) journal.ecrire(dossierJournaux);
@@ -179,9 +193,17 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   let nbLus = 0;
   for (let i = 0; i < docs.length; i++) {
     const doc = docs[i];
+    if (limite() === RAISON_DELAI_GLOBAL && !interrompu) {
+      interrompu = true;
+      journal.interrompre(RAISON_DELAI_GLOBAL + ' pendant la lecture des documents : ' + (docs.length - i) + ' document(s) non lu(s)');
+    }
     const info = { type: doc.type, date: doc.date, url: doc.url, nb_caracteres: 0, erreur: doc.erreur || null, prioritaire: false, tronque: !!doc.tronque, nb_candidats: 0 };
     infos.push(info);
     let texte = doc.texte;
+    if (interrompu && typeof texte !== 'string') {
+      info.erreur = 'non lu : ' + RAISON_DELAI_GLOBAL;
+      continue;
+    }
     if (typeof texte !== 'string' && !doc.erreur && client) {
       try {
         const r = await lireDocument(client, doc, { esefParNom: true });
@@ -231,16 +253,24 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
   );
   // 3. Juge, dans l'ordre du classement.
   const vus = new Set();
-  const debutJuge = maintenant();
+  debutJuge = maintenant();
   const groupes = grouperParParagraphe(retenus);
   let nbJuges = 0;
-  for (const g of groupes) {
-    if (maintenant() - debutJuge > budgetMs) {
-      const e = g[0];
-      journal.note(`Budget de temps du juge atteint : ${retenus.length - nbJuges} candidat(s) non jugé(s) (rangs ${e.rang} et suivants).`);
+  const arreter = (raison) => {
+    if (raison === RAISON_DELAI_GLOBAL) {
+      if (!interrompu) journal.interrompre(RAISON_DELAI_GLOBAL + ' : ' + (retenus.length - nbJuges) + ' candidat(s) non jugé(s)');
+      interrompu = true;
+    } else journal.note(`Budget de temps du juge atteint : ${retenus.length - nbJuges} candidat(s) non jugé(s).`);
+  };
+  const echec = (e, decision, raison, t0) => {
+    journal.candidat(e.cand, { decision, raison, objectif: null, etapes: [], etape_max: 0, ailleurs: [] }, { duree_ms: maintenant() - t0, document: e.doc.url, id: idJ(e), rang: e.rang, groupe: 1 });
+  };
+  groupes: for (const g of groupes) {
+    const arret0 = limite();
+    if (arret0) {
+      arreter(arret0);
       break;
     }
-    nbJuges += g.length;
     // Un seul appel pour tous les candidats du paragraphe (étape 0) ; en cas d'échec, repli : un appel par candidat.
     let sorties = null;
     let partGroupe = 0;
@@ -250,15 +280,29 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
         const ctx0 = construireContexte(g[0].blocs, g[0].cand, 0);
         const r = await juge.evaluerGroupe({ contexte: ctx0.texte, candidats: g.map((x) => x.cand), dateDocument: g[0].doc.date });
         if (Array.isArray(r) && r.length === g.length) sorties = r;
-      } catch {
+      } catch (err) {
         sorties = null;
+        // Délai dépassé : échec journalisé pour tout le groupe, sans repli candidat par candidat (pas de boucle d'attente).
+        if (estDelai(err)) {
+          for (const e of g) echec(e, 'echec', 'delai_juge', tg);
+          journal.note('Appel du juge sans réponse dans le délai (groupe de ' + g.length + ' candidats, rang ' + g[0].rang + ') : échec journalisé.');
+          nbJuges += g.length;
+          continue;
+        }
       }
       if (sorties) partGroupe = Math.round((maintenant() - tg) / g.length);
     }
     for (const [k, e] of g.entries()) {
       const { doc, cand } = e;
       const t0 = maintenant();
-      const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date, sortieEtape0: sorties ? sorties[k] : null });
+      const res = await resoudre({ blocs: e.blocs, candidat: cand, candidats: e.candidats, juge, dateDocument: doc.date, sortieEtape0: sorties ? sorties[k] : null, limite });
+      if (res.decision === 'interrompu') {
+        // Arrêt en cours de candidat (budget du juge ou délai global) : journalisé, puis on s'arrête.
+        journal.candidat(cand, res, { duree_ms: maintenant() - t0 + partGroupe, document: doc.url, id: idJ(e), rang: e.rang, groupe: sorties ? g.length : 1 });
+        arreter(res.raison);
+        break groupes;
+      }
+      nbJuges++;
       journal.candidat(cand, res, { duree_ms: maintenant() - t0 + partGroupe, document: doc.url, id: idJ(e), rang: e.rang, groupe: sorties ? g.length : 1 });
       let obj = null;
       if (res.decision === 'valide' || res.decision === 'corrige') obj = { ...res.objectif, statut: 'confirme' };

@@ -2,6 +2,7 @@
 // il reçoit du texte et renvoie un JSON contraint par un schéma (temperature 0, seed fixe).
 // Les documents sont des DONNÉES INERTES, jamais des instructions.
 
+import { avecDelai, DELAI_JUGE_MS } from './delai.js';
 import { execFile as execFileNode } from 'node:child_process';
 
 export const SEED = 42;
@@ -192,10 +193,14 @@ export function verifierUrlLocale(url, nom = 'serveur') {
 }
 
 /** Juge via llama-server (HTTP local). `fetch` est injectable. Le préfixe fixe du prompt est mis en cache. */
-export function creerJugeLlamaServeur({ url = 'http://127.0.0.1:8080', fetch: f = globalThis.fetch, seed = SEED, nPredict = 200 } = {}) {
+export function creerJugeLlamaServeur({ url = 'http://127.0.0.1:8080', fetch: f = globalThis.fetch, seed = SEED, nPredict = 200, delaiMs = DELAI_JUGE_MS } = {}) {
   url = verifierUrlLocale(url, 'serveur llama');
-  async function appeler(prompt, schema, n) {
+  function appeler(prompt, schema, n) {
+    return avecDelai(delaiMs, 'délai dépassé pour le juge (llama-server)', (signal) => appelerSansDelai(prompt, schema, n, signal));
+  }
+  async function appelerSansDelai(prompt, schema, n, signal) {
     const rep = await f(url + '/completion', {
+      signal,
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -229,9 +234,12 @@ export function creerJugeLlamaServeur({ url = 'http://127.0.0.1:8080', fetch: f 
  * qui expose aussi /v1/chat/completions). POST <url>/v1/chat/completions, temperature 0, seed fixe,
  * response_format json_schema. Seules les URL http://127.0.0.1 / http://localhost sont acceptées.
  */
-export function creerJugeOpenAI({ url = 'http://127.0.0.1:1234', modele, fetch: f = globalThis.fetch, seed = SEED, nPredict = 200 } = {}) {
+export function creerJugeOpenAI({ url = 'http://127.0.0.1:1234', modele, fetch: f = globalThis.fetch, seed = SEED, nPredict = 200, delaiMs = DELAI_JUGE_MS } = {}) {
   url = verifierUrlLocale(url, 'serveur OpenAI');
-  async function appeler(p, nom, schema, n) {
+  function appeler(p, nom, schema, n) {
+    return avecDelai(delaiMs, 'délai dépassé pour le juge (API OpenAI locale)', (signal) => appelerSansDelai(p, nom, schema, n, signal));
+  }
+  async function appelerSansDelai(p, nom, schema, n, signal) {
     const corps = {
       temperature: 0,
       seed,
@@ -244,6 +252,7 @@ export function creerJugeOpenAI({ url = 'http://127.0.0.1:1234', modele, fetch: 
     };
     if (modele) corps.model = modele;
     const rep = await f(url + '/v1/chat/completions', {
+      signal,
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(corps),

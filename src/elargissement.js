@@ -11,6 +11,7 @@
 // Règle anti-boucle : « contexte_insuffisant » ne compte JAMAIS comme un rejet.
 // Un rejet exige une raison de la liste fermée RAISONS_REJET.
 
+import { estDelai } from './delai.js';
 import { verifierSortie, verifierCoherence } from './verification.js';
 
 export const MAX_ETAPES = 4;
@@ -171,6 +172,8 @@ async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '',
   try {
     sortie = sortiePrecalculee || (await juge.evaluer({ contexte: texte, candidat, dateDocument }));
   } catch (e) {
+    // Délai dépassé : on n'élargit pas (échec définitif pour ce candidat).
+    if (estDelai(e)) return { type: 'delai', trace: { etape: contexte.etape, contexte_envoye: texte, verdict: 'echec', raison: 'delai_juge', erreur: String(e.message) } };
     sortie = { verdict: 'contexte_insuffisant', raison: 'aucune', valeurs: null, annee: null, erreur: String(e && e.message) };
   }
   const trace = { etape: contexte.etape, contexte_envoye: texte, verdict: sortie.verdict, raison: sortie.raison, erreur: sortie.erreur || null };
@@ -243,7 +246,7 @@ async function evaluer(juge, contexte, candidat, dateDocument, texteAjoute = '',
  * `sortieEtape0` (facultatif) : sortie normalisée du juge pour l'étape 0, obtenue par un appel groupé.
  * @returns {{decision:'valide'|'corrige'|'rejete'|'incertain', raison, objectif, etapes:[], etape_max, ailleurs:[], avant}}
  */
-export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocument = null, maxEtapes = MAX_ETAPES, sortieEtape0 = null }) {
+export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocument = null, maxEtapes = MAX_ETAPES, sortieEtape0 = null, limite = null }) {
   const etapes = [];
   let precedent = null;
   let dernier = null;
@@ -258,12 +261,16 @@ export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocu
     precedent = ctx;
     dernier = ctx;
     etapeMax = e;
+    // Arrêt demandé (budget du juge ou délai global) : vérifié avant chaque appel, pas seulement avant le candidat.
+    const arret = limite && !(e === 0 && sortieEtape0) ? limite() : null;
+    if (arret) return { decision: 'interrompu', raison: arret, objectif: null, etapes, etape_max: etapeMax, ailleurs: [] };
     // Étape 0 : le verdict peut venir d'un appel groupé (même paragraphe) déjà effectué ; ensuite, un appel par candidat.
     const r = await evaluer(juge, ctx, candidat, dateDocument, '', e === 0 ? sortieEtape0 : null);
     etapes.push({ ...r.trace, nb_avant: ctx.nb_avant, nb_apres: ctx.nb_apres, titres: ctx.titres, notes: ctx.notes });
     if (r.type === 'valide' || r.type === 'corrige') {
       return { decision: r.type, raison: null, objectif: r.objectif, avant: r.avant, etapes, etape_max: etapeMax, ailleurs: [] };
     }
+    if (r.type === 'delai') return { decision: 'echec', raison: 'delai_juge', objectif: null, etapes, etape_max: etapeMax, ailleurs: [] };
     if (r.type === 'rejete') {
       return { decision: 'rejete', raison: r.raison, objectif: null, etapes, etape_max: etapeMax, ailleurs: [] };
     }
@@ -273,10 +280,13 @@ export async function resoudre({ blocs, candidat, candidats = [], juge, dateDocu
   const ailleurs = [];
   const zones = zonesAlternatives(candidats, candidat, dernier);
   for (const z of zones) {
+    const arret = limite ? limite() : null;
+    if (arret) return { decision: 'interrompu', raison: arret, objectif: null, etapes, etape_max: etapeMax, ailleurs };
     const ctxZ = construireContexte(blocs, z, 1);
     const ctxBase = dernier || construireContexte(blocs, candidat, 0);
     const r = await evaluer(juge, ctxBase, candidat, dateDocument, ctxZ.texte);
     ailleurs.push({ zone: z.id, bloc: z.position.bloc, score: z.score, ...r.trace });
+    if (r.type === 'delai') return { decision: 'echec', raison: 'delai_juge', objectif: null, etapes, etape_max: etapeMax, ailleurs };
     if (r.type === 'valide' || r.type === 'corrige') {
       return { decision: r.type, raison: null, objectif: r.objectif, avant: r.avant, etapes, etape_max: etapeMax, ailleurs };
     }

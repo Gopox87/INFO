@@ -2,6 +2,8 @@
 // Le `fetch` est injectable : les tests n'effectuent AUCUN appel réseau réel.
 // Les documents récupérés sont des DONNÉES INERTES (texte), jamais des instructions.
 
+import { avecDelai, DELAI_REQUETE_MS } from './delai.js';
+
 const RE_LIEN_DOC = /^https:\/\/(?:www\.sec\.gov|filings\.xbrl\.org)\/[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]*$/;
 const RE_API_SEC = /^https:\/\/data\.sec\.gov\/submissions\/CIK\d{10}(?:-submissions-\d{3})?\.json$/;
 const RE_API_ESEF = /^https:\/\/filings\.xbrl\.org\/api\/filings\?[A-Za-z0-9\-._~:\/?#\[\]@!$&'()*+,;=%]*$/;
@@ -43,6 +45,7 @@ export function creerClient({
   dormir = (ms) => new Promise((r) => setTimeout(r, ms)),
   maintenant = () => Date.now(),
   tailleMax = TAILLE_MAX_DOC,
+  delaiRequeteMs = DELAI_REQUETE_MS,
 } = {}) {
   let derniereSEC = null;
   async function attendreSEC() {
@@ -53,7 +56,11 @@ export function creerClient({
     derniereSEC = maintenant();
   }
   // mode : 'texte' | 'binaire' | 'texte_borne' (HTML : au-delà de la limite, on garde les premiers octets et on le signale).
-  async function requete(url, mode = 'texte') {
+  // Le délai couvre toute la requête (redirections et lecture du corps comprises).
+  function requete(url, mode = 'texte') {
+    return avecDelai(delaiRequeteMs, 'délai dépassé pour ' + String(url).slice(0, 200), (signal) => requeteSansDelai(url, mode, signal));
+  }
+  async function requeteSansDelai(url, mode, signal) {
     let courant = url;
     for (let saut = 0; saut <= 3; saut++) {
       if (!urlPermise(courant)) throw new Error('URL non autorisée : ' + String(courant).slice(0, 80));
@@ -61,6 +68,7 @@ export function creerClient({
       const rep = await f(courant, {
         method: 'GET',
         redirect: 'manual',
+        signal,
         headers: { 'User-Agent': userAgent, 'Accept-Encoding': 'gzip, deflate' },
       });
       if (rep.status >= 300 && rep.status < 400) {
@@ -179,11 +187,18 @@ export function htmlVersTexte(html) {
 }
 
 /** PDF -> texte via unpdf (import dynamique : non requis pour les tests). */
-export async function pdfVersTexte(octets, { importer = () => import('unpdf') } = {}) {
-  const { extractText, getDocumentProxy } = await importer();
-  const pdf = await getDocumentProxy(new Uint8Array(octets));
-  const { text } = await extractText(pdf, { mergePages: true });
-  return String(text);
+export const MAX_PAGES_PDF = 400;
+export const DELAI_PDF_MS = 120_000;
+
+/** Un PDF de plus de `maxPages` pages est refusé ; l'extraction est bornée par `delaiMs`. */
+export async function pdfVersTexte(octets, { importer = () => import('unpdf'), maxPages = MAX_PAGES_PDF, delaiPdfMs = DELAI_PDF_MS } = {}) {
+  return avecDelai(delaiPdfMs, 'délai dépassé pour l’extraction du PDF', async () => {
+    const { extractText, getDocumentProxy } = await importer();
+    const pdf = await getDocumentProxy(new Uint8Array(octets));
+    if (Number.isFinite(pdf && pdf.numPages) && pdf.numPages > maxPages) throw new Error('PDF trop long (' + pdf.numPages + ' pages > ' + maxPages + ')');
+    const { text } = await extractText(pdf, { mergePages: true });
+    return String(text);
+  });
 }
 
 /** Lit un document : {texte, tronque}. Les PDF trop gros sont refusés ; les HTML trop gros sont tronqués (premiers Mo). */

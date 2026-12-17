@@ -147,19 +147,20 @@ jobs:
           exit 1
 
       - name: Lancer le pipeline pour le symbole
+        timeout-minutes: 50
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: node bin/lancer.js --symboles "$SYMBOLE"
 
       - name: Rassembler les fichiers du symbole
-        if: ${{ !cancelled() }}
+        if: ${{ always() }}
         run: |
           mkdir -p depot/resultats depot/journaux
           cp "resultats/$SYMBOLE.json" depot/resultats/ 2>/dev/null || true
           cp "journaux/$SYMBOLE.json" "journaux/$SYMBOLE.md" depot/journaux/ 2>/dev/null || true
 
       - name: Téléverser résultats et journaux du symbole
-        if: ${{ !cancelled() }}
+        if: ${{ always() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: resultat-${{ matrix.symbole }}

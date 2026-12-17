@@ -29,12 +29,18 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     exclus: [],
     stats: null,
     notes: [],
+    interruption: null,
     duree_ms: 0,
   };
   return {
     donnees: j,
     note(msg) {
       j.notes.push(masquerAdresses(msg));
+    },
+    /** Arrêt anticipé (ex. « délai global dépassé ») : noté et conservé pour le résumé. */
+    interrompre(raison) {
+      j.interruption = raison;
+      j.notes.push(masquerAdresses('Traitement interrompu : ' + raison + ' (résultats et journal partiels).'));
     },
     documents(liste) {
       for (const d of liste)
@@ -131,6 +137,8 @@ export function verdictCandidat(c) {
   if (c.decision === 'valide') return 'validé';
   if (c.decision === 'corrige') return 'corrigé : ' + fmtValeurs(c.avant || c.valeurs) + ' → ' + fmtValeurs(c.apres || c.valeurs);
   if (c.decision === 'rejete') return 'rejeté (' + c.raison + ')';
+  if (c.decision === 'echec') return 'échec du juge (' + c.raison + ')';
+  if (c.decision === 'interrompu') return 'non jugé : interrompu (' + c.raison + ')';
   return 'incertain / non confirmé';
 }
 
@@ -213,6 +221,9 @@ export function calculerStatistiques(journaux) {
     corriges: compte('corrige'),
     rejetes,
     incertains: compte('incertain'),
+    echecs: compte('echec'),
+    interrompus: compte('interrompu'),
+    entreprises_interrompues: journaux.filter((j) => j.interruption).length,
     taux_rejet: n ? rejetes / n : 0,
     candidats_contexte_insuffisant: insuffisants,
     taux_contexte_insuffisant: n ? insuffisants / n : 0,
@@ -250,6 +261,7 @@ export function ecrireResume(dossier, journaux) {
     '- Rejetés : ' + s.rejetes + ' (taux de rejet ' + pct(s.taux_rejet) + ')',
     '- Incertains / non confirmés : ' + s.incertains,
     '- Candidats ayant eu au moins un « contexte insuffisant » : ' + s.candidats_contexte_insuffisant + ' (' + pct(s.taux_contexte_insuffisant) + ')',
+    '- Échecs du juge (délai) : ' + s.echecs + ' — non jugés (interrompus) : ' + s.interrompus + ' — entreprises interrompues : ' + s.entreprises_interrompues,
     '- Élargissement moyen par candidat : ' + s.elargissement_moyen.toFixed(2) + ' étape(s) sur 4',
     '',
     '| Entreprise | Candidats | Validés | Corrigés | Rejetés | Incertains |',
