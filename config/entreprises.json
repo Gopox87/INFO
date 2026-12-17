@@ -120,6 +120,66 @@
       "nom": "Merck & Co., Inc.",
       "cik": "0000310158",
       "lei": null
+    },
+    {
+      "symbole": "GSK",
+      "nom": "GSK plc",
+      "cik": "0001131399",
+      "lei": null
+    },
+    {
+      "symbole": "BP",
+      "nom": "BP p.l.c.",
+      "cik": "0000313807",
+      "lei": null
+    },
+    {
+      "symbole": "HSBC",
+      "nom": "HSBC Holdings plc",
+      "cik": "0001089113",
+      "lei": null
+    },
+    {
+      "symbole": "PHG",
+      "nom": "Koninklijke Philips N.V.",
+      "cik": "0000313216",
+      "lei": null
+    },
+    {
+      "symbole": "NOK",
+      "nom": "Nokia Oyj",
+      "cik": "0000924613",
+      "lei": null
+    },
+    {
+      "symbole": "KO",
+      "nom": "The Coca-Cola Company",
+      "cik": "0000021344",
+      "lei": null
+    },
+    {
+      "symbole": "PEP",
+      "nom": "PepsiCo, Inc.",
+      "cik": "0000077476",
+      "lei": null
+    },
+    {
+      "symbole": "CAT",
+      "nom": "Caterpillar Inc.",
+      "cik": "0000018230",
+      "lei": null
+    },
+    {
+      "symbole": "INTC",
+      "nom": "Intel Corporation",
+      "cik": "0000050863",
+      "lei": null
+    },
+    {
+      "symbole": "NKE",
+      "nom": "NIKE, Inc.",
+      "cik": "0000320187",
+      "lei": null
     }
   ]
 }
