@@ -82,7 +82,7 @@ test('submissions : dépôts de filings.files[] chargés si la fenêtre n\'est p
 // ---------------------------------------------------------------- 3. périmé
 
 test('périmé : année cible < année de référence écartée (journal), année en cours conservée', async () => {
-  const docs = [{ type: '8-K', date: '2024-03-01', url: BASE + '2/a.htm', texte: 'By 2025, we target net sales of €40bn.\n\nBy 2026, we aim to reach EBITDA of €7bn.\n\nBy 2030, we target free cash flow of €9bn.' }];
+  const docs = [{ type: '8-K', date: '2022-03-01', url: BASE + '2/a.htm', texte: 'By 2025, we target net sales of €40bn.\n\nBy 2026, we aim to reach EBITDA of €7bn.\n\nBy 2030, we target free cash flow of €9bn.' }];
   const dj = mkdtempSync(join(tmpdir(), 'j-'));
   const r = await traiterEntreprise({ symbole: 'X', nom: 'X', cik: '1' }, { client: null, juge: creerJugeFactice(), documents: docs, dossierJournaux: dj, dateReference: '2026-06-01' });
   const annees = r.objectifs.map((o) => o.annee_cible).sort();

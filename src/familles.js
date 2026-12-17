@@ -3,6 +3,8 @@
 
 const RE_CA = /(?<![A-Za-z])(?:revenues?|net\s+sales|sales|turnover|top[\s-]?line|chiffre\s+d['’]affaires|Umsatz|Ums[äa]tze|ventas|ingresos)(?![A-Za-z])/i;
 const RE_AUTRE_AGREGAT = /(?<![A-Za-z])(?:EPS|earnings|net\s+income|EBITDA|EBIT|free\s+cash|FCF|dividends?|b[ée]n[ée]fices?|r[ée]sultat|BPA|profit)(?![A-Za-z])/i;
+const RE_CC = /(?<![A-Za-z])(?:cc|constant[\s-]+currenc(?:y|ies))(?![A-Za-z])/i;
+const RE_NOTRE_CROISSANCE = /(?<![A-Za-z])(?:our|the\s+group['’]?s?|group['’]s|notre|unser(?:e|en)?)\s+(?:key\s+)?(?:growth|CAGR|sales)/i;
 const RE_MARGE_OPE = /(?<![A-Za-z])(?:core|operating|operational|EBIT|op[ée]rationnelle|d['’]exploitation|Betriebs)/i;
 
 /** Familles explicites (valeurs possibles de famille()). */
@@ -17,6 +19,8 @@ export function famille(o) {
   const ex = String((o && o.extrait) || '');
   if (m === 'cagr' || m === 'croissance') {
     if (RE_CA.test(ex) && !RE_AUTRE_AGREGAT.test(ex)) return 'croissance_ca';
+    // « cc CAGR » / « our growth » : croissance à taux de change constants du groupe (sans autre agrégat nommé).
+    if (RE_CC.test(ex) && RE_NOTRE_CROISSANCE.test(ex) && !RE_AUTRE_AGREGAT.test(ex)) return 'croissance_ca';
     return null;
   }
   if (m === 'marge') return RE_MARGE_OPE.test(ex) ? 'marge_operationnelle' : null;
@@ -25,7 +29,11 @@ export function famille(o) {
 
 /** Famille servant à comparer des versions : la famille connue, sinon la métrique brute (comparaison à l'identique). */
 export function cleFamille(o) {
-  return famille(o) || (o && o.metrique) || '';
+  const f = famille(o);
+  if (f) return f;
+  const m = (o && o.metrique) || '';
+  // CAGR et croissance sans famille connue se comparent entre eux (doublons croissance / cagr).
+  return m === 'cagr' || m === 'croissance' ? 'croissance?' : m;
 }
 
 /** Métrique connue = famille explicite. */

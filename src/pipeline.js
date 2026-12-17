@@ -3,6 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { listerDocuments, lireDocument, FENETRE_ANS, jourReference } from './registres.js';
 import { cleFamille, metriqueConnue, anneeFin } from './familles.js';
+import { raisonFiltre, dedoublonnerIdentiques, departagerScenarios, RAISON_DOUBLON, RAISON_SCENARIO, RAISON_REMPLACE } from './regles.js';
 import { extraire, raisonExclusion } from './extracteur.js';
 import { resoudre, construireContexte, SEUIL_INCERTAIN } from './elargissement.js';
 import { verifierCoherence } from './verification.js';
@@ -230,7 +231,13 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       continue;
     }
     for (const x of ex.exclus || []) exclusTous.push({ ...x, document: doc.url });
-    const propres = ex.candidats.slice(0, maxCandidats);
+    const propres = [];
+    for (const cand of ex.candidats.slice(0, maxCandidats)) {
+      // Règles déterministes avant le juge (horizon court, marché, réalisé/passé, métrique non liée) : le juge n'y gaspille pas son budget.
+      const f = raisonFiltre(cand, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole });
+      if (f) exclusTous.push({ raison: f.raison, metrique: cand.metrique, extrait: cand.extrait, document: doc.url, detail: f.detail });
+      else propres.push(cand);
+    }
     info.nb_candidats = propres.length;
     for (const cand of propres) entrees.push({ doc: { type: doc.type, date: doc.date, url: doc.url, prioritaire: info.prioritaire }, docIdx: i, cand, blocs: ex.blocs, candidats: ex.candidats });
   }
@@ -318,6 +325,12 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
         }
       }
       if (!obj) continue;
+      // Règles déterministes après le juge (il peut avoir corrigé l'année ou les valeurs).
+      const filtre = raisonFiltre({ ...obj, extrait: cand.extrait }, cand.extrait, { date: doc.date, nom: entreprise.nom, symbole: entreprise.symbole });
+      if (filtre) {
+        journal.exclusion(idJ(e), filtre.raison, filtre.detail, cand);
+        continue;
+      }
       // Objectif périmé : année cible antérieure à l'année de génération (l'année en cours reste valable).
       if (obj.annee_cible && obj.annee_cible < anneeRef) {
         journal.final(idJ(e), 'périmé : année cible ' + obj.annee_cible + ' < ' + anneeRef);
@@ -329,9 +342,16 @@ export async function traiterEntreprise(entreprise, { client, juge, dossierResul
       objectifs.push({ ...obj, source: { type: typeSource(doc.type), date: doc.date, url: doc.url }, extrait: cand.extrait, _idj: idJ(e) });
     }
   }
-  // 4. Dédoublonnage par date : version la plus récente.
-  const { gardes, remplaces } = dedoublonnerParDate(objectifs);
-  for (const r of remplaces) journal.remplace(r.ancien._idj, r.nouveau.source.date + ', ' + r.nouveau._idj);
+  // 4. Doublons identiques, bornes de scénario, puis version la plus récente de la même famille.
+  const ident = dedoublonnerIdentiques(objectifs);
+  for (const r of ident.retires) journal.exclusion(r.objet._idj, RAISON_DOUBLON, 'identique à ' + r.par._idj + ' (' + r.par.source.date + ')', r.objet);
+  const scen = departagerScenarios(ident.gardes);
+  for (const r of scen.retires) journal.exclusion(r.objet._idj, RAISON_SCENARIO, 'autre borne présentée comme objectif : ' + r.par._idj, r.objet);
+  const { gardes, remplaces } = dedoublonnerParDate(scen.gardes);
+  for (const r of remplaces) {
+    journal.remplace(r.ancien._idj, r.nouveau.source.date + ', ' + r.nouveau._idj);
+    journal.exclusion(r.ancien._idj, RAISON_REMPLACE, r.nouveau.source.date + ', ' + r.nouveau._idj, r.ancien);
+  }
   if (remplaces.length) journal.note(remplaces.length + ' objectif(s) remplacé(s) par une version plus récente.');
   const finaux = gardes.map(({ _idj, ...o }) => o);
   let ecrit = false;

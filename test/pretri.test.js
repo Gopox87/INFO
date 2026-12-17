@@ -35,10 +35,10 @@ function fabriquerSEC() {
     primaryDocument.push(nom);
     textes.set('https://www.sec.gov/Archives/edgar/data/1/' + acc.replace(/-/g, '') + '/' + nom, texte);
   };
-  // 20 dépôts récents (plus récents d'abord), tous « trimestriels » avec une prévision annuelle
+  // 20 dépôts récents (plus récents d'abord), tous « trimestriels » avec un objectif 2028
   for (let i = 0; i < 20; i++) {
     const mois = String(12 - Math.floor(i / 2)).padStart(2, '0');
-    ajouter('2026-' + mois + '-' + (i % 2 ? '10' : '20'), 'form6-kquarterlyfilings.htm', 'Full-year 2026 net sales expected to be around €' + (40 + i) + ' billion.', i + 1);
+    ajouter('2026-' + mois + '-' + (i % 2 ? '10' : '20'), 'form6-kquarterlyfilings.htm', 'By 2028, we target net sales of around €' + (40 + i) + ' billion.', i + 1);
   }
   // 6-K Investor Day ancien (rang 21 dans la liste)
   ajouter('2024-11-14', 'form6-kinvestorday.htm', '# Strategy\n\nBy 2030, we target net sales of €60 billion to €70 billion.', 21);

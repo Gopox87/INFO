@@ -27,6 +27,7 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     candidats: [],
     ecartes: [],
     exclus: [],
+    exclusions: [],
     stats: null,
     notes: [],
     interruption: null,
@@ -72,6 +73,12 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
     final(idJournal, motif) {
       const c = j.candidats.find((x) => x.id === idJournal);
       if (c) c.statut_final = motif;
+    },
+    /** Exclusion par règle déterministe après le juge (horizon court, marché, scénario, doublon…) : compté dans RESUME.md. */
+    exclusion(idJournal, raison, detail, o = {}) {
+      j.exclusions.push({ id: idJournal, raison, detail: masquerAdresses(detail || ''), metrique: o.metrique || null, extrait: o.extrait ? masquerAdresses(o.extrait) : null });
+      const c = j.candidats.find((x) => x.id === idJournal);
+      if (c) c.statut_final = 'exclu : ' + raison + (detail ? ' (' + masquerAdresses(detail) + ')' : '');
     },
     /** Candidats exclus avant le juge par les règles d'extraction (rémunération, marché, carnet, trimestriel). */
     exclus(liste) {
@@ -203,6 +210,19 @@ export function versMarkdown(j) {
 }
 
 /** Statistiques globales sur une liste de journaux (objets .donnees). */
+// Libellés communs aux exclusions avant le juge (codes de l'extracteur) et après (règles déterministes).
+const LIBELLE_EXCLUSION = { remuneration: 'rémunération', marche: 'marché', carnet: 'carnet de commandes', trimestriel: 'trimestriel' };
+
+/** Décompte des exclusions par raison, tous journaux confondus : {raison: nombre}, trié par nombre décroissant. */
+export function compterExclusions(journaux) {
+  const n = {};
+  for (const j of journaux) for (const e of [...(j.exclus || []), ...(j.exclusions || [])]) {
+    const r = LIBELLE_EXCLUSION[e.raison] || e.raison || 'autre';
+    n[r] = (n[r] || 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(n).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)));
+}
+
 export function calculerStatistiques(journaux) {
   const cands = journaux.flatMap((j) => j.candidats);
   const n = cands.length;
@@ -228,6 +248,7 @@ export function calculerStatistiques(journaux) {
     candidats_contexte_insuffisant: insuffisants,
     taux_contexte_insuffisant: n ? insuffisants / n : 0,
     elargissement_moyen: n ? totalEtapes / n : 0,
+    exclusions: compterExclusions(journaux),
   };
 }
 
@@ -271,6 +292,10 @@ export function ecrireResume(dossier, journaux) {
     const t = calculerStatistiques([j]);
     L.push('| ' + j.symbole + ' | ' + t.candidats + ' | ' + t.valides + ' | ' + t.corriges + ' | ' + t.rejetes + ' | ' + t.incertains + ' |');
   }
+  const total = Object.values(s.exclusions).reduce((a, b) => a + b, 0);
+  L.push('', '## Exclusions par raison (règles déterministes, sans IA)', '', '| Raison | Nombre |', '|---|---|');
+  for (const [r, c] of Object.entries(s.exclusions)) L.push('| ' + r + ' | ' + c + ' |');
+  L.push('| **Total** | **' + total + '** |', '');
   mkdirSync(dossier, { recursive: true });
   writeFileSync(join(dossier, 'RESUME.md'), L.join('\n') + '\n', 'utf8');
   return s;
