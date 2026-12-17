@@ -1,8 +1,23 @@
 {
   "version": 1,
   "symbole": "NVS",
-  "genere_le": "2026-12-17T09:24:05Z",
+  "genere_le": "2026-12-17T10:05:05Z",
   "objectifs": [
+    {
+      "metrique": "cagr",
+      "valeur_min": 5,
+      "valeur_max": 5,
+      "unite": "%",
+      "devise": null,
+      "annee_cible": 2031,
+      "statut": "confirme",
+      "source": {
+        "type": "6-K",
+        "date": "2026-11-19",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
+      },
+      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
+    },
     {
       "metrique": "marge",
       "valeur_min": 40,
@@ -20,288 +35,63 @@
     },
     {
       "metrique": "croissance",
-      "valeur_min": 4,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2031,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-11-19",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
-      },
-      "extrait": "35+ potentially submission-enabling readouts through 2031 and 30+ potential high-value pipeline assets, including 10 in late-stage development with multi-billion-dollar peak sales guidance, expected to support sustained mid-single-digit growth long term"
-    },
-    {
-      "metrique": "cagr",
       "valeur_min": 5,
       "valeur_max": 5,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2031,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-11-19",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
-      },
-      "extrait": "Basel, November 19, 2026 – Novartis today rolled forward its mid-term guidance to 2026-2031, with net sales expected to grow at a +5% cc 1 CAGR, and core operating income margin 1 on track to return to 40%+ by 2029."
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 5,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2030,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2025-11-20",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm"
-      },
-      "extrait": "Mid-term sales guidance rolled forward to +5-6% cc CAGR for 2025-2030, following upgrade of 2024-2029 guidance to +6% cc 1"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 6,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2029,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2025-10-27",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm"
-      },
-      "extrait": "Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth"
-    },
-    {
-      "metrique": "croissance",
-      "valeur_min": 4,
-      "valeur_max": 6,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2029,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2025-10-27",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325006660/f6k_102625.htm"
-      },
-      "extrait": "Raises expected 2024-2029 sales CAGR for Novartis from +5% to +6%, and bolsters mid-single digit long-term growth"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 6,
-      "valeur_max": 6,
       "unite": "%",
       "devise": null,
       "annee_cible": 2028,
       "statut": "confirme",
       "source": {
-        "type": "6-K",
-        "date": "2024-11-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm"
+        "type": "autre",
+        "date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000007/a240131-99_1.htm"
       },
-      "extrait": "Mid-term sales guidance upgraded to +6% CAGR 2023-2028 and +5% 2024-2029"
+      "extrait": "The very strong performance of our key growth drivers and pipeline underscores the confidence in our growth (5% cc CAGR 2023-2028) and margin (40%+ by 2027) mid-term guidance.”"
     },
     {
-      "metrique": "marge",
-      "valeur_min": 40,
-      "valeur_max": 40,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2027,
-      "statut": "confirme",
+      "metrique": "chiffre_affaires",
+      "valeur_min": 40.6,
+      "valeur_max": 40.6,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2050,
+      "statut": "incertain",
       "source": {
-        "type": "6-K",
-        "date": "2024-11-25",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184324006547/f6k_112124.htm"
+        "type": "autre",
+        "date": "2024-01-31",
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000008/a240131-99_2.pdf"
       },
-      "extrait": "The company remains on track to deliver core operating income margin 1 of 40%+ by 2027, benefiting from continued strong sales growth and productivity improvements."
+      "extrait": "To calculate this CRRO, we looked at countries accounting for ≥0.1% of 2022 sales (61 countries with combined sales of USD 40.6 billion) and identified those with net-zero targets in line with or more ambitious than our own."
     },
     {
-      "metrique": "marge_operationnelle",
-      "valeur_min": 40,
-      "valeur_max": 40,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2027,
-      "statut": "confirme",
+      "metrique": "chiffre_affaires",
+      "valeur_min": 1,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2030,
+      "statut": "incertain",
       "source": {
-        "type": "20-F",
-        "date": "2025-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm"
-      },
-      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…"
-    },
-    {
-      "metrique": "marge_operationnelle",
-      "valeur_min": 38.7,
-      "valeur_max": 40,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2027,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm"
-      },
-      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…"
-    },
-    {
-      "metrique": "marge_operationnelle",
-      "valeur_min": 40,
-      "valeur_max": 40,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2025,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm"
-      },
-      "extrait": "The acquisition of Morphosys has faced significant challenges though work is ongoing on the acquired assets.MetExecute on operational excellence & productivity (10%)•Core operating margin reached 38.7%, bringing us closer to achieving our 2027 aspiration of 40%.•Lean Digital Core, our transformation program to future-proof the processes and technologies to enable core business capabilities, was l…"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 200,
-      "valeur_max": 200,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2025,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
+        "type": "autre",
         "date": "2026-02-04",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000008/a260204-99_1.pdf"
       },
-      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)"
+      "extrait": "The following brands each exceeded their 2023- 2025 sales targets (set at the beginning of the cycle) by over USD 1 billion: • Entresto: we strengthened our commercial focus and excellence across our priority geographies and exceeded our three-year target, despite the launch in the US of FDA-approved generics • Kisqali: with positive results from NATALEE and MONALEESA stud- ies, we enhanced our i…"
     },
     {
-      "metrique": "cagr",
-      "valeur_min": 150,
-      "valeur_max": 150,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2025,
-      "statut": "confirme",
+      "metrique": "chiffre_affaires",
+      "valeur_min": 1,
+      "valeur_max": null,
+      "unite": "Md",
+      "devise": "USD",
+      "annee_cible": 2040,
+      "statut": "incertain",
       "source": {
-        "type": "20-F",
-        "date": "2026-02-04",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm"
-      },
-      "extrait": "2025 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 180% of targetTarget2023-2025 Long-Term Performance Plan cycle% of target200%150%100%50%0%MaximumTargetPayout: 188% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (150% of target)Relative TSR (200% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 102,
-      "valeur_max": 102,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2024,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
+        "type": "autre",
         "date": "2025-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm"
+        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000008/a250131-99_1.pdf"
       },
-      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 130,
-      "valeur_max": 130,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2024,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2025-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036825000004/nvs-20241231.htm"
-      },
-      "extrait": "2024 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 160% of targetTarget2022-2024 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 158% of targetThird-party sales CAGR (200% of target)Core operating income CAGR (200% of target)Innovation (102% of target)Relative TSR (130% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 158,
-      "valeur_max": 158,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2021,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm"
-      },
-      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 108,
-      "valeur_max": 108,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2021,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm"
-      },
-      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 120,
-      "valeur_max": 120,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2023,
-      "statut": "confirme",
-      "source": {
-        "type": "20-F",
-        "date": "2024-01-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000137036824000004/nvs-20231231.htm"
-      },
-      "extrait": "2023 Annual Incentive% of target200%150%100%50%0%MaximumPayout: 185% of targetTarget2021-2023 Long-Term Performance Plan (LTPP) cycle% of target200%150%100%50%0%MaximumTargetPayout: 122% of target3rd party sales CAGR1(102% of target)Core operating income CAGR (158% of target)Innovation (108% of target)Relative TSR (120% of target)"
-    },
-    {
-      "metrique": "cagr",
-      "valeur_min": 5,
-      "valeur_max": 5,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2026,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2026-11-19",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326007584/f6k_111926.htm"
-      },
-      "extrait": "Net sales expected to grow at a +5% cc 1 CAGR from 2026 to 2031; core operating income margin 1 on track to return to 40%+ by 2029"
-    },
-    {
-      "metrique": "marge",
-      "valeur_min": 41.2,
-      "valeur_max": 41.2,
-      "unite": "%",
-      "devise": null,
-      "annee_cible": 2025,
-      "statut": "confirme",
-      "source": {
-        "type": "6-K",
-        "date": "2025-11-20",
-        "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184325007445/f6k_112025.htm"
-      },
-      "extrait": "Novartis delivered a core operating income margin 1 of 41.2% in the first nine months of 2025 – two years ahead of plan – and expects to return to 40%+ margins by 2029, after absorbing 1-2 percentage points of dilution from the planned acquisition of Avidity Biosciences, which is expected to close in the first half of 2026, subject to completion of the separation of SpinCo from Avidity and other…"
+      "extrait": "The following brands each exceeded their 2022-2024 sales target (set at the beginning of the cycle) by over USD 1 billion: • Entresto: we strengthened our commercial focus and excellence across our targeted geographies. • Pluvicto: product supply issues were promptly addressed as a higher eligible patient pool in the US drove increased sales. • Kesimpta: streamlining our focus on neuroscience res…"
     }
   ]
 }
