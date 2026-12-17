@@ -13,6 +13,11 @@ const LIBELLES = {
 
 const COUPE = 1500;
 
+/** Le dépôt est public : aucune adresse e-mail (ex. celle du User-Agent SEC) ne doit finir dans un journal. */
+export function masquerAdresses(texte) {
+  return String(texte).replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '[adresse masquée]');
+}
+
 export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
   const debut = maintenant();
   const j = {
@@ -26,10 +31,10 @@ export function creerJournal(symbole, { maintenant = () => Date.now() } = {}) {
   return {
     donnees: j,
     note(msg) {
-      j.notes.push(String(msg));
+      j.notes.push(masquerAdresses(msg));
     },
     documents(liste) {
-      for (const d of liste) j.documents.push({ type: d.type, date: d.date, url: d.url, nb_caracteres: d.texte ? d.texte.length : 0, erreur: d.erreur || null });
+      for (const d of liste) j.documents.push({ type: d.type, date: d.date, url: d.url, nb_caracteres: d.texte ? d.texte.length : 0, erreur: d.erreur ? masquerAdresses(d.erreur) : null });
     },
     /** Enregistre un candidat et le résultat de sa résolution. */
     candidat(candidat, resolution, extra = {}) {

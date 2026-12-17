@@ -84,7 +84,7 @@ Via GitHub : onglet Actions -> « Extraction des objectifs long terme » -> Run 
 1. Autoriser `huggingface.co` (et les hôtes de redirection de téléchargement) dans l'environnement/réseau.
 2. Remplir dans `config/modele.json` : `sha256` du GGUF choisi, `llama_cpp.tag` et `llama_cpp.commit` (le workflow échoue tant que `A_REMPLIR_AVANT_TEST` reste présent).
 3. Vérifier la licence du modèle retenu (voir ci-dessus) et l'URL exacte du fichier GGUF (le dépôt 7B peut être découpé en plusieurs parties).
-4. Définir la variable de dépôt `SEC_USER_AGENT` (nom + contact, SEC exige un User-Agent identifiant) ; sinon valeur générique.
+4. Définir le secret de dépôt `SEC_USER_AGENT` (nom + contact, SEC exige un User-Agent identifiant) ; sinon valeur générique.
 5. Vérifier les CIK de `config/entreprises.json` et renseigner les LEI (ESEF) des sociétés européennes ; sans identifiant, l'entreprise est ignorée (ou cherchée par nom côté ESEF).
 6. Vérifier la syntaxe du filtre de l'API `filings.xbrl.org` et le champ `report_url` (écrits sans appel réel, donc non éprouvés).
 7. Vérifier que le schéma JSON avec types nullables (`["number","null"]`) est accepté par la version épinglée de llama.cpp.

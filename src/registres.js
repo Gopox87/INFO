@@ -13,8 +13,9 @@ export const FORMES_SEC = ['8-K', '6-K', '10-K', '20-F'];
 
 /** User-Agent SEC : variable d'environnement SEC_USER_AGENT, sinon valeur générique. */
 export function userAgentSEC(env = process.env) {
-  const v = env && env.SEC_USER_AGENT;
-  return v && String(v).trim() ? String(v).trim() : UA_DEFAUT;
+  // Les espaces et retours à la ligne (copier-coller) sont ramenés à un seul espace : un en-tête HTTP n'en admet pas.
+  const v = env && env.SEC_USER_AGENT ? String(env.SEC_USER_AGENT).split(/\s+/).filter(Boolean).join(' ') : '';
+  return v || UA_DEFAUT;
 }
 
 /** Seuls les liens https://www.sec.gov/ et https://filings.xbrl.org/ sont retenus. */

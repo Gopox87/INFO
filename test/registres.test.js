@@ -82,3 +82,8 @@ test('ESEF : filtre LEI, rapports xhtml uniquement, liens autorisés', async () 
   assert.equal(docs[0].date, '2025-03-01');
   assert.ok(vu.includes(encodeURIComponent('LEI123')));
 });
+
+test('User-Agent SEC : retours à la ligne ramenés à un espace', async () => {
+  const { userAgentSEC } = await import('../src/registres.js');
+  assert.equal(userAgentSEC({ SEC_USER_AGENT: ' Nom\n quelquun@exemple.org \r\n' }), 'Nom quelquun@exemple.org');
+});

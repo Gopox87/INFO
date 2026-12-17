@@ -51,3 +51,13 @@ test('résumé : taux et moyennes', () => {
   assert.ok(r.includes('| TEST | 4 | 1 | 1 | 1 | 1 |'));
   assert.equal(verdictCandidat({ decision: 'incertain' }), 'incertain / non confirmé');
 });
+
+test('journal : aucune adresse e-mail dans les notes ni les erreurs de documents', async () => {
+  const { creerJournal, masquerAdresses } = await import('../src/journal.js');
+  const j = creerJournal('TEST');
+  j.note('Headers.append: "Nom\nquelquun@exemple.org" is an invalid header value.');
+  j.documents([{ type: '6-K', date: '2026-01-01', url: 'https://www.sec.gov/x', erreur: 'refus pour a.b@c.io' }]);
+  const tout = JSON.stringify(j.donnees);
+  assert.ok(!tout.includes('@exemple.org') && !tout.includes('@c.io'), tout);
+  assert.equal(masquerAdresses('x y@z.fr'), 'x [adresse masquée]');
+});

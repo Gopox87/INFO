@@ -23,7 +23,7 @@ jobs:
     env:
       # Passé par l'environnement : jamais interpolé directement dans un script shell.
       SYMBOLES: ${{ inputs.symboles }}
-      SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
     steps:
       - name: Valider l'entrée symboles
         run: |
